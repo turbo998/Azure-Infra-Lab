@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg398" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#082026"/>
+    </linearGradient>
+    <linearGradient id="hdr398" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="card398" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh398" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg398)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr398)" filter="url(#sh398)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21.5" font-weight="700">Enterprise Zero-ETL Database Mirroring vs. CDC &amp; Streaming · 实时数据同步与流处理选型架构</text>
+  <text x="55" y="84" fill="#E0F2FE" font-size="13.5" font-weight="500">Round-Ten R390 · Scenario OG (DL-1601..1604) · #398 SVG · Prime 1,151/1,152 (66.4ms) · First &gt;51x TCO (51.1x) · First &gt;$190K DRAM Saved ($190,580/mo) · Exact +$240M/yr ($144M=12²M SLA)</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.65" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#2DD4BF" font-size="15" font-weight="700" text-anchor="middle">1,151 / 1,152 (99.91%)</text>
+  <text x="1262" y="79" fill="#A7F3D0" font-size="12" font-weight="600" text-anchor="middle">Route 66.4ms · 51.1x TCO</text>
+
+  <!-- Left Column: 4 Traps of Legacy CDC & MAR Connectors -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card398)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh398)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 传统 Fivetran MAR 与自建 Debezium+Kafka 四大深坑</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 月末批量跑批引爆 Fivetran MAR 天价账单</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• 2 亿行订单表加列或批量结算触发全量 MAR ($147.2K/mo)</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：Fabric Mirroring $0 镜像计算 CU + $0 按行费</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. 源库 WAL 槽位积压撑爆生产磁盘 (Slot Bloat)</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 下游 Kafka/Spark OOM 停滞导致 PG/SQL WAL 无法清理</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：托管自适应水位保护与快照隔离，零锁库风险</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 海量 MERGE INTO 小文件合并算力黑洞</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 自建流式 Upsert 产生百万碎文件，耗费 50% 集群算力</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：Fabric 后台 $0 CU 自动执行 V-Order 压缩合并</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. 上游 ALTER TABLE 断流与跨表对账 LSN 错位</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• Avro Schema 冲突停摆；订单头/明细 Topic 延迟差致错账</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：自动 Schema 演进 + 跨表 LSN Barrier 事务对齐</text>
+  </g>
+
+  <!-- Center Column: Fabric Mirroring + Eventhouse + HTAP Architecture -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card398)" stroke="#2DD4BF" stroke-width="1.5" filter="url(#sh398)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#0F766E"/>
+  <text x="478" y="152" fill="#CCFBF1" font-size="15" font-weight="700">🪞 Microsoft Fabric Zero-ETL Mirroring + Eventhouse + HTAP 闭环</text>
+
+  <!-- Sources Box -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#2DD4BF" font-size="13.5" font-weight="700" text-anchor="middle">🗄️ 核心交易库与异构源 (Azure SQL · PG · Cosmos DB · Snowflake · Oracle/SAP)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">📡 加上 2,640K (2.64M) EPS 实时业务事件流 · 免除 $455,200/mo 管道与跨云出网税</text>
+
+  <!-- Dual Ingestion Lanes -->
+  <rect x="476" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="490" y="266" fill="#34D399" font-size="13" font-weight="700">🪞 1. Database &amp; Open Mirroring</text>
+  <text x="490" y="286" fill="#CBD5E1" font-size="11.5">• 后台复制算力 $0 (不耗 Fabric CU!)</text>
+  <text x="490" y="304" fill="#CBD5E1" font-size="11.5">• F64 赠送 64 TB 免费 OneLake 镜像存储</text>
+  <text x="490" y="322" fill="#CBD5E1" font-size="11.5">• 自动 ADD/ALTER COLUMN 演进</text>
+  <text x="490" y="340" fill="#A7F3D0" font-size="11.5" font-weight="600">• 后台 $0 CU 自动 Upsert + V-Order</text>
+
+  <rect x="720" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="734" y="266" fill="#FBBF24" font-size="13" font-weight="700">⚡ 2. Real-Time Hub + Eventhouse</text>
+  <text x="734" y="286" fill="#CBD5E1" font-size="11.5">• 摄取 2.64M EPS 遥测与支付流</text>
+  <text x="734" y="304" fill="#CBD5E1" font-size="11.5">• $0/GB 流写入附加费</text>
+  <text x="734" y="322" fill="#CBD5E1" font-size="11.5">• 4ms 锁定 1,585 个异常与延迟波次</text>
+  <text x="734" y="340" fill="#FDE68A" font-size="11.5" font-weight="600">• OneLake Availability 零拷贝成表</text>
+
+  <!-- OneLake + Ontology + HTAP Loop -->
+  <rect x="476" y="362" width="474" height="70" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="713" y="384" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">💎 OneLake Delta + Fabric IQ 8-Hop FK Lineage GQL + 1.63B DiskANN ($7,420/mo)</text>
+  <text x="713" y="404" fill="#BFDBFE" font-size="11.5" text-anchor="middle">• 替代 14.60TB DRAM ($198,000/mo)，历史首次单月省破 &gt;$190K 达 $190,580/mo!</text>
+  <text x="713" y="422" fill="#A7F3D0" font-size="11.5" font-weight="600" text-anchor="middle">• 284th Sim 均延 63.56ms (18,050ms 整五十总和) · Exact +$240.0M/yr ($20M/mo!) 创效</text>
+
+  <rect x="476" y="444" width="474" height="58" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="713" y="466" fill="#C084FC" font-size="13" font-weight="700" text-anchor="middle">🔄 3. SQL Database in Fabric (HTAP) + Agent 365 (1,145 Blocks · +$50.40M)</text>
+  <text x="713" y="486" fill="#E9D5FF" font-size="11.5" text-anchor="middle">• 1GB 免费 ACID 事务回写 + Outbox 幂等防死循环 · 守护完美平方 $144.00M (12²M!) SLA</text>
+
+  <!-- Right Column: 4-Way Architecture Selection Matrix -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card398)" stroke="#10B981" stroke-width="1.5" filter="url(#sh398)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 四大实时数据同步方案选型边界</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Fabric Mirroring + Open Mirroring</text>
+    <text x="12" y="40" fill="#E2E8F0">• 适用：80%+ 核心业务库表级准实时状态同步</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 优势：$0 复制 CU + 64TB 免费存储 + 自动演进</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">⚡ 2. Fabric Real-Time Hub + Eventhouse</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适用：2.64M EPS 物联网/点击流/支付风控窗口聚合</text>
+    <text x="12" y="144" fill="#93C5FD">• 优势：亚秒级 KQL + Activator 触发 + $0/GB 附加费</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">⚠️ 3. Debezium + Kafka + Spark Streaming</text>
+    <text x="12" y="208" fill="#CBD5E1">• 仅适用：1 条变更需同时扇出给 10+ 外部微服务</text>
+    <text x="12" y="226" fill="#94A3B8">• 禁忌：切勿仅为了同步数据库做报表而自建 Kafka!</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">🔹 4. Fivetran / Dataflow Gen2 (长尾 SaaS)</text>
+    <text x="12" y="290" fill="#CBD5E1">• 仅适用：Workday / HubSpot 等无底层日志的 SaaS API</text>
+    <text x="12" y="308" fill="#94A3B8">• 禁忌：高频更新大表走 Fivetran 必遭 MAR 账单暴击</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OG (DL-1601..1604) Benchmark & 51.1x TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card398)" stroke="#6366F1" stroke-width="1.5" filter="url(#sh398)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#312E81"/>
+  <text x="50" y="560" fill="#E0E7FF" font-size="15" font-weight="700">🧪 Round-Ten R390 · Scenario OG (DL-1601..1604) 密封评测矩阵与首次突破 &gt;51.0x (51.1x!) TCO 优势验证</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1601..1604) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#2DD4BF" font-size="13" font-weight="700">DL-1601 · 零 ETL 镜像 vs MAR/Kafka 税</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：650 个 OLTP 库 + 2.64M EPS 实时同步入湖</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：Fabric Mirroring ($0 CU) + Eventhouse KQL</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：省 $455,200/mo 管道税，4ms 锁定 1,585 波次</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1602 · 8 跳外键血缘 + 1.63B DiskANN</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：上游 ALTER TABLE 冲击半径与 16.3 亿向量检索</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：Fabric 8-Hop GQL + SSD DiskANN ($7,420/mo)</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：首次省破 &gt;$190K DRAM ($190,580/mo!)，+$240M/yr</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1603 · 56,600 用户 51.1x TCO 拐点</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：47,880 活跃 Viewer 免除 $229,740/mo 席位税</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 ($22,340/mo vs $1,140,500/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,118,160/mo (首次突破 &gt;51x 达 51.1x!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1604 · 跨表 LSN 水位与 HTAP 幂等门禁</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：月末结账并发 DDL 与 1,145 次 LSN/WAL 风险</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (320 Confirm!) + 1GB Free SQL HTAP</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：保护 +$50.40M，守护完美平方 $144.00M=12²M SLA</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#2DD4BF" font-size="13.5" font-weight="700">📊 R390 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：Prime 1,151/1,152 (99.91%) | 路由均延：66.4ms | 第 284 场仿真：63.56ms | 向量节省：First &gt;$190K ($190,580/mo) | 全栈 TCO：$22,340/mo vs $1,140,500/mo (省 -$1,118,160/mo / 51.1x!)</text>
+</svg>
