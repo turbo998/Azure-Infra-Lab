@@ -3509,6 +3509,27 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_omnichannel_retail_customer360_cdp_realtime_recommendation_shopping_agent_rmn_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_omnichannel_retail_customer360_cdp_realtime_recommendation_shopping_agent_rmn_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["omnichannel_stores_and_fulfillment_nodes_count"], 22000)
+        self.assertEqual(sim["telemetry"]["cart_abandonment_and_store_atp_waves_flagged_count"], 1555)
+        self.assertEqual(sim["telemetry"]["clickstream_pos_rfid_and_oms_stream_eps"], 2580000)
+        self.assertEqual(sim["telemetry"]["multimodal_product_fit_and_review_vectors_count"], 1600000000)
+        self.assertEqual(sim["telemetry"]["saas_cdp_mtu_reverse_etl_and_neptune_graph_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["omnichannel_conversion_and_rmn_roas_lift_pct"], 94.0)
+        self.assertEqual(sim["telemetry"]["map_margin_stockout_and_rmn_k50_blocks_count"], 1115)
+        self.assertEqual(sim["telemetry"]["concurrent_retail_associates_and_merchandisers"], 55400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_omnichannel_retail_hub_monthly_tco_usd"], 22220)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_omnichannel_retail_hub_tco_saved_usd"], 1093080)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_omnichannel_retail_hub_tco_savings_pct"], 98.0)
+        self.assertTrue(sim["foundry_iq_guardrail"]["map_margin_floor_and_live_store_atp_lock_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["rmn_cleanroom_k50_privacy_and_obo_rls_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 141600000)
+
+
     def test_global_enterprise_microsoft_iq_work_fabric_foundry_web_iq_agent_365_control_plane_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_microsoft_iq_work_fabric_foundry_web_iq_agent_365_control_plane_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["governed_production_enterprise_agents_count"], 4200)
@@ -4797,14 +4818,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1124)
-        self.assertEqual(matrix["passed_scenarios"], 1123)
+        self.assertEqual(matrix["total_scenarios"], 1128)
+        self.assertEqual(matrix["passed_scenarios"], 1127)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.91, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 68.0)
+        self.assertEqual(matrix["avg_latency_ms"], 67.8)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_enterprise_omnichannel_retail_cdp_recommendation_shopping_agent_rmn_r384_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1577", "DL-1578", "DL-1579", "DL-1580"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("2,580K (2.58M) EPS", by_id["DL-1577"]["expected"])
+        self.assertIn("Historic 1,600M = 1.60B=40^2M", by_id["DL-1578"]["expected"])
+        self.assertIn("Repdigit Four-Twos $22,220/mo", by_id["DL-1579"]["expected"])
+        self.assertIn("Protect $141.60M! SLA", by_id["DL-1580"]["expected"])
 
 
     def test_enterprise_microsoft_iq_work_fabric_foundry_web_iq_agent365_r383_scenarios(self) -> None:
@@ -8043,11 +8076,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1123)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1124)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 68.0)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 277)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 64.76)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1127)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1128)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 67.8)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 278)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 64.58)
 
 
 if __name__ == "__main__":

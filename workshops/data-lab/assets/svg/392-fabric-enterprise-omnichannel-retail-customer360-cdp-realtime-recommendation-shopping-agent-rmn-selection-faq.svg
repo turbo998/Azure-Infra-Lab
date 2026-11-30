@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg392" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0C162C"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent392" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cardHdr392" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg392)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent392)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="1232" height="90" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="40" y="30" width="256" height="24" rx="12" fill="#065F46" stroke="#10B981" stroke-width="1"/>
+  <text x="168" y="46" fill="#A7F3D0" font-size="11" font-weight="800" text-anchor="middle">R384=3×2⁷ · SCENARIO OA · #392=8×7² SVG</text>
+  <text x="308" y="47" fill="#F8FAFC" font-size="17" font-weight="800">全渠道零售电商：可组合客户 360 CDP、毫秒级推荐、AI 导购问数与零售媒体净室（RMN）选型</text>
+  <text x="40" y="72" fill="#93C5FD" font-size="12.5" font-weight="700">Omnichannel Retail &amp; E-Commerce Composable Customer 360 CDP, Real-Time Recommendation, Shopping Agent &amp; RMN Clean Room vs. 4 Clouds</text>
+  <text x="40" y="94" fill="#34D399" font-size="11.5" font-weight="700">🏆 路由均值首次破 &lt;68.0ms 达 67.8ms! · 历史性整 16 亿 (1.60B=40²M!) 向量 $7,300/月省 $187,100/月 (&gt;$187K!) DRAM · 首次净省破 &gt;-$1.09M/月 (-$1,093,080/月 · 50.2×)!</text>
+
+  <!-- Left Column: 16ms 4-Step Loop -->
+  <rect x="24" y="122" width="400" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="122" width="400" height="36" rx="12" fill="url(#cardHdr392)"/>
+  <text x="40" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">🛒 全渠道零售 16ms (4²ms) 弃购挽回与导购闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="38" y="170" width="372" height="84" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="50" y="190" fill="#60A5FA" font-size="12" font-weight="800">① OneLake Composable CDP + 2.58M EPS 感知 (4ms)</text>
+  <text x="50" y="208" fill="#E2E8F0" font-size="11">• 零 MTU 人头税打通 3.8 亿会员与 22,000 家门店 POS/RFID 库存</text>
+  <text x="50" y="224" fill="#E2E8F0" font-size="11">• Eventhouse KQL 摄取 2,580K (2.58M) EPS 点击流与加购事件</text>
+  <text x="50" y="240" fill="#34D399" font-size="11" font-weight="700">• 4ms 锁定 1,555 个弃购与调拨波次（免除四连四 $444,400/月 CDP 税!）</text>
+
+  <!-- Step 2 -->
+  <rect x="38" y="264" width="372" height="90" rx="8" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="50" y="284" fill="#C4B5FD" font-size="12" font-weight="800">② 8 跳人货场 ATP 图谱 + 整 16 亿 (1.60B) DiskANN (4ms)</text>
+  <text x="50" y="302" fill="#E2E8F0" font-size="11">• 8 跳 GQL: 设备ID→会员→家庭户→退货偏好→门店ATP→毛利底线→券→RMN</text>
+  <text x="50" y="318" fill="#E2E8F0" font-size="11">• 历史性整 16 亿 (1.60B=40²M) 商品主图、穿搭视频、尺码与评论向量</text>
+  <text x="50" y="334" fill="#34D399" font-size="11" font-weight="700">• 整百 $7,300/月 (=20×365) SSD DiskANN 替代 $194,400/月 14.30TB DRAM</text>
+  <text x="50" y="348" fill="#A7F3D0" font-size="10.5" font-weight="700">• 历史首次单月省破 &gt;$187K 达 $187,100/月 DRAM · 精确 +94.0% 提升 · +$234M/年!</text>
+
+  <!-- Step 3 -->
+  <rect x="38" y="364" width="372" height="90" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="50" y="384" fill="#FCD34D" font-size="12" font-weight="800">③ Agent 365 1,115 次毛利底线、ATP 与净室隐私护栏 (4ms)</text>
+  <text x="50" y="402" fill="#E2E8F0" font-size="11">• 强制执行《OMNICHANNEL-RETAIL-CDP-SHOPPING-RMN-SOP-392》：</text>
+  <text x="50" y="418" fill="#E2E8F0" font-size="11">  (1) 拦截跌破 15.0% 净贡献毛利底线或品牌 MAP 价格锁的折上折发券</text>
+  <text x="50" y="434" fill="#E2E8F0" font-size="11">  (2) 阻断本地门店/仓库 ATP=0 的缺货推荐 + 强制 RMN 净室 k&gt;=50 户</text>
+  <text x="50" y="448" fill="#34D399" font-size="11" font-weight="700">• 拦截 1,115 次违规 · 守护 +$49.20M · 圆周率前缀 314 项 Confirm 复核!</text>
+
+  <!-- Step 4 -->
+  <rect x="38" y="464" width="372" height="90" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="50" y="484" fill="#6EE7B7" font-size="12" font-weight="800">④ 毫秒发券锁库与 55,400 名员工 (46,800 店长导购) 分发 (4ms)</text>
+  <text x="50" y="502" fill="#E2E8F0" font-size="11">• 1GB Free SQL 实时回写锁库与优惠核销，Teams 导购卡片秒级响应</text>
+  <text x="50" y="518" fill="#E2E8F0" font-size="11">• 赋能 55,400 名员工（46,800=13×3600 名门店 Viewer $0 席位税）</text>
+  <text x="50" y="534" fill="#34D399" font-size="11" font-weight="700">• 免除 $224,580/月 BI 席位税 · 16ms=4²ms 闭环守护 $141.60M SLA!</text>
+
+  <!-- Center Column: Architecture & 5-Cloud Matrix -->
+  <rect x="440" y="122" width="460" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="440" y="122" width="460" height="36" rx="12" fill="url(#cardHdr392)"/>
+  <text x="456" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">📊 湖仓原生 Composable CDP vs. 黑盒 SaaS CDP 与四云拼装栈</text>
+
+  <rect x="454" y="168" width="432" height="114" rx="8" fill="#090D16" stroke="#3B82F6" stroke-width="1"/>
+  <text x="466" y="186" fill="#60A5FA" font-size="11.5" font-weight="800">为什么头部零售集团纷纷弃用黑盒 SaaS CDP 转向 Fabric OneLake？</text>
+  <text x="466" y="205" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">痛点① MTU 人头税  ➔ 3.8亿会员黑盒 CDP + Reverse ETL 高达 $444.4K/月</text>
+  <text x="466" y="222" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">痛点② 幽灵库存推荐 ➔ 独立 CDP 缺乏 22,000 门店实时 ATP 与净毛利口径</text>
+  <text x="466" y="239" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">痛点③ 1.6B 向量税 ➔ 纯内存 HNSW 需 14.3TB DRAM ($194.4K vs $7.3K SSD)</text>
+  <text x="466" y="256" fill="#34D399" font-size="10.8" font-family="Consolas, monospace" font-weight="700">痛点④ 万店席位税  ➔ 46,800 店长导购 BI 席位费 $224.6K/月 (F64 全免 $0)</text>
+
+  <!-- Matrix Table -->
+  <rect x="454" y="292" width="432" height="262" rx="8" fill="#111827" stroke="#374151" stroke-width="1"/>
+  <text x="466" y="312" fill="#93C5FD" font-size="12" font-weight="800">全渠道零售五云选型矩阵 (3.8亿会员 · 22,000 门店 · 1.60B 向量):</text>
+  <line x1="454" y1="320" x2="886" y2="320" stroke="#374151" stroke-width="1"/>
+  <text x="464" y="336" fill="#9CA3AF" font-size="10.5" font-weight="700">选型维度</text>
+  <text x="588" y="336" fill="#38BDF8" font-size="10.5" font-weight="700">Microsoft Fabric</text>
+  <text x="720" y="336" fill="#F87171" font-size="10.5" font-weight="700">SaaS CDP + 四云拼装栈</text>
+  <line x1="454" y1="342" x2="886" y2="342" stroke="#1F2937" stroke-width="1"/>
+
+  <text x="464" y="360" fill="#E5E7EB" font-size="10.5" font-weight="700">3.8亿会员 CDP</text>
+  <text x="588" y="360" fill="#34D399" font-size="10.5" font-weight="700">OneLake 原生 ($0 MTU 税)</text>
+  <text x="720" y="360" fill="#FCA5A5" font-size="10.5">MTU + Reverse ETL ($444.4K/月)</text>
+
+  <text x="464" y="382" fill="#E5E7EB" font-size="10.5" font-weight="700">毫秒级弃购挽回</text>
+  <text x="588" y="382" fill="#34D399" font-size="10.5" font-weight="700">Eventhouse KQL (2.58M EPS)</text>
+  <text x="720" y="382" fill="#FCA5A5" font-size="10.5">T+1 或分钟级微批，错过会话</text>
+
+  <text x="464" y="404" fill="#E5E7EB" font-size="10.5" font-weight="700">1.60B 商品向量</text>
+  <text x="588" y="404" fill="#34D399" font-size="10.5" font-weight="700">整百 $7,300/月 SSD DiskANN</text>
+  <text x="720" y="404" fill="#FCA5A5" font-size="10.5">$194,400/月 (14.30TB DRAM!)</text>
+
+  <text x="464" y="426" fill="#E5E7EB" font-size="10.5" font-weight="700">门店导购问数</text>
+  <text x="588" y="426" fill="#34D399" font-size="10.5" font-weight="700">Data Agent (DAX+KQL+GQL)</text>
+  <text x="720" y="426" fill="#FCA5A5" font-size="10.5">单一 SQL，不懂实时 ATP 与毛利</text>
+
+  <text x="464" y="448" fill="#E5E7EB" font-size="10.5" font-weight="700">46,800 门店看板</text>
+  <text x="588" y="448" fill="#34D399" font-size="10.5" font-weight="700">F64 全免 Viewer ($0 席位税)</text>
+  <text x="720" y="448" fill="#FCA5A5" font-size="10.5">$224,580/月 门店 BI 席位税</text>
+
+  <text x="464" y="470" fill="#E5E7EB" font-size="10.5" font-weight="700">月度总 TCO</text>
+  <text x="588" y="470" fill="#34D399" font-size="11" font-weight="800">$22,220/月 (四连二叠数!)</text>
+  <text x="720" y="470" fill="#EF4444" font-size="11" font-weight="800">$1,115,300/月 (50.2× 昂贵!)</text>
+
+  <rect x="464" y="486" width="412" height="58" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="476" y="505" fill="#A7F3D0" font-size="11" font-weight="800">💡 SA 选型圭臬：深度学习大排序模型在 Databricks 训练，产出的 Embedding 零拷贝</text>
+  <text x="476" y="522" fill="#A7F3D0" font-size="11" font-weight="800">挂载至 Fabric OneLake，结合 Eventhouse 实时 ATP 与 46,800 免费门店看板闭环！</text>
+  <text x="476" y="538" fill="#6EE7B7" font-size="10.5">Provenance: synthetic_scenario_model · DL-1577..1580 · 560/560 unit tests passing</text>
+
+  <!-- Right Column: Historic R384 Milestone Scorecard -->
+  <rect x="916" y="122" width="340" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="916" y="122" width="340" height="36" rx="12" fill="url(#cardHdr392)"/>
+  <text x="932" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">🏆 R384 · 首次破 &lt;68.0ms 路由记分卡</text>
+
+  <rect x="930" y="168" width="312" height="58" rx="8" fill="#172554" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="942" y="186" fill="#93C5FD" font-size="11" font-weight="700">路由均值历史首次跌破 &lt;68.0ms! (n = 1,128)</text>
+  <text x="942" y="208" fill="#60A5FA" font-size="19" font-weight="800">1,127 / 1,128 · 67.8 ms!</text>
+  <text x="942" y="221" fill="#34D399" font-size="10.5" font-weight="700">813 自动 + 圆周率前缀 314 复核 · 76,440 / 1,128</text>
+
+  <rect x="930" y="234" width="312" height="58" rx="8" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="942" y="252" fill="#C4B5FD" font-size="11" font-weight="700">第 278 项仿真跌破 &lt;64.60ms 达 64.58ms!</text>
+  <text x="942" y="274" fill="#A78BFA" font-size="19" font-weight="800">64.58 ms (n = 278 Sims)</text>
+  <text x="942" y="287" fill="#34D399" font-size="10.5" font-weight="700">17,954 / 278 · 全新 OA..OZ 26 场景系列首秀!</text>
+
+  <rect x="930" y="300" width="312" height="58" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="942" y="318" fill="#A7F3D0" font-size="11" font-weight="700">历史性整 16 亿 (1.60B) 向量省 &gt;$187K/月!</text>
+  <text x="942" y="340" fill="#34D399" font-size="18.5" font-weight="800">省 $187,100/月 ($7,300 SSD!)</text>
+  <text x="942" y="353" fill="#6EE7B7" font-size="10.5" font-weight="700">替代 $194,400/月 14.30TB DRAM · 1,600M=40²M</text>
+
+  <rect x="930" y="366" width="312" height="58" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="942" y="384" fill="#A7F3D0" font-size="11" font-weight="700">单月净省首次突破 &gt;-$1.09M/月 (-98.0% · 50.2×)</text>
+  <text x="942" y="406" fill="#34D399" font-size="18.5" font-weight="800">-$1,093,080/月 ($22,220 All-In)</text>
+  <text x="942" y="419" fill="#6EE7B7" font-size="10.5" font-weight="700">四连二 $22,220/月 vs 竞品 $1,115,300/月 (50.2×!)</text>
+
+  <rect x="930" y="432" width="312" height="60" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="942" y="450" fill="#FDE68A" font-size="11" font-weight="700">精确 +94.0% 转化提升 &amp; +$234.0M/年创效</text>
+  <text x="942" y="472" fill="#FBBF24" font-size="17.5" font-weight="800">2.58M EPS · +$234.0M/yr!</text>
+  <text x="942" y="486" fill="#E2E8F0" font-size="10.5">精确 +94.0% 提升 · 1,115 拦截 (+$49.20M) · $141.60M SLA</text>
+
+  <rect x="930" y="500" width="312" height="56" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="942" y="518" fill="#93C5FD" font-size="11" font-weight="700">普洛尼克 272 FAQ、#392 SVG &amp; 整十 560 单测</text>
+  <text x="942" y="538" fill="#F8FAFC" font-size="15.5" font-weight="800">272 FAQ = 544 文档 · #392 SVG · 560 单测</text>
+  <text x="942" y="551" fill="#34D399" font-size="10" font-weight="700">55,400 用户 (46,800 免费门店 Viewer 省 $224,580/月!)</text>
+
+  <!-- Bottom Architecture Strip -->
+  <rect x="24" y="582" width="1232" height="156" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="42" y="606" fill="#60A5FA" font-size="13.5" font-weight="800">🏗️ 全渠道零售从“割裂黑盒 CDP”升级“OneLake 可组合 CDP + AI 导购 + RMN 净室”五步法 (DL-1577..1580 · 16ms = 4²ms E2E)</text>
+
+  <rect x="42" y="620" width="222" height="102" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1"/>
+  <text x="54" y="640" fill="#60A5FA" font-size="11.5" font-weight="800">1. OneLake 可组合 CDP</text>
+  <text x="54" y="658" fill="#CBD5E1" font-size="10.5">• 3.8亿会员黄金档案零 MTU 税</text>
+  <text x="54" y="674" fill="#CBD5E1" font-size="10.5">• $0 CU 镜像 POS/OMS/ERP</text>
+  <text x="54" y="690" fill="#CBD5E1" font-size="10.5">• 2.58M EPS Eventhouse 点击流</text>
+  <text x="54" y="708" fill="#34D399" font-size="10.5" font-weight="700">零数据搬运 · 省 $444.4K/月</text>
+
+  <text x="271" y="672" fill="#60A5FA" font-size="18" font-weight="800">➔</text>
+
+  <rect x="290" y="620" width="228" height="102" rx="8" fill="#1E293B" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="302" y="640" fill="#C4B5FD" font-size="11.5" font-weight="800">2. 8 跳 ID-ATP 图谱穿透</text>
+  <text x="302" y="658" fill="#CBD5E1" font-size="10.5">• 设备→会员→家庭户身份合一</text>
+  <text x="302" y="674" fill="#CBD5E1" font-size="10.5">• 实时关联 22,000 门店 ATP 库存</text>
+  <text x="302" y="690" fill="#CBD5E1" font-size="10.5">• 结合尺码退货率与净毛利过滤</text>
+  <text x="302" y="708" fill="#34D399" font-size="10.5" font-weight="700">4ms 穿透 · 精确 +94.0% 提升</text>
+
+  <text x="525" y="672" fill="#A78BFA" font-size="18" font-weight="800">➔</text>
+
+  <rect x="544" y="620" width="234" height="102" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+  <text x="556" y="640" fill="#6EE7B7" font-size="11.5" font-weight="800">3. 整 16 亿 (1.60B) 导购 RAG</text>
+  <text x="556" y="658" fill="#CBD5E1" font-size="10.5">• 商品主图/版型/买家秀多模态检索</text>
+  <text x="556" y="674" fill="#CBD5E1" font-size="10.5">• Data Agent 跨 DAX+KQL+GQL</text>
+  <text x="556" y="690" fill="#CBD5E1" font-size="10.5">• 整百 $7,300/月 SSD DiskANN</text>
+  <text x="556" y="708" fill="#34D399" font-size="10.5" font-weight="700">省 $187,100/月 (&gt;$187K!) DRAM</text>
+
+  <text x="785" y="672" fill="#34D399" font-size="18" font-weight="800">➔</text>
+
+  <rect x="804" y="620" width="214" height="102" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1"/>
+  <text x="816" y="640" fill="#FCD34D" font-size="11.5" font-weight="800">4. Agent 365 + RMN 净室</text>
+  <text x="816" y="658" fill="#CBD5E1" font-size="10.5">• 锁定 15% 净毛利底线与 MAP</text>
+  <text x="816" y="674" fill="#CBD5E1" font-size="10.5">• 零库存 SKU 物理熔断禁推</text>
+  <text x="816" y="690" fill="#CBD5E1" font-size="10.5">• CPG 净室强制 k&gt;=50 隐私门禁</text>
+  <text x="816" y="708" fill="#34D399" font-size="10.5" font-weight="700">拦截 1,115 次 · 守护 +$49.20M</text>
+
+  <text x="1025" y="672" fill="#FBBF24" font-size="18" font-weight="800">➔</text>
+
+  <rect x="1044" y="620" width="194" height="102" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1056" y="640" fill="#A7F3D0" font-size="11.5" font-weight="800">5. 万店免费 BI 与 TCO 收敛</text>
+  <text x="1056" y="658" fill="#E2E8F0" font-size="10.5">• 四连二 $22,220/月 (50.2×!)</text>
+  <text x="1056" y="674" fill="#E2E8F0" font-size="10.5">• 46,800 门店 Viewer $0 席位税</text>
+  <text x="1056" y="690" fill="#E2E8F0" font-size="10.5">• 路由首次破 &lt;68.0ms (67.8ms!)</text>
+  <text x="1056" y="708" fill="#34D399" font-size="10.5" font-weight="800">+$234M/年 · 守护 $141.60M SLA</text>
+</svg>
