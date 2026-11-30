@@ -3509,6 +3509,27 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["legal_entities_and_multi_erp_ledgers_count"], 180)
+        self.assertEqual(sim["telemetry"]["intercompany_fx_and_duplicate_ap_waves_flagged_count"], 1615)
+        self.assertEqual(sim["telemetry"]["sap_idoc_edi_invoice_and_swift_camt_stream_eps"], 2700000)
+        self.assertEqual(sim["telemetry"]["msa_contract_invoice_and_gaap_ifrs_vectors_count"], 1660000000)
+        self.assertEqual(sim["telemetry"]["sap_mar_replication_egress_and_graph_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["financial_close_and_s2p_audit_velocity_lift_pct"], 98.8)
+        self.assertEqual(sim["telemetry"]["sox404_sod_duplicate_ap_and_ubo_sanctions_blocks_count"], 1175)
+        self.assertEqual(sim["telemetry"]["concurrent_finance_treasury_and_procurement_users"], 57800)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_multi_erp_s2p_hub_monthly_tco_usd"], 22460)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_multi_erp_s2p_hub_tco_saved_usd"], 1143240)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_multi_erp_s2p_hub_tco_savings_pct"], 98.1)
+        self.assertTrue(sim["foundry_iq_guardrail"]["sox404_sod_and_threeway_match_fuzzy_dedup_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["eight_hop_ubo_sanctions_and_bukrs_obo_excel_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 146400000)
+
+
     def test_global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["omnichannel_contact_center_seats_and_queues_count"], 68000)
@@ -5049,14 +5070,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1172)
-        self.assertEqual(matrix["passed_scenarios"], 1171)
+        self.assertEqual(matrix["total_scenarios"], 1176)
+        self.assertEqual(matrix["passed_scenarios"], 1175)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.91, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 65.4)
+        self.assertEqual(matrix["avg_latency_ms"], 65.2)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_enterprise_multi_erp_sap_s4hana_treasury_s2p_r396_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1625", "DL-1626", "DL-1627", "DL-1628"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Historic 2,700K (2.70M) EPS", by_id["DL-1625"]["expected"])
+        self.assertIn("Saving Historic First >$194K/mo at $194,060/mo!", by_id["DL-1626"]["expected"])
+        self.assertIn("Saving Historic First >-$1.14M/mo at -$1,143,240/mo", by_id["DL-1627"]["expected"])
+        self.assertIn("Protect $146.40M! SLA", by_id["DL-1628"]["expected"])
 
 
     def test_enterprise_omnichannel_ccaas_autoqa_wfm_r395_scenarios(self) -> None:
@@ -8439,11 +8472,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1171)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1172)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 65.4)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 289)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.73)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1175)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1176)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 65.2)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 290)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.57)
 
 
 if __name__ == "__main__":

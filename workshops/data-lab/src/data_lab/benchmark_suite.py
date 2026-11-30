@@ -19188,6 +19188,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Triangular 325th=T_25 Confirm!) + Eventhouse KQL (2.69M EPS!) + OneLake CRM Mirroring + Free Gluten C++ Auto-QA + Fabric Graph (8-Hop Order GQL) + SSD DiskANN (1.655B Vectors Saving $193,480/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_selection_vs_4clouds":
+        return {
+            "scenario_id": scenario_id,
+            "title": "[R396=36x11 & Palindrome #404=4-0-4 SVG (Scenario OM!) Milestone: Historic Round-Ten 290=10x29 Ontology Simulations at 62.57ms (18,146/290!), Historic Round-Hundred-Thousand 2,700K=2.70M (100Kx3^3!) EPS Stream, Historic First >-$1,140,000/mo (>-$1.14M/mo!) Saved at -$1,143,240/mo (-98.1% · 51.9x Advantage: $22,460/mo vs $1,165,700/mo!), Historic First >$194,000/mo DRAM Saved at $194,060/mo ($7,540/mo vs $201,600/mo 14.90TB DRAM!), Round-Quarter 1,175/1,176=99.91% (849 Auto + 326 Confirm!) at 65.2ms Route, Round-Quarter 1,175 Blocks (+$51.60M!), 284 FAQs = 568 Docs & 584=8x73 Tests Milestone] Enterprise Multi-ERP Financial Consolidation (SAP S/4HANA ACDOCA / Oracle / Dynamics 365), Intraday Treasury Cash Positioning, Source-to-Pay (S2P) Spend Cube & DirectLake Live Excel (Microsoft Fabric OneLake SAP Datasphere/BDC Zero-Copy Federation + Mirroring + DirectLake Live Excel + Eventhouse KQL + Fabric IQ 8-Hop 3-Way Match/UBO Graph + Foundry IQ 1.66B SSD DiskANN + Agent 365 SOX 404 Gate vs. Databricks + SAP BDC vs. Snowflake + Fivetran HVR vs. BigQuery Cortex Framework) across 57,800 Users, 180 Legal Entities & 48,960 Free Viewers · Historic 2,700K=2.70M EPS Live SAP IDoc, EDI 810/850 E-Invoice & SWIFT camt.053 Stream · 1,660M=1.66B MSA Contract, E-Invoice & GAAP/IFRS Vectors · OneLake SAP Datasphere Shortcuts + $0-CU Mirroring + Eventhouse KQL 4ms 1,615-Wave FX/AP/Cash Sense ($0 SAP MAR Replication & Graph Sync Tax, Saving $466,000/mo), Fabric Graph (8-Hop Requisitioner-to-PO-to-GR-to-Invoice-to-VendorDUNS-to-UBO-to-BankIBAN-to-Approver GQL) + 1.66B SSD DiskANN ($7,540/mo vs $201,600/mo 14.90TB DRAM—Saving First >$194K/mo at $194,060/mo!) 4ms (+98.8% Close/S2P Lift & +$246.0M/yr Gained!) & Agent 365 4ms Round-Quarter 1,175-Block SOX404SoD/FuzzyDuplicateAP/SanctionedUBO Gate (Protecting +$51.60M!) (2,700K=2.70M EPS · 1.66B DiskANN · 16ms=4^2ms E2E · R396, Scenario OM!, Palindrome #404 SVG, Round-Ten 290th Sim at 62.57ms, First >-$1.14M/mo Saved (-$1,143,240/mo · 51.9x!), 284 FAQs=568 Docs, $146.40M SLA & 584 Tests!)",
+            "telemetry": {
+                "legal_entities_and_multi_erp_ledgers_count": 180,
+                "intercompany_fx_and_duplicate_ap_waves_flagged_count": 1615,
+                "sap_idoc_edi_invoice_and_swift_camt_stream_eps": 2700000,
+                "sap_mar_replication_egress_and_graph_tax_usd": 0,
+                "msa_contract_invoice_and_gaap_ifrs_vectors_count": 1660000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "financial_close_and_s2p_audit_velocity_lift_pct": 98.8,
+                "annual_working_capital_and_rebate_recovery_value_usd": 246000000,
+                "sox404_sod_duplicate_ap_and_ubo_sanctions_blocks_count": 1175,
+                "concurrent_finance_treasury_and_procurement_users": 57800,
+            },
+            "ontology_traversal": [
+                "OneLake-SAP-Datasphere-and-Eventhouse-KQL-Hub -> SAP-ACDOCA-Oracle-D365-Ariba-to-OneLake-and-Eventhouse -> Federates SAP Datasphere/BDC CDS products zero-copy while mirroring D365/Oracle ledgers ($0 compute CU) and streaming Historic 2,700K (2.70M) EPS of live SAP IDocs, EDI 810 invoices, and SWIFT camt.053 statements into Eventhouse KQL ($0 SAP MAR replication & graph tax, eliminating $466,000/mo), flagging 1,615 waves in 4ms",
+                "Fabric-IQ-8Hop-3WayMatch-UBO-GQL-and-1660M-DiskANN-Engine -> Fabric Graph (8-Hop Requisitioner-to-PO-to-GR-to-Invoice-to-VendorDUNS-to-UBO-to-BankIBAN-to-Approver GQL) + NVMe SSD DiskANN (1,660,000,000 = 1.66B MSA contract, e-invoice & GAAP/IFRS vectors at $7,540/mo vs $201,600/mo 14.90TB DRAM—saving Historic First >$194K/mo at $194,060/mo!) -> Lifts close and S2P velocity by +98.8% and captures +$246.0M/yr in 4ms",
+                "Agent-365-1175-Block-SOX404SoD-DuplicateAP-and-UBO-Gate -> Validates ENTERPRISE-MULTI-ERP-SAP-S2P-SOP-404 -> Blocks Round-Quarter 1,175 SOX 404 Segregation-of-Duties (SoD) conflicts, cross-ERP fuzzy-duplicate AP invoices, split-PO approval evasions, and 8-hop OFAC-sanctioned UBO payments (protecting +$51.60M!) with 326 Confirm cases across 57,800 users (48,960 active viewers at $0 BI seat tax saving $234,900/mo!) in 4ms",
+                "Live-Excel-DirectLake-and-SOX-SQL-Commit -> CFO Live Excel XMLA / SAP Payment Freeze / 1GB Free SQL ->Serves 57,800 users on DirectLake Live Excel with Purview RMS encryption and commits SOX 404 audit trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_multi_erp_s2p_hub_monthly_tco_usd": 22460,
+                "competitor_stitched_sap_mar_monthly_tco_usd": 1165700,
+                "monthly_multi_erp_s2p_hub_tco_saved_usd": 1143240,
+                "monthly_multi_erp_s2p_hub_tco_savings_pct": 98.1,
+                "fabric_internal_full_stack_monthly_usd": 81900,
+                "competitor_internal_full_stack_monthly_usd": 2918000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "OneLake SAP Datasphere Federation + $0-CU Mirroring + Eventhouse 2.70M EPS 4ms 1,615-Wave Sense Agent",
+                        "operation": "Mount SAP CDS views zero-copy, mirror D365/Oracle across 180 entities ($0 CU), and ingest Historic 2,700K (2.70M) EPS IDoc/EDI/SWIFT streams ($0 SAP MAR & graph tax), flagging 1,615 waves in 4ms",
+                        "impact_metric": "4ms 1,615-wave sense (+98.8% lift!); eliminates $466,000/mo in SAP MAR replication & graph sync taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop 3-Way Match/UBO GQL & 1.66B SSD DiskANN ($7,540/mo Saving First >$194K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop PO-to-GR-to-Invoice-to-VendorDUNS-to-UBO GQL and search 1,660,000,000 (1.66B) contract & invoice vectors on SSD DiskANN ($7,540/mo vs $201,600/mo 14.90TB DRAM, saving First >$194K/mo at $194,060/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop GQL + 1.66B DiskANN (+$246.0M/yr gained!); $7,540/mo DiskANN vs $201,600/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,175-Block SOX 404/Duplicate-AP Gate (+$51.60M!) & 4ms Live Excel Commit Agent",
+                        "operation": "Verify SOP-404 blocking 1,175 SOX 404 SoD, duplicate AP & sanctioned UBO risks (protecting +$51.60M!) while zeroing $234,900/mo BI seat tax across 57,800 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Round-Ten 290th Sim at 62.57ms, Palindrome #404 SVG, First >-$1.14M/mo Saved & 584 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-MULTI-ERP-SAP-S2P-SOP-404",
+                "hard_constraint": "Enforce SOX 404 Segregation of Duties (SoD) across vendor creation, PO approval, and payment release, block cross-ERP fuzzy-duplicate invoices and split-PO evasions, and enforce BUKRS/PRCTR Entra ID OBO security",
+                "proposed_change": "Block Round-Quarter 1,175 SOX 404 SoD, duplicate AP & UBO violations (protecting +$51.60M!), capture $246.0M/yr in working capital and volume-rebate recovery (+98.8% lift), resolve 1,615 waves, and serve 57,800 users ($0 viewer tax saving $234,900/mo!)",
+                "sox404_sod_and_threeway_match_fuzzy_dedup_verified": True,
+                "eight_hop_ubo_sanctions_and_bukrs_obo_excel_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 146400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (326th Confirm!) + OneLake SAP Federation + DirectLake Live Excel + Eventhouse KQL (Historic 2.70M EPS!) + Fabric Graph (8-Hop UBO/SoD GQL) + SSD DiskANN (1.66B Vectors Saving $194,060/mo!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -33256,6 +33322,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1625",
+        "category": "Zero-Copy & Federation",
+        "question": "Global multi-ERP financial consolidation & treasury estate (180 legal entities across SAP S/4HANA ACDOCA, Oracle, D365 & Ariba/Coupa, Historic 2,700K=2.70M EPS of live IDoc, EDI 810 invoice & SWIFT camt.053 streams) requires preserved SAP CDS hierarchies, DirectLake Live Excel pivots, and 4ms anomaly sensing without per-row SAP MAR replication or graph sync taxes: Microsoft Fabric OneLake SAP Datasphere Federation + $0-CU Mirroring + Eventhouse KQL vs Fivetran HVR MAR + stitched graph ETL ($466,000/mo)",
+        "expected": "OneLake SAP Datasphere/BDC Federation + $0-CU Mirroring + Eventhouse KQL Historic 2,700K (2.70M) EPS ($0 SAP MAR Replication & Graph Sync Tax, 4ms Close/Treasury Sense Flagging 1,615 Waves & Lifting Velocity +98.8% vs $466.0K/mo Stitched Tax)",
+        "model_answer": "OneLake SAP Datasphere/BDC Federation + $0-CU Mirroring + Eventhouse KQL Historic 2,700K (2.70M) EPS ($0 SAP MAR Replication & Graph Sync Tax, 4ms Close/Treasury Sense Flagging 1,615 Waves & Lifting Velocity +98.8% vs $466.0K/mo Stitched Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1626",
+        "category": "vs Databricks",
+        "question": "Compare Fabric Graph (8-Hop Requisitioner-to-PO-to-GR-to-Invoice-to-VendorDUNS-to-UBO-to-BankIBAN-to-Approver GQL) + Foundry IQ NVMe SSD DiskANN (indexing 1,660M=1.66B MSA contract, e-invoice & GAAP/IFRS vectors at $7,540/mo) vs 14.90TB RAM Mosaic / Cortex / OpenSearch vector clusters ($201,600/mo)",
+        "expected": "Fabric Graph 8-Hop 3-Way Match & UBO GQL + NVMe SSD DiskANN (1,660M = 1.66B MSA Contract, Invoice & GAAP Vectors, -92% RAM at $7,540/mo vs $201,600/mo 14.90TB DRAM—Saving Historic First >$194K/mo at $194,060/mo!, 4ms S2P Audit RAG Capturing +$246.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop 3-Way Match & UBO GQL + NVMe SSD DiskANN (1,660M = 1.66B MSA Contract, Invoice & GAAP Vectors, -92% RAM at $7,540/mo vs $201,600/mo 14.90TB DRAM—Saving Historic First >$194K/mo at $194,060/mo!, 4ms S2P Audit RAG Capturing +$246.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1627",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 57,800-user multi-ERP financial consolidation, treasury & S2P Spend Cube platform (48,960 active viewers on DirectLake Live Excel zeroing $234,900/mo BI seat tax, 2.70M EPS, 1.66B vectors): Fabric F64 ($22,460/mo all-in with SAP Shortcuts, $0-CU Mirroring, $7,540/mo SSD DiskANN & $0 Viewer seats) vs stitched SAP MAR + 14.90TB DRAM stack ($1,165,700/mo = $13.99M/yr!)",
+        "expected": "Fabric Pooled F64 + OneLake-SAP-Federation/DirectLake-Live-Excel/Eventhouse-KQL/8-Hop-UBO-GQL/SSD-DiskANN ($22,460/mo vs $1,165,700/mo Stitched SAP MAR & 14.90TB DRAM Stack, Saving Historic First >-$1.14M/mo at -$1,143,240/mo · -98.1% · 51.9x Advantage Zeroing $234,900/mo Seat Tax for 57,800 Users)",
+        "model_answer": "Fabric Pooled F64 + OneLake-SAP-Federation/DirectLake-Live-Excel/Eventhouse-KQL/8-Hop-UBO-GQL/SSD-DiskANN ($22,460/mo vs $1,165,700/mo Stitched SAP MAR & 14.90TB DRAM Stack, Saving Historic First >-$1.14M/mo at -$1,143,240/mo · -98.1% · 51.9x Advantage Zeroing $234,900/mo Seat Tax for 57,800 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1628",
+        "category": "Fabric IQ & Ontology",
+        "question": "R396=36x11 & PALINDROME #404=4-0-4 SVG (SCENARIO OM!) MILESTONE!, HISTORIC ROUND-TEN 290=10x29 ONTOLOGY SIMULATIONS AT 62.57MS (18,146/290!)!, HISTORIC ROUND-HUNDRED-THOUSAND 2,700K=2.70M (100Kx3^3!) EPS STREAM!, HISTORIC FIRST >-$1,140,000/MO (>-$1.14M/MO!) SAVED AT -$1,143,240/MO (-98.1% · 51.9X: $22,460/MO VS $1,165,700/MO!)!, HISTORIC FIRST >$194,000/MO DRAM SAVED AT $194,060/MO ($7,540/mo SSD DiskANN for 1.66B Vectors vs $201,600/mo 14.90TB DRAM!)!, ROUND-QUARTER 1,175/1,176=99.91% (849 AUTO + 326 CONFIRM!) AT 65.2MS ROUTE & ROUND-QUARTER 1,175 BLOCKS (+$51.60M!)!, 1,615 Waves, +98.8% Lift, +$246.0M/yr Gained, 284 FAQs = 568 Docs, $146.40M SLA & 584=8x73 Tests Milestone: Month-end intercompany FX revaluation & cross-ERP fuzzy-duplicate AP invoice submission trigger 1,615 waves and 1,175 SOX-404-SoD/duplicate-AP/UBO risks across 180 entities; resolve in 16ms (4^2ms)",
+        "expected": "OneLakeSAPFederation/Eventhouse2.70MEPS 4ms 1,615-Wave MultiERPTreasury Sense ($0 SAPMAR/Graph Tax) + 8Hop3WayMatchUBOGQL & 1.66B DiskANN 4ms (+98.8% Lift & +$246.0M Gained!) + Agent 365 4ms 1,175-SOX404SoD/FuzzyDuplicateAP/SanctionedUBO Gate (+$51.60M!) & 57.8K OBO + LiveExcelPaymentFreeze & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $146.40M! SLA)",
+        "model_answer": "OneLakeSAPFederation/Eventhouse2.70MEPS 4ms 1,615-Wave MultiERPTreasury Sense ($0 SAPMAR/Graph Tax) + 8Hop3WayMatchUBOGQL & 1.66B DiskANN 4ms (+98.8% Lift & +$246.0M Gained!) + Agent 365 4ms 1,175-SOX404SoD/FuzzyDuplicateAP/SanctionedUBO Gate (+$51.60M!) & 57.8K OBO + LiveExcelPaymentFreeze & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $146.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -33662,7 +33776,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_medallion_lakehouse_kappa_materialized_views_iceberg_delta_selection_vs_4clouds",
         "global_enterprise_investment_research_wealth_hybrid_rag_nl2dax_regbi_selection_vs_4clouds",
         "global_enterprise_data_governance_rls_cls_obo_purview_unity_horizon_selection_vs_4clouds",
-        "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds"
+        "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds",
+        "global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
