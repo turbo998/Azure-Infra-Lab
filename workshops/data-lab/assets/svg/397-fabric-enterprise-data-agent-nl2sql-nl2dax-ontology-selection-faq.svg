@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg397" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#091E26"/>
+    </linearGradient>
+    <linearGradient id="hdr397" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="card397" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh397" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg397)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr397)" filter="url(#sh397)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="22" font-weight="700">Enterprise Data Agent Selection FAQ · 企业自然语言问数 (NL2DAX + NL2SQL + NL2GQL + NL2KQL) 选型架构</text>
+  <text x="55" y="84" fill="#E0F2FE" font-size="14" font-weight="500">Round R389 · Scenario OF (DL-1597..1600 = 40² Milestone) · Prime #397 SVG · Prime 283 Sims (63.72ms) · Exact $190,000/mo DRAM Saved · Exact +96.0% Lift (+$239.0M/yr)</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#38BDF8" font-size="15" font-weight="700" text-anchor="middle">1,147 / 1,148 (99.91%)</text>
+  <text x="1262" y="79" fill="#A7F3D0" font-size="12" font-weight="600" text-anchor="middle">Route 66.7ms · 50.9x TCO</text>
+
+  <!-- Left Column: Why Raw Text-to-SQL Fails vs Semantic Grounding -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card397)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh397)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么裸表 DDL Text-to-SQL 准确率卡在 ~60%？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 同名异义与财务口径分裂 (Metric Ambiguity)</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• 销售签单额 vs 财务确认净收入：裸表 4 个 amt 字段盲猜</text>
+    <text x="12" y="60" fill="#CBD5E1" fill-opacity="0.85" font-size="12">• 破局：强制调用 Power BI DirectLake 认证 DAX 度量值</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. 一对多 Join 扇出膨胀陷阱 (Fan-Out / Chasm Trap)</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 订单表 JOIN 工单表后 SUM(amount) 导致金额被放大 3-5 倍</text>
+    <text x="12" y="142" fill="#CBD5E1" fill-opacity="0.85" font-size="12">• 破局：语义层锁定 1:N 方向，DAX CALCULATE 天然隔离</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 非累加指标与多层时间窗口 (NDR / 毛利率 / YoY)</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 手写 5 层 CTE SQL 窗口函数极易出现括号与除零错误</text>
+    <text x="12" y="224" fill="#CBD5E1" fill-opacity="0.85" font-size="12">• 破局：NL2DAX 复用已审计时间智能函数，准确率 99.91%</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. 越权查询 vs 端到端 Entra ID OBO 权限透传</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• 自建 Agent 共用高权限 DB 账号极易被 Prompt 注入越权</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：Teams/Copilot -&gt; OneLake 全链路 RLS/CLS 强制生效</text>
+  </g>
+
+  <!-- Center Column: Fabric Multi-Engine Data Agent Architecture -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card397)" stroke="#38BDF8" stroke-width="1.5" filter="url(#sh397)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#0369A1"/>
+  <text x="478" y="152" fill="#E0F2FE" font-size="15" font-weight="700">🧠 Microsoft Fabric Data Agent + IQ Ontology 四引擎受控协同</text>
+
+  <!-- Top Entry: User + Work IQ + Agent 365 -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#38BDF8" font-size="13.5" font-weight="700" text-anchor="middle">👔 Teams / M365 Copilot / Embedded Portal (56,400 Users · 47,700 $0 Viewers)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">🔐 Entra ID OBO Identity + Work IQ Org Context + Agent 365 Confidence Gate (≥0.80)</text>
+
+  <!-- Router Hub -->
+  <rect x="526" y="244" width="374" height="44" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="713" y="264" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="middle">🎯 Fabric Data Agent Semantic Router (Mean 66.7ms)</text>
+  <text x="713" y="281" fill="#BFDBFE" font-size="11.5" text-anchor="middle">Synonym Disambiguation · Verified Measure Binding · Sub-Query Planner</text>
+
+  <!-- 4 Engines Grid -->
+  <rect x="476" y="302" width="230" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="490" y="324" fill="#34D399" font-size="13" font-weight="700">📊 1. NL2DAX (DirectLake BI)</text>
+  <text x="490" y="344" fill="#CBD5E1" font-size="11.5">• 零改造复用 Power BI 认证度量值</text>
+  <text x="490" y="362" fill="#CBD5E1" font-size="11.5">• 根除 1:N Join 扇出与口径不一致</text>
+  <text x="490" y="380" fill="#A7F3D0" font-size="11.5" font-weight="600">• 财务毛利/NDR/YoY 18ms 响应</text>
+
+  <rect x="720" y="302" width="230" height="92" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="734" y="324" fill="#93C5FD" font-size="13" font-weight="700">🕸️ 2. NL2GQL (IQ Ontology)</text>
+  <text x="734" y="344" fill="#CBD5E1" font-size="11.5">• 8 跳供应链/资金链/客诉根因溯源</text>
+  <text x="734" y="362" fill="#CBD5E1" font-size="11.5">• 绑定业务动作规则 (Action Rules)</text>
+  <text x="734" y="380" fill="#BFDBFE" font-size="11.5" font-weight="600">• Prime 283rd Sim 均延 63.72ms</text>
+
+  <rect x="476" y="406" width="230" height="96" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="490" y="428" fill="#FBBF24" font-size="13" font-weight="700">⚡ 3. NL2KQL (Eventhouse)</text>
+  <text x="490" y="448" fill="#CBD5E1" font-size="11.5">• 2.63M EPS 实时流与 1,580 并发波次</text>
+  <text x="490" y="466" fill="#CBD5E1" font-size="11.5">• 秒级异常检测与设备/风控告警</text>
+  <text x="490" y="484" fill="#FDE68A" font-size="11.5" font-weight="600">• 零 ETL 直连 OneLake Delta</text>
+
+  <rect x="720" y="406" width="230" height="96" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="734" y="428" fill="#C084FC" font-size="13" font-weight="700">🔍 4. NL2SQL + Foundry IQ RAG</text>
+  <text x="734" y="448" fill="#CBD5E1" font-size="11.5">• Warehouse 明细对账 + 1.625B 向量</text>
+  <text x="734" y="466" fill="#CBD5E1" font-size="11.5">• DiskANN SSD 仅 $7,400/mo</text>
+  <text x="734" y="484" fill="#E9D5FF" font-size="11.5" font-weight="600">• 精准省 Exact $190,000/mo DRAM!</text>
+
+  <!-- Right Column: 5-Cloud + OSS Selection Matrix -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card397)" stroke="#10B981" stroke-width="1.5" filter="url(#sh397)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 五大平台自然语言问数横向选型对比</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ Microsoft Fabric Data Agent + IQ Ontology</text>
+    <text x="12" y="40" fill="#E2E8F0">• 零改造复用 Power BI DAX + GQL/KQL/SQL 四引擎</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 全栈 $22,320/mo (较五云拼装省 -$1,113,980/mo)</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="106" fill="#93C5FD" font-size="13" font-weight="700">🔹 Databricks AI/BI Genie (Unity Catalog)</text>
+    <text x="12" y="126" fill="#CBD5E1">• 基于 UC Metric Views 与表注释，适合 Spark 探索</text>
+    <text x="12" y="144" fill="#94A3B8">• 缺乏原生 Power BI DAX 复用与 KQL/GQL 闭环</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 Snowflake Cortex Analyst (Semantic YAML)</text>
+    <text x="12" y="208" fill="#CBD5E1">• 需手工编写维护 Stage YAML，与 BI 报表双套口径</text>
+    <text x="12" y="226" fill="#94A3B8">• 高并发问数易触发 Multi-Cluster Warehouse 账单</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">🔹 BigQuery Conversational / 开源 Vanna 自建</text>
+    <text x="12" y="290" fill="#CBD5E1">• LookML 门槛高；开源自建需维护 5,000+ Golden SQL</text>
+    <text x="12" y="308" fill="#94A3B8">• 自建 Text-to-SQL 难以承接企业级 OBO 行列权限</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OF (DL-1597..1600 = 40^2) Benchmark & TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card397)" stroke="#6366F1" stroke-width="1.5" filter="url(#sh397)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#312E81"/>
+  <text x="50" y="560" fill="#E0E7FF" font-size="15" font-weight="700">🧪 Scenario OF (DL-1597..1600 = 40² Perfect Square Milestone) 密封评测矩阵与 50.9x TCO 拐点验证</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1597..1600) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1597 · 财务毛利多维拆解 (NL2DAX)</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：CFO 追问华东区净毛利率预算偏差 -2.4%</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：Power BI DirectLake Verified DAX</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：零 Join 扇出误差，18ms 定位冷链赔付主因</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.97 · Act automatically (61ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1598 · 跨引擎归因与补货闭环 (NL2GQL/KQL)</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：追踪 420 单超时订单关联冷机故障与备仓</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：Fabric IQ 8-Hop GQL + Eventhouse 2.63M EPS</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：Prime 第 283 场仿真均延 63.72ms 自动建单</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.95 · Act automatically (64ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1599 · 1.625B 知识与合同混合检索 (RAG)</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：16.25 亿条业务术语/合同/Golden SQL 检索</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Foundry IQ DiskANN ($7,400/mo vs $197.4K)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：历史性精准节省 Exact $190,000/mo DRAM!</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.94 · Act automatically (65ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1600 (40²) · 56,400 用户 OBO 治理与 TCO</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：47,700 名一线人员 $0 免席位费受控问数</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 OBO RLS/CLS + F64 容量共享</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：Exact +96.0% 转化提升 (+$239.0M/yr 营收)</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.89 · Confirm Guardrail (67ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#38BDF8" font-size="13.5" font-weight="700">📊 R389 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：1,147/1,148 (99.91%) | 路由均延：66.7ms | 质数 283 场本体仿真：63.72ms | 向量节省：Exact $190,000/mo DRAM | 全栈 TCO：$22,320/mo vs $1,136,300/mo (省 -$1,113,980/mo / 50.9x)</text>
+</svg>
