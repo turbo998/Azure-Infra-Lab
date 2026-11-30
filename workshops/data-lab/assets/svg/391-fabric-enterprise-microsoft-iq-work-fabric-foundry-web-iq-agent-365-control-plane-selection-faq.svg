@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg391" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0C162C"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent391" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cardHdr391" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg391)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent391)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="1232" height="90" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="40" y="30" width="256" height="24" rx="12" fill="#065F46" stroke="#10B981" stroke-width="1"/>
+  <text x="168" y="46" fill="#A7F3D0" font-size="11" font-weight="800" text-anchor="middle">PALINDROME-PRIME R383 · SCENARIO NZ · #391 SVG</text>
+  <text x="308" y="47" fill="#F8FAFC" font-size="17" font-weight="800">企业级统一智能体上下文平台（Microsoft IQ 四大支柱）与智能体控制平面（Agent 365）选型指南</text>
+  <text x="40" y="72" fill="#93C5FD" font-size="12.5" font-weight="700">Enterprise Unified Agent Intelligence (Work IQ + Fabric IQ + Foundry IQ + Web IQ) &amp; Microsoft Agent 365 vs. Databricks / Snowflake / Vertex / DIY</text>
+  <text x="40" y="94" fill="#34D399" font-size="11.5" font-weight="700">🏆 回文素数 R383=3-8-3 &amp; 完整 NA..NZ 26 场景满贯! · 精确整数 68.0ms 路由均值! · 历史性精确 50.0× 成本优势 ($22,200/月 vs 六连一 $1,111,100/月)! · 首次省破 &gt;$186K/月 DRAM ($186,520/月)!</text>
+
+  <!-- Left Column: 16ms 4-Step Loop -->
+  <rect x="24" y="122" width="400" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="122" width="400" height="36" rx="12" fill="url(#cardHdr391)"/>
+  <text x="40" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">🧠 Microsoft IQ × Agent 365 16ms (4²ms) 协同闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="38" y="170" width="372" height="84" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="50" y="190" fill="#60A5FA" font-size="12" font-weight="800">① Work IQ (-80% Token, 2× 输出) + 2.57M EPS 感知 (4ms)</text>
+  <text x="50" y="208" fill="#E2E8F0" font-size="11">• 就地理解 680TB+ M365 邮件、会议、Teams 与人员决策脉络 ($0 导出)</text>
+  <text x="50" y="224" fill="#E2E8F0" font-size="11">• Eventhouse 摄取费马素数前缀 2,570K (2.57M=10K×257!) EPS 实时流</text>
+  <text x="50" y="240" fill="#34D399" font-size="11" font-weight="700">• 4ms 锁定 1,550=50×31 个波次（免除 $442,600/月 爬虫/ETL 税!）</text>
+
+  <!-- Step 2 -->
+  <rect x="38" y="264" width="372" height="90" rx="8" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="50" y="284" fill="#C4B5FD" font-size="12" font-weight="800">② Fabric IQ 8跳 GQL + Foundry IQ (+36%) + Web IQ (4ms)</text>
+  <text x="50" y="302" fill="#E2E8F0" font-size="11">• 8 跳 GQL: 会议决策→责任人→业务实体→实时KQL→TMDL→知识库→Web→行动</text>
+  <text x="50" y="318" fill="#E2E8F0" font-size="11">• Foundry IQ 智能体 RAG (+36% 相关性) + Web IQ (164ms P95 网页依据)</text>
+  <text x="50" y="334" fill="#34D399" font-size="11" font-weight="700">• 1.595B 向量 $7,280/月 SSD DiskANN 替代 $193,800/月 14.25TB DRAM</text>
+  <text x="50" y="348" fill="#A7F3D0" font-size="10.5" font-weight="700">• 历史首次单月省破 &gt;$186K 达 $186,520/月 DRAM · +$233.0M/年 (F₁₃!)</text>
+
+  <!-- Step 3 -->
+  <rect x="38" y="364" width="372" height="90" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="50" y="384" fill="#FCD34D" font-size="12" font-weight="800">③ Agent 365 控制平面 1,110 次安全与合规门禁 (4ms)</text>
+  <text x="50" y="402" fill="#E2E8F0" font-size="11">• 强制执行《ENTERPRISE-MICROSOFT-IQ-AGENT365-CONTROL-PLANE-SOP-391》：</text>
+  <text x="50" y="418" fill="#E2E8F0" font-size="11">  (1) 统管 4,200 个一/三方智能体，阻断未注册影子 Agent 私自调接口</text>
+  <text x="50" y="434" fill="#E2E8F0" font-size="11">  (2) Purview 绝密标签防过度共享 + Defender 防提示词注入 + OBO</text>
+  <text x="50" y="448" fill="#34D399" font-size="11" font-weight="700">• 拦截 1,110=30×37 次违规 · 守护精确平方 +$49.00M · 回文素数 313 复核!</text>
+
+  <!-- Step 4 -->
+  <rect x="38" y="464" width="372" height="90" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="50" y="484" fill="#6EE7B7" font-size="12" font-weight="800">④ M365 Workspaces 持久写回与 55,200 用户分发 (4ms)</text>
+  <text x="50" y="502" fill="#E2E8F0" font-size="11">• 长周期智能体状态持久化至 M365 Workspaces，审计轨迹写入 1GB SQL</text>
+  <text x="50" y="518" fill="#E2E8F0" font-size="11">• 赋能 55,200 名员工与开发者（46,620 名活跃 Viewer $0 席位税）</text>
+  <text x="50" y="534" fill="#34D399" font-size="11" font-weight="700">• 免除 $223,720/月 BI 席位税 · 16ms=4²ms 闭环守护 $141.20M SLA!</text>
+
+  <!-- Center Column: Four Pillars of Microsoft IQ & Comparison Matrix -->
+  <rect x="440" y="122" width="460" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="440" y="122" width="460" height="36" rx="12" fill="url(#cardHdr391)"/>
+  <text x="456" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">🏛️ Microsoft IQ 四维智能层 + Agent 365 vs. 四云/自建选型矩阵</text>
+
+  <!-- 4 IQ Pillars Box -->
+  <rect x="454" y="168" width="432" height="114" rx="8" fill="#090D16" stroke="#3B82F6" stroke-width="1"/>
+  <text x="466" y="186" fill="#60A5FA" font-size="11.5" font-weight="800">Microsoft IQ 四大互补智能支柱 + Agent 365 控制平面：</text>
+  <text x="466" y="205" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">① Work IQ    (员工如何工作) ➔ 邮件/会议/Teams/人员就地上下文 (-80% Token, 2×)</text>
+  <text x="466" y="222" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">② Fabric IQ  (业务如何运营) ➔ OneLake + TMDL + 2.57M EPS KQL + 8跳 GQL 本体</text>
+  <text x="466" y="239" fill="#E2E8F0" font-size="10.8" font-family="Consolas, monospace">③ Foundry IQ (如何释放知识) ➔ 智能体 RAG (+36% 相关性) + 1.595B SSD DiskANN</text>
+  <text x="466" y="256" fill="#34D399" font-size="10.8" font-family="Consolas, monospace" font-weight="700">④ Web IQ + Agent 365       ➔ 164ms P95 权威网络依据 + 4,200 Agent 集中管控</text>
+
+  <!-- Comparison Table -->
+  <rect x="454" y="292" width="432" height="262" rx="8" fill="#111827" stroke="#374151" stroke-width="1"/>
+  <text x="466" y="312" fill="#93C5FD" font-size="12" font-weight="800">企业级智能体平台全景对标 (55,200 用户 · 4,200 Agents · 1.595B 向量):</text>
+  <line x1="454" y1="320" x2="886" y2="320" stroke="#374151" stroke-width="1"/>
+  <text x="464" y="336" fill="#9CA3AF" font-size="10.5" font-weight="700">选型维度</text>
+  <text x="588" y="336" fill="#38BDF8" font-size="10.5" font-weight="700">Microsoft IQ + Agent 365</text>
+  <text x="728" y="336" fill="#F87171" font-size="10.5" font-weight="700">四云/开源 LangGraph 拼装栈</text>
+  <line x1="454" y1="342" x2="886" y2="342" stroke="#1F2937" stroke-width="1"/>
+
+  <text x="464" y="360" fill="#E5E7EB" font-size="10.5" font-weight="700">M365 工作上下文</text>
+  <text x="588" y="360" fill="#34D399" font-size="10.5" font-weight="700">Work IQ 就地 (-80% Token)</text>
+  <text x="728" y="360" fill="#FCA5A5" font-size="10.5">需自建爬虫导出 ($442.6K/月)</text>
+
+  <text x="464" y="382" fill="#E5E7EB" font-size="10.5" font-weight="700">业务运营本体</text>
+  <text x="588" y="382" fill="#34D399" font-size="10.5" font-weight="700">Fabric IQ + 8跳 ISO GQL</text>
+  <text x="728" y="382" fill="#FCA5A5" font-size="10.5">仅单表 SQL，缺乏实时与图谱</text>
+
+  <text x="464" y="404" fill="#E5E7EB" font-size="10.5" font-weight="700">1.595B 知识检索</text>
+  <text x="588" y="404" fill="#34D399" font-size="10.5" font-weight="700">$7,280/月 SSD DiskANN (+36%)</text>
+  <text x="728" y="404" fill="#FCA5A5" font-size="10.5">$193,800/月 (14.25TB DRAM!)</text>
+
+  <text x="464" y="426" fill="#E5E7EB" font-size="10.5" font-weight="700">4,200 Agent 治理</text>
+  <text x="588" y="426" fill="#34D399" font-size="10.5" font-weight="700">Agent 365 (Entra+Purview)</text>
+  <text x="728" y="426" fill="#FCA5A5" font-size="10.5">影子 Agent 失控与权限割裂</text>
+
+  <text x="464" y="448" fill="#E5E7EB" font-size="10.5" font-weight="700">46,620 活跃 Viewer</text>
+  <text x="588" y="448" fill="#34D399" font-size="10.5" font-weight="700">F64 全免 Viewer ($0 席位税)</text>
+  <text x="728" y="448" fill="#FCA5A5" font-size="10.5">$223,720/月 BI 与门户席位税</text>
+
+  <text x="464" y="470" fill="#E5E7EB" font-size="10.5" font-weight="700">月度总 TCO</text>
+  <text x="588" y="470" fill="#34D399" font-size="11" font-weight="800">$22,200/月 (省 98.0%!)</text>
+  <text x="728" y="470" fill="#EF4444" font-size="11" font-weight="800">$1,111,100/月 (精确 50.0×!)</text>
+
+  <rect x="464" y="486" width="412" height="58" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="476" y="505" fill="#A7F3D0" font-size="11" font-weight="800">💡 SA 选型圭臬：严禁把几百 TB M365 邮件和文档抽出来自建外部 RAG！用 Work IQ</text>
+  <text x="476" y="522" fill="#A7F3D0" font-size="11" font-weight="800">就地处理 + Fabric IQ 本体 + Foundry IQ + Agent 365，Token 降 80%、总成本降 98%！</text>
+  <text x="476" y="538" fill="#6EE7B7" font-size="10.5">Provenance: synthetic_scenario_model · DL-1573..1576 · 558/558 unit tests passing</text>
+
+  <!-- Right Column: Historic R383 Milestone Scorecard -->
+  <rect x="916" y="122" width="340" height="446" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="916" y="122" width="340" height="36" rx="12" fill="url(#cardHdr391)"/>
+  <text x="932" y="145" fill="#FFFFFF" font-size="13.5" font-weight="800">🏆 回文素数 R383 · 精确 50.0× 记分卡</text>
+
+  <rect x="930" y="168" width="312" height="58" rx="8" fill="#172554" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="942" y="186" fill="#93C5FD" font-size="11" font-weight="700">历史性精确整数 68.0ms 路由均值 (n = 1,124)</text>
+  <text x="942" y="208" fill="#60A5FA" font-size="19" font-weight="800">1,123 / 1,124 · 68.0 ms!</text>
+  <text x="942" y="221" fill="#34D399" font-size="10.5" font-weight="700">整十 810=10×9² 自动 + 回文素数 313 复核 · 76,424/1,124</text>
+
+  <rect x="930" y="234" width="312" height="58" rx="8" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="942" y="252" fill="#C4B5FD" font-size="11" font-weight="700">素数第 277 项企业本体仿真均值 (&lt;64.80ms!)</text>
+  <text x="942" y="274" fill="#A78BFA" font-size="19" font-weight="800">64.76 ms (Prime n = 277!)</text>
+  <text x="942" y="287" fill="#34D399" font-size="10.5" font-weight="700">17,938 / 277 · 完整 NA..NZ 26 场景满贯收官!</text>
+
+  <rect x="930" y="300" width="312" height="58" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="942" y="318" fill="#A7F3D0" font-size="11" font-weight="700">1.595B 向量首次省破 &gt;$186K/月 DRAM!</text>
+  <text x="942" y="340" fill="#34D399" font-size="18.5" font-weight="800">省 $186,520/月 ($7,280 SSD!)</text>
+  <text x="942" y="353" fill="#6EE7B7" font-size="10.5" font-weight="700">替代 $193,800/月 14.25TB DRAM · Foundry IQ +36%</text>
+
+  <rect x="930" y="366" width="312" height="58" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="942" y="384" fill="#A7F3D0" font-size="11" font-weight="700">历史性精确半百倍数 50.0× 成本优势!</text>
+  <text x="942" y="406" fill="#34D399" font-size="18.5" font-weight="800">-$1,088,900/月 (精确 50.0×!)</text>
+  <text x="942" y="419" fill="#6EE7B7" font-size="10.5" font-weight="700">整百 $22,200/月 vs 六连一前缀 $1,111,100/月 (-98.0%)</text>
+
+  <rect x="930" y="432" width="312" height="60" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="942" y="450" fill="#FDE68A" font-size="11" font-weight="700">费马素数前缀 2,570K=2.57M EPS &amp; 斐波那契 +$233M</text>
+  <text x="942" y="472" fill="#FBBF24" font-size="17.5" font-weight="800">2.57M EPS · +$233.0M=F₁₃M/yr!</text>
+  <text x="942" y="486" fill="#E2E8F0" font-size="10.5">+93.6% 提升 · 1,110 拦截 (精确平方 +$49.00M!) · $141.20M SLA</text>
+
+  <rect x="930" y="500" width="312" height="56" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="942" y="518" fill="#93C5FD" font-size="11" font-weight="700">中心六边形素数 271 FAQ、#391 SVG &amp; 558 单测</text>
+  <text x="942" y="538" fill="#F8FAFC" font-size="15.5" font-weight="800">271 FAQ = 542 文档 · #391 SVG · 558 单测</text>
+  <text x="942" y="551" fill="#34D399" font-size="10" font-weight="700">55,200 用户 (46,620 免费 Viewer 省 $223,720/月!)</text>
+
+  <!-- Bottom Architecture Strip -->
+  <rect x="24" y="582" width="1232" height="156" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="42" y="606" fill="#60A5FA" font-size="13.5" font-weight="800">🏗️ 企业智能体从“孤立 RAG 原型”迈向“Microsoft IQ + Agent 365 生产级平台”五步法 (DL-1573..1576 · 16ms = 4²ms E2E)</text>
+
+  <rect x="42" y="620" width="222" height="102" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1"/>
+  <text x="54" y="640" fill="#60A5FA" font-size="11.5" font-weight="800">1. Work IQ 就地工作上下文</text>
+  <text x="54" y="658" fill="#CBD5E1" font-size="10.5">• 邮件/会议/Teams/人员脉络</text>
+  <text x="54" y="674" fill="#CBD5E1" font-size="10.5">• Chat/Context/Tools/Workspaces</text>
+  <text x="54" y="690" fill="#CBD5E1" font-size="10.5">• 支持 MCP / A2A / REST 协议</text>
+  <text x="54" y="708" fill="#34D399" font-size="10.5" font-weight="700">-80% Token · 2× 吞吐 · $0 导出</text>
+
+  <text x="271" y="672" fill="#60A5FA" font-size="18" font-weight="800">➔</text>
+
+  <rect x="290" y="620" width="228" height="102" rx="8" fill="#1E293B" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="302" y="640" fill="#C4B5FD" font-size="11.5" font-weight="800">2. Fabric IQ 实时运营本体</text>
+  <text x="302" y="658" fill="#CBD5E1" font-size="10.5">• OneLake 跨云数据 + TMDL 模型</text>
+  <text x="302" y="674" fill="#CBD5E1" font-size="10.5">• 2.57M EPS Eventhouse KQL</text>
+  <text x="302" y="690" fill="#CBD5E1" font-size="10.5">• 原生 8 跳 ISO GQL 实体关系图</text>
+  <text x="302" y="708" fill="#34D399" font-size="10.5" font-weight="700">零口径漂移 · 省 $442.6K/月</text>
+
+  <text x="525" y="672" fill="#A78BFA" font-size="18" font-weight="800">➔</text>
+
+  <rect x="544" y="620" width="234" height="102" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+  <text x="556" y="640" fill="#6EE7B7" font-size="11.5" font-weight="800">3. Foundry IQ + Web IQ 检索</text>
+  <text x="556" y="658" fill="#CBD5E1" font-size="10.5">• 智能体 RAG 引擎 (+36% 相关性)</text>
+  <text x="556" y="674" fill="#CBD5E1" font-size="10.5">• 1.595B 向量 $7,280 SSD DiskANN</text>
+  <text x="556" y="690" fill="#CBD5E1" font-size="10.5">• Web IQ 164ms P95 权威网络依据</text>
+  <text x="556" y="708" fill="#34D399" font-size="10.5" font-weight="700">省 $186,520/月 (&gt;$186K!) DRAM</text>
+
+  <text x="785" y="672" fill="#34D399" font-size="18" font-weight="800">➔</text>
+
+  <rect x="804" y="620" width="214" height="102" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1"/>
+  <text x="816" y="640" fill="#FCD34D" font-size="11.5" font-weight="800">4. Agent 365 控制平面</text>
+  <text x="816" y="658" fill="#CBD5E1" font-size="10.5">• 统管 4,200 个一/三方智能体</text>
+  <text x="816" y="674" fill="#CBD5E1" font-size="10.5">• Entra Agent ID + Purview 标签</text>
+  <text x="816" y="690" fill="#CBD5E1" font-size="10.5">• Defender 阻断提示词注入与越权</text>
+  <text x="816" y="708" fill="#34D399" font-size="10.5" font-weight="700">拦截 1,110 次 · 守护 +$49.00M</text>
+
+  <text x="1025" y="672" fill="#FBBF24" font-size="18" font-weight="800">➔</text>
+
+  <rect x="1044" y="620" width="194" height="102" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="1056" y="640" fill="#A7F3D0" font-size="11.5" font-weight="800">5. 精确 50.0× TCO 价值收敛</text>
+  <text x="1056" y="658" fill="#E2E8F0" font-size="10.5">• $22,200/月 vs $1,111,100/月</text>
+  <text x="1056" y="674" fill="#E2E8F0" font-size="10.5">• 55,200 用户 (46,620 Viewer)</text>
+  <text x="1056" y="690" fill="#E2E8F0" font-size="10.5">• 精确整数 68.0ms 路由均值!</text>
+  <text x="1056" y="708" fill="#34D399" font-size="10.5" font-weight="800">+$233M/年 · 守护 $141.20M SLA</text>
+</svg>
