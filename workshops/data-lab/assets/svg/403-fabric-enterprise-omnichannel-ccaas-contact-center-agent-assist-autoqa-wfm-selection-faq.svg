@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg403" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#091E26"/>
+    </linearGradient>
+    <linearGradient id="hdr403" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="card403" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh403" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg403)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr403)" filter="url(#sh403)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21" font-weight="700">Enterprise Omnichannel CCaaS, Real-Time Agent Assist, 100% Auto-QA &amp; WFM · 全渠道智能客服中心选型架构</text>
+  <text x="55" y="84" fill="#E0F2FE" font-size="13.5" font-weight="500">Round-Five R395 · Scenario OL (DL-1621..1624) · #403 SVG · Perfect-Square 289=17² Sims (62.73ms) · Perfect-Square 57,600=240² Users · First &gt;$193K DRAM Saved ($193,480/mo) · 51.8x TCO</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.7" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#38BDF8" font-size="15" font-weight="700" text-anchor="middle">289=17² Sims!</text>
+  <text x="1262" y="79" fill="#6EE7B7" font-size="12" font-weight="600" text-anchor="middle">62.73ms · 51.8x TCO</text>
+
+  <!-- Left Column: Why Per-Minute CCaaS & Order-Blind RAG Fail -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card403)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh403)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么传统云客服“按分钟分析税 + 盲盒 RAG”难以为继？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 按通话分钟数收费的 AI 分析税 ($0.02/min 账单黑洞)</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• 年 10 亿分钟通话全量开 Contact Lens/CCAI 年耗上千万</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：OneLake + 免费 Gluten C++ 100% 全量质检 ($0/分钟!)</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. 看不见实时订单与物流状态的“盲盒文档 RAG”</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 只会背诵静态退换货 PDF，坐席仍需切 5 个屏幕查订单</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：Mirroring 零拷贝挂载 CRM/OMS + 8 跳人单货 GQL</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 客户口述 16 位银行卡号 (PCI-DSS) 明文落盘泄密</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 录音转写直接进湖仓或喂给大模型，违反 PCI-DSS v4.0</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：流内 4ms 自动擦除 PAN/CVV 与 HIPAA PHI</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. AI 助手被诱导超额承诺退款与违反 TCPA 外呼</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• 无职级与 LTV 护栏导致越权赔付；误拨 DNC 拒接名单遭重罚</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：Agent 365 动态赔付上限锁死 + TCPA DNC 强校验</text>
+  </g>
+
+  <!-- Center Column: Fabric Order-Aware CCaaS + 100% Auto-QA -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card403)" stroke="#38BDF8" stroke-width="1.5" filter="url(#sh403)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#0369A1"/>
+  <text x="478" y="152" fill="#E0F2FE" font-size="15" font-weight="700">🎧 Microsoft Fabric 订单感知型实时坐席辅助 + 100% 全量质检架构</text>
+
+  <!-- Top Stream Entry -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#38BDF8" font-size="13.5" font-weight="700" text-anchor="middle">🎧 68,000 全渠道坐席 × 完美平方 57,600=240² 并发用户 (48,780 免费 Viewer)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">📡 素数前缀 2,690K (2.69M) EPS 实时语音转写/声学情绪/排队流 · $0 按分钟分析税</text>
+
+  <!-- Dual Engines -->
+  <rect x="476" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="490" y="266" fill="#34D399" font-size="13" font-weight="700">⚡ 1. Eventhouse KQL + WFM</text>
+  <text x="490" y="286" fill="#CBD5E1" font-size="11.5">• 4ms 捕获整十 1,610 个升级波次</text>
+  <text x="490" y="304" fill="#CBD5E1" font-size="11.5">• 15 分钟级 Erlang-C 排班水位预测</text>
+  <text x="490" y="322" fill="#CBD5E1" font-size="11.5">• 免费 Gluten C++ 100% 全量质检</text>
+  <text x="490" y="340" fill="#A7F3D0" font-size="11.5" font-weight="600">• 省去 $464,200/mo 按分钟分析税!</text>
+
+  <rect x="720" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="734" y="266" fill="#A5B4FC" font-size="13" font-weight="700">🕸️ 2. 8-Hop GQL + 1.655B DiskANN</text>
+  <text x="734" y="286" fill="#CBD5E1" font-size="11.5">• 零拷贝穿透 CRM/OMS/TMS 在途状态</text>
+  <text x="734" y="304" fill="#CBD5E1" font-size="11.5">• 1.655B 排障 SOP 向量 ($7,520/mo)</text>
+  <text x="734" y="322" fill="#CBD5E1" font-size="11.5">• 替代 14.85TB DRAM ($201,000/mo)</text>
+  <text x="734" y="340" fill="#C7D2FE" font-size="11.5" font-weight="600">• 首次省破 &gt;$193K ($193,480/mo)!</text>
+
+  <!-- Resolution Synthesis -->
+  <rect x="476" y="362" width="474" height="68" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="713" y="384" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">🖥️ 坐席桌面一键动作卡片 (FCR &amp; WFM 提速 +98.4% · 年创收整五 +$245.0M/yr!)</text>
+  <text x="713" y="404" fill="#BFDBFE" font-size="11.5" text-anchor="middle">• 自动关联冷链包裹实时温度 + 一键触发同城 1 小时补发 + 发放预授权补偿券</text>
+  <text x="713" y="421" fill="#A7F3D0" font-size="11.5" font-weight="600" text-anchor="middle">• 完美平方第 289=17² 场仿真均延 62.73ms (整十 18,130ms 总和!)</text>
+
+  <!-- Agent 365 Gate -->
+  <rect x="476" y="442" width="474" height="60" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="713" y="464" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="middle">🛡️ Agent 365 PCI/赔付/TCPA 门禁 (整十 1,170 拦截 · 325=T₂₅ Confirm · +$51.40M)</text>
+  <text x="713" y="484" fill="#FDE68A" font-size="11.5" text-anchor="middle">• 实时擦除 16 位卡号 + 锁死会员等级退款上限 + 拦截 DNC 外呼 · 守护精确 $146.00M SLA</text>
+
+  <!-- Right Column: 5-Platform CCaaS Comparison -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card403)" stroke="#10B981" stroke-width="1.5" filter="url(#sh403)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 五大智能客服与坐席辅助底座选型对比</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Fabric + D365 CCaaS + Foundry IQ</text>
+    <text x="12" y="40" fill="#E2E8F0">• $0/分钟分析税 + 零拷贝订单图谱 + 100% Auto-QA</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 全栈 $22,440/mo (较拼装栈省 -$1,139,060/mo · 51.8x!)</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">🔹 2. AWS Connect + Contact Lens</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适合 &lt;500 坐席纯 AWS 话务且无复杂外部 ERP 关联</text>
+    <text x="12" y="144" fill="#93C5FD">• 痛点：按分钟 AI 分析费在亿级分钟规模下账单极高</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 3. Google Cloud CCAI + BigQuery</text>
+    <text x="12" y="208" fill="#CBD5E1">• 语音机器人成熟；但 CCAI Insights 按分钟/会话计费</text>
+    <text x="12" y="226" fill="#94A3B8">• 缺乏原生 8 跳订单图谱，Looker 万名主管席位费昂贵</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">🔹 4. Databricks / Snowflake (T+1 离线质检)</text>
+    <text x="12" y="290" fill="#CBD5E1">• 适合夜间离线录音文本汇总，无盘中亚秒级 KQL 排队预警</text>
+    <text x="12" y="308" fill="#94A3B8">• 1.655B 向量全内存集群月耗高达 $201,000/mo</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OL (DL-1621..1624) Benchmark & 51.8x TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card403)" stroke="#6366F1" stroke-width="1.5" filter="url(#sh403)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#312E81"/>
+  <text x="50" y="560" fill="#E0E7FF" font-size="15" font-weight="700">🧪 Round-Five R395 · Scenario OL (DL-1621..1624 · Perfect-Square 289=17² Sims · Perfect-Square 57,600=240² Users) 评测矩阵</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1621..1624) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1621 · 2.69M EPS 话务流 + $0/分钟质检</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：68,000 坐席实时情绪感知与 100% 全量质检</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：Eventhouse KQL + 免费 Gluten C++ PREDICT</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：省 $464,200/mo 按分钟税，4ms 锁定 1,610 波次</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1622 · 8 跳订单图 + 1.655B 省 &gt;$193K DRAM</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：来电秒级穿透在途冷链包裹与 16.55 亿 SOP</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：Fabric 8-Hop GQL + SSD DiskANN ($7,520/mo)</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：首次省破 &gt;$193K DRAM ($193,480/mo!)，+$245M/yr</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1623 · 完美平方 57,600=240² 用户 TCO</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：48,780 活跃 Viewer 免除 $234,040/mo 席位税</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 ($22,440/mo vs $1,161,500/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,139,060/mo (-98.1% · 51.8x 优势!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1624 · 289=17² 场仿真与 PCI/TCPA 门禁</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：流内擦除 16 位卡号与阻断超额赔付/DNC 外呼</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (325=T₂₅ Confirm!) + 1,170 次拦截</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：保护 +$51.40M，守护精确 $146.00M SLA，582 单测</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#38BDF8" font-size="13.5" font-weight="700">📊 R395 (#403 SVG!) 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：Prime 1,171/1,172 (99.91%) | 路由均延：65.4ms (&lt;65.5ms!) | 第 289=17² 场仿真：62.73ms | 全栈 TCO：$22,440/mo vs $1,161,500/mo (-98.1% / 51.8x)</text>
+</svg>

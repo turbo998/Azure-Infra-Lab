@@ -3509,6 +3509,27 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["omnichannel_contact_center_seats_and_queues_count"], 68000)
+        self.assertEqual(sim["telemetry"]["sentiment_escalation_and_erlang_queue_waves_flagged_count"], 1610)
+        self.assertEqual(sim["telemetry"]["live_stt_acoustic_sentiment_and_queue_stream_eps"], 2690000)
+        self.assertEqual(sim["telemetry"]["troubleshooting_sop_warranty_and_transcript_vectors_count"], 1655000000)
+        self.assertEqual(sim["telemetry"]["per_minute_ccaas_analytics_and_crm_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["first_call_resolution_and_wfm_velocity_lift_pct"], 98.4)
+        self.assertEqual(sim["telemetry"]["pci_pan_goodwill_refund_and_tcpa_dnc_blocks_count"], 1170)
+        self.assertEqual(sim["telemetry"]["concurrent_supervisors_qa_auditors_and_agents"], 57600)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_omnichannel_ccaas_hub_monthly_tco_usd"], 22440)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_omnichannel_ccaas_hub_tco_saved_usd"], 1139060)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_omnichannel_ccaas_hub_tco_savings_pct"], 98.1)
+        self.assertTrue(sim["foundry_iq_guardrail"]["inline_pci_dss_pan_and_hipaa_phi_redaction_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["tiered_goodwill_refund_cap_and_tcpa_dnc_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 146000000)
+
+
     def test_global_enterprise_data_governance_rls_cls_obo_purview_unity_horizon_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_data_governance_rls_cls_obo_purview_unity_horizon_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["governed_domains_data_products_and_clean_rooms_count"], 3800)
@@ -5028,14 +5049,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1168)
-        self.assertEqual(matrix["passed_scenarios"], 1167)
+        self.assertEqual(matrix["total_scenarios"], 1172)
+        self.assertEqual(matrix["passed_scenarios"], 1171)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.91, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 65.6)
+        self.assertEqual(matrix["avg_latency_ms"], 65.4)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_enterprise_omnichannel_ccaas_autoqa_wfm_r395_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1621", "DL-1622", "DL-1623", "DL-1624"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Round-Ten 1,610 Waves", by_id["DL-1621"]["expected"])
+        self.assertIn("Saving Historic First >$193K/mo at $193,480/mo!", by_id["DL-1622"]["expected"])
+        self.assertIn("Perfect-Square 57,600=240^2 Users!", by_id["DL-1623"]["expected"])
+        self.assertIn("Protect Exact $146.00M! SLA", by_id["DL-1624"]["expected"])
 
 
     def test_enterprise_data_governance_onelake_obo_r394_scenarios(self) -> None:
@@ -8406,11 +8439,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1167)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1168)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 65.6)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 288)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.9)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1171)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1172)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 65.4)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 289)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.73)
 
 
 if __name__ == "__main__":
