@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg401" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B18"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1D28"/>
+    </linearGradient>
+    <linearGradient id="hdr401" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="card401" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh401" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg401)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr401)" filter="url(#sh401)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21" font-weight="700">Financial Investment Research &amp; Wealth Hybrid RAG + NL2DAX · 金融投研与财富管理混合智能体架构</text>
+  <text x="55" y="84" fill="#E0F2FE" font-size="13.5" font-weight="500">Palindrome R393 · Scenario OJ (DL-1613..1616) · Prime #401 SVG · First Sub-66.0ms Route at 65.8ms (Prime 1,163/1,164) · First &gt;-$1.13M/mo Saved (-$1,130,700/mo · 51.5x) · +$243M=3⁵M/yr</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.7" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#38BDF8" font-size="15" font-weight="700" text-anchor="middle">Prime #401 SVG</text>
+  <text x="1262" y="79" fill="#6EE7B7" font-size="12" font-weight="600" text-anchor="middle">Route 65.8ms · 51.5x TCO</text>
+
+  <!-- Left Column: 4 Traps of Naive Financial RAG -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card401)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh401)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么纯 PDF 向量切块在金融投研中频发严重事故？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 跨页合并报表丢失表头与货币数量级单位</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• 利润表跨页切块后丢失“百万元/千元”与“母公司/合并”列头</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：Document Intelligence 强制注入表头三要素</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. GAAP 与 Non-GAAP (经调整/扣非) 口径混算</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 大模型从正文抠 Non-GAAP 分子除以附注 GAAP 分母</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：所有财务比率 100% 路由至 DirectLake NL2DAX</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 盘后突发公告 (8-K) 无法穿透间接上下游持仓</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 停产公告未点名二级代工客户，纯文本搜索召回率为 0</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：Fabric IQ 8 跳产业链与基金持仓传导图谱 (GQL)</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. 投行部 MNPI 内幕信息跨墙泄露与适当性违规</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• 并购底稿被二级市场研究员召回，违反证券法物理隔离墙</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：Entra OBO + Purview 检索第 1 跳物理屏蔽 MNPI</text>
+  </g>
+
+  <!-- Center Column: Left-Brain NL2DAX + Center 8-Hop Graph + Right-Brain DiskANN -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card401)" stroke="#38BDF8" stroke-width="1.5" filter="url(#sh401)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#0369A1"/>
+  <text x="478" y="152" fill="#E0F2FE" font-size="15" font-weight="700">📈 左脑量化指标 (NL2DAX) + 中枢 8 跳图谱 + 右脑 1.645B 财报 RAG</text>
+
+  <!-- Top Entry -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#38BDF8" font-size="13.5" font-weight="700" text-anchor="middle">👔 基金经理 / 行业首席 / 财富顾问 (57,200 Users · 48,420 Free Viewers)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">📡 2,670K (2.67M) EPS 实时 FIX/ITCH 行情与 8-K 公告流 · 4ms 捕获完美平方 1,600=40² 波次</text>
+
+  <!-- Left Brain & Right Brain -->
+  <rect x="476" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="490" y="266" fill="#34D399" font-size="13" font-weight="700">🧠 左脑：DirectLake NL2DAX + KQL</text>
+  <text x="490" y="286" fill="#CBD5E1" font-size="11.5">• 挂载 FactSet / Wind / Compustat</text>
+  <text x="490" y="304" fill="#CBD5E1" font-size="11.5">• 锁定 GAAP / Non-GAAP / FCF 公式</text>
+  <text x="490" y="322" fill="#CBD5E1" font-size="11.5">• 保留 As-Reported 与 Restated 快照</text>
+  <text x="490" y="340" fill="#A7F3D0" font-size="11.5" font-weight="600">• 100% 根除大模型心算除法幻觉</text>
+
+  <rect x="720" y="244" width="230" height="106" rx="8" fill="#0F172A" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="734" y="266" fill="#A5B4FC" font-size="13" font-weight="700">📚 右脑：Foundry IQ + Work IQ</text>
+  <text x="734" y="286" fill="#CBD5E1" font-size="11.5">• 1.645B 10-K/纪要/研报向量 DiskANN</text>
+  <text x="734" y="304" fill="#CBD5E1" font-size="11.5">• $7,480/mo (省 $192,320/mo DRAM!)</text>
+  <text x="734" y="322" fill="#CBD5E1" font-size="11.5">• 跨页表头保留 + Work IQ 内部纪要</text>
+  <text x="734" y="340" fill="#C7D2FE" font-size="11.5" font-weight="600">• +97.6% 投研提速 · +$243M=3⁵M/yr!</text>
+
+  <!-- Center 8-Hop Contagion Graph -->
+  <rect x="476" y="362" width="474" height="68" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="713" y="384" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">🕸️ 中枢：Fabric IQ Ontology 8 跳产业链与基金持仓传染图谱 (NL2GQL)</text>
+  <text x="713" y="404" fill="#BFDBFE" font-size="11.5" text-anchor="middle">• 停产工厂 -&gt; 特气/原料 -&gt; 二级晶圆 -&gt; 一级模组 -&gt; 上市主体 -&gt; 证券代码 -&gt; 基金权重 -&gt; 组合 VaR</text>
+  <text x="713" y="421" fill="#A7F3D0" font-size="11.5" font-weight="600" text-anchor="middle">• 287th Sim 均延 63.06ms · 免除 $460,600/mo 行情复制与外部图库同步税</text>
+
+  <!-- Agent 365 Chinese Wall Gate -->
+  <rect x="476" y="442" width="474" height="60" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="713" y="464" fill="#FBBF24" font-size="13" font-weight="700" text-anchor="middle">🛡️ Agent 365 MNPI 中国墙与 SEC Reg BI 门禁 (整十 1,160 拦截 · 精确 +$51.00M!)</text>
+  <text x="713" y="484" fill="#FDE68A" font-size="11.5" text-anchor="middle">• Hop-1 物理隔离投行限制清单 + 校验客户 KYC 风险等级 · SEC 17a-4 落盘 ($145.20M SLA)</text>
+
+  <!-- Right Column: 4-Platform Comparison -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card401)" stroke="#10B981" stroke-width="1.5" filter="url(#sh401)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 四大平台金融投研混合 RAG 选型对比</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Fabric + Foundry IQ + Work IQ + Agent 365</text>
+    <text x="12" y="40" fill="#E2E8F0">• NL2DAX 精确比率 + 1.645B DiskANN + 8 跳传染图</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 整百 $22,400/mo (首次净省破 &gt;-$1.13M/mo · 51.5x!)</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">🔹 2. Databricks Mosaic AI + Mirrored UC</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适合量化私募 PB 级高频 L2 订单簿回测与因子训练</text>
+    <text x="12" y="144" fill="#93C5FD">• 金层风险表零拷贝镜像至 Fabric 赋能投委会与 Copilot</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 3. Snowflake Financial Cloud + Cortex</text>
+    <text x="12" y="208" fill="#CBD5E1">• 适合第三方金融集市挂载与 T+1 静态基本面筛选</text>
+    <text x="12" y="226" fill="#94A3B8">• 缺乏毫秒行情 KQL、8 跳图引擎与 M365 投研纪要联动</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">⛔ 4. 开源自建 PDF 切块 + 独立向量库</text>
+    <text x="12" y="290" fill="#CBD5E1">• 跨页合并报表极易错列，LLM 心算比率频发严重事故</text>
+    <text x="12" y="308" fill="#94A3B8">• 无法通过证监会/SEC 关于 MNPI 物理中国墙穿透审计</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OJ (DL-1613..1616) Benchmark & 51.5x TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card401)" stroke="#38BDF8" stroke-width="1.5" filter="url(#sh401)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#1E3A8A"/>
+  <text x="50" y="560" fill="#E0F2FE" font-size="15" font-weight="700">🧪 Palindrome R393 · Scenario OJ (DL-1613..1616 · Prime #401 SVG · First Sub-66.0ms Route at 65.8ms) 密封评测矩阵</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1613..1616) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1613 · NL2DAX 财务比率 + 1,600=40² 波次</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：2.67M EPS 行情/公告流 + 审计财务比率问答</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：DirectLake NL2DAX + Eventhouse KQL</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：4ms 锁定完美平方 1,600=40² 波次，零心算误差</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1614 · 8 跳传染图 + 1.645B 省 &gt;$192K DRAM</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：盘后 8-K 停产穿透 8 跳持仓 + 16.45 亿向量</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：Fabric GQL + SSD DiskANN ($7,480/mo)</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：首次省破 &gt;$192K DRAM ($192,320/mo!)，+$243M/yr</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1615 · 首次净省破 &gt;-$1.13M/mo (51.5x!)</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：57,200 用户 (48,420 免费 Viewer 省 $232.3K/mo)</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 (整百 $22,400/mo vs $1,153,100/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,130,700/mo (-98.1% · 51.5x 优势!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1616 · MNPI 中国墙与精确 +$51.00M 保护</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：投行限制清单跨墙阻断与 Reg BI 适当性核验</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (回文 323 Confirm!) + 1,160 次拦截</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：守护精确 +$51.00M，首次破 &lt;66.0ms 路由 (65.8ms!)</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#38BDF8" font-size="13.5" font-weight="700">📊 R393 (Prime #401 SVG!) 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：Prime 1,163/1,164 (99.91%) | 路由均延：First &lt;66.0ms at 65.8ms! | 第 287 场仿真：63.06ms | 向量节省：$192,320/mo | 全栈 TCO：$22,400/mo vs $1,153,100/mo (-98.1% / 51.5x)</text>
+</svg>

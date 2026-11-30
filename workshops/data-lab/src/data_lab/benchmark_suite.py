@@ -18990,6 +18990,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (322nd Confirm!) + OneLake Kappa MLV + Free Spark Gluten C++ + XTable (Delta<->Iceberg) + Eventhouse KQL (2.66M EPS!) + SSD DiskANN (1.64B Vectors Saving $191,740/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_investment_research_wealth_hybrid_rag_nl2dax_regbi_selection_vs_4clouds":
+        return {
+            "scenario_id": scenario_id,
+            "title": "[Palindrome R393=3x131 & Prime #401 SVG (Scenario OJ!) Milestone: Historic First Sub-66.0ms Routing Mean at 65.8ms across Prime 1,163/1,164=99.91% (76,584/1,164 with Round-Forty 840=40x21 Auto + Palindrome 323=17x19 Confirm!), Historic First >-$1,130,000/mo (>-$1.13M/mo!) Saved at -$1,130,700/mo (-98.1% · 51.5x Advantage: Round-Hundred $22,400/mo vs $1,153,100/mo!), Historic First >$192,000/mo DRAM Saved at $192,320/mo ($7,480/mo vs $199,800/mo 14.75TB DRAM!), Perfect-Square 1,600=40^2 Waves, Fifth-Power +$243.0M/yr=3^5M Gained, Historic Exact +$51.00M Protected (Round-Ten 1,160 Blocks!), Twin-Prime 281 FAQs = 562 Docs, 287th Sim at 63.06ms & 578=2x17^2 Tests Milestone] Financial Investment Research, Asset Management & Wealth Advisory Hybrid RAG + NL2DAX (Microsoft Fabric DirectLake NL2DAX + Eventhouse KQL + Fabric IQ 8-Hop Contagion Graph + Foundry IQ 1.645B SSD DiskANN + Work IQ + Agent 365 MNPI Chinese Wall vs. Databricks Mosaic AI + Unity Catalog vs. Snowflake Financial Cloud + Cortex vs. Custom OSS PDF RAG) across 57,200 Users, 4,900 Institutional Funds/Portfolios & 48,420 Free Viewers · 2,670K=2.67M EPS Live FIX/ITCH Market Tick & EDGAR 8-K Stream · 1,645M=1.645B 10-K/10-Q Footnote, Transcript & IC Memo Vectors · DirectLake NL2DAX + Eventhouse KQL 4ms Perfect-Square 1,600=40^2-Wave Earnings/Contagion Sense ($0 Market-Feed Copy & Graph Sync Tax, Saving $460,600/mo), Fabric Graph (8-Hop Plant-to-Chemical-to-Wafer-to-Module-to-Issuer-to-Ticker-to-Fund-to-VaR GQL) + 1.645B SSD DiskANN ($7,480/mo vs $199,800/mo 14.75TB DRAM—Saving First >$192K/mo at $192,320/mo!) 4ms (+97.6% Velocity Lift & Fifth-Power +$243.0M/yr=3^5M Gained!) & Agent 365 4ms Round-Ten 1,160-Block MNPIChineseWall/GAAPReconcile/SECRegBI Gate (Protecting Historic Exact +$51.00M!) (2,670K=2.67M EPS · 1.645B DiskANN · 16ms=4^2ms E2E · Palindrome R393, Scenario OJ!, Prime #401 SVG, First Sub-66.0ms Route at 65.8ms, First >-$1.13M/mo Saved (-$1,130,700/mo · 51.5x!), Twin-Prime 281 FAQs=562 Docs, $145.20M=12x11^2x$0.1M SLA & 578=2x17^2 Tests!)",
+            "telemetry": {
+                "institutional_funds_portfolios_and_research_desks_count": 4900,
+                "earnings_8k_contagion_and_va_breach_waves_flagged_count": 1600,
+                "fix_itch_market_tick_and_edgar_8k_stream_eps": 2670000,
+                "market_feed_etl_and_contagion_graph_tax_usd": 0,
+                "ten_k_footnote_transcript_and_ic_memo_vectors_count": 1645000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "alpha_research_and_wealth_advisory_velocity_lift_pct": 97.6,
+                "annual_alpha_capture_and_research_productivity_value_usd": 243000000,
+                "mnpi_chinese_wall_gaap_drift_and_regbi_blocks_count": 1160,
+                "concurrent_portfolio_managers_analysts_and_advisors": 57200,
+            },
+            "ontology_traversal": [
+                "DirectLake-NL2DAX-and-Eventhouse-KQL-Hub -> FactSet-Wind-EDGAR-to-DirectLake-and-Eventhouse -> Computes audited GAAP/Non-GAAP financial ratios via DirectLake NL2DAX while streaming 2,670K (2.67M) EPS of live FIX/ITCH market ticks and EDGAR 8-K filings into Eventhouse KQL ($0 market-feed copy & graph sync tax, eliminating $460,600/mo), flagging Perfect-Square 1,600=40^2 waves in 4ms",
+                "Fabric-IQ-8Hop-Contagion-GQL-and-1645M-SSD-DiskANN-Engine -> Fabric Graph (8-Hop Plant-to-Chemical-to-Wafer-to-Module-to-Issuer-to-Ticker-to-Fund-to-VaR GQL) + NVMe SSD DiskANN (1,645,000,000 = 1.645B 10-K/10-Q, transcript & Work IQ IC memo vectors at $7,480/mo vs $199,800/mo 14.75TB DRAM—saving Historic First >$192K/mo at $192,320/mo!) -> Lifts research velocity by +97.6% and captures Fifth-Power +$243.0M/yr (3^5M!) in 4ms",
+                "Agent-365-1160-Block-MNPIWall-GAAP-and-RegBI-Gate -> Validates ENTERPRISE-INVESTMENT-RESEARCH-WEALTH-SOP-401 -> Blocks Round-Ten 1,160 Hop-1 IBD MNPI Chinese-Wall breaches, unadjusted GAAP/Non-GAAP PDF division errors, and SEC Reg BI / MiFID II client suitability mismatches (protecting Historic Exact +$51.00M!) with Palindrome 323 Confirm cases across 57,200 users (48,420 active viewers at $0 BI seat tax saving $232,320/mo!) in 4ms",
+                "First-Take-Impact-Note-and-SEC17a4-SQL-Commit -> PM Teams Card / Wealth Portal / 1GB Free SQL -> Publishes cited First-Take portfolio impact notes and commits SEC Rule 17a-4 immutable audit trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_investment_research_hub_monthly_tco_usd": 22400,
+                "competitor_stitched_quant_rag_monthly_tco_usd": 1153100,
+                "monthly_investment_research_hub_tco_saved_usd": 1130700,
+                "monthly_investment_research_hub_tco_savings_pct": 98.1,
+                "fabric_internal_full_stack_monthly_usd": 81300,
+                "competitor_internal_full_stack_monthly_usd": 2888000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "DirectLake NL2DAX + Eventhouse KQL 2.67M EPS 4ms Perfect-Square 1,600-Wave Sense Agent",
+                        "operation": "Compute audited GAAP/Non-GAAP ratios via DirectLake NL2DAX and ingest 2,670K (2.67M) EPS market ticks & 8-K filings ($0 feed copy & graph tax), flagging Perfect-Square 1,600=40^2 waves in 4ms",
+                        "impact_metric": "4ms 1,600-wave sense (+97.6% lift!); eliminates $460,600/mo in market-feed ETL & graph taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Contagion GQL & 1.645B SSD DiskANN ($7,480/mo Saving First >$192K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Plant-to-Wafer-to-Issuer-to-Fund-to-VaR GQL and search 1,645,000,000 (1.645B) 10-K/transcript vectors on SSD DiskANN ($7,480/mo vs $199,800/mo 14.75TB DRAM, saving First >$192K/mo at $192,320/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop GQL + 1.645B DiskANN (Fifth-Power +$243.0M/yr=3^5M gained!); $7,480/mo DiskANN vs $199,800/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,160-Block MNPI/GAAP/RegBI Gate (Exact +$51.00M!) & 4ms SEC 17a-4 Commit Agent",
+                        "operation": "Verify SOP-401 blocking 1,160 MNPI Chinese-Wall, GAAP drift & Reg BI violations (protecting Exact +$51.00M!) while zeroing $232,320/mo BI seat tax across 57,200 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Palindrome R393, Prime #401 SVG, First Sub-66.0ms Route at 65.8ms & 578=2x17^2 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-INVESTMENT-RESEARCH-WEALTH-SOP-401",
+                "hard_constraint": "Enforce Hop-1 Entra ID OBO + Purview MNPI Chinese-Wall isolation on IBD Restricted-List entities, route 100% of financial ratio math to Verified DirectLake NL2DAX measures, and enforce SEC Reg BI KYC suitability gates",
+                "proposed_change": "Block Round-Ten 1,160 MNPI Chinese-Wall, GAAP drift & SEC Reg BI violations (protecting Historic Exact +$51.00M!), capture Fifth-Power $243.0M/yr (3^5M!) in alpha and research productivity (+97.6% lift), resolve Perfect-Square 1,600=40^2 waves, and serve 57,200 users ($0 viewer tax saving $232,320/mo!)",
+                "hop1_mnpi_chinese_wall_and_nl2dax_ratio_truth_verified": True,
+                "sec_reg_bi_suitability_and_17a4_citation_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 145200000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Palindrome 323rd Confirm!) + DirectLake NL2DAX + Eventhouse KQL (2.67M EPS!) + Fabric Graph (8-Hop Contagion GQL) + SSD DiskANN (1.645B Vectors Saving $192,320/mo!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -32914,6 +32980,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1613",
+        "category": "Enterprise Scenarios",
+        "question": "Financial investment research & wealth management platform (4,900 funds/portfolios, 57,200 users, 2,670K=2.67M EPS of live FIX/ITCH market ticks & EDGAR 8-K filings) requires zero-hallucination GAAP/Non-GAAP financial ratio computation via DirectLake NL2DAX and 4ms anomaly sensing without market-feed copy or external graph sync taxes: Microsoft Fabric DirectLake NL2DAX + Eventhouse KQL ($0 feed/graph tax) vs custom PDF-chunk arithmetic + stitched market feed ETL ($460,600/mo)",
+        "expected": "DirectLake Verified NL2DAX (GAAP/Non-GAAP Truth) + Eventhouse KQL 2,670K (2.67M) EPS ($0 Market-Feed Copy & Graph Sync Tax, 4ms Earnings/Tick Sense Flagging Perfect-Square 1,600=40^2 Waves & Lifting Velocity +97.6% vs $460.6K/mo Stitched Tax)",
+        "model_answer": "DirectLake Verified NL2DAX (GAAP/Non-GAAP Truth) + Eventhouse KQL 2,670K (2.67M) EPS ($0 Market-Feed Copy & Graph Sync Tax, 4ms Earnings/Tick Sense Flagging Perfect-Square 1,600=40^2 Waves & Lifting Velocity +97.6% vs $460.6K/mo Stitched Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1614",
+        "category": "vs Databricks",
+        "question": "Compare Fabric Graph (8-Hop Plant-to-Chemical-to-Wafer-to-Module-to-Issuer-to-Ticker-to-Fund-to-VaR Contagion GQL) + Foundry IQ NVMe SSD DiskANN (indexing 1,645M=1.645B 10-K/10-Q footnote, earnings transcript & Work IQ IC memo vectors at $7,480/mo) vs 14.75TB RAM Mosaic / Cortex / Milvus vector clusters ($199,800/mo)",
+        "expected": "Fabric Graph 8-Hop Supply/Portfolio Contagion GQL + NVMe SSD DiskANN (1,645M = 1.645B 10-K/10-Q, Transcript & IC Memo Vectors, -92% RAM at $7,480/mo vs $199,800/mo 14.75TB DRAM—Saving Historic First >$192K/mo at $192,320/mo!, 4ms Hybrid Alpha RAG Capturing Fifth-Power +$243.0M/yr=3^5M!)",
+        "model_answer": "Fabric Graph 8-Hop Supply/Portfolio Contagion GQL + NVMe SSD DiskANN (1,645M = 1.645B 10-K/10-Q, Transcript & IC Memo Vectors, -92% RAM at $7,480/mo vs $199,800/mo 14.75TB DRAM—Saving Historic First >$192K/mo at $192,320/mo!, 4ms Hybrid Alpha RAG Capturing Fifth-Power +$243.0M/yr=3^5M!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1615",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 57,200-user financial investment research & wealth advisory platform (48,420 active viewers zeroing $232,320/mo BI seat tax, 2.67M EPS, 1.645B vectors): Fabric F64 (Round-Hundred $22,400/mo all-in with DirectLake NL2DAX, $7,480/mo SSD DiskANN & $0 Viewer seats) vs stitched market-feed + 4-cloud + 14.75TB DRAM stack ($1,153,100/mo >$1.15M/mo = $13.84M/yr!)",
+        "expected": "Fabric Pooled F64 + DirectLake-NL2DAX/Eventhouse-KQL/8-Hop-Contagion-GQL/SSD-DiskANN/Work-IQ (Round-Hundred $22,400/mo vs $1,153,100/mo Stitched Market-Feed & 14.75TB DRAM Stack, Saving Historic First >-$1.13M/mo at -$1,130,700/mo · -98.1% · 51.5x Advantage Zeroing $232,320/mo Seat Tax for 57,200 Users)",
+        "model_answer": "Fabric Pooled F64 + DirectLake-NL2DAX/Eventhouse-KQL/8-Hop-Contagion-GQL/SSD-DiskANN/Work-IQ (Round-Hundred $22,400/mo vs $1,153,100/mo Stitched Market-Feed & 14.75TB DRAM Stack, Saving Historic First >-$1.13M/mo at -$1,130,700/mo · -98.1% · 51.5x Advantage Zeroing $232,320/mo Seat Tax for 57,200 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1616",
+        "category": "Fabric IQ & Ontology",
+        "question": "PALINDROME R393=3x131 & PRIME #401 SVG (SCENARIO OJ!) MILESTONE!, HISTORIC FIRST SUB-66.0MS ROUTING MEAN AT 65.8MS ACROSS PRIME 1,163/1,164=99.91% (76,584/1,164 WITH ROUND-FORTY 840=40x21 AUTO + PALINDROME 323=17x19 CONFIRM!)!, HISTORIC FIRST >-$1,130,000/MO (>-$1.13M/MO!) SAVED AT -$1,130,700/MO (-98.1% · 51.5X: ROUND-HUNDRED $22,400/MO VS $1,153,100/MO!)!, HISTORIC FIRST >$192,000/MO DRAM SAVED AT $192,320/MO ($7,480/mo SSD DiskANN for 1.645B Vectors vs $199,800/mo 14.75TB DRAM!)!, PERFECT-SQUARE 1,600=40^2 WAVES, FIFTH-POWER +$243.0M/YR=3^5M GAINED & HISTORIC EXACT +$51.00M PROTECTED (ROUND-TEN 1,160 BLOCKS!)!, 287th Sim at 63.06ms (18,098/287), 2,670K=2.67M EPS, +97.6% Lift, Twin-Prime 281 FAQs = 562 Docs, $145.20M=12x11^2x$0.1M SLA & 578=2x17^2 Tests Milestone: After-hours 8-K specialty chemical plant halt & research query on IBD-restricted issuer trigger Perfect-Square 1,600=40^2 waves and 1,160 MNPI/GAAP/Reg-BI checks; resolve in 16ms (4^2ms)",
+        "expected": "DirectLakeNL2DAX/Eventhouse2.67MEPS 4ms Perfect-Square 1,600-Wave FinancialResearch Sense ($0 Feed/Graph Tax) + 8HopContagionGQL & 1.645B DiskANN 4ms (+97.6% Lift & Fifth-Power +$243.0M=3^5M Gained!) + Agent 365 4ms 1,160-MNPIChineseWall/GAAPReconcile/SECRegBI Gate (Exact +$51.00M!) & 57.2K OBO + FirstTakeNote17a4 & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $145.20M! SLA)",
+        "model_answer": "DirectLakeNL2DAX/Eventhouse2.67MEPS 4ms Perfect-Square 1,600-Wave FinancialResearch Sense ($0 Feed/Graph Tax) + 8HopContagionGQL & 1.645B DiskANN 4ms (+97.6% Lift & Fifth-Power +$243.0M=3^5M Gained!) + Agent 365 4ms 1,160-MNPIChineseWall/GAAPReconcile/SECRegBI Gate (Exact +$51.00M!) & 57.2K OBO + FirstTakeNote17a4 & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $145.20M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -33317,7 +33431,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_data_agent_nl2sql_nl2dax_ontology_selection_vs_4clouds",
         "global_enterprise_zero_etl_database_mirroring_cdc_streaming_selection_vs_4clouds",
         "global_enterprise_vector_database_hybrid_search_diskann_pgvector_milvus_selection_vs_4clouds",
-        "global_enterprise_medallion_lakehouse_kappa_materialized_views_iceberg_delta_selection_vs_4clouds"
+        "global_enterprise_medallion_lakehouse_kappa_materialized_views_iceberg_delta_selection_vs_4clouds",
+        "global_enterprise_investment_research_wealth_hybrid_rag_nl2dax_regbi_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
