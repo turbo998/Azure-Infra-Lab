@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg399" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="hdr399" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="card399" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh399" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg399)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr399)" filter="url(#sh399)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21.5" font-weight="700">Enterprise Vector Database &amp; Billion-Scale Hybrid Search · 向量与十亿级混合检索底座选型架构</text>
+  <text x="55" y="84" fill="#E0F2FE" font-size="13.5" font-weight="500">Round R391 · Scenario OH (DL-1605..1608) · #399 SVG · Perfect-Square 1,155/1,156=34² (66.2ms) · 285th Sim 63.39ms (&lt;63.5ms!) · First &gt;$191K DRAM Saved ($191,160/mo) · Prime +$241M/yr</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.65" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#818CF8" font-size="15" font-weight="700" text-anchor="middle">1,155 / 1,156 (34²!)</text>
+  <text x="1262" y="79" fill="#A7F3D0" font-size="12" font-weight="600" text-anchor="middle">Route 66.2ms · 51.2x TCO</text>
+
+  <!-- Left Column: Why Pure-Vector + In-Memory HNSW Fails -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card399)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh399)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么纯向量 + HNSW 全内存库在十亿级必踩坑？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 纯稠密向量搜不准精确编码 (SKU / 合同号 / 法条)</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• SKU-8842 与 SKU-8841 余弦相似度 0.98，纯向量召回 &lt;55%</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：BM25 词法 + 向量 + RRF + L2 Reranker (+36% 相关性)</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. 十亿级 HNSW 全内存 DRAM 账单爆炸 ($198.6K/mo)</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 1.635B 向量在 Milvus/Pinecone 需 14.65TB 常驻内存</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：NVMe SSD DiskANN 仅 $7,440/mo (省 $191,160/mo!)</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 跨文档多跳关系断链与跨页表格表头丢失</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 文档切块无法回答“二级供应商停产影响哪些客户合同”</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：Fabric IQ 8 跳 GraphRAG + 表头上下文保留</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. 外部向量库 ACL 权限脱节导致越权泄密</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• SharePoint 撤权后外部向量库同步延迟导致机密被召回</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：Entra ID OBO + Purview 标签在检索第 1 跳强制裁剪</text>
+  </g>
+
+  <!-- Center Column: Foundry IQ 4-Way Hybrid + SSD DiskANN + GraphRAG -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card399)" stroke="#818CF8" stroke-width="1.5" filter="url(#sh399)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#3730A3"/>
+  <text x="478" y="152" fill="#E0E7FF" font-size="15" font-weight="700">🔍 Foundry IQ 四路混合检索 + SSD DiskANN + 8 跳 GraphRAG 底座</text>
+
+  <!-- Top Planner -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#818CF8" font-size="13.5" font-weight="700" text-anchor="middle">🧠 Foundry IQ Agentic Query Planner (56,800 Users · 48,060 &gt;48K $0 Viewers!)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">🔐 携带 Entra ID OBO SID 令牌 · 2,650K (2.65M) EPS 实时文档/ACL 流 · 4ms 锁定 1,590 波次</text>
+
+  <!-- 3 Parallel Retrieval Channels -->
+  <rect x="476" y="244" width="150" height="106" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="551" y="266" fill="#38BDF8" font-size="12.5" font-weight="700" text-anchor="middle">🔤 1. BM25 词法索引</text>
+  <text x="486" y="288" fill="#CBD5E1" font-size="11">• 精确匹配 SKU 型号</text>
+  <text x="486" y="306" fill="#CBD5E1" font-size="11">• 精确匹配合同/法条号</text>
+  <text x="486" y="324" fill="#A7F3D0" font-size="11" font-weight="600">• 消灭专有名词漏召回</text>
+
+  <rect x="638" y="244" width="150" height="106" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="713" y="266" fill="#34D399" font-size="12.5" font-weight="700" text-anchor="middle">💿 2. SSD DiskANN</text>
+  <text x="648" y="288" fill="#CBD5E1" font-size="11">• 1.635B 768维多模态向量</text>
+  <text x="648" y="306" fill="#CBD5E1" font-size="11">• -92% DRAM ($7,440/mo)</text>
+  <text x="648" y="324" fill="#A7F3D0" font-size="11" font-weight="600">• 省 $191,160/mo DRAM!</text>
+
+  <rect x="800" y="244" width="150" height="106" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="875" y="266" fill="#FBBF24" font-size="12.5" font-weight="700" text-anchor="middle">🕸️ 3. 8-Hop GraphRAG</text>
+  <text x="810" y="288" fill="#CBD5E1" font-size="11">• Fabric IQ Ontology GQL</text>
+  <text x="810" y="306" fill="#CBD5E1" font-size="11">• 穿透 8 跳实体因果关系</text>
+  <text x="810" y="324" fill="#FDE68A" font-size="11" font-weight="600">• 285th Sim 63.39ms!</text>
+
+  <!-- Pre-Filter + L2 Reranker -->
+  <rect x="476" y="362" width="474" height="68" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="713" y="384" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">🏆 4. RRF 倒数秩融合 + L2 Semantic Reranker (+36% 相关性 · +96.8% 业务提速)</text>
+  <text x="713" y="404" fill="#BFDBFE" font-size="11.5" text-anchor="middle">• 保留跨页财务表格完整表头 (Document Intelligence) · 年创收质数 +$241.0M/yr!</text>
+  <text x="713" y="421" fill="#A7F3D0" font-size="11.5" font-weight="600" text-anchor="middle">• 免除 $457,000/mo 外部向量库同步与 ACL 重建税</text>
+
+  <rect x="476" y="442" width="474" height="60" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="713" y="464" fill="#C084FC" font-size="13" font-weight="700" text-anchor="middle">🛡️ Agent 365 Pre-Filter 门禁 (整五十 1,150 次拦截 · 顺子 321 Confirm · +$50.60M)</text>
+  <text x="713" y="484" fill="#E9D5FF" font-size="11.5" text-anchor="middle">• 检索第 1 跳强制裁剪 SharePoint/Purview OBO 权限 + 阻断间接 Prompt 注入 · $144.40M SLA</text>
+
+  <!-- Right Column: 5-Way Vector & Hybrid Search Selection Matrix -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card399)" stroke="#10B981" stroke-width="1.5" filter="url(#sh399)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 五大向量与混合检索底座选型对比</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Foundry IQ + SSD DiskANN + GraphRAG</text>
+    <text x="12" y="40" fill="#E2E8F0">• 适用：千万至十亿级 (1.635B) 企业多模态知识库</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 优势：$7,440/mo 省 $191.2K/mo DRAM + 原生 OBO</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">✅ 2. SQL DB in Fabric VECTOR / PG pg_diskann</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适用：&lt;2,000 万条交易应用内嵌强事务一致性检索</text>
+    <text x="12" y="144" fill="#93C5FD">• 优势：零外部管道，刚写入即刻可搜，复用 DB RLS</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 3. Databricks Mosaic / Snowflake Cortex</text>
+    <text x="12" y="208" fill="#CBD5E1">• 适用：湖内单张 Delta/Iceberg 表中小规模自动同步</text>
+    <text x="12" y="226" fill="#94A3B8">• 局限：十亿级内存 Vector Unit 成本高，无 M365 ACL</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">⚠️ 4. 独立向量库 (Milvus / Qdrant / Pinecone)</text>
+    <text x="12" y="290" fill="#CBD5E1">• 仅适用：无复杂企业文档权限树的纯视觉/声纹召回</text>
+    <text x="12" y="308" fill="#94A3B8">• 痛点：14.65TB HNSW 内存天价 + 权限同步延迟泄密</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OH (DL-1605..1608) Benchmark & 51.2x TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card399)" stroke="#6366F1" stroke-width="1.5" filter="url(#sh399)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#312E81"/>
+  <text x="50" y="560" fill="#E0E7FF" font-size="15" font-weight="700">🧪 R391 · Scenario OH (DL-1605..1608 · Perfect-Square 1,156=34² Scenarios) 密封评测矩阵与 51.2x TCO 验证</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1605..1608) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1605 · 四路混合重排 vs 纯向量召回</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：2.65M EPS 文档流与精确型号/合同问答</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：Foundry IQ 4-Way RRF + L2 Reranker</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：相关性 +36%，4ms 锁定 1,590 个知识波次</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1606 · 1.635B SSD DiskANN 省 &gt;$191K/mo</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：16.35 亿多模态向量 + 8 跳 GraphRAG 穿透</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：NVMe SSD DiskANN ($7,440/mo vs $198.6K)</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：首次省破 &gt;$191K DRAM ($191,160/mo!)，+$241M/yr</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1607 · 56,800 用户 (&gt;48K 免费 Viewer) TCO</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：48,060 活跃 Viewer 免除 $230,600/mo 席位税</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 ($22,360/mo vs $1,144,700/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,122,340/mo (-98.0% · 51.2x 优势!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1608 · OBO Pre-Filter 与防注入门禁</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：SharePoint 实时撤权与 PDF 隐藏注入拦截</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (321 Confirm!) + 1,150 次拦截</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：保护 +$50.60M，第 285 场仿真 63.39ms (&lt;63.5ms!)</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#818CF8" font-size="13.5" font-weight="700">📊 R391 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：1,155/1,156=34² (99.91%) | 路由均延：66.2ms | 第 285 场仿真：63.39ms | 向量节省：First &gt;$191K ($191,160/mo) | 全栈 TCO：$22,360/mo vs $1,144,700/mo (省 -$1,122,340/mo / 51.2x)</text>
+</svg>

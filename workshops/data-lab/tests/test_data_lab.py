@@ -3509,6 +3509,27 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_vector_database_hybrid_search_diskann_pgvector_milvus_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_vector_database_hybrid_search_diskann_pgvector_milvus_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["enterprise_knowledge_repositories_and_domains_count"], 1250)
+        self.assertEqual(sim["telemetry"]["acl_revocation_chunk_drift_and_query_waves_flagged_count"], 1590)
+        self.assertEqual(sim["telemetry"]["multimodal_document_acl_and_hybrid_query_stream_eps"], 2650000)
+        self.assertEqual(sim["telemetry"]["multimodal_contract_sku_filing_and_graph_vectors_count"], 1635000000)
+        self.assertEqual(sim["telemetry"]["standalone_hnsw_sync_and_acl_rebuild_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["hybrid_rag_relevance_and_retrieval_velocity_lift_pct"], 96.8)
+        self.assertEqual(sim["telemetry"]["obo_acl_bypass_prompt_injection_and_header_blocks_count"], 1150)
+        self.assertEqual(sim["telemetry"]["concurrent_knowledge_workers_engineers_and_agents"], 56800)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_vector_hybrid_search_hub_monthly_tco_usd"], 22360)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_vector_hybrid_search_hub_tco_saved_usd"], 1122340)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_vector_hybrid_search_hub_tco_savings_pct"], 98.0)
+        self.assertTrue(sim["foundry_iq_guardrail"]["hop1_entra_obo_prefilter_and_prompt_shield_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["layout_table_header_preservation_and_l2_reranker_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 144400000)
+
+
     def test_global_enterprise_zero_etl_database_mirroring_cdc_streaming_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_zero_etl_database_mirroring_cdc_streaming_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["mirrored_operational_databases_and_warehouses_count"], 650)
@@ -4944,14 +4965,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1152)
-        self.assertEqual(matrix["passed_scenarios"], 1151)
+        self.assertEqual(matrix["total_scenarios"], 1156)
+        self.assertEqual(matrix["passed_scenarios"], 1155)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.91, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 66.4)
+        self.assertEqual(matrix["avg_latency_ms"], 66.2)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_enterprise_vector_database_hybrid_search_r391_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1605", "DL-1606", "DL-1607", "DL-1608"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("1,590 Waves", by_id["DL-1605"]["expected"])
+        self.assertIn("Saving Historic First >$191K/mo at $191,160/mo!", by_id["DL-1606"]["expected"])
+        self.assertIn("48,060 >48K Free Viewers!", by_id["DL-1607"]["expected"])
+        self.assertIn("Protect $144.40M! SLA", by_id["DL-1608"]["expected"])
 
 
     def test_enterprise_zero_etl_database_mirroring_cdc_streaming_r390_scenarios(self) -> None:
@@ -8274,11 +8307,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1151)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1152)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 66.4)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 284)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 63.56)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1155)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1156)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 66.2)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 285)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 63.39)
 
 
 if __name__ == "__main__":
