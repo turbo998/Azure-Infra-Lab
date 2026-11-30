@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg400" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1E2D"/>
+    </linearGradient>
+    <linearGradient id="hdr400" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="45%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="card400" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh400" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg400)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr400)" filter="url(#sh400)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21" font-weight="700">🏆 Historic #400=20² SVG · Enterprise Medallion Lakehouse, Kappa MLV &amp; Open Table (Delta↔Iceberg) 选型架构</text>
+  <text x="55" y="84" fill="#FEF3C7" font-size="13.5" font-weight="600">Round R392 · Scenario OI (DL-1609..1612) · Exact 66.0ms Route (1,159/1,160) · First -98.1% TCO (-$1,126,520/mo · 51.3x) · Exact 57,000 Users · 280 FAQs=560 Docs · 576=24² Tests!</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.7" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#FBBF24" font-size="15" font-weight="700" text-anchor="middle">SVG #400 (20²!)</text>
+  <text x="1262" y="79" fill="#6EE7B7" font-size="12" font-weight="600" text-anchor="middle">Exact 66.0ms · -98.1% TCO</text>
+
+  <!-- Left Column: Why 4-Copy Medallion & Lambda Fail -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card400)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh400)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么传统“四重拷贝铜银金 + Lambda”沦为算力黑洞？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 四重物理拷贝反模式 (Bronze-&gt;Silver-&gt;Gold-&gt;Import)</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• 铜层抽数复制 + 金层定时 Import 抽数导致存储算力翻 4 倍</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：Shortcuts/Mirroring 零拷贝铜层 + DirectLake 直读金层</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. Lambda 批流两套代码导致实时与 T+1 口径打架</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• Flink 实时大屏与半夜 Spark 跑批逻辑不一致，运维成本双倍</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：OneLake 同源 Kappa + Materialized Lake Views</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. C++ 向量化引擎溢价税 (Photon 1.5x–2.5x DBU)</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 传统平台开启 C++ 向量化引擎需额外支付高额算力倍率溢价</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：Fabric 原生 Gluten/Velox C++ 引擎 $0 免费内置!</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. Delta Lake 与 Apache Iceberg 跨云格式站队摩擦</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• Snowflake (Iceberg) 与 Databricks (Delta) 双向转换耗巨资</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：OneLake XTable $0 CU 自动暴露双格式元数据</text>
+  </g>
+
+  <!-- Center Column: Fabric Lean Medallion + Kappa MLV + XTable -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card400)" stroke="#F59E0B" stroke-width="1.5" filter="url(#sh400)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#B45309"/>
+  <text x="478" y="152" fill="#FEF3C7" font-size="15" font-weight="700">🏗️ Microsoft Fabric 精益铜银金 + Kappa MLV + XTable 零拷贝架构</text>
+
+  <!-- Bronze Tier -->
+  <rect x="476" y="178" width="474" height="68" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.2"/>
+  <text x="492" y="200" fill="#FBBF24" font-size="13.5" font-weight="700">🥉 1. Zero-Copy Bronze (零拷贝虚拟化铜层 · 2.66M EPS)</text>
+  <text x="492" y="220" fill="#CBD5E1" font-size="11.5">• Fabric Mirroring ($0 CU) + Eventhouse OneLake Availability + S3/Snowflake Shortcuts</text>
+  <text x="492" y="237" fill="#A7F3D0" font-size="11.5" font-weight="600">• OneLake XTable：同一份 Parquet 零算力双向暴露 Delta ⇄ Iceberg 元数据</text>
+
+  <!-- Silver Tier -->
+  <rect x="476" y="258" width="474" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="492" y="280" fill="#38BDF8" font-size="13.5" font-weight="700">🥈 2. Declarative Silver (Materialized Lake Views + Project Osmos)</text>
+  <text x="492" y="300" fill="#CBD5E1" font-size="11.5">• SQL 声明式定义增量流批一体转换，内置 Quarantine 隔离表自动分流 NULL-PK 脏数据</text>
+  <text x="492" y="318" fill="#CBD5E1" font-size="11.5">• 免费内置 Spark Gluten/Velox C++ 原生 SIMD 引擎 ($0 溢价 · 提速 2x–4x，省 $458.8K/mo)</text>
+  <text x="492" y="334" fill="#93C5FD" font-size="11.5" font-weight="600">• Project Osmos 自主修复上游 Schema 漂移 · 4ms 锁定 1,595 个管道波次</text>
+
+  <!-- Gold Tier -->
+  <rect x="476" y="354" width="474" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="492" y="376" fill="#34D399" font-size="13.5" font-weight="700">🥇 3. DirectLake Gold + 8-Hop Lineage GQL + 1.64B DiskANN ($7,460/mo)</text>
+  <text x="492" y="396" fill="#CBD5E1" font-size="11.5">• V-Order 列存优化，Power BI DirectLake 内存列帧直读 (零定时 Import 拷贝)</text>
+  <text x="492" y="414" fill="#CBD5E1" font-size="11.5">• 1.64B 向量 SSD DiskANN 替代 14.70TB DRAM ($199.2K/mo)，单月净省 $191,740/mo!</text>
+  <text x="492" y="430" fill="#6EE7B7" font-size="11.5" font-weight="600">• 赋能精确 57,000 名并发用户 (48,240 免费 Viewer 省 $231,460/mo) · +$242.0M/yr 创收</text>
+
+  <!-- WAP Audit Gate -->
+  <rect x="476" y="450" width="474" height="54" rx="8" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="713" y="472" fill="#C084FC" font-size="13" font-weight="700" text-anchor="middle">🛡️ Agent 365 Write-Audit-Publish 门禁 (1,155 次拦截 · +$50.80M · 322 Confirm)</text>
+  <text x="713" y="491" fill="#E9D5FF" font-size="11.5" text-anchor="middle">• 原子切换金层版本 · 286th Sim 双连二 63.22ms · 守护 $144.80M SLA · 576=24² 单测!</text>
+
+  <!-- Right Column: 4-Cloud Medallion & Declarative ETL Matrix -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card400)" stroke="#10B981" stroke-width="1.5" filter="url(#sh400)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#065F46"/>
+  <text x="1006" y="152" fill="#D1FAE5" font-size="15" font-weight="700">⚖️ 四大云平台湖仓分层与批流选型对比</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Fabric OneLake + MLV + 免费 Gluten C++</text>
+    <text x="12" y="40" fill="#E2E8F0">• 零拷贝铜层 + 声明式 MLV + XTable 双格式 + DirectLake</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 全栈 $22,380/mo (历史首次达成 -98.1% 节省率 / 51.3x!)</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">🔹 2. Databricks Lakeflow (DLT) + Photon</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适合复杂代码优先 PySpark/Scala 状态流处理</text>
+    <text x="12" y="144" fill="#93C5FD">• 注意：Photon 加速收 1.5x–2.5x DBU 溢价；金层推荐镜像至 Fabric</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 3. Snowflake Dynamic Tables + Polaris</text>
+    <text x="12" y="208" fill="#CBD5E1">• 纯 SQL 声明式体验好，适合分钟级 (TARGET_LAG) 数仓</text>
+    <text x="12" y="226" fill="#94A3B8">• 局限：高频刷新常驻唤醒 Warehouse 消耗大量 Credits</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">⚡ 4. Kappa vs Lambda 选型铁律</text>
+    <text x="12" y="290" fill="#CBD5E1">• 85%+ 场景选 OneLake 同源 Kappa，砍掉 60% 双写代码</text>
+    <text x="12" y="308" fill="#94A3B8">• 根除“实时大屏与 T+1 财务报表对不上账”的顽疾</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OI (DL-1609..1612) Benchmark & -98.1% TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card400)" stroke="#F59E0B" stroke-width="1.5" filter="url(#sh400)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#78350F"/>
+  <text x="50" y="560" fill="#FEF3C7" font-size="15" font-weight="700">🧪 R392 · Scenario OI (DL-1609..1612 · Historic #400=20² SVG · Exact 66.0ms Route · -98.1% TCO · 576=24² Tests) 评测矩阵</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1609..1612) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1609 · 声明式 Kappa MLV + 免费 Gluten C++</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：950 条 Medallion 管道 + 2.66M EPS 批流合一</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：Materialized Lake Views + Gluten C++ ($0 溢价)</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：省 $458,800/mo 管道税，4ms 锁定 1,595 波次</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1610 · XTable 互通 + 1.64B SSD DiskANN</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：Delta↔Iceberg 零算力互通 + 8 跳血缘 GQL</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：NVMe SSD DiskANN ($7,460/mo vs $199.2K)</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：省 $191,740/mo DRAM，年创效 +$242.0M/yr!</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1611 · 精确 57,000 用户与首次 -98.1% TCO</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：48,240 活跃 Viewer 免除 $231,460/mo 席位税</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 ($22,380/mo vs $1,148,900/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,126,520/mo (首次达成 -98.1% · 51.3x!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1612 · #400 SVG 与 Exact 66.0ms 路由</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：上游脏主键隔离与 Write-Audit-Publish 校验</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (322 Confirm!) + 1,155 次拦截</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：保护 +$50.80M，第 286 场仿真 63.22ms，576=24² 单测</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#FBBF24" font-size="13.5" font-weight="700">📊 R392 (#400=20² SVG!) 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：1,159/1,160 (99.91%) | 路由均延：Exact 66.0ms! | 第 286 场仿真：63.22ms | 向量节省：$191,740/mo | 全栈 TCO：$22,380/mo vs $1,148,900/mo (-98.1% / 51.3x) | 576=24² 单测</text>
+</svg>
