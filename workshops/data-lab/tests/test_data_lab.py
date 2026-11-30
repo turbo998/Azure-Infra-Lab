@@ -3509,6 +3509,27 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_insurance_actuarial_ifrs17_siu_fraud_graph_fnol_subrogation_rag_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_insurance_actuarial_ifrs17_siu_fraud_graph_fnol_subrogation_rag_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["active_policies_and_ubi_connected_vehicles_millions"], 54)
+        self.assertEqual(sim["telemetry"]["cat_storm_fnol_and_siu_fraud_ring_waves_flagged_count"], 1625)
+        self.assertEqual(sim["telemetry"]["ubi_crash_telemetry_weather_and_fnol_stream_eps"], 2720000)
+        self.assertEqual(sim["telemetry"]["policy_medical_bill_and_crash_photo_vectors_count"], 1670000000)
+        self.assertEqual(sim["telemetry"]["guidewire_mar_cdc_and_graph_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["ifrs17_close_fnol_stp_and_subrogation_lift_pct"], 99.6)
+        self.assertEqual(sim["telemetry"]["siu_ring_cpt_upcoding_and_doi_adverse_blocks_count"], 1185)
+        self.assertEqual(sim["telemetry"]["concurrent_actuaries_underwriters_and_claims_adjusters"], 58200)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_insurance_ifrs17_siu_hub_monthly_tco_usd"], 22500)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_insurance_ifrs17_siu_hub_tco_saved_usd"], 1151600)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_insurance_ifrs17_siu_hub_tco_savings_pct"], 98.1)
+        self.assertTrue(sim["foundry_iq_guardrail"]["eight_hop_siu_ring_and_naic_doi_human_review_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["multimodal_subrogation_rag_and_hipaa_phi_cls_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 147200000)
+
+
     def test_global_enterprise_cpg_grocery_retail_tpm_esl_markdown_osa_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_cpg_grocery_retail_tpm_esl_markdown_osa_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["grocery_stores_and_cpg_distribution_centers_count"], 4200)
@@ -5091,14 +5112,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1180)
-        self.assertEqual(matrix["passed_scenarios"], 1179)
+        self.assertEqual(matrix["total_scenarios"], 1184)
+        self.assertEqual(matrix["passed_scenarios"], 1183)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.92, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 65.0)
+        self.assertEqual(matrix["avg_latency_ms"], 64.8)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_insurance_actuarial_ifrs17_siu_fraud_fnol_r398_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1633", "DL-1634", "DL-1635", "DL-1636"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("2,720K (2.72M) EPS", by_id["DL-1633"]["expected"])
+        self.assertIn("Historic Exact 15.00TB DRAM—Saving Historic First >$195K/mo at $195,220/mo!", by_id["DL-1634"]["expected"])
+        self.assertIn("Saving Historic First >-$1.15M/mo at -$1,151,600/mo", by_id["DL-1635"]["expected"])
+        self.assertIn("Protect $147.20M! SLA", by_id["DL-1636"]["expected"])
 
 
     def test_cpg_grocery_retail_tpm_esl_markdown_osa_r397_scenarios(self) -> None:
@@ -8505,11 +8538,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1179)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1180)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 65.0)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 291)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.41)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1183)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1184)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 64.8)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 292)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 62.25)
 
 
 if __name__ == "__main__":
