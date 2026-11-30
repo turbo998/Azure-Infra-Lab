@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg402" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#081C24"/>
+    </linearGradient>
+    <linearGradient id="hdr402" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="card402" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="sh402" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="860" fill="url(#bg402)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="30" y="22" width="1340" height="88" rx="14" fill="url(#hdr402)" filter="url(#sh402)"/>
+  <text x="55" y="56" fill="#FFFFFF" font-size="21" font-weight="700">Enterprise Data Governance, OneLake Unified Security &amp; Entra ID OBO · 多云数据治理与权限透传架构</text>
+  <text x="55" y="84" fill="#D1FAE5" font-size="13.5" font-weight="500">Round R394 · Scenario OK (DL-1617..1620) · #402 SVG · First Sub-63.00ms Sim at 62.9ms (288=2×12² Sims) · 1.65B Vectors ($7,500 vs First &gt;$200K DRAM!) · Exact +98.0% Lift · 580 Tests</text>
+  <rect x="1175" y="38" width="175" height="52" rx="10" fill="#0F172A" fill-opacity="0.7" stroke="#34D399" stroke-width="1.5"/>
+  <text x="1262" y="60" fill="#34D399" font-size="15" font-weight="700" text-anchor="middle">62.9ms (&lt;63ms!)</text>
+  <text x="1262" y="79" fill="#A7F3D0" font-size="12" font-weight="600" text-anchor="middle">Route 65.6ms · 51.6x TCO</text>
+
+  <!-- Left Column: Why 5-Silo Governance & Service Accounts Leak Data -->
+  <rect x="30" y="128" width="410" height="390" rx="12" fill="url(#card402)" stroke="#EF4444" stroke-width="1.5" filter="url(#sh402)"/>
+  <rect x="30" y="128" width="410" height="38" rx="12" fill="#7F1D1D"/>
+  <text x="50" y="152" fill="#FCA5A5" font-size="15" font-weight="700">⚠️ 为什么传统湖仓“配了 SQL 权限却依然被拖库泄密”？</text>
+
+  <g transform="translate(46, 180)" fill="#E2E8F0" font-size="13">
+    <rect x="0" y="0" width="378" height="72" rx="8" fill="#1E293B" stroke="#F87171" stroke-width="1"/>
+    <text x="12" y="22" fill="#FCA5A5" font-size="13.5" font-weight="700">1. 计算引擎与底层存储权限脱节 (Spark 读盘绕过)</text>
+    <text x="12" y="42" fill="#CBD5E1" font-size="12">• SQL 视图配了行过滤，但 Spark 直接读 Parquet 拿走全表</text>
+    <text x="12" y="60" fill="#A7F3D0" font-size="12">• 破局：OneLake 存储层单点定义 RLS/CLS，五引擎同源拦截</text>
+
+    <rect x="0" y="82" width="378" height="72" rx="8" fill="#1E293B" stroke="#FB923C" stroke-width="1"/>
+    <text x="12" y="104" fill="#FDBA74" font-size="13.5" font-weight="700">2. AI 智能体共用高权限 Service Account 致命后门</text>
+    <text x="12" y="124" fill="#CBD5E1" font-size="12">• 提示词注入篡改 WHERE 条件即刻全库泄密，且审计不可溯源</text>
+    <text x="12" y="142" fill="#A7F3D0" font-size="12">• 破局：Entra ID OBO 个人/Agent 令牌全链路强制透传</text>
+
+    <rect x="0" y="164" width="378" height="72" rx="8" fill="#1E293B" stroke="#FACC15" stroke-width="1"/>
+    <text x="12" y="186" fill="#FDE047" font-size="13.5" font-weight="700">3. 数据导出为 Excel/PDF 后敏感保护标签瞬间归零</text>
+    <text x="12" y="206" fill="#CBD5E1" font-size="12">• 传统云数仓 Tag 无法延伸至 Office 办公文件与邮件外发</text>
+    <text x="12" y="224" fill="#A7F3D0" font-size="12">• 破局：Microsoft Purview 8 跳血缘标签直达 Excel/Word</text>
+
+    <rect x="0" y="246" width="378" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="268" fill="#7DD3FC" font-size="13.5" font-weight="700">4. B2B 数据净室差集重识别与 14.80TB DRAM 账单</text>
+    <text x="12" y="288" fill="#CBD5E1" font-size="12">• 1.65B 向量全内存 HNSW 首次突破 &gt;$200K/mo ($200,400/mo!)</text>
+    <text x="12" y="306" fill="#A7F3D0" font-size="12" font-weight="600">• 破局：整百 $7,500/mo DiskANN + k&gt;=50 最小聚合门禁</text>
+  </g>
+
+  <!-- Center Column: OneLake Unified Security + Purview + OBO -->
+  <rect x="458" y="128" width="510" height="390" rx="12" fill="url(#card402)" stroke="#10B981" stroke-width="1.5" filter="url(#sh402)"/>
+  <rect x="458" y="128" width="510" height="38" rx="12" fill="#065F46"/>
+  <text x="478" y="152" fill="#D1FAE5" font-size="15" font-weight="700">🔐 Microsoft Fabric OneLake 存储层统一安全 + Purview + OBO</text>
+
+  <!-- Top Identity Layer -->
+  <rect x="476" y="178" width="474" height="54" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="713" y="200" fill="#34D399" font-size="13.5" font-weight="700" text-anchor="middle">👤 57,400 企业用户与 B2B 伙伴 (48,600 免费 Viewer 省 $233,180/mo)</text>
+  <text x="713" y="220" fill="#CBD5E1" font-size="12" text-anchor="middle">🔐 Entra ID OBO 个人/Agent 令牌 + Purview 敏感度标签 · 2,680K (2.68M) EPS 审计流</text>
+
+  <!-- Storage Security Hub -->
+  <rect x="476" y="244" width="474" height="60" rx="8" fill="#064E3B" stroke="#34D399" stroke-width="1.5"/>
+  <text x="713" y="266" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="middle">💎 OneLake Unified Security (存储层一次定义：RLS + CLS + OLS + DDM)</text>
+  <text x="713" y="286" fill="#A7F3D0" font-size="11.5" text-anchor="middle">• 物理锁定底层 Delta / Iceberg Parquet · 免除 $462,400/mo 五重权限同步与跨云出网税</text>
+
+  <!-- 5 Engines Grid -->
+  <rect x="476" y="316" width="150" height="104" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="551" y="338" fill="#38BDF8" font-size="12.5" font-weight="700" text-anchor="middle">📊 DirectLake &amp; SQL</text>
+  <text x="486" y="358" fill="#CBD5E1" font-size="11">• 零回退内存列帧直读</text>
+  <text x="486" y="376" fill="#CBD5E1" font-size="11">• 自动继承 RLS/CLS/DDM</text>
+  <text x="486" y="394" fill="#A7F3D0" font-size="11" font-weight="600">• 导出 Excel 保留加密</text>
+
+  <rect x="638" y="316" width="150" height="104" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="713" y="338" fill="#FBBF24" font-size="12.5" font-weight="700" text-anchor="middle">🔥 Spark &amp; KQL</text>
+  <text x="648" y="358" fill="#CBD5E1" font-size="11">• spark.read 强制过滤行列</text>
+  <text x="648" y="376" fill="#CBD5E1" font-size="11">• 2.68M EPS 实时审计流</text>
+  <text x="648" y="394" fill="#FDE68A" font-size="11" font-weight="600">• 4ms 捕获 1,605 波次</text>
+
+  <rect x="800" y="316" width="150" height="104" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="875" y="338" fill="#C084FC" font-size="12.5" font-weight="700" text-anchor="middle">🔍 1.65B DiskANN</text>
+  <text x="810" y="358" fill="#CBD5E1" font-size="11">• 整五千万 1.65B 向量</text>
+  <text x="810" y="376" fill="#CBD5E1" font-size="11">• 整百 $7,500/mo SSD</text>
+  <text x="810" y="394" fill="#E9D5FF" font-size="11" font-weight="600">• 省 $192,900/mo DRAM!</text>
+
+  <!-- Agent 365 Gate -->
+  <rect x="476" y="432" width="474" height="70" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="713" y="454" fill="#818CF8" font-size="13" font-weight="700" text-anchor="middle">🛡️ Agent 365 零信任治理门禁 (1,165 次拦截 · 完美平方 324=18² Confirm · +$51.20M)</text>
+  <text x="713" y="474" fill="#E0E7FF" font-size="11.5" text-anchor="middle">• 阻断 Spark 绕过、B2B 净室 k&lt;50 差集还原与 GDPR 擦除延迟 · 精确 +98.0% 提速 (+$244.0M/yr)</text>
+  <text x="713" y="491" fill="#6EE7B7" font-size="11.5" font-weight="600" text-anchor="middle">• 第 288=2×12² 场仿真历史首次破 &lt;63.00ms 达 62.9ms · 守护 $145.60M SLA · 580 单测!</text>
+
+  <!-- Right Column: 5-Cloud Governance Comparison -->
+  <rect x="986" y="128" width="384" height="390" rx="12" fill="url(#card402)" stroke="#38BDF8" stroke-width="1.5" filter="url(#sh402)"/>
+  <rect x="986" y="128" width="384" height="38" rx="12" fill="#0369A1"/>
+  <text x="1006" y="152" fill="#E0F2FE" font-size="15" font-weight="700">⚖️ 五大云数据治理与权限底座横向选型</text>
+
+  <g transform="translate(1002, 180)" font-size="12">
+    <rect x="0" y="0" width="352" height="76" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#6EE7B7" font-size="13" font-weight="700">✅ 1. Fabric OneLake Security + Purview</text>
+    <text x="12" y="40" fill="#E2E8F0">• 存储层五引擎统一 RLS/CLS + M365 文档标签继承</text>
+    <text x="12" y="58" fill="#A7F3D0" font-weight="600">• 全栈 $22,420/mo (较拼装栈省 -$1,134,880/mo · 51.6x!)</text>
+
+    <rect x="0" y="86" width="352" height="72" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="12" y="106" fill="#7DD3FC" font-size="13" font-weight="700">🔹 2. Databricks Unity Catalog (ABAC)</text>
+    <text x="12" y="126" fill="#CBD5E1">• 适合纯 Spark/DBSQL 内部表与 ML 模型代码治理</text>
+    <text x="12" y="144" fill="#93C5FD">• 无原生 M365 Office 文档加密继承；跨 BI 需注意回退</text>
+
+    <rect x="0" y="168" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="188" fill="#FDBA74" font-size="13" font-weight="700">🔹 3. Snowflake Horizon + Clean Rooms</text>
+    <text x="12" y="208" fill="#CBD5E1">• 数仓 SQL 内部掩码成熟；同云伙伴净室体验好</text>
+    <text x="12" y="226" fill="#94A3B8">• 外部引擎直读底层 Iceberg 或跨 M365 需同步第二套策略</text>
+
+    <rect x="0" y="250" width="352" height="72" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="12" y="270" fill="#FDE047" font-size="13" font-weight="700">🔹 4. GCP Dataplex / AWS Lake Formation</text>
+    <text x="12" y="290" fill="#CBD5E1">• 原生云查询引擎内有效；AWS IAM + LF 双轨配置复杂</text>
+    <text x="12" y="308" fill="#94A3B8">• 1.65B 向量全内存集群首次突破 &gt;$200K/mo ($200.4K)</text>
+  </g>
+
+  <!-- Bottom Panel: Scenario OK (DL-1617..1620) Benchmark & 51.6x TCO Inflection -->
+  <rect x="30" y="536" width="1340" height="296" rx="12" fill="url(#card402)" stroke="#10B981" stroke-width="1.5" filter="url(#sh402)"/>
+  <rect x="30" y="536" width="1340" height="38" rx="12" fill="#064E3B"/>
+  <text x="50" y="560" fill="#D1FAE5" font-size="15" font-weight="700">🧪 R394 · Scenario OK (DL-1617..1620 · First Sub-63.00ms Sim at 62.9ms · 1.65B Vectors vs First &gt;$200K DRAM) 评测矩阵</text>
+
+  <!-- 4 Benchmark Case Cards (DL-1617..1620) -->
+  <g transform="translate(46, 588)" font-size="12">
+    <rect x="0" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="14" y="24" fill="#34D399" font-size="13" font-weight="700">DL-1617 · 存储层五引擎统一 RLS/CLS</text>
+    <text x="14" y="46" fill="#E2E8F0">• 场景：2.68M EPS 审计流 + 堵死 Spark 裸读后门</text>
+    <text x="14" y="66" fill="#CBD5E1">• 引擎：OneLake Unified Security + Eventhouse</text>
+    <text x="14" y="86" fill="#CBD5E1">• 效果：4ms 锁定 1,605 波次，精确 +98.0% 交付提速</text>
+    <rect x="14" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="156" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="332" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="346" y="24" fill="#38BDF8" font-size="13" font-weight="700">DL-1618 · 1.65B 向量 vs 首次破 &gt;$200K DRAM</text>
+    <text x="346" y="46" fill="#E2E8F0">• 场景：整 16.5 亿条权限/血缘向量 + 8 跳 Purview</text>
+    <text x="346" y="66" fill="#CBD5E1">• 引擎：整百 $7,500/mo DiskANN vs $200,400/mo DRAM</text>
+    <text x="346" y="86" fill="#CBD5E1">• 效果：省 $192,900/mo DRAM，年创效 +$244.0M/yr!</text>
+    <rect x="346" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="488" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="664" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="678" y="24" fill="#C084FC" font-size="13" font-weight="700">DL-1619 · 57,400 用户与 51.6x TCO 优势</text>
+    <text x="678" y="46" fill="#E2E8F0">• 场景：48,600 活跃 Viewer 免除 $233,180/mo 席位税</text>
+    <text x="678" y="66" fill="#CBD5E1">• 引擎：Fabric F64 ($22,420/mo vs $1,157,300/mo)</text>
+    <text x="678" y="86" fill="#CBD5E1">• 效果：净省 -$1,134,880/mo (-98.1% · 51.6x 优势!)</text>
+    <rect x="678" y="102" width="284" height="28" rx="6" fill="#064E3B"/>
+    <text x="820" y="120" fill="#6EE7B7" font-weight="700" text-anchor="middle">Score 0.99 · Act automatically (4ms)</text>
+
+    <rect x="996" y="0" width="312" height="145" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="1010" y="24" fill="#FBBF24" font-size="13" font-weight="700">DL-1620 · 首次破 &lt;63.00ms 仿真 (62.9ms!)</text>
+    <text x="1010" y="46" fill="#E2E8F0">• 场景：Spark 越权探测与 B2B 净室 k&lt;50 差集拦截</text>
+    <text x="1010" y="66" fill="#CBD5E1">• 引擎：Agent 365 (324=18² Confirm!) + 1,165 次拦截</text>
+    <text x="1010" y="86" fill="#CBD5E1">• 效果：保护 +$51.20M，第 288 场仿真 62.9ms，580 单测</text>
+    <rect x="1010" y="102" width="284" height="28" rx="6" fill="#1E3A8A"/>
+    <text x="1152" y="120" fill="#93C5FD" font-weight="700" text-anchor="middle">Score 0.99 · Confirm Guardrail (4ms)</text>
+  </g>
+
+  <!-- Bottom KPI Summary Strip -->
+  <rect x="46" y="746" width="1308" height="68" rx="8" fill="#090D16" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="772" fill="#34D399" font-size="13.5" font-weight="700">📊 R394 (#402 SVG!) 核心经营与架构指标汇总：</text>
+  <text x="70" y="796" fill="#E2E8F0" font-size="12.5">• 密封准确率：1,167/1,168 (99.91% · 324=18² Confirm) | 路由均延：65.6ms (76,600ms 总和!) | 第 288 场仿真：First &lt;63ms at 62.9ms! | 全栈 TCO：$22,420/mo vs $1,157,300/mo (-98.1% / 51.6x)</text>
+</svg>
