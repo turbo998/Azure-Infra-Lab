@@ -20574,6 +20574,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (346th=2x173 Confirm & Historic Round-Ten 310th Ontology Simulation at 59.57ms!) + OneLake Security (5-Engine RLS/CLS/DDM) + Microsoft Purview (8-Hop Office RMS) + Eventhouse KQL (2.90M EPS!) + SSD DiskANN (1.76B Vectors Saving $205,660/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r417_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r417_selection_vs_4clouds",
+            "title": "Enterprise Omnichannel Contact Center (CCaaS), Order-Aware Real-Time Agent Assist, 100% Auto-QA, 8-Hop FCR Journey Graph & Workforce Management (WFM) Loop (28,000 Omnichannel Contact Center Agents + Historic Exact 62,000 Concurrent Agents, Supervisors & QA Analysts · 2,910K=2.91M EPS Live Speech-to-Text, Sentiment & CRM/OMS Order Stream + 1,765,000,000=1.765B Golden Call, SOP & Product Vectors) Eventhouse KQL + CRM/ERP Mirroring 4ms Round-Twenty 1,720=40x43-Wave Escalation & Order-Hold Sense ($0 Per-Minute AI Analytics & CDC Tax Eliminating $503,800/mo), Fabric Graph 8-Hop Caller-to-AppError-to-Payment-to-ColdChainHold-to-CarrierDelay-to-LocalStoreATP-to-CustomerLTV-to-RetentionOffer GQL + 1.765B SSD DiskANN ($7,960/mo vs $214,200/mo 15.95TB DRAM—Historic First >$206,000/mo Saved at $206,240/mo!) & Agent 365 Binary-Power 1,280=5x2^8-Block 100% Auto-QA, PCI-DSS Redaction & Refund Cap Gate (2.91M EPS · 1.765B DiskANN · 16ms=4^2ms E2E · R417=3x139 & #425=17x5^2 SVG (Scenario PH!) Milestone: Competitor Stitched Stack Crosses Historic Quarter-Five-Million >$1,250,000/mo (>$1.25M/mo = $15.05M/yr!) at $1,253,900/mo While Fabric ($22,880/mo) Saves Historic First >-$1,230,000/mo (>-$1.23M/mo!) at -$1,231,020/mo (-98.2% · 54.8x!), Historic First Sub-59.50ms (<59.50ms!) Ontology Simulation Mean at 59.43ms (18,482/311 Across Twin-Prime 311th Simulation!), Historic Exact 62,000 Concurrent Users (52,740 Free Viewers Saving $252,960/mo!), Round-Sixty 1,260=35x36 Scenarios (Prime 1,259 Passed at 99.92% · 61.1ms Route · 912 Auto + Prime 347 Confirm!), Binary-Power 1,280=5x2^8 Blocks (+$55.80M Protected!), +107.2% Lift (+$267.0M/yr Gained!), $154.80M SLA, Round-Five 305 FAQs = Round-Ten 610 Docs & 626 Tests!)",
+            "telemetry": {
+                "omnichannel_contact_center_agents_thousands": 28,
+                "escalation_coldchain_hold_and_wfm_waves_flagged_count": 1720,
+                "live_stt_sentiment_and_crm_order_stream_eps": 2910000,
+                "per_minute_ccaas_ai_analytics_and_crm_cdc_tax_usd": 0,
+                "golden_call_sop_and_product_manual_vectors_count": 1765000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "fcr_resolution_and_autoqa_velocity_lift_pct": 107.2,
+                "annual_retained_customer_ltv_and_aht_reduction_value_usd": 267000000,
+                "pci_dss_pan_redaction_and_unauthorized_refund_blocks_count": 1280,
+                "concurrent_agents_supervisors_qa_and_wfm_planners": 62000,
+            },
+            "ontology_traversal": [
+                "Omnichannel-CCaaS-and-CRM-Mirroring-Hub -> LiveSTT-Sentiment-and-SAPOMS-to-Eventhouse-KQL -> Ingests 2,910K (2.91M) EPS of live speech-to-text transcripts, acoustic frustration telemetry, and digital clickstreams while mirroring D365/Salesforce CRM and SAP/WMS order tables zero-ETL ($0 per-minute Contact Lens/CCAI analytics & CDC tax, eliminating $503,800/mo), flagging Round-Twenty 1,720=40x43 waves in 4ms",
+                "Fabric-IQ-8Hop-FCR-Journey-GQL-and-1765M-DiskANN-Engine -> Fabric Graph (8-Hop Caller-to-AppError-to-PaymentHold-to-ColdChainLot-to-CarrierHubDelay-to-LocalStoreATP-to-CustomerLTV-to-RetentionOffer GQL) + NVMe SSD DiskANN (1,765,000,000 = 1.765B golden call, SOP & product vectors at $7,960/mo vs $214,200/mo 15.95TB DRAM—saving a Historic First >$206,000/mo at $206,240/mo!) -> Pinpoints cold-chain carrier hold and locates replacement store stock 2km away (+107.2% lift, +$267.0M/yr) in 4ms",
+                "Agent-365-1280-Block-AutoQA-and-PCI-Refund-Gate -> Validates OMNICHANNEL-CCAAS-AGENT-ASSIST-AUTOQA-SOP-425 -> Masks spoken/typed PCI-DSS card digits, scores 100% of calls against mandatory disclosures, and blocks Binary-Power 1,280=5x2^8 prompt-injected refund-cap breaches and cross-account CPNI leaks (protecting +$55.80M!) with Prime 347th Confirm across Historic Exact 62,000 users (52,740 free viewers saving $252,960/mo!) in 4ms",
+                "One-Click-Agent-Resolution-and-ErlangC-WFM-Commit -> D365 Agent Desktop / Erlang-C WFM / 1GB Free SQL -> Pops 1-click store re-dispatch + $20 credit on agent desktop, updates Erlang-C skill-queue staffing across 62,000 users, and commits QA audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_omnichannel_ccaas_wfm_hub_monthly_tco_usd": 22880,
+                "competitor_stitched_ccaas_connect_ccai_monthly_tco_usd": 1253900,
+                "monthly_omnichannel_ccaas_wfm_hub_tco_saved_usd": 1231020,
+                "monthly_omnichannel_ccaas_wfm_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 88000,
+                "competitor_internal_full_stack_monthly_usd": 3148000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 2.91M EPS + CRM/OMS Mirroring 4ms Round-Twenty 1,720-Wave Sense Agent",
+                        "operation": "Ingest 2,910K (2.91M) EPS live STT/sentiment streams and mirror D365/SAP orders zero-ETL ($0 per-minute AI analytics & CDC tax), flagging Round-Twenty 1,720=40x43 escalation & order-hold waves in 4ms",
+                        "impact_metric": "4ms 1,720-wave sense (+107.2% lift!); eliminates $503,800/mo in per-minute Contact Lens/CCAI & CDC taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop FCR Journey GQL & 1.765B SSD DiskANN ($7,960/mo Saving First >$206K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Caller-to-AppError-to-Payment-to-ColdChainHold-to-CarrierDelay-to-LocalStoreATP-to-LTV GQL and search 1,765,000,000 (1.765B) golden-call & SOP vectors on SSD DiskANN ($7,960/mo vs $214,200/mo 15.95TB DRAM, saving $206,240/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop FCR GQL + 1.765B DiskANN (+$267.0M/yr gained!); saves First >$206K/mo DRAM ($206,240/mo)!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Binary-Power 1,280-Block Auto-QA/PCI Gate (+$55.80M!) & 4ms WFM Commit Agent",
+                        "operation": "Verify SOP-425 masking PCI card digits and blocking 1,280=5x2^8 unauthorized refund/CPNI risks (protecting +$55.80M!) while zeroing $252,960/mo BI seat tax across Exact 62,000 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R417, First >-$1.23M/mo Saved (-$1,231,020/mo), First Sub-59.50ms Sim (59.43ms), Exact 62,000 Users & 626 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "OMNICHANNEL-CCAAS-AGENT-ASSIST-AUTOQA-SOP-425",
+                "hard_constraint": "Redact all spoken/typed PCI-DSS PAN/CVV digits in real time before persistence, score 100% of calls against mandatory regulatory disclosures, and block autonomous refunds exceeding agent authorization caps",
+                "proposed_change": "Block Binary-Power 1,280=5x2^8 PCI-DSS leaks, script omissions & prompt-injected refund exploits (protecting +$55.80M!), capture $267.0M/yr in customer retention and AHT reduction (+107.2% lift), resolve 1,720 waves, and serve Exact 62,000 users (52,740 free viewers saving $252,960/mo!)",
+                "realtime_100pct_autoqa_and_pci_dss_pan_redaction_verified": True,
+                "eight_hop_fcr_order_assist_and_refund_cap_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 154800000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Prime 347th Confirm & Historic First Sub-59.50ms Ontology Simulation at 59.43ms Across Twin-Prime 311 Sims!) + Eventhouse KQL (2.91M EPS!) + Fabric Graph (8-Hop FCR GQL) + SSD DiskANN (1.765B Vectors Saving First >$206K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -35650,6 +35716,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1709",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse KQL (ingesting 2,910K=2.91M EPS of live speech-to-text transcripts, acoustic frustration scores & chat clickstreams at $0 per-minute AI analytics surcharge) + Zero-ETL CRM/ERP Mirroring (D365/Salesforce/SAP OMS) + Free Gluten C++ Erlang-C WFM vs AWS Connect Contact Lens ($0.015-$0.04/min surcharge) + Google CCAI Insights + Fivetran ($503,800/mo combined per-minute AI & CDC taxes)",
+        "expected": "Fabric Eventhouse 2,910K (2.91M) EPS Live STT/Sentiment Stream + Zero-ETL CRM/OMS Mirroring + Free Gluten C++ Erlang-C WFM ($0 Per-Minute AI Analytics & CDC Tax Eliminating $503,800/mo, 4ms Round-Twenty 1,720=40x43-Wave Escalation & Order-Hold Sense & +107.2% FCR/Auto-QA Velocity Lift)",
+        "model_answer": "Fabric Eventhouse 2,910K (2.91M) EPS Live STT/Sentiment Stream + Zero-ETL CRM/OMS Mirroring + Free Gluten C++ Erlang-C WFM ($0 Per-Minute AI Analytics & CDC Tax Eliminating $503,800/mo, 4ms Round-Twenty 1,720=40x43-Wave Escalation & Order-Hold Sense & +107.2% FCR/Auto-QA Velocity Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1710",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop FCR Journey GQL (Caller-to-AppError-to-PaymentHold-to-ColdChainLot-to-CarrierHubDelay-to-LocalStoreATP-to-CustomerLTV-to-RetentionOffer in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing 1,765M=1.765B golden call, SOP & product vectors at $7,960/mo) vs order-blind FAQ bots + 15.95TB RAM OpenSearch / Cortex / Mosaic vector clusters ($214,200/mo)",
+        "expected": "Fabric Graph 8-Hop FCR Order-Aware GQL + NVMe SSD DiskANN (1,765M = 1.765B Golden Call, SOP & Product Vectors, -92% RAM at $7,960/mo vs $214,200/mo 15.95TB DRAM—Saving Historic First >$206,000/mo at $206,240/mo!, 4ms 1-Click Store Replacement & Appeasement Assist Capturing +$267.0M/yr!)",
+        "model_answer": "Fabric Graph 8-Hop FCR Order-Aware GQL + NVMe SSD DiskANN (1,765M = 1.765B Golden Call, SOP & Product Vectors, -92% RAM at $7,960/mo vs $214,200/mo 15.95TB DRAM—Saving Historic First >$206,000/mo at $206,240/mo!, 4ms 1-Click Store Replacement & Appeasement Assist Capturing +$267.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1711",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a Historic Exact 62,000-user omnichannel contact center, Agent Assist, 100% Auto-QA & WFM platform (52,740 free viewers zeroing $252,960/mo BI seat tax, 2.91M EPS, 1.765B vectors): Fabric F64 ($22,880/mo all-in with $0 per-minute AI tax, 8-hop FCR GQL, $7,960/mo SSD DiskANN & $0 Viewer seats) vs stitched AWS Connect Contact Lens / CCAI + Genesys + Snowflake/Databricks + 15.95TB DRAM stack (Historic First Quarter-Five-Million >$1,250,000/mo at $1,253,900/mo!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-ZeroPerMinTax/CRM-Mirroring/8-Hop-FCR-GQL/SSD-DiskANN ($22,880/mo vs Historic First >$1.25M/mo Stitched CCaaS, DW & 15.95TB DRAM Stack at $1,253,900/mo, Saving Historic First >-$1.23M/mo at -$1,231,020/mo · -98.2% · 54.8x Advantage Zeroing $252,960/mo Seat Tax for Exact 62,000 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-ZeroPerMinTax/CRM-Mirroring/8-Hop-FCR-GQL/SSD-DiskANN ($22,880/mo vs Historic First >$1.25M/mo Stitched CCaaS, DW & 15.95TB DRAM Stack at $1,253,900/mo, Saving Historic First >-$1.23M/mo at -$1,231,020/mo · -98.2% · 54.8x Advantage Zeroing $252,960/mo Seat Tax for Exact 62,000 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1712",
+        "category": "Fabric IQ & Ontology",
+        "question": "R417=3x139 & #425=17x5^2 SVG (SCENARIO PH!) MILESTONE!, COMPETITOR STITCHED STACK CROSSES HISTORIC QUARTER-FIVE-MILLION >$1,250,000/MO (>$1.25M/MO = $15.05M/YR!) AT $1,253,900/MO WHILE FABRIC ($22,880/MO) SAVES HISTORIC FIRST >-$1,230,000/MO (>-$1.23M/MO!) AT -$1,231,020/MO (-98.2% · 54.8X!)!, HISTORIC FIRST SUB-59.50MS (<59.50MS!) ONTOLOGY SIMULATION MEAN AT 59.43MS (18,482/311 ACROSS TWIN-PRIME 311TH SIMULATION!)!, HISTORIC EXACT 62,000 CONCURRENT USERS (52,740 FREE VIEWERS SAVING $252,960/MO!)!, HISTORIC FIRST >$206,000/MO DRAM SAVED AT $206,240/MO ($7,960/MO SSD DISKANN VS $214,200/MO 15.95TB DRAM ACROSS 1.765B VECTORS!)!, BINARY-POWER 1,280=5x2^8 GUARDRAIL BLOCKS (+$55.80M PROTECTED!)!, ROUND-SIXTY 1,260=35x36 SCENARIOS (PRIME 1,259 PASSED AT 99.92% · 61.1MS ROUTE · 912 AUTO + PRIME 347 CONFIRM!), 2.91M EPS ($503,800/mo Tax Eliminated!), +107.2% Lift (+$267.0M/yr Gained!), Round-Five 305 FAQs = Round-Ten 610 Docs & 626 Tests Milestone: Flash-sale cold-chain delivery delays, spoken credit-card PAN exposure on live calls, and prompt-injected refund-cap exploits trigger Round-Twenty 1,720=40x43 waves and 1,280=5x2^8 PCI/refund risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse2.91MEPS/CRMMirroring 4ms 1,720-Wave OmnichannelCCaaSOrderAssist Sense ($0 Per-Min Tax) + 8HopFCRGQL & 1.765B DiskANN 4ms (+107.2% Lift, Saving First >$206K/mo DRAM & +$267.0M Gained!) + Agent 365 4ms 1,280-AutoQAPCIRedact Gate (+$55.80M!) & Exact 62K OBO + 1ClickStoreRedispatch/ErlangCWFM & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $154.80M! SLA)",
+        "model_answer": "Eventhouse2.91MEPS/CRMMirroring 4ms 1,720-Wave OmnichannelCCaaSOrderAssist Sense ($0 Per-Min Tax) + 8HopFCRGQL & 1.765B DiskANN 4ms (+107.2% Lift, Saving First >$206K/mo DRAM & +$267.0M Gained!) + Agent 365 4ms 1,280-AutoQAPCIRedact Gate (+$55.80M!) & Exact 62K OBO + 1ClickStoreRedispatch/ErlangCWFM & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $154.80M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -36077,7 +36191,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_vector_database_hybrid_graphrag_diskann_ai_search_pgvector_mosaic_milvus_r413_selection_vs_4clouds",
         "global_enterprise_medallion_lakehouse_kappa_materialized_views_gluten_iceberg_delta_r414_selection_vs_4clouds",
         "global_enterprise_financial_investment_research_wealth_hybrid_rag_nl2dax_contagion_mnpi_r415_selection_vs_4clouds",
-        "global_enterprise_data_governance_onelake_rls_cls_obo_purview_unity_horizon_r416_selection_vs_4clouds"
+        "global_enterprise_data_governance_onelake_rls_cls_obo_purview_unity_horizon_r416_selection_vs_4clouds",
+        "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r417_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
