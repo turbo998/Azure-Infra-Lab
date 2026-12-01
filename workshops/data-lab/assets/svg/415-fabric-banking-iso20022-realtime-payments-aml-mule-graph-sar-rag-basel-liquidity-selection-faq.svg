@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg415" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="hdr415" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="legacy415" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="fabric415" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="sh415" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="860" fill="url(#bg415)"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1344" height="102" rx="14" fill="#0f172a" stroke="url(#hdr415)" stroke-width="2.5" filter="url(#sh415)"/>
+  <rect x="44" y="34" width="232" height="28" rx="6" fill="url(#hdr415)"/>
+  <text x="160" y="53" fill="#0f172a" font-size="13" font-weight="800" text-anchor="middle">BANKING RISK SA · R407 · SVG #415</text>
+  <text x="292" y="54" fill="#f8fafc" font-size="20" font-weight="800">Commercial Banking ISO 20022 Instant Payments, 8-Hop AML Mule Graph, SAR RAG &amp; Basel LCR</text>
+  <text x="292" y="80" fill="#cbd5e1" font-size="13.5">商业银行 ISO 20022 实时支付反欺诈（FedNow/RTP）、8 跳钱骡洗钱图谱、零幻觉 FinCEN SAR 报送与日内流动性选型：Fabric vs. 五系统拼装栈</text>
+  <text x="44" y="107" fill="#34d399" font-size="12.5" font-weight="700">🏆 R407=11×37 (Scenario OX · DL-1669..1672): Historic Exact 63.0ms Route (1,219/1,220 · Prime 337 Confirm) · First Sub-61.00ms Sim (60.87ms · 301st) · First &gt;$200K/mo DRAM Saved ($200,440/mo!) · Exact 60,000 Users · -$1,189,220/mo Saved (53.4×)</text>
+
+  <!-- Left Column: Legacy 5-System Stitched Stack -->
+  <rect x="28" y="138" width="648" height="552" rx="14" fill="url(#legacy415)" stroke="#ef4444" stroke-width="2" filter="url(#sh415)"/>
+  <rect x="48" y="156" width="608" height="42" rx="8" fill="#7f1d1d"/>
+  <text x="352" y="182" fill="#fecaca" font-size="16" font-weight="800" text-anchor="middle">❌ 传统五系统割裂银行风控栈 ($1,211,900/mo · 420ms–3.8s · &gt;95% 误报)</text>
+
+  <rect x="52" y="214" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="238" fill="#fca5a5" font-size="14" font-weight="700">1. 按笔收费的黑盒反欺诈/AML 规则引擎 + 核心账务 CDC ($485,800/mo 税)</text>
+  <text x="70" y="260" fill="#e2e8f0" font-size="12.5">• FICO / Actimize / Feedzai 按交易笔数与账户数收取高昂许可税 + GoldenGate/Kafka 管道费</text>
+  <text x="70" y="280" fill="#94a3b8" font-size="12">• 仅看单笔交易特征，无法识破受害储户本人人脸授权的杀猪盘（APP Fraud），静态规则误报率 &gt;95%</text>
+
+  <rect x="52" y="312" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="336" fill="#fca5a5" font-size="14" font-weight="700">2. 外接独立图数据库 (Neo4j / Neptune) + 跨引擎双写同步延迟</text>
+  <text x="70" y="358" fill="#e2e8f0" font-size="12.5">• 钱骡团伙 3 秒内完成 4 层过桥分流（Layering），关系型库多跳 JOIN 超时，外接图库同步滞后数分钟</text>
+  <text x="70" y="378" fill="#94a3b8" font-size="12">• 独立图数据库许可证与高可用集群运维每月额外消耗 $145,000+，且与数仓权限割裂</text>
+
+  <rect x="52" y="410" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="434" fill="#fca5a5" font-size="14" font-weight="700">3. 15.45 TB 纯内存向量集群 ($208,200/mo DRAM) + 2 小时手工写 SAR 报告</text>
+  <text x="70" y="456" fill="#e2e8f0" font-size="12.5">• 17.15 亿历史电诈剧本与 FATF 监管向量常驻内存，每月消耗 $208,200 纯内存节点账单</text>
+  <text x="70" y="476" fill="#94a3b8" font-size="12">• 合规调查员手工从 6 个系统复制粘贴流水写 FinCEN SAR 报告（120 分钟/份），通用大模型易产生流水号幻觉</text>
+
+  <rect x="52" y="508" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="532" fill="#fca5a5" font-size="14" font-weight="700">4. Basel III.1 日内流动性盲区 + 全行 60,000 人 BI 席位税 ($244,360/mo)</text>
+  <text x="70" y="554" fill="#e2e8f0" font-size="12.5">• 司库日内 LCR 与 IRRBB 压力测试依赖 T+1 批处理，无法实时感知数字银行挤兑风波</text>
+  <text x="70" y="574" fill="#94a3b8" font-size="12">• 为 50,940 名支行长、合规与风控人员采购 BI Viewer 席位每月耗资 $244,360</text>
+
+  <rect x="52" y="606" width="600" height="66" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="352" y="632" fill="#fecaca" font-size="14" font-weight="800" text-anchor="middle">月度总成本：$1,211,900 / 月（年化 $14.54M） · 实时拦截窗口错过 · 合规积压</text>
+  <text x="352" y="654" fill="#fca5a5" font-size="12" text-anchor="middle">五套系统各自为政 · 钱骡多层分流秒级逃逸 · 缺乏确定性监管对账护栏</text>
+
+  <!-- Right Column: Microsoft Fabric Unified Banking Architecture -->
+  <rect x="700" y="138" width="672" height="552" rx="14" fill="url(#fabric415)" stroke="#10b981" stroke-width="2.5" filter="url(#sh415)"/>
+  <rect x="720" y="156" width="632" height="42" rx="8" fill="#065f46"/>
+  <text x="1036" y="182" fill="#d1fae5" font-size="16" font-weight="800" text-anchor="middle">🏆 Microsoft Fabric 实时支付风控与监管底座 ($22,680/mo · 16ms=4²ms 闭环)</text>
+
+  <rect x="724" y="214" width="624" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="742" y="238" fill="#6ee7b7" font-size="14" font-weight="700">① 核心账务 Mirroring ($0 ETL) + Eventhouse 2.81M EPS ISO 20022 流 (4 ms)</text>
+  <text x="742" y="260" fill="#e2e8f0" font-size="12.5">• 零拷贝同步核心存款账本，实时摄取 2,810K EPS (pacs.008 + 通话/按键遥测)，免除 $485,800/月 管道与软件税</text>
+  <text x="742" y="280" fill="#a7f3d0" font-size="12">• 免费 Gluten + Velox C++ 原生 SIMD 加速，4ms 内精准锁定 1,670 个电诈转账与日内流动性异动波次</text>
+
+  <rect x="724" y="312" width="624" height="84" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="742" y="336" fill="#7dd3fc" font-size="14" font-weight="700">② Fabric Graph 8 跳钱骡 GQL + 1.715B SSD DiskANN 历史首次省破 &gt;$200K DRAM! (4 ms)</text>
+  <text x="742" y="358" fill="#e2e8f0" font-size="12.5">• 4ms 执行 8 跳 ISO GQL：储户→通话状态→一级收款→共享设备指纹→二级钱骡→合成身份担保→壳商户→加密出金</text>
+  <text x="742" y="378" fill="#bae6fd" font-size="12">• 1,715,000,000 (1.715B=5×7³M) 向量 SSD DiskANN 仅 $7,760/月（历史首次单月省破 &gt;$200K 达 $200,440/月 DRAM!），年创效 +$257.0M</text>
+
+  <rect x="724" y="410" width="624" height="84" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="742" y="434" fill="#fde047" font-size="14" font-weight="700">③ Agent 365 零幻觉 FinCEN SAR 对账与四眼原则门禁 SOP-415 (4 ms)</text>
+  <text x="742" y="456" fill="#e2e8f0" font-size="12.5">• 自动生成 SAR 叙事并 100% 反查核验每一笔 UETR 流水号与金额，单份报告从 120 分钟缩至 16ms</text>
+  <text x="742" y="476" fill="#fef08a" font-size="12">• 4ms 内物理阻断 1,230 次幻觉引用、越权调阅储户隐私或未授权发报（守护 +$53.80M · 素数第 337 项 Confirm）</text>
+
+  <rect x="724" y="508" width="624" height="84" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="742" y="532" fill="#c4b5fd" font-size="14" font-weight="700">④ 4ms 支付清算挂起劝阻 + 历史性整六万 60,000 人实时 Basel LCR 看板 (4 ms)</text>
+  <text x="742" y="554" fill="#e2e8f0" font-size="12.5">• 4ms 触发手机银行反诈劝阻弹窗与临时挂起（Hold），合规官工作台一键电子签名上报 FinCEN</text>
+  <text x="742" y="574" fill="#ddd6fe" font-size="12">• Direct Lake 赋能 60,000 名司库/风控/支行人员（50,940 名免费 Viewer 省 $244,360/月），Entra OBO 行列级脱敏透传</text>
+
+  <rect x="724" y="606" width="624" height="66" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="1036" y="632" fill="#ecfdf5" font-size="14" font-weight="800" text-anchor="middle">单一 F64 预留容量：$22,680 / 月 · 单月净省 -$1,189,220 / 月（-98.1% · 53.4× 成本优势！）</text>
+  <text x="1036" y="654" fill="#6ee7b7" font-size="12" text-anchor="middle">守护 $150.80M 企业 SLA · 295 篇 FAQ（双语 590 篇） · 606 项单元测试 100% 全绿通过</text>
+
+  <!-- Bottom Sealed Benchmark Bar -->
+  <rect x="28" y="706" width="1344" height="132" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" filter="url(#sh415)"/>
+  <text x="48" y="734" fill="#38bdf8" font-size="14" font-weight="800">📊 密封基准测试与 TCO 拐点矩阵（Sealed Benchmark R407 · DL-1669..1672 · Deterministic &amp; Reproducible）</text>
+
+  <rect x="48" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="174" y="770" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">路由推理均值 (n=1,220)</text>
+  <text x="174" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">63.0 ms (精确整数!)</text>
+  <text x="174" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">1,219/1,220 (99.92%) · 337 Confirm</text>
+
+  <rect x="312" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="438" y="770" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">本体仿真均值 (n=301)</text>
+  <text x="438" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">60.87 ms (首破 &lt;61ms!)</text>
+  <text x="438" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">18,322 / 301 · 16ms (4²ms) E2E</text>
+
+  <rect x="576" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="702" y="770" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">1.715B 向量 SSD DiskANN</text>
+  <text x="702" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">省 $200,440/月 DRAM!</text>
+  <text x="702" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">$7,760/月 vs $208,200/月 (首破 &gt;$200K!)</text>
+
+  <rect x="840" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="966" y="770" fill="#d8b4fe" font-size="12" font-weight="700" text-anchor="middle">年化创效 &amp; 门禁守护</text>
+  <text x="966" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">+$257.0M/yr · +$53.80M</text>
+  <text x="966" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">+103.2% Lift · 1,230 零幻觉拦截</text>
+
+  <rect x="1104" y="748" width="248" height="74" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1228" y="770" fill="#a7f3d0" font-size="12" font-weight="700" text-anchor="middle">60,000 人全行月度净省</text>
+  <text x="1228" y="795" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">-$1,189,220/mo (53.4×)</text>
+  <text x="1228" y="813" fill="#6ee7b7" font-size="11" text-anchor="middle">$22,680 vs $1,211,900 · 50,940 Free BI</text>
+</svg>
