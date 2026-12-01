@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r404_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r404_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["hotels_resorts_cruise_ships_and_venues_count"], 9400)
+        self.assertEqual(sim["telemetry"]["trevpar_rate_parity_vip_early_checkin_and_mice_rfp_waves_flagged_count"], 1655)
+        self.assertEqual(sim["telemetry"]["opera_pms_crs_pos_and_room_ble_iot_stream_eps"], 2780000)
+        self.assertEqual(sim["telemetry"]["ballroom_cad_catering_menu_and_mice_rfp_vectors_count"], 1700000000)
+        self.assertEqual(sim["telemetry"]["pms_crs_pos_cdc_kafka_and_graph_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["trevpar_yield_room_turnaround_and_mice_rfp_win_lift_pct"], 102.0)
+        self.assertEqual(sim["telemetry"]["annual_trevpar_ancillary_mice_conversion_and_ota_savings_usd"], 254000000)
+        self.assertEqual(sim["telemetry"]["loyalty_ato_fraud_ota_rate_undercut_and_pci_gdpr_blocks_count"], 1215)
+        self.assertEqual(sim["telemetry"]["concurrent_revenue_managers_gms_and_property_staff"], 59400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_hospitality_trevpar_mice_hub_monthly_tco_usd"], 22620)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_hospitality_trevpar_mice_hub_tco_saved_usd"], 1176680)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_hospitality_trevpar_mice_hub_tco_savings_pct"], 98.1)
+        self.assertTrue(sim["foundry_iq_guardrail"]["eight_hop_suite_turnaround_and_loyalty_ato_gate_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["multimodal_mice_ballroom_rag_and_gdpr_pci_cls_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 149600000)
+
+
     def test_global_enterprise_airline_ioc_irops_recovery_predictive_mro_aog_crew_far117_ndc_r403_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_airline_ioc_irops_recovery_predictive_mro_aog_crew_far117_ndc_r403_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["mainline_aircraft_and_daily_flights_count"], 8220)
@@ -5221,14 +5243,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1204)
-        self.assertEqual(matrix["passed_scenarios"], 1203)
+        self.assertEqual(matrix["total_scenarios"], 1208)
+        self.assertEqual(matrix["passed_scenarios"], 1207)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.92, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 63.7)
+        self.assertEqual(matrix["avg_latency_ms"], 63.5)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_hospitality_hotel_cruise_trevpar_mice_r404_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1657", "DL-1658", "DL-1659", "DL-1660"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("2,780K (2.78M) EPS", by_id["DL-1657"]["expected"])
+        self.assertIn("Historic 1,700M = 1.70B Ballroom CAD, Menu & MICE RFP Vectors, -92% RAM at Exact $7,700/mo", by_id["DL-1658"]["expected"])
+        self.assertIn("Historic Exact 53.0x Advantage", by_id["DL-1659"]["expected"])
+        self.assertIn("Protect $149.60M! SLA", by_id["DL-1660"]["expected"])
 
 
     def test_airline_ioc_irops_mro_far117_ndc_r403_scenarios(self) -> None:
@@ -8707,11 +8741,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1203)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1204)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 63.7)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 297)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 61.47)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1207)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1208)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 63.5)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 298)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 61.32)
 
 
 if __name__ == "__main__":

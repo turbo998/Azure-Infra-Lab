@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bgGrad412" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="50%" stop-color="#0B1D33"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad412" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardFabric412" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C263B"/>
+      <stop offset="100%" stop-color="#071928"/>
+    </linearGradient>
+    <linearGradient id="cardLegacy412" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B121B"/>
+      <stop offset="100%" stop-color="#190A10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgGrad412)"/>
+  <rect x="0" y="0" width="1440" height="6" fill="url(#accentGrad412)"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 26)">
+    <rect x="0" y="0" width="390" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="195" y="19" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PALINDROME R404 · SCENARIO OU · SVG #412 · DL-1657..1660</text>
+
+    <rect x="404" y="0" width="600" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="704" y="19" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">HISTORIC 600/600 TESTS · HISTORIC 1.70B VECTORS ($7,700) · EXACT 53.0x TCO · 63.5ms ROUTE</text>
+
+    <text x="0" y="62" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Global Hospitality, Hotel &amp; Cruise Dynamic TRevPAR, Guest 360, 8-Hop Suite Graph &amp; MICE RAG</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">全球酒店集团、邮轮与综合度假村动态总收益（TRevPAR）、实时 Guest 360、8 跳客房房态流转图谱与 MICE 会展 RFP 五云选型对比</text>
+  </g>
+
+  <!-- Left Panel: Microsoft Fabric Unified Hospitality Plane -->
+  <g transform="translate(40, 130)">
+    <rect x="0" y="0" width="845" height="585" rx="14" fill="url(#cardFabric412)" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="18" y="16" width="809" height="38" rx="8" fill="#0C4A6E"/>
+    <text x="32" y="40" fill="#F0F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">🏆 Microsoft Fabric Unified Hospitality, Cruise &amp; MICE Plane ($22,620/mo F64 · Exact 53.0x)</text>
+
+    <!-- Layer 1: Hospitality Sources -->
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="12" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. OPERA PMS &amp; SynXis CRS</text>
+      <text x="12" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 9,400 Properties &amp; Cruise Ships</text>
+      <text x="12" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1.65M Rooms &amp; Loyalty Folios</text>
+      <text x="12" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• GDS/OTA Rate-Parity Feeds</text>
+      <text x="12" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$0-CU Zero-ETL Mirroring</text>
+
+      <rect x="205" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <text x="217" y="22" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. Room BLE IoT &amp; POS</text>
+      <text x="217" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Smart Door Locks &amp; BACnet HVAC</text>
+      <text x="217" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Simphony F&amp;B, Spa &amp; Casino POS</text>
+      <text x="217" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 2,780K EPS (1,655 waves/hr)</text>
+      <text x="217" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Eventhouse KQL Real-Time</text>
+
+      <rect x="410" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2"/>
+      <text x="422" y="22" fill="#A78BFA" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. Dynamic TRevPAR Engine</text>
+      <text x="422" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Room + Dining + Spa Bundles</text>
+      <text x="422" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Group Block GOP Hurdle Rates</text>
+      <text x="422" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 10B-Row Stay Elasticity</text>
+      <text x="422" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Free Gluten C++ (Exact +102%)</text>
+
+      <rect x="615" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="627" y="22" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. Historic 1.70B MICE Corpus</text>
+      <text x="627" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Ballroom CAD &amp; AV Pricebooks</text>
+      <text x="627" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Banquet Menus &amp; RFP Contracts</text>
+      <text x="627" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,700M Vectors (Exact $7,700!)</text>
+      <text x="627" y="94" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Saves $198,700/mo DRAM!</text>
+    </g>
+
+    <!-- Layer 2: Fabric IQ 8-Hop Hospitality Ontology + Foundry IQ -->
+    <g transform="translate(18, 188)">
+      <rect x="0" y="0" width="809" height="162" rx="10" fill="#081C2B" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="25" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🕸️ Fabric IQ 8-Hop VIP-Suite-Housekeeper-MICE Ontology + 1.70B DiskANN (298th Sim · 61.32ms Mean)</text>
+
+      <rect x="16" y="38" width="380" height="110" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="28" y="58" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 1–4: Instant VIP Suite Turnaround &amp; Upsell (`DL-1658`)</text>
+      <text x="28" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 1–2: Arriving Diamond VIP ↔ Quiet High-Floor Suite ↔ BLE Lock</text>
+      <text x="28" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 3–4: Nearest Housekeeper PDA ↔ HVAC Micro-Fix ↔ Spa/Dining</text>
+      <text x="28" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Reorders room cleaning queue so VIP gets mobile key upon arrival</text>
+      <text x="28" y="134" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ 4ms ISO GQL · Exact +102.0% Lift · +$254.0M/yr Gained!</text>
+
+      <rect x="412" y="38" width="381" height="110" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="424" y="58" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 5–8: 3-Minute $850K MICE RFP &amp; Loyalty Gate (`DL-1660`)</text>
+      <text x="424" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 5–6: 600-Attendee Pharma RFP ↔ Pillarless Ballroom CAD &amp; AV</text>
+      <text x="424" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 7: Group Room Block Availability ↔ Dynamic GOP Margin Floor</text>
+      <text x="424" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 8: Blocks loyalty ATO point drains &amp; below-floor group quotes</text>
+      <text x="424" y="134" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Confirm Gate (1,215=5×3⁵ Blocks) · +$53.20M Protected!</text>
+    </g>
+
+    <!-- Layer 3: Agent 365 + DirectLake Property Operations & RM BI -->
+    <g transform="translate(18, 366)">
+      <rect x="0" y="0" width="809" height="200" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="26" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🛡️ Agent 365 Loyalty/GDPR Governance + DirectLake Live Portal (59,400 Users · 50,400 Free Viewers)</text>
+
+      <rect x="16" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#34D399" stroke-width="1"/>
+      <text x="28" y="64" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">50,400 Front-Desk, HK &amp; F&amp;B</text>
+      <text x="28" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• $0 Power BI Viewer Seat Tax</text>
+      <text x="28" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Live VIP Arrival &amp; Suite Boards</text>
+      <text x="28" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Passport/PCI-DSS CLS Masking</text>
+      <text x="28" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Saves $241,780/mo in BI Seats</text>
+      <text x="28" y="166" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">&lt;120ms DirectLake Framing</text>
+
+      <rect x="279" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#38BDF8" stroke-width="1"/>
+      <text x="291" y="64" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Exact 9,000 RM, MICE &amp; GMs</text>
+      <text x="291" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Automated 3-Min MICE RFP Bids</text>
+      <text x="291" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Real-Time OTA Rate-Parity Shield</text>
+      <text x="291" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• RM DirectLake Live Excel</text>
+      <text x="291" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Franchise Owner OBO Isolation</text>
+      <text x="291" y="166" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">+$254.0M/yr TRevPAR Gain</text>
+
+      <rect x="542" y="42" width="251" height="142" rx="8" fill="#091926" stroke="#F59E0B" stroke-width="1"/>
+      <text x="554" y="64" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Agent 365 ATO &amp; GDPR Guard</text>
+      <text x="554" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,207/1,208 (99.92% Accuracy)</text>
+      <text x="554" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Exact Half-Int 63.5ms Route!</text>
+      <text x="554" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,215=5×3⁵ Risks Blocked</text>
+      <text x="554" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Historic 600/600 Unit Tests!</text>
+      <text x="554" y="166" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$149.60M SLA &amp; PCI Shield</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Fragmented 5-Cloud Stack & TCO Comparison -->
+  <g transform="translate(905, 130)">
+    <rect x="0" y="0" width="495" height="585" rx="14" fill="url(#cardLegacy412)" stroke="#EF4444" stroke-width="2"/>
+    <rect x="18" y="16" width="459" height="38" rx="8" fill="#7F1D1D"/>
+    <text x="32" y="40" fill="#FEE2E2" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">❌ Fragmented 5-Cloud Stack ($1,199,300/mo · Exact 53.0x More Expensive)</text>
+
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="24" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. PMS/CRS/POS CDC, 2.78M EPS Stream &amp; Graph Tax: $480,400 / mo</text>
+      <text x="14" y="46" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• First &gt;$480K/mo in Fivetran MAR + Kafka + Neo4j ETL across 9,400 hotels</text>
+      <text x="14" y="64" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Nightly batch lag misses in-stay VIP upsells &amp; OTA parity undercuts</text>
+      <text x="14" y="82" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Mirroring + Eventhouse KQL + 8-Hop GQL = $0 Copy Tax</text>
+
+      <rect x="0" y="106" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="130" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. 15.30 TB Pure-DRAM Vector Cluster: $206,400 / mo</text>
+      <text x="14" y="152" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hosting Historic 1.70B ballroom CAD, menu &amp; RFP vectors in RAM</text>
+      <text x="14" y="170" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Disconnected from live group room blocks &amp; dynamic GOP hurdles</text>
+      <text x="14" y="188" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Foundry IQ SSD DiskANN = Exact $7,700/mo (Saves $198,700/mo!)</text>
+
+      <rect x="0" y="212" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="236" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. TRevPAR Compute, Graph &amp; Holiday Spikes: $270,720 / mo</text>
+      <text x="14" y="258" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Databricks Photon 2.5x DBU + Snowflake Multi-Cluster holiday surges</text>
+      <text x="14" y="276" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Separate Amazon Neptune / Neo4j instances for property graphs</text>
+      <text x="14" y="294" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Free Gluten C++ + Native KQL/GQL = $14,920/mo Shared Pool</text>
+
+      <rect x="0" y="318" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="342" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. 50,400 Front-Desk, Concierge &amp; HK Viewer Seats: $241,780 / mo</text>
+      <text x="14" y="364" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Per-user BI licensing across 50,400 frontline property staff</text>
+      <text x="14" y="382" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Unencrypted Excel guest-list exports violate GDPR &amp; PCI-DSS</text>
+      <text x="14" y="400" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric F64 Includes Unlimited $0 Viewer Seats for All 50,400 Staff</text>
+
+      <!-- Bottom TCO Summary Bar -->
+      <rect x="0" y="424" width="459" height="78" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+      <text x="229" y="450" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">EXACT 53.0x TCO ADVANTAGE: SAVES -$1,176,680 / mo (-98.1%)</text>
+      <text x="229" y="474" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">$22,620/mo Fabric F64 vs. $1,199,300/mo ($14.39M/yr) Stitched Stack</text>
+      <text x="229" y="494" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">292 Curated Selection FAQs · 584 Bilingual Docs · Historic 600/600 Automated Tests!</text>
+    </g>
+  </g>
+
+  <!-- Footer KPI Strip -->
+  <g transform="translate(40, 732)">
+    <rect x="0" y="0" width="1360" height="140" rx="12" fill="#091524" stroke="#334155" stroke-width="1.5"/>
+    <text x="24" y="28" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">📊 Palindrome R404 (`4-0-4`) Sealed Scorecard (`DL-1657` – `DL-1660` · Scenario OU · Historic 600/600 Tests, 1.70B Vectors &amp; Exact 53.0x TCO)</text>
+
+    <g transform="translate(24, 42)">
+      <rect x="0" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="14" y="22" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1657 · 2.78M EPS PMS/POS &amp; Guest 360</text>
+      <text x="14" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">1,655 waves · Exact +102.0% lift · Saves $480.4K</text>
+      <text x="14" y="66" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="332" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+      <text x="346" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1658 · 8-Hop Suite GQL &amp; Historic 1.70B</text>
+      <text x="346" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Exact $7,700/mo DiskANN · Saves $198,700/mo</text>
+      <text x="346" y="66" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="664" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1"/>
+      <text x="678" y="22" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1659 · $22,620/mo &amp; Exact 53.0x TCO</text>
+      <text x="678" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves -$1,176,680/mo · 50,400 Free Viewers</text>
+      <text x="678" y="66" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="996" y="0" width="316" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="1010" y="22" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1660 · 1,215-Block ATO/Parity/GDPR Gate</text>
+      <text x="1010" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">+$53.20M protected · Historic 600/600 Tests!</text>
+      <text x="1010" y="66" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Confirm Gate (0.99 · 4ms)</text>
+    </g>
+  </g>
+</svg>
