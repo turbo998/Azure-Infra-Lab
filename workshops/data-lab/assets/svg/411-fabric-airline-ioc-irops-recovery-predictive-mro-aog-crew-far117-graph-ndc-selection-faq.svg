@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bgGrad411" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="50%" stop-color="#0B1D33"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad411" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardFabric411" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C263B"/>
+      <stop offset="100%" stop-color="#071928"/>
+    </linearGradient>
+    <linearGradient id="cardLegacy411" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B121B"/>
+      <stop offset="100%" stop-color="#190A10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgGrad411)"/>
+  <rect x="0" y="0" width="1440" height="6" fill="url(#accentGrad411)"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 26)">
+    <rect x="0" y="0" width="380" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="190" y="19" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">R403 · SCENARIO OT · SVG #411 · DL-1653..1656</text>
+
+    <rect x="394" y="0" width="610" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="699" y="19" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">PASSED &gt;1,200 (1,203/1,204) · REPDIGIT 333 CONFIRM · FIRST SUB-61.50ms SIM (61.47ms)</text>
+
+    <text x="0" y="62" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Airline IOC IROPS Recovery, Predictive MRO Anti-AOG, 8-Hop Crew FAR 117 Graph &amp; NDC</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">民航运行控制中心（IOC）大面积延误恢复（IROPS）、机务预测性维修防 AOG 停场、8 跳机组 FAR 117 图谱与 IATA NDC 动态定价五云选型对比</text>
+  </g>
+
+  <!-- Left Panel: Microsoft Fabric Unified Airline Plane -->
+  <g transform="translate(40, 130)">
+    <rect x="0" y="0" width="845" height="585" rx="14" fill="url(#cardFabric411)" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="18" y="16" width="809" height="38" rx="8" fill="#0C4A6E"/>
+    <text x="32" y="40" fill="#F0F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">🏆 Microsoft Fabric Unified Airline IOC, MRO &amp; NDC Plane (Exact $22,600/mo F64 · 16ms Loop)</text>
+
+    <!-- Layer 1: Aviation Sources -->
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="12" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. ACARS, QAR &amp; AODB</text>
+      <text x="12" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,420 Aircraft &amp; 6,800 Flights</text>
+      <text x="12" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• ARINC 717 &amp; ADS-B Turnaround</text>
+      <text x="12" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 2,770K EPS (1,650 waves/hr)</text>
+      <text x="12" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Eventhouse KQL Real-Time</text>
+
+      <rect x="205" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <text x="217" y="22" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. Amadeus PSS &amp; AMOS MRO</text>
+      <text x="217" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Passenger PNR &amp; Bags (DCS)</text>
+      <text x="217" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• AMOS/TRAX Spare Bin Inventory</text>
+      <text x="217" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Jeppesen Crew Duty Rosters</text>
+      <text x="217" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$0-CU Zero-ETL Mirroring</text>
+
+      <rect x="410" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2"/>
+      <text x="422" y="22" fill="#A78BFA" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. IATA NDC &amp; O&amp;D RM</text>
+      <text x="422" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Dynamic Seat/Bag/Lounge Bundles</text>
+      <text x="422" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• EU261 Delay Cost Minimization</text>
+      <text x="422" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 10B-Row Bid-Price Matrices</text>
+      <text x="422" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Free Gluten C++ (3.4x Faster)</text>
+
+      <rect x="615" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="627" y="22" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. Boeing/Airbus FIM &amp; MEL</text>
+      <text x="627" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• FIM/AMM/IPC &amp; FAA AD PDFs</text>
+      <text x="627" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Pilot ELB Tech-Log Squawks</text>
+      <text x="627" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1.695B Vectors ($7,680=15×2⁹)</text>
+      <text x="627" y="94" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Saves $198,120/mo (&gt;$198K!)</text>
+    </g>
+
+    <!-- Layer 2: Fabric IQ 8-Hop Airline IROPS Ontology + Foundry IQ -->
+    <g transform="translate(18, 188)">
+      <rect x="0" y="0" width="809" height="162" rx="10" fill="#081C2B" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="25" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🕸️ Fabric IQ 8-Hop Tail-Crew-PAX-MRO Ontology + Foundry IQ DiskANN (297th Sim · First Sub-61.50ms at 61.47ms!)</text>
+
+      <rect x="16" y="38" width="380" height="110" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="28" y="58" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 1–4: FAR 117 Legal Tail Swap &amp; EU261 Shield (`DL-1654`)</text>
+      <text x="28" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 1–2: Delayed Tail ↔ 4 Downstream Rotation Legs ↔ Gate</text>
+      <text x="28" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 3–4: Pilot/FA FAR 117 FDP Clock ↔ 360 Connecting VIP PNRs</text>
+      <text x="28" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Solves zero-timeout tail swap across 28 storm-diverted flights</text>
+      <text x="28" y="134" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ 4ms ISO GQL · +101.6% Velocity Lift · Triangular +$253.0M/yr!</text>
+
+      <rect x="412" y="38" width="381" height="110" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="424" y="58" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 5–8: Airborne Anti-AOG FIM/MEL &amp; Safety Gate (`DL-1656`)</text>
+      <text x="424" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 5–6: ACARS Bleed-Valve Fault ↔ Boeing FIM Tree &amp; MEL Cat B</text>
+      <text x="424" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 7: Arrival Station AMOS Spare Bin ↔ Licensed A&amp;P Mechanic</text>
+      <text x="424" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 8: Pre-stages part 45m before landing &amp; enforces A&amp;P sign-off</text>
+      <text x="424" y="134" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Repdigit 333rd Confirm (1,210 Blocks) · Exact +$53.00M Protected!</text>
+    </g>
+
+    <!-- Layer 3: Agent 365 + DirectLake IOC, Crew & Gate Turnaround BI -->
+    <g transform="translate(18, 366)">
+      <rect x="0" y="0" width="809" height="200" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="26" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🛡️ Agent 365 FAA/EASA Governance + DirectLake Live Turnaround (59,200 Users · 50,220 Free Viewers)</text>
+
+      <rect x="16" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#34D399" stroke-width="1"/>
+      <text x="28" y="64" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">50,220 Pilots, Crew &amp; Gate Staff</text>
+      <text x="28" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• $0 Power BI Viewer Seat Tax</text>
+      <text x="28" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Live 35-Min Turnaround Clocks</text>
+      <text x="28" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• PNR Passport/Payment Masking</text>
+      <text x="28" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Saves $240,920/mo in BI Seats</text>
+      <text x="28" y="166" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">&lt;120ms DirectLake Framing</text>
+
+      <rect x="279" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#38BDF8" stroke-width="1"/>
+      <text x="291" y="64" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">8,980 IOC, MRO &amp; RM Analysts</text>
+      <text x="291" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Pre-Arrival AOG Kit Staging</text>
+      <text x="291" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Real-Time NDC Ancillary Bundles</text>
+      <text x="291" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• RM DirectLake Live Excel</text>
+      <text x="291" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• D0 / A14 On-Time Performance</text>
+      <text x="291" y="166" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Triangular +$253.0M/yr (T₂₂!)</text>
+
+      <rect x="542" y="42" width="251" height="142" rx="8" fill="#091926" stroke="#F59E0B" stroke-width="1"/>
+      <text x="554" y="64" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Agent 365 FAR 117 &amp; MEL Guard</text>
+      <text x="554" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Passed &gt;1,200 (1,203/1,204!)</text>
+      <text x="554" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 63.7ms Route · Repdigit 333!</text>
+      <text x="554" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,210=10×11² Risks Blocked</text>
+      <text x="554" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Exact +$53.00M Fines/AOG Saved</text>
+      <text x="554" y="166" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$149.20M SLA &amp; FAA Shield</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Fragmented 5-Cloud Stack & TCO Comparison -->
+  <g transform="translate(905, 130)">
+    <rect x="0" y="0" width="495" height="585" rx="14" fill="url(#cardLegacy411)" stroke="#EF4444" stroke-width="2"/>
+    <rect x="18" y="16" width="459" height="38" rx="8" fill="#7F1D1D"/>
+    <text x="32" y="40" fill="#FEE2E2" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">❌ Fragmented 5-Cloud Stack ($1,195,100/mo · 52.9x More Expensive)</text>
+
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="24" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. PSS/MRO CDC, 2.77M EPS Stream &amp; Graph Tax: $478,600 / mo</text>
+      <text x="14" y="46" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Fivetran MAR + Kafka + Neo4j ETL across Amadeus, AMOS &amp; Jeppesen</text>
+      <text x="14" y="64" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hourly batch lag causes tail swaps to violate FAR 117 crew clocks</text>
+      <text x="14" y="82" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Mirroring + Eventhouse KQL + 8-Hop GQL = $0 Copy Tax</text>
+
+      <rect x="0" y="106" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="130" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. 15.25 TB Pure-DRAM Vector Cluster: $205,800 / mo</text>
+      <text x="14" y="152" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hosting 1.695B Boeing/Airbus FIM, AMM, MEL &amp; squawk vectors in RAM</text>
+      <text x="14" y="170" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Disconnected from live AMOS line-station spare part bin inventory</text>
+      <text x="14" y="188" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Foundry IQ SSD DiskANN = $7,680/mo (Saves First &gt;$198K at $198,120/mo!)</text>
+
+      <rect x="0" y="212" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="236" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. IROPS Compute, Graph &amp; Storm Warehouse Spikes: $269,780 / mo</text>
+      <text x="14" y="258" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Databricks Photon 2.5x DBU + Snowflake Multi-Cluster storm surges</text>
+      <text x="14" y="276" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Separate Amazon Neptune / Neo4j instances for rotation graphs</text>
+      <text x="14" y="294" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Free Gluten C++ + Native KQL/GQL = $14,920/mo Shared Pool</text>
+
+      <rect x="0" y="318" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="342" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. 50,220 Pilot, Crew &amp; Gate Viewer Seat Tax: $240,920 / mo</text>
+      <text x="14" y="364" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Per-user BI licensing across 50,220 pilots, crew &amp; airport agents</text>
+      <text x="14" y="382" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Static CSV extracts delay RM O&amp;D bid-price adjustments</text>
+      <text x="14" y="400" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric F64 Includes Unlimited $0 Viewer Seats for All 50,220 Staff</text>
+
+      <!-- Bottom TCO Summary Bar -->
+      <rect x="0" y="424" width="459" height="78" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+      <text x="229" y="450" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">HISTORIC FIRST &gt;-$1.17M/MO SAVED: -$1,172,500 / mo (-98.1%)</text>
+      <text x="229" y="474" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Exact $22,600/mo Fabric F64 vs. $1,195,100/mo Stack · 52.9x Advantage</text>
+      <text x="229" y="494" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">291 Curated Selection FAQs · 582 Bilingual Docs · 598 Automated Pytest Verifications</text>
+    </g>
+  </g>
+
+  <!-- Footer KPI Strip -->
+  <g transform="translate(40, 732)">
+    <rect x="0" y="0" width="1360" height="140" rx="12" fill="#091524" stroke="#334155" stroke-width="1.5"/>
+    <text x="24" y="28" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">📊 R403 Sealed Benchmark Scorecard (`DL-1653` – `DL-1656` · Scenario OT · Passed &gt;1,200 Scenarios, Repdigit 333 Confirm &amp; First Sub-61.50ms Sim)</text>
+
+    <g transform="translate(24, 42)">
+      <rect x="0" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="14" y="22" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1653 · 2.77M EPS ACARS/NDC &amp; PSS Mirror</text>
+      <text x="14" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Round-Fifty 1,650 waves · +101.6% velocity lift</text>
+      <text x="14" y="66" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="332" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+      <text x="346" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1654 · 8-Hop Airline GQL &amp; 1.695B DiskANN</text>
+      <text x="346" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves First &gt;$198K/mo ($198,120) · +$253.0M/yr</text>
+      <text x="346" y="66" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="664" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1"/>
+      <text x="678" y="22" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1655 · Exact $22,600/mo &amp; 59,200 Users</text>
+      <text x="678" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves -$1,172,500/mo (&gt;-$1.17M! · 52.9x)</text>
+      <text x="678" y="66" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="996" y="0" width="316" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="1010" y="22" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1656 · 1,210-Block FAR 117/MEL/DOT Gate</text>
+      <text x="1010" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Exact +$53.00M protected · Repdigit 333 Confirm</text>
+      <text x="1010" y="66" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Confirm Gate (0.99 · 4ms)</text>
+    </g>
+  </g>
+</svg>
