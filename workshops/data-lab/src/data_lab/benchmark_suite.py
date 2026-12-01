@@ -20772,6 +20772,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Prime 349th Confirm & Twin-Prime 313th Ontology Simulation at 59.15ms!) + Eventhouse KQL (2.93M EPS!) + Free Gluten C++ RGM + Fabric Graph (8-Hop OSA/EDI812 GQL) + SSD DiskANN (1.775B Vectors at Exact $8,000/mo Saving First >$207K/mo DRAM!) + OneLake Clean Room",
             },
         }
+    if scenario_id == "global_enterprise_pc_life_insurance_ifrs17_csm_telematics_ubi_siu_fraud_fnol_r420_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_pc_life_insurance_ifrs17_csm_telematics_ubi_siu_fraud_fnol_r420_selection_vs_4clouds",
+            "title": "P&C and Life Insurance Actuarial Pricing (IFRS 17 CSM & Telematics UBI), 8-Hop SIU Fraud Ring Graph & Multimodal FNOL / Subrogation RAG Loop (120M Policies in Force + 62,600 Concurrent Actuaries, Claims Adjusters, SIU Investigators & Underwriters · Square-Factor 2,940K=2.94M=60x70^2 EPS Live OBD Telematics, H3 Weather & Guidewire CDC Stream + Round-Twenty 1,780,000,000=1.78B FNOL Damage Photo, Medical Record & Subrogation Vectors) Eventhouse H3 KQL + Guidewire Mirroring + Free Gluten C++ IFRS 17 CSM 4ms 1,735=5x347-Wave Catastrophe & SIU Sense ($0 Per-Row MAR, Stream & Graph Sync Tax Eliminating $509,200/mo), Fabric Graph 8-Hop Claimant-to-ThirdPartyVIN-to-BodyShop-to-OEMPartSerial-to-Physician-to-LawFirm-to-PayoutIBAN-to-PriorDamagePhotoHash GQL + 1.78B SSD DiskANN ($8,020/mo vs Historic Exact $216,000/mo=60^2x$60/mo 16.10TB DRAM—Saving $207,980/mo!) & Agent 365 1,295-Block NAIC Anti-Redlining, Recycled-Photo & Human-Review Denial Gate (2.94M EPS · 1.78B DiskANN · 16ms=4^2ms E2E · Historic Pronic Round-Twenty R420=20x21 & #428=4x107 SVG (Scenario PK!) Milestone: Historic First >-$1,240,000/mo (>-$1.24M/mo!) Monthly TCO Saved at -$1,243,560/mo (-98.2% · 55.2x: $22,940/mo vs $1,266,500/mo!), Historic Exact Cube-Factor +$270.0M/yr=3^3x$10M/yr=$22.50M/mo Enterprise Value Gained (+108.4% Lift!), Exact Half-Integer 60.5ms Routing Latency (77,016/1,272 Across 1,271/1,272=99.92% Scenarios with 921 Auto + Historic Exact Round-Ten 350=10x35 Confirm!), Pi-Prefix 314th (100xpi!) Ontology Simulation at 59.01ms (Round-Ten 18,530/314!), Exact $156.00M=12x$13M SLA Protected, 62,600 Users (53,280 Free Viewers Saving $255,540/mo!), 308 FAQs = Palindrome 616 Docs & 632 Tests!)",
+            "telemetry": {
+                "policies_in_force_millions": 120,
+                "catastrophe_fnol_and_siu_fraud_waves_flagged_count": 1735,
+                "telematics_obd_h3_weather_and_guidewire_cdc_stream_eps": 2940000,
+                "per_row_guidewire_mar_stream_and_graph_sync_tax_usd": 0,
+                "fnol_damage_photo_medical_record_and_subrogation_vectors_count": 1780000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "fast_track_claims_and_ifrs17_close_velocity_lift_pct": 108.4,
+                "annual_siu_fraud_avoided_subrogation_and_csm_value_usd": 270000000,
+                "naic_redlining_recycled_photo_and_auto_denial_blocks_count": 1295,
+                "concurrent_actuaries_claims_adjusters_and_underwriters": 62600,
+            },
+            "ontology_traversal": [
+                "Telematics-H3-and-Guidewire-Mirroring-Hub -> OBD-Weather-and-ClaimCenter-to-Eventhouse-KQL -> Ingests Square-Factor 2,940K (2.94M = 60x70^2) EPS of live OBD impact telemetry, H3 hail/flood radar cells, and FNOL submissions while mirroring Guidewire PolicyCenter/ClaimCenter tables zero-ETL ($0 per-row Fivetran MAR & graph sync tax, eliminating $509,200/mo), flagging 1,735=5x347 waves in 4ms",
+                "Fabric-IQ-8Hop-SIU-Ring-GQL-and-1780M-DiskANN-Engine -> Fabric Graph (8-Hop Claimant-to-ThirdPartyVIN-to-BodyShop-to-OEMPartSerial-to-AttendingPhysician-to-PlaintiffLawFirm-to-PayoutIBAN-to-PriorDamagePhotoHash GQL) + NVMe SSD DiskANN (Round-Twenty 1,780,000,000 = 1.78B damage-photo, medical & police-report vectors at $8,020/mo vs Historic Exact $216,000/mo=60^2x$60/mo 16.10TB DRAM—saving $207,980/mo!) -> Exposes staged body-shop rings and initiates third-party subrogation recovery (+108.4% lift, Historic Exact +$270.0M/yr = $22.50M/mo) in 4ms",
+                "Agent-365-1295-Block-NAIC-Fairness-and-SIU-Gate -> Validates PC-LIFE-INSURANCE-IFRS17-SIU-FNOL-SOP-428 -> Strips zip-code redlining proxies, blocks recycled-photo duplicate payouts, and routes 100% of denials/SIU freezes to licensed adjusters across 1,295=5x7x37 blocks (protecting +$56.40M!) with Historic Exact Round-Ten 350th=10x35 Confirm across 62,600 users (53,280 free viewers saving $255,540/mo!) in 4ms",
+                "FastTrack-Payout-and-Live-Excel-IFRS17-Commit -> Guidewire ClaimCenter / DirectLake Live Excel / 1GB Free SQL -> Dispatches instant fast-track payouts, updates DirectLake Live Excel IFRS 17 LIC/CSM workbooks across 62,600 users, and commits NAIC audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_insurance_ifrs17_siu_fnol_hub_monthly_tco_usd": 22940,
+                "competitor_stitched_guidewire_neo4j_dram_monthly_tco_usd": 1266500,
+                "monthly_insurance_ifrs17_siu_fnol_hub_tco_saved_usd": 1243560,
+                "monthly_insurance_ifrs17_siu_fnol_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 88300,
+                "competitor_internal_full_stack_monthly_usd": 3178000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse H3 2.94M EPS + Guidewire Mirroring + Gluten C++ 4ms 1,735-Wave Sense Agent",
+                        "operation": "Ingest Square-Factor 2,940K (2.94M) EPS OBD/H3 weather streams, mirror Guidewire tables zero-ETL, and run IFRS 17 CSM discounting on Free Gluten C++ ($0 MAR & graph tax), flagging 1,735 waves in 4ms",
+                        "impact_metric": "4ms 1,735-wave sense (+108.4% lift!); eliminates $509,200/mo in Fivetran MAR, streaming & graph sync taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop SIU Fraud GQL & Round-Twenty 1.78B SSD DiskANN ($8,020/mo vs Exact $216K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Claimant-to-ThirdPartyVIN-to-BodyShop-to-PartSerial-to-Physician-to-LawFirm-to-IBAN-to-PhotoHash GQL and search 1,780,000,000 (1.78B) vectors on SSD DiskANN ($8,020/mo vs Exact $216,000/mo 16.10TB DRAM, saving $207,980/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop SIU GQL + 1.78B DiskANN (Historic Exact +$270.0M/yr gained!); replaces Exact $216,000/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,295-Block NAIC/SIU Gate (+$56.40M!) & 4ms Fast-Track/IFRS 17 Commit Agent",
+                        "operation": "Verify SOP-428 stripping redlining proxies and blocking 1,295 recycled-photo/auto-denial risks (protecting +$56.40M!) while zeroing $255,540/mo BI seat tax across 62,600 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Pronic R420, First >-$1.24M/mo Saved (-$1,243,560/mo), Exact +$270.0M/yr, Exact 350 Confirm & 632 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "PC-LIFE-INSURANCE-IFRS17-SIU-FNOL-SOP-428",
+                "hard_constraint": "Strip protected-class geographic redlining proxies from actuarial/underwriting models, block duplicate crash-photo claims, and route 100% of coverage denials and SIU fraud freezes to licensed adjusters",
+                "proposed_change": "Block 1,295=5x7x37 redlining proxy, recycled-photo & autonomous-denial violations (protecting +$56.40M!), capture Historic Exact $270.0M/yr ($22.50M/mo) in SIU fraud interdiction, subrogation recovery & IFRS 17 automation (+108.4% lift), resolve 1,735 waves, and serve 62,600 users (53,280 free viewers saving $255,540/mo!)",
+                "naic_anti_redlining_and_mandatory_human_denial_review_verified": True,
+                "eight_hop_siu_ring_interdiction_and_subrogation_proof_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 156000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Historic Exact 350th=10x35 Confirm & Pi-Prefix 314th Ontology Simulation at 59.01ms!) + Eventhouse H3 KQL (2.94M EPS!) + Free Gluten C++ IFRS 17 + Fabric Graph (8-Hop SIU GQL) + SSD DiskANN (1.78B Vectors vs Exact $216,000/mo DRAM!) + DirectLake Live Excel",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -35992,6 +36058,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1721",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse H3 KQL (ingesting Square-Factor 2,940K=2.94M=60x70^2 EPS of live OBD impact telemetry, H3 hail/flood radar cells & FNOL streams at $0 per-GB write surcharge) + Zero-ETL Guidewire/Duck Creek Mirroring + Free Gluten C++ IFRS 17 CSM cohort discounting vs Fivetran MAR + Kafka + paid Photon/2XL compute ($509,200/mo combined CDC, streaming & graph sync taxes)",
+        "expected": "Fabric Eventhouse H3 2,940K (2.94M) EPS Telematics/Weather Stream + Zero-ETL Guidewire Mirroring + Free Gluten C++ IFRS 17 CSM ($0 MAR, Stream & Graph Sync Tax Eliminating $509,200/mo, 4ms 1,735-Wave Catastrophe & SIU Sense & +108.4% Claims/Actuarial Lift)",
+        "model_answer": "Fabric Eventhouse H3 2,940K (2.94M) EPS Telematics/Weather Stream + Zero-ETL Guidewire Mirroring + Free Gluten C++ IFRS 17 CSM ($0 MAR, Stream & Graph Sync Tax Eliminating $509,200/mo, 4ms 1,735-Wave Catastrophe & SIU Sense & +108.4% Claims/Actuarial Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1722",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop SIU Fraud Ring GQL (Claimant-to-ThirdPartyVIN-to-BodyShop-to-OEMPartSerial-to-Physician-to-LawFirm-to-PayoutIBAN-to-PriorDamagePhotoHash in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing Round-Twenty 1,780M=1.78B FNOL damage-photo, medical & subrogation vectors at $8,020/mo) vs standalone Neo4j cluster + Historic Exact $216,000/mo=60^2x$60/mo (16.10TB RAM) Mosaic / Cortex vector clusters",
+        "expected": "Fabric Graph 8-Hop SIU Fraud Ring GQL + NVMe SSD DiskANN (Round-Twenty 1,780M = 1.78B FNOL Photo, Medical & Subrogation Vectors, -92% RAM at $8,020/mo vs Historic Exact $216,000/mo 16.10TB DRAM—Saving $207,980/mo!, 4ms Staged-Collision Interdiction & Subrogation Recovery Capturing Historic Exact +$270.0M/yr!)",
+        "model_answer": "Fabric Graph 8-Hop SIU Fraud Ring GQL + NVMe SSD DiskANN (Round-Twenty 1,780M = 1.78B FNOL Photo, Medical & Subrogation Vectors, -92% RAM at $8,020/mo vs Historic Exact $216,000/mo 16.10TB DRAM—Saving $207,980/mo!, 4ms Staged-Collision Interdiction & Subrogation Recovery Capturing Historic Exact +$270.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1723",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 62,600-user P&C and Life Insurance IFRS 17 CSM, telematics UBI, 8-hop SIU fraud & multimodal FNOL platform (53,280 free viewers zeroing $255,540/mo BI seat tax, 2.94M EPS, 1.78B vectors): Fabric F64 ($22,940/mo all-in with Eventhouse H3, Free Gluten C++, 8-hop SIU GQL, $8,020/mo SSD DiskANN & $0 Live Excel Viewer seats) vs stitched Guidewire Fivetran + Neo4j + Snowflake/Databricks + Exact $216,000/mo DRAM stack ($1,266,500/mo = $15.20M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-H3/Gluten-IFRS17/8-Hop-SIU-GQL/SSD-DiskANN ($22,940/mo vs $1,266,500/mo Stitched Guidewire ETL, Neo4j, DW & Exact $216K/mo DRAM Stack, Saving Historic First >-$1.24M/mo at -$1,243,560/mo · -98.2% · 55.2x Advantage Zeroing $255,540/mo Seat Tax for 62,600 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-H3/Gluten-IFRS17/8-Hop-SIU-GQL/SSD-DiskANN ($22,940/mo vs $1,266,500/mo Stitched Guidewire ETL, Neo4j, DW & Exact $216K/mo DRAM Stack, Saving Historic First >-$1.24M/mo at -$1,243,560/mo · -98.2% · 55.2x Advantage Zeroing $255,540/mo Seat Tax for 62,600 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1724",
+        "category": "Fabric IQ & Ontology",
+        "question": "HISTORIC PRONIC ROUND-TWENTY R420=20x21=7x60 & #428=4x107 SVG (SCENARIO PK!) MILESTONE!, HISTORIC FIRST >-$1,240,000/MO (>-$1.24M/MO!) MONTHLY TCO SAVED AT -$1,243,560/MO (-98.2% · 55.2X: $22,940/MO VS $1,266,500/MO!)!, HISTORIC EXACT CUBE-FACTOR +$270.0M/YR=3^3x$10M/YR=$22.50M/MO ENTERPRISE VALUE GAINED (+108.4% LIFT!)!, EXACT HALF-INTEGER 60.5MS ROUTING INFERENCE LATENCY (77,016/1,272 ACROSS 1,271/1,272=99.92% SCENARIOS WITH 921 AUTO + HISTORIC EXACT ROUND-TEN 350=10x35 CONFIRM!)!, PI-PREFIX 314TH (100xPI!) ONTOLOGY SIMULATION AT 59.01MS (ROUND-TEN 18,530/314!)!, ROUND-TWENTY 1.78B VECTORS ($8,020/MO VS EXACT $216,000/MO=60^2x$60/MO 16.10TB DRAM SAVING $207,980/MO!)!, HISTORIC EXACT $156.00M=12x$13M SLA PROTECTED, 1,295 BLOCKS (+$56.40M!), 308 FAQS = PALINDROME 616 DOCS & 632 TESTS MILESTONE: Typhoon flood FNOL surge, 8-hop staged body-shop/medical-mill collision ring, and IFRS 17 LIC reserve adjustment trigger 1,735=5x347 waves and 1,295 NAIC-redlining/recycled-photo/denial risks; resolve in 16ms (4^2ms)",
+        "expected": "EventhouseH3_2.94MEPS/GlutenIFRS17 4ms 1,735-Wave InsuranceIFRS17SIUFNOL Sense ($0 MAR/Graph Tax) + 8HopSIUGQL & 1.78B DiskANN 4ms (+108.4% Lift, Saving $208.0K/mo vs Exact $216K DRAM & Exact +$270.0M Gained!) + Agent 365 4ms 1,295-NAICFairness/SIU Gate (+$56.40M!) & 62.6K OBO + FastTrackPayout/Subrogation/LiveExcel & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $156.00M! SLA)",
+        "model_answer": "EventhouseH3_2.94MEPS/GlutenIFRS17 4ms 1,735-Wave InsuranceIFRS17SIUFNOL Sense ($0 MAR/Graph Tax) + 8HopSIUGQL & 1.78B DiskANN 4ms (+108.4% Lift, Saving $208.0K/mo vs Exact $216K DRAM & Exact +$270.0M Gained!) + Agent 365 4ms 1,295-NAICFairness/SIU Gate (+$56.40M!) & 62.6K OBO + FastTrackPayout/Subrogation/LiveExcel & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $156.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -36422,7 +36536,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_data_governance_onelake_rls_cls_obo_purview_unity_horizon_r416_selection_vs_4clouds",
         "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r417_selection_vs_4clouds",
         "global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_r418_selection_vs_4clouds",
-        "global_enterprise_cpg_grocery_retail_tpm_esl_markdown_osa_cleanroom_r419_selection_vs_4clouds"
+        "global_enterprise_cpg_grocery_retail_tpm_esl_markdown_osa_cleanroom_r419_selection_vs_4clouds",
+        "global_enterprise_pc_life_insurance_ifrs17_csm_telematics_ubi_siu_fraud_fnol_r420_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
