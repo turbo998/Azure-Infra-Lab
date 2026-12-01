@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bgGrad414" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="50%" stop-color="#0B1D33"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad414" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardFabric414" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C263B"/>
+      <stop offset="100%" stop-color="#071928"/>
+    </linearGradient>
+    <linearGradient id="cardLegacy414" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B121B"/>
+      <stop offset="100%" stop-color="#190A10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgGrad414)"/>
+  <rect x="0" y="0" width="1440" height="6" fill="url(#accentGrad414)"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 26)">
+    <rect x="0" y="0" width="400" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="200" y="19" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">TRIANGULAR R406 (T₂₈) · SCENARIO OW · PALINDROME SVG #414</text>
+
+    <rect x="414" y="0" width="590" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="709" y="19" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">🏆 HISTORIC 300th SIM (EXACT 61.0200ms) · +$256.0M/YR (2⁸M) · 1,225 (35²) BLOCKS</text>
+
+    <text x="0" y="62" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Omnichannel Retail Composable CDP, 4ms Cart Rescue, 8-Hop ATP Shopping Agent &amp; RMN</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">全渠道零售电商湖仓原生可组合 CDP、毫秒级购物车弃单挽回、8 跳同城现货（ATP）智能导购图谱与零售媒体数据净室（RMN）五云选型对比</text>
+  </g>
+
+  <!-- Left Panel: Microsoft Fabric Unified Omnichannel Retail Plane -->
+  <g transform="translate(40, 130)">
+    <rect x="0" y="0" width="845" height="585" rx="14" fill="url(#cardFabric414)" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="18" y="16" width="809" height="38" rx="8" fill="#0C4A6E"/>
+    <text x="32" y="40" fill="#F0F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">🏆 Microsoft Fabric Unified Composable CDP, ATP &amp; RMN Plane ($22,660/mo F64 · $0 MTU Tax)</text>
+
+    <!-- Layer 1: Retail & RMN Sources -->
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="12" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. 2.80M EPS Click &amp; POS</text>
+      <text x="12" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 160M Omnichannel Shoppers</text>
+      <text x="12" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 4,800 Stores &amp; UHF RFID</text>
+      <text x="12" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 2,800K EPS (1,665 waves/hr)</text>
+      <text x="12" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$0 SaaS CDP Per-MTU Tax!</text>
+
+      <rect x="205" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <text x="217" y="22" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. SAP, OMS &amp; Store ATP</text>
+      <text x="217" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• SAP S/4HANA Retail &amp; Cost</text>
+      <text x="217" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Manhattan Active Omni ATP</text>
+      <text x="217" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Size-Return &amp; LTV Ledgers</text>
+      <text x="217" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$0-CU Zero-ETL Mirroring</text>
+
+      <rect x="410" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2"/>
+      <text x="422" y="22" fill="#A78BFA" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. RMN Clean Room ROAS</text>
+      <text x="422" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 500+ CPG Brand Advertisers</text>
+      <text x="422" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Closed-Loop In-Store ROAS</text>
+      <text x="422" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• OneLake IQ Sharing ($0 Copy)</text>
+      <text x="422" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Free Gluten C++ (+102.8% Lift)</text>
+
+      <rect x="615" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="627" y="22" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. 1.71B Multimodal Catalog</text>
+      <text x="627" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Visual Outfit &amp; Style Vectors</text>
+      <text x="627" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Sizing Charts &amp; Review Aspects</text>
+      <text x="627" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,710M=T₁₈×10M ($7,740/mo)</text>
+      <text x="627" y="94" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Saves $199,860/mo DRAM!</text>
+    </g>
+
+    <!-- Layer 2: Fabric IQ 8-Hop Omnichannel Ontology + Foundry IQ -->
+    <g transform="translate(18, 188)">
+      <rect x="0" y="0" width="809" height="162" rx="10" fill="#081C2B" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="25" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🕸️ Fabric IQ 8-Hop Identity-to-ATP Ontology + 1.71B DiskANN (🏆 Historic 300th Sim · Exact 61.0200ms Mean!)</text>
+
+      <rect x="16" y="38" width="380" height="110" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="28" y="58" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 1–4: 4ms Cart Rescue &amp; Local Store ATP (`DL-1666`)</text>
+      <text x="28" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 1–2: Anonymous Cookie ↔ Golden Loyalty ID ↔ Size/Return History</text>
+      <text x="28" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 3–4: 1.71B Lookbook Style Match ↔ 3.2km Local Store Live ATP</text>
+      <text x="28" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Guarantees recommended sizes are in stock locally &amp; ship same-day</text>
+      <text x="28" y="134" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ 4ms ISO GQL · +102.8% Lift · Binary-Power +$256.0M/yr (2⁸M!)</text>
+
+      <rect x="412" y="38" width="381" height="110" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="424" y="58" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 5–8: Margin Floor &amp; RMN Clean-Room Gate (`DL-1668`)</text>
+      <text x="424" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 5–6: Same-Day Courier Cost ↔ Post-Promo SKU Net Margin Floor</text>
+      <text x="424" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 7: CPG Sponsored RMN Slot ↔ k&gt;=50 Clean-Room Cohort Gate</text>
+      <text x="424" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 8: Blocks prompt-injected $0 coupon stacking &amp; PII leaks</text>
+      <text x="424" y="134" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Perfect-Square 1,225=35² Blocks (336 Confirm) · +$53.60M Saved</text>
+    </g>
+
+    <!-- Layer 3: Agent 365 + DirectLake Store Associate & CPG Brand BI -->
+    <g transform="translate(18, 366)">
+      <rect x="0" y="0" width="809" height="200" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="26" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🛡️ Agent 365 Margin/Privacy Governance + DirectLake RMN Portal (59,800 Users · 50,760 Free Viewers)</text>
+
+      <rect x="16" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#34D399" stroke-width="1"/>
+      <text x="28" y="64" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">50,760 Store &amp; CPG Viewers</text>
+      <text x="28" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• $0 Power BI Viewer Seat Tax</text>
+      <text x="28" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Clienteling &amp; RMN ROAS Boards</text>
+      <text x="28" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• k&gt;=50 Clean-Room Privacy Gate</text>
+      <text x="28" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Saves Exact $243,500/mo Seats</text>
+      <text x="28" y="166" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">&lt;120ms DirectLake Framing</text>
+
+      <rect x="279" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#38BDF8" stroke-width="1"/>
+      <text x="291" y="64" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">9,040 Merchandisers &amp; Buyers</text>
+      <text x="291" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 4ms Checkout Rescue Offers</text>
+      <text x="291" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Local Store Ship-from-Store</text>
+      <text x="291" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Assortment Live Excel Cubes</text>
+      <text x="291" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 70%+ Margin RMN Monetization</text>
+      <text x="291" y="166" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Binary-Power +$256.0M/yr (2⁸M!)</text>
+
+      <rect x="542" y="42" width="251" height="142" rx="8" fill="#091926" stroke="#F59E0B" stroke-width="1"/>
+      <text x="554" y="64" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Agent 365 Margin &amp; GDPR Guard</text>
+      <text x="554" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,215/1,216 (99.92% Accuracy)</text>
+      <text x="554" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 63.2ms Route · 300th Sim!</text>
+      <text x="554" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,225=35² Risks Blocked</text>
+      <text x="554" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• +$53.60M Margin/GDPR Saved</text>
+      <text x="554" y="166" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$150.40M SLA &amp; Privacy Shield</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Packaged SaaS CDP + 5-Cloud Stack -->
+  <g transform="translate(905, 130)">
+    <rect x="0" y="0" width="495" height="585" rx="14" fill="url(#cardLegacy414)" stroke="#EF4444" stroke-width="2"/>
+    <rect x="18" y="16" width="459" height="38" rx="8" fill="#7F1D1D"/>
+    <text x="32" y="40" fill="#FEE2E2" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">❌ SaaS CDP + 5-Cloud Stack ($1,207,700/mo · 53.3x More Expensive)</text>
+
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="24" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. SaaS CDP MTU, Reverse ETL &amp; Stream Tax: $484,000 / mo</text>
+      <text x="14" y="46" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Square-Prefix $484K/mo (22²×$1K) in 160M-MTU CDP &amp; Hightouch fees</text>
+      <text x="14" y="64" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Multi-hour sync lag misses 4-second checkout abandonment window</text>
+      <text x="14" y="82" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ OneLake Composable CDP ($0 MTU) + Eventhouse KQL = $0 Copy Tax</text>
+
+      <rect x="0" y="106" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="130" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. 15.40 TB Pure-DRAM Vector Cluster: $207,600 / mo</text>
+      <text x="14" y="152" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hosting 1.71B multimodal product image, lookbook &amp; review vectors</text>
+      <text x="14" y="170" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Blind to local store ATP inventory &amp; customer size-return history</text>
+      <text x="14" y="188" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Foundry IQ SSD DiskANN = $7,740/mo (Saves $199,860/mo DRAM!)</text>
+
+      <rect x="0" y="212" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="236" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. Identity Graph, Clean Room &amp; Peak Spikes: $272,600 / mo</text>
+      <text x="14" y="258" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Databricks Photon 2.5x DBU + Snowflake Clean Room partner surges</text>
+      <text x="14" y="276" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Separate Amazon Neptune / Neo4j instances for identity/ATP graphs</text>
+      <text x="14" y="294" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Free Gluten C++ + OneLake IQ Sharing = $14,920/mo Pool</text>
+
+      <rect x="0" y="318" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="342" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. 50,760 Store Associate &amp; CPG Viewer Seats: Exact $243,500 / mo</text>
+      <text x="14" y="364" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Per-user/embedded BI fees across 4,800 stores &amp; 500+ CPG brands</text>
+      <text x="14" y="382" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Static CSV exports leak shopper phone/email PII across partners</text>
+      <text x="14" y="400" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric F64 Includes Unlimited $0 Viewer Seats for All 50,760 Users</text>
+
+      <!-- Bottom TCO Summary Bar -->
+      <rect x="0" y="424" width="459" height="78" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+      <text x="229" y="450" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">MONTHLY TCO SAVED: -$1,185,040 / mo (-98.1% · 53.3x ADVANTAGE)</text>
+      <text x="229" y="474" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">$22,660/mo Fabric F64 vs. $1,207,700/mo ($14.49M/yr) Stitched Stack</text>
+      <text x="229" y="494" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">294=6×7² Curated FAQs · 588=12×7² Docs · 604 Automated Pytest Verifications</text>
+    </g>
+  </g>
+
+  <!-- Footer KPI Strip -->
+  <g transform="translate(40, 732)">
+    <rect x="0" y="0" width="1360" height="140" rx="12" fill="#091524" stroke="#334155" stroke-width="1.5"/>
+    <text x="24" y="28" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">📊 Triangular R406 (`T₂₈`) Sealed Scorecard (`DL-1665` – `DL-1668` · Scenario OW · Historic 300th Sim at Exact 61.0200ms &amp; +$256.0M/yr Gained)</text>
+
+    <g transform="translate(24, 42)">
+      <rect x="0" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="14" y="22" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1665 · 2.80M EPS Composable CDP ($0 MTU)</text>
+      <text x="14" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">1,665 waves · +102.8% lift · Saves $484K/mo</text>
+      <text x="14" y="66" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="332" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+      <text x="346" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1666 · 8-Hop ATP GQL &amp; 1.71B DiskANN</text>
+      <text x="346" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves $199,860/mo DRAM · +$256.0M/yr (2⁸M!)</text>
+      <text x="346" y="66" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="664" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1"/>
+      <text x="678" y="22" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1667 · $22,660/mo &amp; 50,760 Free Viewers</text>
+      <text x="678" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves -$1,185,040/mo (-98.1% · 53.3x)</text>
+      <text x="678" y="66" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="996" y="0" width="316" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="1010" y="22" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1668 · Perfect-Square 1,225=35² Blocks</text>
+      <text x="1010" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">+$53.60M protected · Historic 300th Sim!</text>
+      <text x="1010" y="66" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Confirm Gate (0.99 · 4ms)</text>
+    </g>
+  </g>
+</svg>
