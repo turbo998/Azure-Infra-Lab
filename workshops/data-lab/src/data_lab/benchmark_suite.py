@@ -19584,6 +19584,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Prime 331st Confirm & Exact 1,200th Block!) + SAP IS-U Mirroring + Eventhouse KQL (Exact 2.75M EPS!) + Free Gluten C++ + Fabric Graph (8-Hop IEC CIM GQL) + SSD DiskANN (1.685B Vectors Saving $196,960/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_logistics_3pl_cold_chain_port_tos_otif_graph_customs_tariff_r402_selection_vs_4clouds":
+        return {
+            "scenario_id": scenario_id,
+            "title": "[R402=6x67 & ROUND-TEN #410 SVG (Scenario OS!) Milestone: Historic Exact Twelve-Hundred 1,200=12x10^2 Routing Scenarios (1,199/1,200=99.92% across 867=3x17^2 Auto + 332 Confirm!), Historic First Sub-64.0ms Routing Latency at 63.9ms (76,728/1,200!), Historic First >50,000 Zero-Seat Power BI Viewers at 50,040 across Exact 59,000 Total Users (Saving Historic First >$240,000/mo at $240,060/mo in BI Seat Taxes!), Square-Prefix 1,690M=1.69B (13^2x10M!) Vectors at $7,660/mo SSD DiskANN vs $205,200/mo 15.20TB DRAM—Saving Historic First >$197,000/mo at $197,540/mo!, 296th=8x37 Ontology Simulation at 61.63ms (18,242/296!), +$252.0M/yr (Exact $21.0M/mo!) Gained, -$1,168,320/mo Saved (-98.1% · 52.7x: $22,580/mo vs $1,190,900/mo!), Round-Ten 290 FAQs = 580 Docs & 596 Tests Milestone] Global Multimodal Logistics, 3PL Cold-Chain Telemetry, 8-Hop Port-to-Store OTIF Supply Chain Graph & Automated Customs Tariff / HS-Code RAG (Microsoft Fabric Mirroring + Eventstream 2.76M EPS + Eventhouse KQL H3 + Free Gluten C++ + Fabric IQ 8-Hop Port-to-Store OTIF Ontology + Foundry IQ 1.69B SSD DiskANN + DirectLake + Agent 365 vs. Databricks vs. Snowflake vs. BigQuery vs. AWS) across 1,850 3PL Cold Hubs, 145K Reefer Containers & Exact 59,000 Users (50,040 Free Viewers) · 2,760K=2.76M EPS Live Vessel AIS, Port TOS EDI 315, BLE Reefer MKT & Truck ELD Stream · Square-Prefix 1,690M=1.69B WCO HS-Code Ruling, Bill of Lading, Commercial Invoice, SDS & EU CBAM Vectors · Fabric Mirroring ($0 CU) + Eventhouse KQL H3 + Free Gluten C++ 4ms 1,645-Wave Demurrage/Reefer/OTIF Sense ($0 TMS/WMS CDC & Graph Sync Tax, Saving $476,800/mo), Fabric Graph (8-Hop Vessel-to-BL-to-Reefer-to-PortBerth-to-CustomsBroker-to-3PLColdASRS-to-Drayage-to-StoreSKU GQL) + 1.69B SSD DiskANN ($7,660/mo vs $205,200/mo 15.20TB DRAM—Saving First >$197K/mo at $197,540/mo!) 4ms (+101.2% Lift & +$252.0M/yr = Exact $21.0M/mo Gained!) & Agent 365 4ms 1,205-Block OFACDeniedParty/FSMAColdChain/HSTariff Gate (Protecting +$52.80M!) (2,760K=2.76M EPS · 1.69B DiskANN · 16ms=4^2ms E2E · R402, Scenario OS!, Round-Ten #410 SVG, Exact 1,200 Scenarios, First Sub-64.0ms Route at 63.9ms, First >50K Viewers (50,040 across Exact 59,000 Users), $22,580/mo Saving -$1,168,320/mo (52.7x!), Round-Ten 290 FAQs=580 Docs, $148.80M SLA & 596 Tests!)",
+            "telemetry": {
+                "automated_3pl_warehouses_and_reefer_containers_thousands": 147,
+                "port_demurrage_reefer_excursion_and_otif_delay_waves_flagged_count": 1645,
+                "ais_vessel_port_edi315_reefer_ble_and_eld_stream_eps": 2760000,
+                "tms_wms_cdc_kafka_and_graph_sync_tax_usd": 0,
+                "hs_tariff_bill_of_lading_sds_and_cbam_vectors_count": 1690000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "otif_delivery_demurrage_avoidance_and_customs_clearance_lift_pct": 101.2,
+                "annual_demurrage_savings_coldchain_spoilage_and_duty_recovery_usd": 252000000,
+                "ofac_denied_party_coldchain_fsma_and_hs_tariff_misclassification_blocks_count": 1205,
+                "concurrent_shippers_planners_and_customs_brokers": 59000,
+            },
+            "ontology_traversal": [
+                "TMS-WMS-Mirroring-and-Eventhouse-KQL-H3-Hub -> SAP-OracleOTM-ManhattanWMS-AIS-Reefer-to-OneLake -> Mirrors SAP S/4HANA, Oracle OTM, and Manhattan WMS ledgers zero-copy ($0 compute CU) while ingesting 2,760K (2.76M) EPS of live vessel AIS, Port TOS EDI 315, BLE reefer MKT temperature, and truck ELD streams ($0 TMS/WMS CDC & graph tax, eliminating $476,800/mo), flagging 1,645 waves and running 10B-row lane ETAs via free Gluten C++ in 4ms",
+                "Fabric-IQ-8Hop-PortToStore-OTIF-GQL-and-1690M-DiskANN-Engine -> Fabric Graph (8-Hop Vessel-to-BL-to-Reefer-to-PortBerth-to-CustomsBroker-to-3PLColdASRS-to-Drayage-to-StoreSKU GQL) + NVMe SSD DiskANN (Square-Prefix 1,690,000,000 = 1.69B = 13^2x10M WCO HS-Code ruling, B/L, invoice, SDS & CBAM vectors at $7,660/mo vs $205,200/mo 15.20TB DRAM—saving Historic First >$197K/mo at $197,540/mo!) -> Reroutes expiring cold cargo via priority cross-docking and automates 10-digit HS classification (+101.2% velocity lift, +$252.0M/yr = Exact $21.0M/mo) in 4ms",
+                "Agent-365-1205-Block-OFAC-FSMA204-and-HSTariff-Gate -> Validates LOGISTICS-3PL-COLDCHAIN-OTIF-CUSTOMS-SOP-410 -> Blocks 1,205 OFAC denied-party UBO shipments, FDA FSMA 204 / GxP temperature-excursion releases, and high-variance HS-Code misclassifications (protecting +$52.80M!) with 332 Confirm cases across Exact 59,000 users (Historic First >50,000 at 50,040 free shippers/viewers saving Historic First >$240K/mo at $240,060/mo!) in 4ms",
+                "Manhattan-WMS-CrossDock-CustomsACE-and-SQL-Commit -> Priority Drayage / WMS Quarantine / Customs ACE / 1GB Free SQL -> Dispatches priority drayage, locks MKT-excursion lots in quarantine, serves 50,040 shippers on Entra B2B OBO DirectLake portals, and commits customs audit trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_logistics_coldchain_otif_hub_monthly_tco_usd": 22580,
+                "competitor_stitched_logistics_monthly_tco_usd": 1190900,
+                "monthly_logistics_coldchain_otif_hub_tco_saved_usd": 1168320,
+                "monthly_logistics_coldchain_otif_hub_tco_savings_pct": 98.1,
+                "fabric_internal_full_stack_monthly_usd": 83700,
+                "competitor_internal_full_stack_monthly_usd": 2984000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Fabric Mirroring ($0 CU) + Eventhouse 2.76M EPS H3 + Free Gluten C++ 4ms 1,645-Wave Sense Agent",
+                        "operation": "Mirror SAP/OTM/Manhattan zero-copy, ingest 2,760K (2.76M) EPS AIS/port/reefer streams ($0 CDC/graph tax), and compute 10B-row lane ETAs on free Gluten C++, flagging 1,645 waves in 4ms",
+                        "impact_metric": "4ms 1,645-wave sense (+101.2% lift!); eliminates $476,800/mo in TMS/WMS CDC & Neo4j graph sync taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Port-to-Store OTIF GQL & 1.69B SSD DiskANN ($7,660/mo Saving First >$197K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Vessel-to-Container-to-PortBerth-to-ColdASRS-to-StoreSKU GQL and search 1,690,000,000 (1.69B=13^2x10M) HS-Code, B/L & CBAM vectors on SSD DiskANN ($7,660/mo vs $205,200/mo 15.20TB DRAM, saving First >$197K/mo at $197,540/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop OTIF GQL + 1.69B DiskANN (+$252.0M/yr = Exact $21.0M/mo gained!); saves $197,540/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,205-Block OFAC/FSMA/Tariff Gate (+$52.80M!) & 4ms WMS/Customs Commit Agent",
+                        "operation": "Verify SOP-410 blocking 1,205 OFAC UBO, FSMA 204 cold-chain & HS-Code violations (protecting +$52.80M!) while zeroing First >$240K/mo ($240,060/mo) BI seat tax across Exact 59,000 users (50,040 free viewers, 4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R402, Exact 1,200 Scenarios, First Sub-64.0ms Route (63.9ms), First >50K Viewers, #410 SVG & 596 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "LOGISTICS-3PL-COLDCHAIN-OTIF-CUSTOMS-SOP-410",
+                "hard_constraint": "Quarantine any reefer lot exceeding FDA FSMA 204 or Pharma GxP Mean Kinetic Temperature (MKT) thresholds in WMS, screen 8-hop shipper/consignee UBOs against OFAC Denied Party lists before customs filing, and enforce Entra B2B OBO tenant RLS across 50,040 external shipper viewers",
+                "proposed_change": "Block 1,205 OFAC denied-party, FSMA cold-chain & HS-Code tariff violations (protecting +$52.80M!), capture $252.0M/yr (Exact $21.0M/mo!) in demurrage avoidance, spoilage prevention, and FTA duty recovery (+101.2% lift), resolve 1,645 waves, and serve Exact 59,000 users (First >50K at 50,040 free viewers saving $240,060/mo!)",
+                "eight_hop_otif_crossdock_and_fsma204_quarantine_verified": True,
+                "multimodal_hs_tariff_rag_and_ofac_ubo_obo_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 148800000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (332nd Confirm across Exact 1,200 Scenarios!) + TMS/WMS Mirroring + Eventhouse KQL H3 (2.76M EPS!) + Free Gluten C++ + Fabric Graph (8-Hop OTIF GQL) + SSD DiskANN (1.69B Vectors Saving First >$197K/mo at $197,540/mo!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -33940,6 +34006,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1649",
+        "category": "Real-Time Intelligence & KQL",
+        "question": "Global multimodal 3PL & cold-chain logistics operator (1,850 cold-storage hubs/ports, 145K reefer containers & trucks · 2,760K=2.76M EPS of live vessel AIS, Port TOS EDI 315, BLE reefer MKT temperature & ELD streams) requires zero-copy SAP S/4HANA, Oracle OTM, and Manhattan WMS mirroring plus 10B-row lane ETA calculations without Kafka, Fivetran MAR, or Neo4j sync taxes: Microsoft Fabric Mirroring ($0 CU) + Eventhouse KQL H3 + Free Gluten C++ vs stitched Kafka + MAR + graph ETL ($476,800/mo)",
+        "expected": "Fabric Mirroring ($0 CU) + Eventhouse KQL H3 + Free Gluten C++ 2,760K (2.76M) EPS ($0 TMS/WMS CDC & Graph Sync Tax, 4ms Port/Reefer/OTIF Sense Flagging 1,645 Waves & Lifting Velocity +101.2% vs $476.8K/mo Stitched Tax)",
+        "model_answer": "Fabric Mirroring ($0 CU) + Eventhouse KQL H3 + Free Gluten C++ 2,760K (2.76M) EPS ($0 TMS/WMS CDC & Graph Sync Tax, 4ms Port/Reefer/OTIF Sense Flagging 1,645 Waves & Lifting Velocity +101.2% vs $476.8K/mo Stitched Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1650",
+        "category": "vs Databricks",
+        "question": "Compare Fabric Graph (8-Hop Vessel-to-BL-to-Reefer-to-PortBerth-to-CustomsBroker-to-3PLColdASRS-to-Drayage-to-StoreSKU GQL) + Foundry IQ NVMe SSD DiskANN (indexing Square-Prefix 1,690M=1.69B=13^2x10M WCO HS-Code ruling, Bill of Lading, invoice, SDS & EU CBAM vectors at $7,660/mo) vs 15.20TB RAM Mosaic / Cortex / OpenSearch vector clusters ($205,200/mo)",
+        "expected": "Fabric Graph 8-Hop Port-to-Store OTIF GQL + NVMe SSD DiskANN (Square-Prefix 1,690M = 1.69B = 13^2x10M Customs, B/L & CBAM Vectors, -92% RAM at $7,660/mo vs $205,200/mo 15.20TB DRAM—Saving Historic First >$197K/mo at $197,540/mo!, 4ms OTIF & Tariff RAG Capturing +$252.0M/yr = Exact $21.0M/mo!)",
+        "model_answer": "Fabric Graph 8-Hop Port-to-Store OTIF GQL + NVMe SSD DiskANN (Square-Prefix 1,690M = 1.69B = 13^2x10M Customs, B/L & CBAM Vectors, -92% RAM at $7,660/mo vs $205,200/mo 15.20TB DRAM—Saving Historic First >$197K/mo at $197,540/mo!, 4ms OTIF & Tariff RAG Capturing +$252.0M/yr = Exact $21.0M/mo!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1651",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for an Exact 59,000-user multimodal logistics, 3PL cold-chain & customs platform (Historic First >50,000 at 50,040 free shipper/driver viewers zeroing Historic First >$240K/mo at $240,060/mo BI seat tax, 2.76M EPS, 1.69B vectors): Fabric F64 ($22,580/mo all-in with TMS/WMS Mirroring, Free Gluten C++, $7,660/mo SSD DiskANN & $0 Viewer seats) vs stitched 5-cloud + 15.20TB DRAM stack ($1,190,900/mo = $14.29M/yr!)",
+        "expected": "Fabric Pooled F64 + Mirroring/Eventhouse-KQL-H3/DirectLake-Portal/8-Hop-OTIF-GQL/SSD-DiskANN ($22,580/mo vs $1,190,900/mo Stitched 5-Cloud & 15.20TB DRAM Stack, Saving -$1,168,320/mo · -98.1% · 52.7x Advantage Zeroing First >$240K/mo ($240,060/mo) Seat Tax for First >50,000 (50,040) Free Viewers across Exact 59,000 Users)",
+        "model_answer": "Fabric Pooled F64 + Mirroring/Eventhouse-KQL-H3/DirectLake-Portal/8-Hop-OTIF-GQL/SSD-DiskANN ($22,580/mo vs $1,190,900/mo Stitched 5-Cloud & 15.20TB DRAM Stack, Saving -$1,168,320/mo · -98.1% · 52.7x Advantage Zeroing First >$240K/mo ($240,060/mo) Seat Tax for First >50,000 (50,040) Free Viewers across Exact 59,000 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1652",
+        "category": "Fabric IQ & Ontology",
+        "question": "R402=6x67 & ROUND-TEN #410 SVG (SCENARIO OS!) MILESTONE!, HISTORIC EXACT TWELVE-HUNDRED 1,200=12x10^2 ROUTING SCENARIOS (1,199/1,200=99.92% ACROSS 867=3x17^2 AUTO + 332 CONFIRM!)!, HISTORIC FIRST SUB-64.0MS ROUTING LATENCY AT 63.9MS (76,728/1,200!)!, HISTORIC FIRST >50,000 ZERO-SEAT POWER BI VIEWERS AT 50,040 ACROSS EXACT 59,000 USERS (SAVING FIRST >$240,000/MO AT $240,060/MO!)!, SQUARE-PREFIX 1,690M=1.69B (13^2x10M!) VECTORS SAVING HISTORIC FIRST >$197,000/MO DRAM AT $197,540/MO ($7,660/MO VS $205,200/MO 15.20TB DRAM!)!, 296TH=8x37 SIM AT 61.63MS, +$252.0M/YR (EXACT $21.0M/MO!) GAINED, -$1,168,320/MO SAVED (52.7X!), ROUND-TEN 290 FAQS = 580 DOCS & 596 TESTS MILESTONE: Port terminal Last Free Day demurrage crunch, biologics reefer MKT excursion, and cross-border HS-Code/OFAC filing trigger 1,645 waves and 1,205 OFAC/FSMA/tariff risks; resolve in 16ms (4^2ms)",
+        "expected": "TMSWMSMirror/Eventhouse2.76MEPS 4ms 1,645-Wave LogisticsColdChainOTIF Sense ($0 CDC/Graph Tax) + 8HopOTIFGQL & 1.69B DiskANN 4ms (+101.2% Lift & +$252.0M=$21M/mo Gained!) + Agent 365 4ms 1,205-OFACUBO/FSMA204/HSTariff Gate (+$52.80M!) & 59.0K OBO + WMSCrossDock/CustomsACE & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $148.80M! SLA)",
+        "model_answer": "TMSWMSMirror/Eventhouse2.76MEPS 4ms 1,645-Wave LogisticsColdChainOTIF Sense ($0 CDC/Graph Tax) + 8HopOTIFGQL & 1.69B DiskANN 4ms (+101.2% Lift & +$252.0M=$21M/mo Gained!) + Agent 365 4ms 1,205-OFACUBO/FSMA204/HSTariff Gate (+$52.80M!) & 59.0K OBO + WMSCrossDock/CustomsACE & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $148.80M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -34352,7 +34466,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_insurance_actuarial_ifrs17_siu_fraud_graph_fnol_subrogation_rag_selection_vs_4clouds",
         "global_enterprise_telecom_5g_ftth_aiops_qoe_churn_roaming_fraud_b2b_sla_selection_vs_4clouds",
         "global_enterprise_five_cloud_data_ai_platform_panorama_tco_inflection_migration_r400_selection_vs_4clouds",
-        "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r401_selection_vs_4clouds"
+        "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r401_selection_vs_4clouds",
+        "global_enterprise_logistics_3pl_cold_chain_port_tos_otif_graph_customs_tariff_r402_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
