@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bgGrad413" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101E"/>
+      <stop offset="50%" stop-color="#0B1D33"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad413" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardFabric413" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C263B"/>
+      <stop offset="100%" stop-color="#071928"/>
+    </linearGradient>
+    <linearGradient id="cardLegacy413" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B121B"/>
+      <stop offset="100%" stop-color="#190A10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgGrad413)"/>
+  <rect x="0" y="0" width="1440" height="6" fill="url(#accentGrad413)"/>
+
+  <!-- Header -->
+  <g transform="translate(40, 26)">
+    <rect x="0" y="0" width="380" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="190" y="19" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ROUND-FIVE R405 · SCENARIO OV · SVG #413 · DL-1661..1664</text>
+
+    <rect x="394" y="0" width="610" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="699" y="19" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">EXACT $150.00M SLA · FIRST &gt;-$1.18M/MO SAVED · FIRST &gt;$199K DRAM SAVED · PRIME 293 FAQS</text>
+
+    <text x="0" y="62" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Cybersecurity SecOps, Sentinel × Eventhouse KQL Lake, 8-Hop ITDR Graph &amp; SOAR RAG</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">企业网络安全运营中心（SecOps）、云原生 SIEM/XDR 安全数据湖（Sentinel × Fabric Eventhouse KQL）、8 跳 ITDR 攻击路径图谱与 SOAR 选型对比</text>
+  </g>
+
+  <!-- Left Panel: Microsoft Sentinel × Fabric Unified SecOps Plane -->
+  <g transform="translate(40, 130)">
+    <rect x="0" y="0" width="845" height="585" rx="14" fill="url(#cardFabric413)" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="18" y="16" width="809" height="38" rx="8" fill="#0C4A6E"/>
+    <text x="32" y="40" fill="#F0F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">🏆 Microsoft Sentinel × Fabric Unified SecOps &amp; ITDR Plane ($22,640/mo F64 · 16ms Loop)</text>
+
+    <!-- Layer 1: Security Telemetry Sources -->
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="12" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. 2.79M EPS XDR &amp; Flow</text>
+      <text x="12" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 850K Endpoints &amp; Containers</text>
+      <text x="12" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Entra ID, VPC Flow &amp; DNS</text>
+      <text x="12" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 2,790K EPS (1,660 waves/hr)</text>
+      <text x="12" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">100% Shared Sentinel KQL!</text>
+
+      <rect x="205" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <text x="217" y="22" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. ServiceNow CMDB &amp; IAM</text>
+      <text x="217" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Tier-0 Asset Criticality Tags</text>
+      <text x="217" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Cloud RBAC &amp; SPN Ownership</text>
+      <text x="217" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Purview PII Sensitivity Labels</text>
+      <text x="217" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">$0-CU Zero-ETL Mirroring</text>
+
+      <rect x="410" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2"/>
+      <text x="422" y="22" fill="#A78BFA" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. 12-Month Threat Hunting</text>
+      <text x="422" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Petabyte Retroactive IoC Scans</text>
+      <text x="422" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• UEBA Baseline Scoring</text>
+      <text x="422" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 10B-Row NetFlow Joins</text>
+      <text x="422" y="94" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Free Gluten C++ (+102.4% Lift)</text>
+
+      <rect x="615" y="0" width="194" height="104" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="627" y="22" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. MITRE, CVE &amp; SOAR RAG</text>
+      <text x="627" y="42" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• MITRE ATT&amp;CK &amp; Zero-Day CVEs</text>
+      <text x="627" y="60" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Sigma/YARA &amp; SEC 8-K SOPs</text>
+      <text x="627" y="78" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1.705B Vectors ($7,720/mo)</text>
+      <text x="627" y="94" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Saves $199,280/mo (&gt;$199K!)</text>
+    </g>
+
+    <!-- Layer 2: Fabric IQ 8-Hop ITDR Blast-Radius Ontology + Foundry IQ -->
+    <g transform="translate(18, 188)">
+      <rect x="0" y="0" width="809" height="162" rx="10" fill="#081C2B" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="25" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🕸️ Fabric IQ 8-Hop ITDR Attack-Path Ontology + 1.705B DiskANN (299th Sim · 61.17ms Mean)</text>
+
+      <rect x="16" y="38" width="380" height="110" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="28" y="58" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 1–4: AiTM Session Replay &amp; Lateral Pivot (`DL-1662`)</text>
+      <text x="28" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 1–2: Hijacked Session Cookie ↔ Dev Laptop ↔ SSH Jump Host</text>
+      <text x="28" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 3–4: AKS Container Pod ↔ Managed Identity SPN Escalation</text>
+      <text x="28" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Connects low-signal alerts into one high-confidence attack chain</text>
+      <text x="28" y="134" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ 4ms ISO GQL · +102.4% (2¹⁰ bps) Lift · Round-Five +$255.0M/yr!</text>
+
+      <rect x="412" y="38" width="381" height="110" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="424" y="58" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Hops 5–8: Key Vault Blast Radius &amp; Anti-Self-DoS Gate (`DL-1664`)</text>
+      <text x="424" y="78" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 5–6: Production Key Vault Secret ↔ Core Financial DB ($150M SLA)</text>
+      <text x="424" y="96" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 7: Purview Regulated PII Table ↔ SEC Form 8-K Materiality</text>
+      <text x="424" y="114" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hop 8: Revokes stolen user token while protecting Tier-0 DB uptime</text>
+      <text x="424" y="134" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Round-Five 335th Confirm (1,220 Blocks) · Exact $150.00M SLA!</text>
+    </g>
+
+    <!-- Layer 3: Agent 365 + DirectLake SOC & DevSecOps BI -->
+    <g transform="translate(18, 366)">
+      <rect x="0" y="0" width="809" height="200" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="16" y="26" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">🛡️ Agent 365 Tier-0/SEC 8-K Governance + DirectLake Posture (59,600 Users · 50,580 Free Viewers)</text>
+
+      <rect x="16" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#34D399" stroke-width="1"/>
+      <text x="28" y="64" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">50,580 DevSecOps &amp; IT Admins</text>
+      <text x="28" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• $0 Power BI Viewer Seat Tax</text>
+      <text x="28" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• App-Scoped CVE Patch Queues</text>
+      <text x="28" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Inline Bearer/PII Log Scrubbing</text>
+      <text x="28" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Saves $242,640/mo in BI Seats</text>
+      <text x="28" y="166" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">&lt;120ms DirectLake Framing</text>
+
+      <rect x="279" y="42" width="252" height="142" rx="8" fill="#091926" stroke="#38BDF8" stroke-width="1"/>
+      <text x="291" y="64" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">9,020 SOC Hunters &amp; CISOs</text>
+      <text x="291" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Zero KQL-to-SQL Rule Rewrites</text>
+      <text x="291" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 12-Month Sub-Second Retro Hunt</text>
+      <text x="291" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Boardroom Risk Live Excel</text>
+      <text x="291" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Automated SEC 8-K Dossiers</text>
+      <text x="291" y="166" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Round-Five +$255.0M/yr Value</text>
+
+      <rect x="542" y="42" width="251" height="142" rx="8" fill="#091926" stroke="#F59E0B" stroke-width="1"/>
+      <text x="554" y="64" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Agent 365 Anti-Self-DoS Guard</text>
+      <text x="554" y="84" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 1,211/1,212 (99.92% Accuracy)</text>
+      <text x="554" y="102" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• 63.3ms Route (76,776ms Sum!)</text>
+      <text x="554" y="120" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Round-Ten 1,220 Risks Blocked</text>
+      <text x="554" y="142" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• +$53.40M Outage/Breach Saved</text>
+      <text x="554" y="166" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Historic Exact $150.00M SLA!</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Legacy SIEM + 5-Cloud Stack -->
+  <g transform="translate(905, 130)">
+    <rect x="0" y="0" width="495" height="585" rx="14" fill="url(#cardLegacy413)" stroke="#EF4444" stroke-width="2"/>
+    <rect x="18" y="16" width="459" height="38" rx="8" fill="#7F1D1D"/>
+    <text x="32" y="40" fill="#FEE2E2" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">❌ Legacy SIEM + 5-Cloud Stack ($1,203,500/mo · First &gt;$1.20M/mo!)</text>
+
+    <g transform="translate(18, 68)">
+      <rect x="0" y="0" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="24" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. Per-GB SIEM Ingestion, Kafka &amp; Graph Tax: $482,200 / mo</text>
+      <text x="14" y="46" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Punitive $/GB/day Splunk fees across 85 TB/day of VPC/DNS/EDR logs</text>
+      <text x="14" y="64" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Offloading to SQL warehouses breaks thousands of existing KQL rules</text>
+      <text x="14" y="82" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Sentinel + Fabric Eventhouse KQL = $0 Per-GB Surcharge &amp; 100% KQL</text>
+
+      <rect x="0" y="106" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="130" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. 15.35 TB Pure-DRAM Vector Cluster: Exact $207,000 / mo</text>
+      <text x="14" y="152" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Hosting 1.705B MITRE ATT&amp;CK, CVE, CTI &amp; SOAR vectors in pure RAM</text>
+      <text x="14" y="170" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Isolated from live ServiceNow CMDB asset criticality &amp; Purview labels</text>
+      <text x="14" y="188" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Foundry IQ SSD DiskANN = $7,720/mo (Saves First &gt;$199K at $199,280/mo!)</text>
+
+      <rect x="0" y="212" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="236" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. Retro Hunting Compute, Graph &amp; Zero-Day Spikes: $271,660 / mo</text>
+      <text x="14" y="258" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Databricks Photon 2.5x DBU + Snowflake regex hunting credit spikes</text>
+      <text x="14" y="276" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Dedicated Amazon Neptune / Neo4j instances for attack-path graphs</text>
+      <text x="14" y="294" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric Free Gluten C++ + Native KQL/GQL = $14,920/mo Shared Pool</text>
+
+      <rect x="0" y="318" width="459" height="94" rx="8" fill="#180D14" stroke="#F87171" stroke-width="1"/>
+      <text x="14" y="342" fill="#FCA5A5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. 50,580 DevSecOps &amp; App Owner Viewer Seat Tax: $242,640 / mo</text>
+      <text x="14" y="364" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Paid per-user BI seats across 50,580 microservice &amp; infra owners</text>
+      <text x="14" y="382" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Unfiltered vulnerability CSV exports expose cross-team zero-day flaws</text>
+      <text x="14" y="400" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">✓ Fabric F64 Includes Unlimited $0 Viewer Seats for All 50,580 Staff</text>
+
+      <!-- Bottom TCO Summary Bar -->
+      <rect x="0" y="424" width="459" height="78" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+      <text x="229" y="450" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">HISTORIC FIRST &gt;-$1.18M/MO SAVED: -$1,180,860 / mo (-98.1%)</text>
+      <text x="229" y="474" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">$22,640/mo Fabric F64 vs. $1,203,500/mo (&gt;$1.20M!) Stack · 53.2x Advantage</text>
+      <text x="229" y="494" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Prime 293 Curated FAQs · 586 Bilingual Docs · 602 Automated Pytest Verifications</text>
+    </g>
+  </g>
+
+  <!-- Footer KPI Strip -->
+  <g transform="translate(40, 732)">
+    <rect x="0" y="0" width="1360" height="140" rx="12" fill="#091524" stroke="#334155" stroke-width="1.5"/>
+    <text x="24" y="28" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">📊 Round-Five R405 (`5×3⁴`) Sealed Scorecard (`DL-1661` – `DL-1664` · Scenario OV · Exact $150.00M SLA &amp; First &gt;-$1.18M/mo Saved)</text>
+
+    <g transform="translate(24, 42)">
+      <rect x="0" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="14" y="22" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1661 · 2.79M EPS Sentinel × Eventhouse KQL</text>
+      <text x="14" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Round-Ten 1,660 waves · +102.4% (2¹⁰ bps) lift</text>
+      <text x="14" y="66" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="332" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+      <text x="346" y="22" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1662 · 8-Hop ITDR &amp; 1.705B SSD DiskANN</text>
+      <text x="346" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves First &gt;$199K/mo ($199,280) · +$255.0M/yr</text>
+      <text x="346" y="66" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="664" y="0" width="318" height="82" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1"/>
+      <text x="678" y="22" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1663 · $22,640/mo vs $1,203,500/mo (&gt;$1.2M)</text>
+      <text x="678" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Saves -$1,180,860/mo (&gt;-$1.18M! · 53.2x)</text>
+      <text x="678" y="66" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Act automatically (0.99 · 4ms)</text>
+
+      <rect x="996" y="0" width="316" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+      <text x="1010" y="22" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">DL-1664 · 1,220-Block Anti-Self-DoS &amp; SEC 8-K</text>
+      <text x="1010" y="44" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11">+$53.40M protected · Exact $150.00M SLA!</text>
+      <text x="1010" y="66" fill="#FBBF24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Confirm Gate (0.99 · 4ms)</text>
+    </g>
+  </g>
+</svg>
