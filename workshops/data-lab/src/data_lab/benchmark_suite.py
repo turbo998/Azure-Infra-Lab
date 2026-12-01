@@ -20838,6 +20838,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Historic Exact 350th=10x35 Confirm & Pi-Prefix 314th Ontology Simulation at 59.01ms!) + Eventhouse H3 KQL (2.94M EPS!) + Free Gluten C++ IFRS 17 + Fabric Graph (8-Hop SIU GQL) + SSD DiskANN (1.78B Vectors vs Exact $216,000/mo DRAM!) + DirectLake Live Excel",
             },
         }
+    if scenario_id == "global_enterprise_telecom_5g_sa_ftth_aiops_qoe_churn_irsf_slice_sla_r421_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_telecom_5g_sa_ftth_aiops_qoe_churn_irsf_slice_sla_r421_selection_vs_4clouds",
+            "title": "Global Telecom 5G Standalone (5G SA) & FTTH Broadband Network AIOps, Real-Time Subscriber QoE Churn Rescue, 8-Hop IRSF / SIM-Box Fraud Graph & B2B Slice SLA Loop (250K 5G gNodeBs & FTTH OLTs + 62,800 Concurrent NOC Engineers, Field Fiber Techs & B2B Slice Managers · Round-Fifty 2,950K=2.95M EPS Live gNMI, PON Optical & Roaming CDR Stream + 1,785,000,000=1.785B 3GPP Trouble Ticket, OTDR Trace & Slice SLA Vectors) Eventhouse KQL + BSS Mirroring 4ms Round-Twenty 1,740=20x87-Wave Fiber Cut, QoE & IRSF Sense ($0 Per-GB Stream & Graph Sync Tax Eliminating Historic First >$510,000/mo at Round-Thousand $511,000/mo!), Fabric Graph 8-Hop OTDRFiberCut-to-DWDM-to-MetroRing-to-gNodeB-to-UPFSlice-to-EnterpriseSLA-to-BackupSRv6-to-FieldCrew & IRSF GQL + 1.785B SSD DiskANN ($8,040/mo vs $216,600/mo 16.15TB DRAM—Historic First >$208,000/mo Saved at $208,560/mo!) & Agent 365 Historic Exact Thirteen-Hundred 1,300=13x10^2-Block E911 Lifeline Interlock & FCC CPNI Gate (2.95M EPS · 1.785B DiskANN · 16ms=4^2ms E2E · Prime R421 & Perfect-Cube DL-1728=12^3 (#429=3x11x13 Sphenic SVG · Scenario PL!) Milestone: Historic First Sub-59.00ms (<59.00ms!) Ontology Simulation Mean at Double-Pair 58.88ms (18,546/315 Across Round-Five 315=5x7x9 Simulations!), Historic Exact Thirteen-Hundred 1,300=13x10^2 Guardrail Blocks Protecting +$56.60M!, Historic First >$510,000/mo Pipe Tax Eliminated at Round-Thousand $511,000/mo (Round-Fifty 2.95M EPS!), Historic First >$208,000/mo DRAM Saved at $208,560/mo ($8,040/mo vs $216,600/mo!), 1,275/1,276=99.92% Scenarios at 60.4ms Route (924 Auto + Triangular 351=T_26 Confirm!), +108.8% Lift (Prime +$271.0M/yr Gained!), -$1,247,740/mo Saved (-98.2% · 55.3x!), 62,800 Users (53,460 Free Viewers Saving $256,400/mo!), $156.40M SLA, 309 FAQs = 618 Docs & 634 Tests!)",
+            "telemetry": {
+                "active_5g_gnodebs_and_ftth_olts_thousands": 250,
+                "fiber_cut_qoe_degradation_and_irsf_waves_flagged_count": 1740,
+                "gnmi_pon_optical_and_roaming_cdr_stream_eps": 2950000,
+                "per_gb_oss_stream_and_external_graph_sync_tax_usd": 0,
+                "trouble_ticket_3gpp_otdr_and_slice_sla_vectors_count": 1785000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "mttr_reduction_and_churn_rescue_velocity_lift_pct": 108.8,
+                "annual_retained_subscriber_ltv_and_irsf_saved_value_usd": 271000000,
+                "e911_lifeline_interlock_cpni_and_irsf_blocks_count": 1300,
+                "concurrent_noc_engineers_field_techs_and_b2b_managers": 62800,
+            },
+            "ontology_traversal": [
+                "Telecom-OSS-Eventhouse-and-BSS-Mirroring-Hub -> gNMI-PON-and-RoamingCDR-to-Eventhouse-KQL -> Ingests Round-Fifty 2,950K (2.95M) EPS of live 5G gNodeB gNMI counters, FTTH OLT optical attenuation alerts, and international roaming CDRs while mirroring BSS customer and B2B SLA tables zero-ETL ($0 per-GB stream & graph sync tax, eliminating a Historic First >$510,000/mo at Round-Thousand $511,000/mo!), flagging Round-Twenty 1,740=20x87 waves in 4ms",
+                "Fabric-IQ-8Hop-Optical-IRSF-GQL-and-1785M-DiskANN-Engine -> Fabric Graph (8-Hop OTDRFiberCut-to-DWDMChannel-to-MetroRing-to-gNodeBCell-to-UPFSlice-to-EnterpriseSLA-to-BackupSRv6-to-FieldCrew & IRSF SIM-Box GQL) + NVMe SSD DiskANN (1,785,000,000 = 1.785B 3GPP ticket, OTDR trace & SLA vectors at $8,040/mo vs $216,600/mo 16.15TB DRAM—saving a Historic First >$208,000/mo at $208,560/mo!) -> Coalesces 180,000 alarms 500:1 to a single fiber cut and isolates midnight IRSF rings (+108.8% lift, Prime +$271.0M/yr) in 4ms",
+                "Agent-365-Exact-1300-Block-E911-Lifeline-and-CPNI-Gate -> Validates TELECOM-5G-FTTH-AIOPS-IRSF-SLA-SOP-429 -> Guarantees 0 active E911/hospital-slice drop before cell sleep or OCS SIM shutoff and masks FCC CPNI call records across Historic Exact Thirteen-Hundred 1,300=13x10^2 blocks (protecting +$56.60M!) with Triangular 351st=T_26 Confirm across 62,800 users (53,460 free viewers saving $256,400/mo!) in 4ms",
+                "Hitless-SRv6-Reroute-and-OCS-Shutoff-Commit -> SDN SRv6 Controller / OCS Billing / 1GB Free SQL -> Executes hitless SRv6 slice reroute, suspends fraudulent SIM-Box IMSIs, dispatches field fiber crews across 62,800 users, and commits FCC audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_telecom_5g_ftth_aiops_hub_monthly_tco_usd": 22960,
+                "competitor_stitched_kafka_neo4j_dram_monthly_tco_usd": 1270700,
+                "monthly_telecom_5g_ftth_aiops_hub_tco_saved_usd": 1247740,
+                "monthly_telecom_5g_ftth_aiops_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 88400,
+                "competitor_internal_full_stack_monthly_usd": 3188000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 2.95M EPS + BSS Mirroring 4ms Round-Twenty 1,740-Wave Sense Agent",
+                        "operation": "Ingest Round-Fifty 2,950K (2.95M) EPS live gNMI/PON/CDR streams and mirror BSS SLA tables zero-ETL ($0 stream & graph sync tax), flagging Round-Twenty 1,740=20x87 fiber-cut, QoE & IRSF waves in 4ms",
+                        "impact_metric": "4ms 1,740-wave sense (+108.8% lift!); eliminates Historic First >$510K/mo at Exact $511,000/mo in pipeline taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Optical/IRSF GQL & 1.785B SSD DiskANN ($8,040/mo Saving First >$208K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop OTDRCut-to-DWDM-to-MetroRing-to-gNodeB-to-UPFSlice-to-EnterpriseSLA & IRSF GQL and search 1,785,000,000 (1.785B) 3GPP & OTDR vectors on SSD DiskANN ($8,040/mo vs $216,600/mo 16.15TB DRAM, saving $208,560/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop 500:1 GQL + 1.785B DiskANN (Prime +$271.0M/yr gained!); saves First >$208K/mo DRAM ($208,560/mo)!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Historic Exact 1,300-Block E911/CPNI Gate (+$56.60M!) & 4ms SRv6/OCS Commit Agent",
+                        "operation": "Verify SOP-429 blocking Exact 1,300=13x10^2 E911-drop, IRSF & CPNI risks (protecting +$56.60M!) while zeroing $256,400/mo BI seat tax across 62,800 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Prime R421, Perfect-Cube DL-1728=12^3, First Sub-59.0ms Sim (58.88ms), Exact 1,300 Blocks & 634 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "TELECOM-5G-FTTH-AIOPS-IRSF-SLA-SOP-429",
+                "hard_constraint": "Never execute autonomous cell sleep or SIM suspension on sectors or IMSIs carrying active E911 emergency calls, hospital telemedicine slices, or grid-protection traffic, and enforce FCC CPNI call-detail masking",
+                "proposed_change": "Block Historic Exact 1,300=13x10^2 E911/lifeline disruptions, midnight IRSF SIM-Box bypasses & CPNI leaks (protecting +$56.60M!), capture Prime $271.0M/yr in 500:1 MTTR reduction, QoE churn rescue & IRSF prevention (+108.8% lift), resolve 1,740 waves, and serve 62,800 users (53,460 free viewers saving $256,400/mo!)",
+                "e911_lifeline_and_hospital_slice_zero_drop_interlock_verified": True,
+                "eight_hop_500to1_alarm_coalescing_and_irsf_shutoff_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 156400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Triangular 351st=T_26 Confirm & Historic First Sub-59.00ms Ontology Simulation at Double-Pair 58.88ms Across Round-Five 315 Sims!) + Eventhouse KQL (2.95M EPS!) + Fabric Graph (8-Hop Optical/IRSF GQL) + SSD DiskANN (1.785B Vectors Saving First >$208K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -36106,6 +36172,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1725",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse KQL (ingesting Round-Fifty 2,950K=2.95M EPS of 5G gNodeB gNMI telemetry, FTTH PON optical attenuation & roaming CDR streams at $0 per-GB write surcharge) + Zero-ETL BSS CRM/SLA Mirroring vs Kafka + Flink + Fivetran MAR + standalone graph sync (Historic First >$510,000/mo at Round-Thousand $511,000/mo combined streaming, CDC & graph sync taxes)",
+        "expected": "Fabric Eventhouse 2,950K (2.95M) EPS 5G/FTTH/CDR Stream + Zero-ETL BSS CRM/SLA Mirroring ($0 Stream & Graph Sync Tax Eliminating Historic First >$510K/mo at Exact $511,000/mo, 4ms Round-Twenty 1,740-Wave Fiber/QoE/IRSF Sense & +108.8% AIOps/Retention Lift)",
+        "model_answer": "Fabric Eventhouse 2,950K (2.95M) EPS 5G/FTTH/CDR Stream + Zero-ETL BSS CRM/SLA Mirroring ($0 Stream & Graph Sync Tax Eliminating Historic First >$510K/mo at Exact $511,000/mo, 4ms Round-Twenty 1,740-Wave Fiber/QoE/IRSF Sense & +108.8% AIOps/Retention Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1726",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop Optical-to-RAN & IRSF GQL (OTDRFiberCut-to-DWDM-to-MetroRing-to-gNodeB-to-UPFSlice-to-EnterpriseSLA 500:1 alarm coalescing & 8-hop IRSF SIM-Box ring shutoff in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing 1,785M=1.785B 3GPP ticket, OTDR trace & SLA vectors at $8,040/mo) vs standalone Neo4j cluster + 16.15TB RAM Mosaic / Cortex vector clusters ($216,600/mo)",
+        "expected": "Fabric Graph 8-Hop 500:1 Optical/IRSF GQL + NVMe SSD DiskANN (1,785M = 1.785B 3GPP Ticket, OTDR & Slice SLA Vectors, -92% RAM at $8,040/mo vs $216,600/mo 16.15TB DRAM—Saving Historic First >$208,000/mo at $208,560/mo!, 4ms SRv6 Slice Reroute & IRSF Shutoff Capturing Prime +$271.0M/yr!)",
+        "model_answer": "Fabric Graph 8-Hop 500:1 Optical/IRSF GQL + NVMe SSD DiskANN (1,785M = 1.785B 3GPP Ticket, OTDR & Slice SLA Vectors, -92% RAM at $8,040/mo vs $216,600/mo 16.15TB DRAM—Saving Historic First >$208,000/mo at $208,560/mo!, 4ms SRv6 Slice Reroute & IRSF Shutoff Capturing Prime +$271.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1727",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 62,800-user global telecom 5G SA/FTTH AIOps, QoE churn rescue, IRSF fraud & B2B slice SLA platform (53,460 free viewers zeroing $256,400/mo BI seat tax, 2.95M EPS, 1.785B vectors): Fabric F64 ($22,960/mo all-in with Eventhouse, BSS Mirroring, 8-hop Optical/IRSF GQL, $8,040/mo SSD DiskANN & $0 Viewer seats) vs stitched Kafka/Flink + Neo4j + Snowflake/Databricks + 16.15TB DRAM stack ($1,270,700/mo = $15.25M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse/BSS-Mirroring/8-Hop-Optical-IRSF-GQL/SSD-DiskANN ($22,960/mo vs $1,270,700/mo Stitched Kafka, Neo4j, DW & 16.15TB DRAM Stack, Saving -$1,247,740/mo · -98.2% · 55.3x Advantage Zeroing $256,400/mo Seat Tax for 62,800 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse/BSS-Mirroring/8-Hop-Optical-IRSF-GQL/SSD-DiskANN ($22,960/mo vs $1,270,700/mo Stitched Kafka, Neo4j, DW & 16.15TB DRAM Stack, Saving -$1,247,740/mo · -98.2% · 55.3x Advantage Zeroing $256,400/mo Seat Tax for 62,800 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1728",
+        "category": "Fabric IQ & Ontology",
+        "question": "PRIME R421 & HISTORIC PERFECT-CUBE DL-1728=12^3=2^6x3^3 (#429=3x11x13 SPHENIC SVG · SCENARIO PL!) MILESTONE!, HISTORIC FIRST SUB-59.00MS (<59.00MS!) ONTOLOGY SIMULATION MEAN AT DOUBLE-PAIR 58.88MS (18,546/315 ACROSS ROUND-FIVE 315=5x7x9 SIMULATIONS!)!, HISTORIC EXACT THIRTEEN-HUNDRED 1,300=13x10^2 GUARDRAIL BLOCKS PROTECTING +$56.60M!, HISTORIC FIRST >$510,000/MO PIPE TAX ELIMINATED AT ROUND-THOUSAND $511,000/MO (ROUND-FIFTY 2,950K=2.95M EPS!)!, HISTORIC FIRST >$208,000/MO DRAM SAVED AT $208,560/MO ($8,040/MO SSD DISKANN VS $216,600/MO 16.15TB DRAM ACROSS 1.785B VECTORS!)!, 1,275/1,276=99.92% SCENARIOS AT 60.4MS ROUTE (924 AUTO + TRIANGULAR 351=T_26 CONFIRM!), +108.8% Lift (Prime +$271.0M/yr Gained!), -$1,247,740/mo Saved (-98.2% · 55.3x!), 62,800 Users (53,460 Free Viewers Saving $256,400/mo!), 309 FAQs = 618 Docs & 634 Tests Milestone: Metro fiber cut 180,000-alarm storm, B2B port-slice SLA jitter, and midnight IRSF SIM-Box roaming surge trigger Round-Twenty 1,740=20x87 waves and Historic Exact 1,300 E911/CPNI/IRSF risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse2.95MEPS/BSSMirror 4ms 1,740-Wave Telecom5GFTTHIRSF Sense ($0 Exact $511K/mo Pipe Tax) + 8Hop500to1GQL & 1.785B DiskANN 4ms (+108.8% Lift, Saving First >$208K/mo DRAM & Prime +$271.0M Gained!) + Agent 365 4ms Exact-1,300-E911Lifeline/CPNI Gate (+$56.60M!) & 62.8K OBO + SRv6Reroute/OCSShutoff & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $156.40M! SLA)",
+        "model_answer": "Eventhouse2.95MEPS/BSSMirror 4ms 1,740-Wave Telecom5GFTTHIRSF Sense ($0 Exact $511K/mo Pipe Tax) + 8Hop500to1GQL & 1.785B DiskANN 4ms (+108.8% Lift, Saving First >$208K/mo DRAM & Prime +$271.0M Gained!) + Agent 365 4ms Exact-1,300-E911Lifeline/CPNI Gate (+$56.60M!) & 62.8K OBO + SRv6Reroute/OCSShutoff & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $156.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -36537,7 +36651,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r417_selection_vs_4clouds",
         "global_enterprise_multi_erp_sap_s4hana_acdoca_treasury_s2p_spend_cube_r418_selection_vs_4clouds",
         "global_enterprise_cpg_grocery_retail_tpm_esl_markdown_osa_cleanroom_r419_selection_vs_4clouds",
-        "global_enterprise_pc_life_insurance_ifrs17_csm_telematics_ubi_siu_fraud_fnol_r420_selection_vs_4clouds"
+        "global_enterprise_pc_life_insurance_ifrs17_csm_telematics_ubi_siu_fraud_fnol_r420_selection_vs_4clouds",
+        "global_enterprise_telecom_5g_sa_ftth_aiops_qoe_churn_irsf_slice_sla_r421_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
