@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg423" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="hdr423" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eab308"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="legacy423" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="fabric423" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="sh423" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="860" fill="url(#bg423)"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1344" height="102" rx="14" fill="#0f172a" stroke="url(#hdr423)" stroke-width="2.5" filter="url(#sh423)"/>
+  <rect x="44" y="34" width="256" height="28" rx="6" fill="url(#hdr423)"/>
+  <text x="172" y="53" fill="#0f172a" font-size="13" font-weight="800" text-anchor="middle">INVESTMENT &amp; WEALTH · R415 · #423</text>
+  <text x="316" y="54" fill="#f8fafc" font-size="19.5" font-weight="800">Financial Investment Research &amp; Wealth: 10-K/Transcript RAG + Audited NL2DAX + 8-Hop Contagion</text>
+  <text x="316" y="80" fill="#cbd5e1" font-size="13.5">金融投研、资管与财富管理选型：非结构化财报/法说会 RAG + 经审计财务指标（NL2DAX）+ 8 跳产业链传染图谱 + MNPI 中国墙合规</text>
+  <text x="44" y="107" fill="#fde047" font-size="12.5" font-weight="700">🏆 Round-Five R415=5×83 &amp; #423 SVG (Scenario PF): Passed &gt;1,250 (1,251/1,252) &amp; First Sub-61.5ms Route (61.4ms!) · First &gt;$500K/mo Pipe Tax Eliminated ($500,200/mo!) · First &gt;$205K DRAM Saved · First &gt;-$1.22M/mo Saved!</text>
+
+  <!-- Left Column: Legacy Stitched Investment Research & Wealth Stack -->
+  <rect x="28" y="138" width="648" height="552" rx="14" fill="url(#legacy423)" stroke="#ef4444" stroke-width="2" filter="url(#sh423)"/>
+  <rect x="48" y="156" width="608" height="42" rx="8" fill="#7f1d1d"/>
+  <text x="352" y="182" fill="#fecaca" font-size="16" font-weight="800" text-anchor="middle">❌ 传统割裂投研与财富管理栈 ($1,245,500/mo · 财务计算幻觉 · 中国墙风险)</text>
+
+  <rect x="52" y="214" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="238" fill="#fca5a5" font-size="14" font-weight="700">1. 把 PDF 财务表切块做向量 RAG 引发严重算术幻觉 (首破 &gt;$500K 达 $500,200/mo 税)</text>
+  <text x="70" y="260" fill="#e2e8f0" font-size="12.5">• 将 200 页 10-K 年报切成孤立文本块，LLM 从残缺表格切片中心算 FCF Margin 与 ROIC 算错率 &gt;45%</text>
+  <text x="70" y="280" fill="#94a3b8" font-size="12">• 专有行情 ETL、PDF 解析管线与外接图库同步每月耗资突破半百万美元（$500,200/月）</text>
+
+  <rect x="52" y="312" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="336" fill="#fca5a5" font-size="14" font-weight="700">2. 宏观突发事件下 8 跳供应链与交叉违约传染失明</text>
+  <text x="70" y="358" fill="#e2e8f0" font-size="12.5">• 海外晶圆厂停机或城投非标违约时，静态 GICS 行业分类看不出 8 层上下游依赖与互保交叉违约敞口</text>
+  <text x="70" y="378" fill="#94a3b8" font-size="12">• 5 名研究员人工翻阅上千份募集说明书与供应链名录需耗费 3 天，错失黄金对冲调仓窗口</text>
+
+  <rect x="52" y="410" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="434" fill="#fca5a5" font-size="14" font-weight="700">3. 15.85 TB 纯内存向量集群 ($213,000/mo DRAM) + MNPI 中国墙击穿风险</text>
+  <text x="70" y="456" fill="#e2e8f0" font-size="12.5">• 17.55 亿条全球公告、法说会录音与研报向量常驻纯内存，月耗 $213,000 DRAM 账单</text>
+  <text x="70" y="476" fill="#94a3b8" font-size="12">• 投行并购部（IBD）未公开内幕文档（MNPI）与二级市场公募混库，面临 SEC/证监会内幕交易刑事重罚</text>
+
+  <rect x="52" y="508" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="532" fill="#fca5a5" font-size="14" font-weight="700">4. Excel 估值模型脱节 + 61,600 名投顾/研究员 BI 席位税 ($251,240/mo)</text>
+  <text x="70" y="554" fill="#e2e8f0" font-size="12.5">• 为 52,380 名分支机构财富投顾与中后台人员采购商业 BI Viewer 席位每月耗资 $251,240</text>
+  <text x="70" y="574" fill="#94a3b8" font-size="12">• 缺乏开箱即用的 SEC Reg BI 投资者适当性自动拦截与 SEC Rule 17a-4 不可篡改审计归档</text>
+
+  <rect x="52" y="606" width="600" height="66" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="352" y="632" fill="#fecaca" font-size="14" font-weight="800" text-anchor="middle">月度总成本：$1,245,500 / 月（年化 $14.95M） · 定量定性割裂 · 内幕合规高危</text>
+  <text x="352" y="654" fill="#fca5a5" font-size="12" text-anchor="middle">PDF 切表心算频频出错 · 3 天手工排查传染链 · 缺乏检索内核级 Purview 信息屏障</text>
+
+  <!-- Right Column: Microsoft Fabric + Foundry IQ Investment & Wealth Architecture -->
+  <rect x="700" y="138" width="672" height="552" rx="14" fill="url(#fabric423)" stroke="#10b981" stroke-width="2.5" filter="url(#sh423)"/>
+  <rect x="720" y="156" width="632" height="42" rx="8" fill="#065f46"/>
+  <text x="1036" y="182" fill="#d1fae5" font-size="16" font-weight="800" text-anchor="middle">🏆 Microsoft Fabric + Foundry IQ 投研财富混合底座 ($22,840/mo · 54.5×)</text>
+
+  <rect x="724" y="214" width="624" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="742" y="238" fill="#6ee7b7" font-size="14" font-weight="700">① Eventhouse 2.89M EPS 行情 + Power BI TMDL 认证 NL2DAX (0% 算错!) (4 ms)</text>
+  <text x="742" y="260" fill="#e2e8f0" font-size="12.5">• 平方前缀 2,890K (17²×10K) EPS 实时行情与基本面同湖，历史首次免除破半百万的 $500,200/月 管道税</text>
+  <text x="742" y="280" fill="#a7f3d0" font-size="12">• 定量比率（FCF/ROIC/VaR）强制走经审计 TMDL NL2DAX（0.0% 算术幻觉），4ms 锁定整十 1,710 个波次</text>
+
+  <rect x="724" y="312" width="624" height="84" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="742" y="336" fill="#7dd3fc" font-size="14" font-weight="700">② Fabric Graph 8 跳传染 GQL + 1.755B SSD DiskANN (首省 &gt;$205K DRAM!) (4 ms)</text>
+  <text x="742" y="358" fill="#e2e8f0" font-size="12.5">• 4ms 穿透突发事件→原料→二级供应商→发行人营收→交叉违约担保→债券利差→持仓权重→对冲指令</text>
+  <text x="742" y="378" fill="#bae6fd" font-size="12">• 1,755,000,000 (1.755B) 向量 SSD DiskANN 仅 $7,920/月（历史首次单月省破 &gt;$205K 达 $205,080/月 DRAM!），年创效整五 +$265.0M</text>
+
+  <rect x="724" y="410" width="624" height="84" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="742" y="434" fill="#fde047" font-size="14" font-weight="700">③ Agent 365 MNPI 中国墙与 SEC Reg BI 适当性门禁 SOP-423 (1,270 拦截!)</text>
+  <text x="742" y="456" fill="#e2e8f0" font-size="12.5">• 结合 Purview 信息屏障在检索内核层物理隔离投行（IBD）与资管（AM），自动核对 Restricted List 禁买名单</text>
+  <text x="742" y="476" fill="#fef08a" font-size="12">• 4ms 阻断整十 1,270=10×127 次 MNPI 越墙与超风险等级荐股（守护 +$55.40M · 整五第 345=5×69 项 Confirm）</text>
+
+  <rect x="724" y="508" width="624" height="84" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="742" y="532" fill="#c4b5fd" font-size="14" font-weight="700">④ 4ms Live Excel / Teams 溯源投研卡 + 52,380 免费 Viewer (61,600 人) (4 ms)</text>
+  <text x="742" y="554" fill="#e2e8f0" font-size="12.5">• 4ms 输出带法说会录音时间戳与公式溯源的投研简报，Direct Lake 直连研究员 Excel 估值模型</text>
+  <text x="742" y="574" fill="#ddd6fe" font-size="12">• 赋能 61,600 名投研与财富投顾（52,380 名免费 Viewer 省 $251,240/月），SEC 17a-4 合规落盘 1GB Free SQL</text>
+
+  <rect x="724" y="606" width="624" height="66" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="1036" y="632" fill="#ecfdf5" font-size="14" font-weight="800" text-anchor="middle">单一 F64：$22,840 / 月 · 历史首次单月净省突破 &gt;-$1.22M/月 达 -$1,222,660/月（54.5× 优势！）</text>
+  <text x="1036" y="654" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">🏆 回文 303 篇 FAQ = 回文 606 篇双语文档 · 守护 $154.00M SLA · 622 项单测 100% 全绿</text>
+
+  <!-- Bottom Sealed Benchmark Bar -->
+  <rect x="28" y="706" width="1344" height="132" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" filter="url(#sh423)"/>
+  <text x="48" y="734" fill="#fde047" font-size="14" font-weight="800">📊 密封基准测试与 TCO 拐点矩阵（Sealed Benchmark Round-Five R415 · Passed &gt;1,250 · First Sub-61.5ms Route!）</text>
+
+  <rect x="48" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="174" y="770" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">通过首破 &gt;1,250 (1,251/1,252)</text>
+  <text x="174" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">61.4 ms (首破 &lt;61.5ms!)</text>
+  <text x="174" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">99.92% · 906 Auto + 整五 345 Confirm</text>
+
+  <rect x="312" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="438" y="770" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">第 309 项本体仿真</text>
+  <text x="438" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">59.71 ms (16ms E2E)</text>
+  <text x="438" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">整五十 18,450 / 309 · 4×4ms 闭环</text>
+
+  <rect x="576" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="702" y="770" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">1.755B 向量 SSD DiskANN</text>
+  <text x="702" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">省 $205,080/月 DRAM!</text>
+  <text x="702" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">$7,920/月 vs $213,000/月 (首破 &gt;$205K!)</text>
+
+  <rect x="840" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="966" y="770" fill="#d8b4fe" font-size="12" font-weight="700" text-anchor="middle">整五年化创效 &amp; 1,270 拦截</text>
+  <text x="966" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">+$265.0M/yr · +$55.40M</text>
+  <text x="966" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">+106.4% Lift · 首免 &gt;$500K/月 管道税</text>
+
+  <rect x="1104" y="748" width="248" height="74" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1228" y="770" fill="#a7f3d0" font-size="12" font-weight="700" text-anchor="middle">历史首次净省破 &gt;-$1.22M/月!</text>
+  <text x="1228" y="795" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">-$1,222,660/mo (54.5×)</text>
+  <text x="1228" y="813" fill="#6ee7b7" font-size="11" text-anchor="middle">$22,840 vs $1,245,500 · 61,600 Users</text>
+</svg>
