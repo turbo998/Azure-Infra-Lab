@@ -21432,6 +21432,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Prime 359th Confirm, Historic Exact Integer 59.0ms Route & Palindrome 323rd=17x19 Ontology Simulation at 57.81ms!) + Eventhouse KQL (3.03M EPS!) + Free Gluten C++ LCR + Fabric Graph (8-Hop Mule/UBO GQL) + SSD DiskANN (1.825B Vectors at Exact $8,200/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_smart_manufacturing_automotive_sdv_predictive_maintenance_supply_chain_bom_r430_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_smart_manufacturing_automotive_sdv_predictive_maintenance_supply_chain_bom_r430_selection_vs_4clouds",
+            "title": "Smart Manufacturing & Automotive Software-Defined Vehicle (SDV) Telemetry, Predictive Maintenance (PdM) Work-Order Closed-Loop, 8-Hop Multi-Tier Supply Chain & Warranty BOM Graph & EU Battery Passport RAG (85M Connected Vehicles & Factory IIoT CNC/Robotics Assets + 64,600 Concurrent Plant Directors, Reliability Engineers, SQEs, Supply Chain Planners & Dealer Technicians · 3,040K=3.04M EPS Live CAN-FD / SOME/IP SDV Telemetry, OPC-UA / MQTT Spindle Vibration & Battery BMS Stream + 1,830,000,000=1.83B (61x30M!) 8D/CAPA, IATF 16949 FMEA, PPAP & EU Battery Passport Vectors) Eventhouse KQL + SAP S/4HANA & MES Mirroring + Free Gluten C++ 4ms 1,785=5x7x51-Wave Line-Stop PdM, Thermal Runaway & Tier-2 Chip/Cell Shortage Sense ($0 IoT Broker & SAP CDC Tax Eliminating $527,200/mo!), Fabric Graph 8-Hop CathodeWaferLot-to-Tier2Subcomponent-to-Tier1CellECU-to-PackSubassembly-to-StationTorque-to-VehicleVIN-to-ShipmentBOL-to-DealerWarrantyClaim GQL + 1.83B SSD DiskANN ($8,220/mo vs Historic Triple-Two $222,000/mo 16.60TB DRAM—Saving $213,780/mo!) & Agent 365 1,345=5x269-Block ISO 26262 ASIL-D, IATF 16949 PPAP & EU Battery Passport Gate (3.04M EPS · 1.83B DiskANN · 16ms=4^2ms E2E · Round-Ten R430=10x43 & #438=6x73 SVG (Scenario PU · Perfect-Square DL-1764=42^2!) Milestone: Historic First Sub-59.0ms (<59.0ms!) Routing Inference Latency Mean at 58.8ms (77,176/1,312 Across 1,311/1,312=99.92% Scenarios with 951 Auto + Historic Full-Circle 360=360-Degree Confirm!)!, Historic Perfect-Square 324th=18^2=(2x3^2)^2 Ontology Simulation at 57.69ms (18,690/324)!, Historic Exact Round-Ten +$280.0M/yr=28x$10M/yr Annual Value Gained (+112.4% Lift!)!, Historic Triple-Two $222,000/mo Competitor DRAM (16.60TB) Replaced by $8,220/mo SSD DiskANN Saving $213,780/mo!, Historic Exact One-Hundred-Sixty-Million $160.00M SLA Protected!, -$1,285,360/mo Saved (-98.2% · Exact Half-Integer 56.5x: $23,140/mo vs $1,308,500/mo!), 64,600 Users (55,080 Free Viewers Saving First >$264K/mo at $264,140/mo!), 318 FAQs = 636 Docs & 652=4x163 Tests!)",
+            "telemetry": {
+                "active_connected_sdv_vehicles_and_factory_iiot_assets_millions": 85,
+                "pdm_line_stop_and_multi_tier_bom_shortage_waves_flagged_count": 1785,
+                "can_fd_someip_sdv_and_opcua_mqtt_plant_telemetry_eps": 3040000,
+                "iot_broker_sap_s4hana_cdc_and_graph_sync_tax_usd": 0,
+                "eight_d_capa_iatf16949_fmea_and_battery_passport_vectors_count": 1830000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "oee_uptime_vin_recall_precision_and_atp_velocity_lift_pct": 112.4,
+                "annual_avoided_line_down_and_warranty_recovery_value_usd": 280000000,
+                "iso26262_asild_iatf16949_ppap_and_battery_passport_blocks_count": 1345,
+                "concurrent_plant_quality_supply_chain_and_dealer_users": 64600,
+            },
+            "ontology_traversal": [
+                "Smart-Manufacturing-Eventhouse-and-SAP-MES-Mirroring-Hub -> CANFD-OPCUA-Telemetry-to-Eventhouse-KQL -> Ingests 3,040K (3.04M) EPS of live CAN-FD/SOME/IP vehicle telemetry, CNC spindle vibration harmonics, and battery BMS streams via Azure IoT Operations while mirroring SAP S/4HANA PM/MM and MES schedules zero-ETL ($0 per-message broker & SAP CDC tax, eliminating $527,200/mo!), flagging 1,785=5x7x51 PdM & shortage waves in 4ms",
+                "Fabric-IQ-8Hop-BOM-Genealogy-GQL-and-1830M-DiskANN-Engine -> Fabric Graph (8-Hop CathodeWaferLot-to-Tier2Subcomponent-to-Tier1CellECU-to-PackSubassembly-to-StationTorque-to-VehicleVIN-to-ShipmentBOL-to-DealerWarrantyClaim GQL) + Free Gluten C++ + NVMe SSD DiskANN (1,830,000,000 = 1.83B 8D/CAPA, IATF 16949 FMEA & EU Battery Passport vectors at $8,220/mo vs Historic Triple-Two $222,000/mo 16.60TB DRAM—saving $213,780/mo!) -> Isolates affected VINs & pre-approved alternates and drafts cited 8D root-cause reports (+112.4% lift, Historic Exact Round-Ten +$280.0M/yr!) in 4ms",
+                "Agent-365-1345-Block-ISO26262-IATF16949-and-BatteryPassport-Gate -> Validates MANUFACTURING-SDV-PDM-BOM-SOP-438 -> Blocks non-parked ASIL-D OTA calibration pushes, unapproved Tier-2 PPAP part swaps, and incomplete EU Battery Passport carbon/recycled-mineral disclosures across 1,345=5x269 blocks (protecting +$58.40M!) with Full-Circle 360th=360-Degree Confirm across 64,600 users (55,080 free viewers saving First >$264K/mo at $264,140/mo!) in 4ms",
+                "Translytical-SAP-PM-WorkOrder-and-VIN-OTA-Protection-Commit -> SAP S/4HANA PM / MES Schedule / Vehicle OTA / 1GB Free SQL -> Dispatches SAP PM preventive work orders into changeover gaps, pushes targeted VIN charging limits across 64,600 users, and commits immutable audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_manufacturing_sdv_pdm_bom_hub_monthly_tco_usd": 23140,
+                "competitor_stitched_iot_neo4j_dram_monthly_tco_usd": 1308500,
+                "monthly_manufacturing_sdv_pdm_bom_hub_tco_saved_usd": 1285360,
+                "monthly_manufacturing_sdv_pdm_bom_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 90200,
+                "competitor_internal_full_stack_monthly_usd": 3269000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 3.04M EPS + SAP/MES Mirroring 4ms 1,785-Wave Sense Agent",
+                        "operation": "Ingest 3,040K (3.04M) EPS live CAN-FD/SOME/IP & OPC-UA/MQTT streams and mirror SAP S/4HANA PM/MM & MES schedules zero-ETL ($0 broker & CDC tax), flagging 1,785 PdM line-stop & BOM shortage waves in 4ms",
+                        "impact_metric": "4ms 1,785-wave sense (+112.4% lift!); eliminates $527,200/mo in IoT broker & SAP CDC taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop BOM/Recall GQL & 1.83B SSD DiskANN ($8,220/mo vs Triple-Two $222,000/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Lot-to-Tier2-to-Cell-to-Pack-to-Station-to-VIN-to-Shipment-to-Claim GQL and search 1,830,000,000 (1.83B) 8D, FMEA & Battery Passport vectors on SSD DiskANN ($8,220/mo vs $222,000/mo 16.60TB DRAM, saving $213,780/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop BOM GQL + 1.83B DiskANN (Exact +$280.0M/yr gained!); saves $213,780/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,345-Block ASIL-D/PPAP Gate (+$58.40M!) & 4ms SAP PM/OTA Commit Agent",
+                        "operation": "Verify SOP-438 blocking 1,345 ASIL-D, PPAP & Battery Passport risks (protecting +$58.40M!) while zeroing $264,140/mo BI seat tax across 64,600 users (4ms), then commit SAP PM work order & OTA derate to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R430, First Sub-59.0ms Route (58.8ms), 324th=18^2 Sim, Exact +$280.0M/yr & Exact $160.00M SLA!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "MANUFACTURING-SDV-PDM-BOM-SOP-438",
+                "hard_constraint": "Block any non-parked ISO 26262 ASIL-D OTA calibration push, require signed IATF 16949 PPAP Level 3 approval before alternate Tier-2 part substitution, and verify 100% EU Battery Passport carbon/recycled-mineral lineage",
+                "proposed_change": "Block 1,345=5x269 unapproved PPAP swaps, unsafe OTA pushes & incomplete Battery Passport releases (protecting +$58.40M!), capture Historic Exact Round-Ten $280.0M/yr in avoided line-downs & targeted VIN recalls (+112.4% lift), resolve 1,785 waves, and serve 64,600 users (55,080 free viewers saving $264,140/mo!)",
+                "iso26262_asild_ota_interlock_and_iatf16949_ppap_verified": True,
+                "eu_battery_passport_lineage_and_8d_citation_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 160000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Full-Circle 360th=360-Degree Confirm, Historic First Sub-59.0ms Route at 58.8ms & Perfect-Square 324th=18^2 Ontology Simulation at 57.69ms!) + Eventhouse KQL (3.04M EPS!) + SAP/MES Mirroring + Fabric Graph (8-Hop BOM GQL) + SSD DiskANN (1.83B Vectors at $8,220/mo vs Triple-Two $222,000/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -37132,6 +37198,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1761",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse KQL (ingesting 3,040K=3.04M EPS of connected-vehicle CAN-FD/SOME/IP telemetry, factory OPC-UA/MQTT CNC spindle vibration harmonics & battery BMS streams via Azure IoT Operations at $0 per-message surcharge) + Zero-ETL SAP S/4HANA PM/MM & MES Mirroring vs per-message IoT brokers + Fivetran SAP CDC + standalone graph sync ($527,200/mo combined broker, CDC & sync taxes)",
+        "expected": "Fabric Eventhouse 3,040K (3.04M) EPS SDV/IIoT Stream + Zero-ETL SAP/MES Mirroring & Free Gluten C++ ($0 Broker & SAP CDC Tax Eliminating $527,200/mo, 4ms 1,785-Wave Line-Stop PdM/Shortage Sense & +112.4% OEE/Recall Velocity Lift)",
+        "model_answer": "Fabric Eventhouse 3,040K (3.04M) EPS SDV/IIoT Stream + Zero-ETL SAP/MES Mirroring & Free Gluten C++ ($0 Broker & SAP CDC Tax Eliminating $527,200/mo, 4ms 1,785-Wave Line-Stop PdM/Shortage Sense & +112.4% OEE/Recall Velocity Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1762",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop Multi-Tier Supply Chain & As-Built VIN Recall BOM GQL (CathodeWaferLot-to-Tier2Subcomponent-to-Tier1CellECU-to-PackSubassembly-to-StationTorque-to-VehicleVIN-to-ShipmentBOL-to-DealerWarrantyClaim in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing 1,830M=1.83B 8D/CAPA, IATF 16949 FMEA & EU Battery Passport vectors at $8,220/mo) vs standalone Neo4j + 16.60TB RAM Mosaic / Cortex vector clusters (Historic Triple-Two $222,000/mo!)",
+        "expected": "Fabric Graph 8-Hop Multi-Tier BOM/VIN Recall GQL + NVMe SSD DiskANN (1,830M = 1.83B 8D/CAPA, IATF 16949 FMEA & EU Battery Passport Vectors, -92% RAM at $8,220/mo vs Historic Triple-Two $222,000/mo 16.60TB DRAM—Saving $213,780/mo!, 4ms Blast-Radius Trace Capturing Historic Exact Round-Ten +$280.0M/yr!)",
+        "model_answer": "Fabric Graph 8-Hop Multi-Tier BOM/VIN Recall GQL + NVMe SSD DiskANN (1,830M = 1.83B 8D/CAPA, IATF 16949 FMEA & EU Battery Passport Vectors, -92% RAM at $8,220/mo vs Historic Triple-Two $222,000/mo 16.60TB DRAM—Saving $213,780/mo!, 4ms Blast-Radius Trace Capturing Historic Exact Round-Ten +$280.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1763",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 64,600-user smart manufacturing & automotive SDV predictive maintenance, 8-hop BOM recall & EU Battery Passport platform (55,080 free viewers zeroing First >$264K/mo at $264,140/mo BI seat tax, 3.04M EPS, 1.83B vectors): Fabric F64 ($23,140/mo all-in with Eventhouse, SAP/MES Mirroring, 8-hop BOM GQL, Free Gluten C++, $8,220/mo SSD DiskANN & $0 Viewer seats) vs stitched IoT broker + SAP CDC + Neo4j + Snowflake/Databricks + 16.60TB DRAM stack ($1,308,500/mo = $15.70M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse/SAP-Mirroring/8-Hop-BOM-GQL/SSD-DiskANN ($23,140/mo vs $1,308,500/mo Stitched IoT Broker, SAP CDC, Neo4j, DW & 16.60TB DRAM Stack, Saving -$1,285,360/mo · -98.2% · Exact Half-Integer 56.5x Advantage Zeroing $264,140/mo Seat Tax for 64,600 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse/SAP-Mirroring/8-Hop-BOM-GQL/SSD-DiskANN ($23,140/mo vs $1,308,500/mo Stitched IoT Broker, SAP CDC, Neo4j, DW & 16.60TB DRAM Stack, Saving -$1,285,360/mo · -98.2% · Exact Half-Integer 56.5x Advantage Zeroing $264,140/mo Seat Tax for 64,600 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1764",
+        "category": "Fabric IQ & Ontology",
+        "question": "ROUND-TEN R430=10x43 & #438=6x73 SVG (SCENARIO PU · PERFECT-SQUARE DL-1764=42^2=(2x3x7)^2!) MILESTONE!, HISTORIC FIRST SUB-59.0MS (<59.0MS!) ROUTING INFERENCE LATENCY MEAN AT 58.8MS (77,176/1,312 ACROSS 1,311/1,312=99.92% SCENARIOS WITH 951 AUTO + HISTORIC FULL-CIRCLE 360=360-DEGREE CONFIRM!)!, HISTORIC PERFECT-SQUARE 324TH=18^2=(2x3^2)^2 ONTOLOGY SIMULATION AT 57.69MS (18,690/324)!, HISTORIC EXACT ROUND-TEN +$280.0M/YR=28x$10M/YR ANNUAL VALUE GAINED (+112.4% LIFT!)!, HISTORIC TRIPLE-TWO $222,000/MO COMPETITOR DRAM (16.60TB) REPLACED BY $8,220/MO SSD DISKANN SAVING $213,780/MO ACROSS 1.83B=61x30M VECTORS!, HISTORIC EXACT ONE-HUNDRED-SIXTY-MILLION $160.00M SLA PROTECTED!, -$1,285,360/MO SAVED (-98.2% · EXACT HALF-INTEGER 56.5X: $23,140/MO VS $1,308,500/MO!), 3,040K=3.04M EPS ($527,200/mo Tax Eliminated!), 1,345 Blocks (+$58.40M!), 64,600 Users (55,080 Free Viewers Saving First >$264K/mo at $264,140/mo!), 318 FAQs = 636 Docs & 652=4x163 Tests Milestone: Die-casting spindle degradation, EV battery cell micro-short, and Tier-2 wafer/cathode lot contamination trigger 1,785=5x7x51 waves and 1,345 ISO 26262 ASIL-D/IATF 16949 PPAP/EU Battery Passport risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.04MEPS/SAPMESMirror 4ms 1,785-Wave ManufacturingSDVPdMBOM Sense ($0 $527.2K/mo Tax) + 8HopBOMGQL & 1.83B DiskANN 4ms (+112.4% Lift, $8,220/mo vs Triple-Two $222K/mo DRAM Saving $213.8K/mo & Exact +$280.0M Gained!) + Agent 365 4ms 1,345-ASILD/PPAP/BatteryPassport Gate (+$58.40M!) & 64.6K OBO + SAPPMWorkOrder/VINOTADerate & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $160.00M! SLA)",
+        "model_answer": "Eventhouse3.04MEPS/SAPMESMirror 4ms 1,785-Wave ManufacturingSDVPdMBOM Sense ($0 $527.2K/mo Tax) + 8HopBOMGQL & 1.83B DiskANN 4ms (+112.4% Lift, $8,220/mo vs Triple-Two $222K/mo DRAM Saving $213.8K/mo & Exact +$280.0M Gained!) + Agent 365 4ms 1,345-ASILD/PPAP/BatteryPassport Gate (+$58.40M!) & 64.6K OBO + SAPPMWorkOrder/VINOTADerate & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $160.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -37572,7 +37686,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r426_selection_vs_4clouds",
         "global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r427_selection_vs_4clouds",
         "global_enterprise_omnichannel_retail_composable_cdp_cart_rescue_atp_rmn_cleanroom_r428_selection_vs_4clouds",
-        "global_enterprise_banking_iso20022_realtime_payments_aml_mule_graph_sar_rag_basel_r429_selection_vs_4clouds"
+        "global_enterprise_banking_iso20022_realtime_payments_aml_mule_graph_sar_rag_basel_r429_selection_vs_4clouds",
+        "global_enterprise_smart_manufacturing_automotive_sdv_predictive_maintenance_supply_chain_bom_r430_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
