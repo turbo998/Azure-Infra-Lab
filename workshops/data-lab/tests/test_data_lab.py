@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_healthcare_biopharma_fhir_omop_commercial_compliance_mlr_rag_r432_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_healthcare_biopharma_fhir_omop_commercial_compliance_mlr_rag_r432_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["active_deidentified_patient_and_hcp_profiles_millions"], 95)
+        self.assertEqual(sim["telemetry"]["icu_sepsis_340b_duplicate_rebate_and_mlr_waves_flagged_count"], 1795)
+        self.assertEqual(sim["telemetry"]["hl7_fhir_r4_icu_vitals_and_edi867_pharmacy_stream_eps"], 3060000)
+        self.assertEqual(sim["telemetry"]["csr_fda_pi_meddra_icsr_and_mlr_vectors_count"], 1840000000)
+        self.assertEqual(sim["telemetry"]["hl7_interface_broker_ehr_veeva_cdc_and_graph_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["rwe_cohort_mlr_approval_and_340b_dispute_velocity_lift_pct"], 113.2)
+        self.assertEqual(sim["telemetry"]["annual_accelerated_trial_and_340b_rebate_recovery_value_usd"], 282000000)
+        self.assertEqual(sim["telemetry"]["fda_opdp_off_label_hipaa_k11_and_sunshine_act_blocks_count"], 1355)
+        self.assertEqual(sim["telemetry"]["concurrent_clinicians_msls_pv_and_mlr_compliance_users"], 65000)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_healthcare_biopharma_mlr_hub_monthly_tco_usd"], 23180)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_healthcare_biopharma_mlr_hub_tco_saved_usd"], 1293720)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_healthcare_biopharma_mlr_hub_tco_savings_pct"], 98.2)
+        self.assertTrue(sim["foundry_iq_guardrail"]["fda_opdp_pi_grounding_and_fair_balance_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["hipaa_safe_harbor_k11_and_sunshine_act_fmv_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 160800000)
+
+
     def test_global_enterprise_multitenant_saas_embedded_analytics_gaming_liveops_retention_anticheat_r431_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_multitenant_saas_embedded_analytics_gaming_liveops_retention_anticheat_r431_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["active_gaming_maus_and_b2b_saas_users_millions"], 380)
@@ -5837,14 +5859,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1316)
-        self.assertEqual(matrix["passed_scenarios"], 1315)
+        self.assertEqual(matrix["total_scenarios"], 1320)
+        self.assertEqual(matrix["passed_scenarios"], 1319)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.92, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 58.7)
+        self.assertEqual(matrix["avg_latency_ms"], 58.5)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_healthcare_biopharma_fhir_omop_mlr_r432_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1769", "DL-1770", "DL-1771", "DL-1772"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating Historic First >$530,000/mo at $530,800/mo", by_id["DL-1769"]["expected"])
+        self.assertIn("Round-Forty 1,840M = 1.84B CSR, FDA PI & MLR Vectors", by_id["DL-1770"]["expected"])
+        self.assertIn("Saving Historic First >-$1,290,000/mo at -$1,293,720/mo", by_id["DL-1771"]["expected"])
+        self.assertIn("Protect $160.80M! SLA", by_id["DL-1772"]["expected"])
 
 
     def test_multitenant_saas_gaming_liveops_r431_scenarios(self) -> None:
@@ -9659,11 +9693,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1315)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1316)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 58.7)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 325)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 57.56)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1319)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1320)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 58.5)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 326)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 57.43)
 
 
 if __name__ == "__main__":
