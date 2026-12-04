@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad443" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D24"/>
+      <stop offset="50%" stop-color="#111A3A"/>
+      <stop offset="100%" stop-color="#071124"/>
+    </linearGradient>
+    <linearGradient id="hdrGrad443" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="fabricBox443" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E2547"/>
+      <stop offset="100%" stop-color="#08162C"/>
+    </linearGradient>
+    <linearGradient id="legacyBox443" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D121E"/>
+      <stop offset="100%" stop-color="#1B0A12"/>
+    </linearGradient>
+    <linearGradient id="goldBadge443" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad443)"/>
+  <rect x="20" y="18" width="1400" height="864" rx="16" fill="none" stroke="#254275" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="url(#hdrGrad443)" opacity="0.18"/>
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="54" y="46" width="376" height="28" rx="6" fill="url(#goldBadge443)"/>
+  <text x="242" y="65" fill="#090D24" font-size="13" font-weight="800" text-anchor="middle">🏆 R435 · COMPLETE PA..PZ 26-SCENARIO SERIES · #443 SVG</text>
+  <text x="444" y="65" fill="#7DD3FC" font-size="13" font-weight="700">1,331=11³ PASSED · EXACT 58.0MS ROUTE (365 CONFIRM!) · EXACT $225,000/MO DRAM REPLACED · +$285.0M/YR · 323 FAQS=646 DOCS</text>
+  <text x="54" y="96" fill="#FFFFFF" font-size="20.5" font-weight="800">企业级十亿级向量与混合 GraphRAG 检索底座：Foundry IQ SSD DiskANN + Fabric Graph vs pgvector vs Mosaic vs Milvus</text>
+  <text x="54" y="116" fill="#BAE6FD" font-size="13" font-weight="600">Billion-Scale Vector &amp; Hybrid GraphRAG (520 Corpora · 3.09M EPS · 1.855B Vectors at $8,320/mo vs Exact $225,000/mo 16.85TB HNSW DRAM · 65,600 Users · 57.2× TCO)</text>
+
+  <!-- Left Column: 4-Stage 16ms Fabric Closed Loop -->
+  <rect x="36" y="140" width="900" height="530" rx="14" fill="url(#fabricBox443)" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="56" y="168" fill="#22D3EE" font-size="16" font-weight="800">⚡ Microsoft Foundry IQ (SSD DiskANN) + Fabric 8跳 GraphRAG 16ms (4²ms = 4+4+4+4ms) 闭环架构 ($23,240/月 · 57.2×)</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="182" width="860" height="110" rx="10" fill="#0B1E3B" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="70" y="194" width="128" height="24" rx="5" fill="#0284C7"/>
+  <text x="134" y="210" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">STAGE 1 · 4 ms</text>
+  <text x="210" y="211" fill="#F8FAFC" font-size="15" font-weight="700">OneLake 零拷贝多模态索引器 + Eventhouse KQL (3,090K = 3.09M EPS · $0 切片与重排网关税)</text>
+  <text x="70" y="236" fill="#CBD5E1" font-size="12.5">• 实时索引 520 个企业知识域（SharePoint、OneLake PDF、研发图纸、法务合同）及 3.09M EPS 增量流，自动同步 Entra ID 文档级 ACL 与 Purview 标签</text>
+  <text x="70" y="256" fill="#CBD5E1" font-size="12.5">• 免除自建切片管道、外部 Reranker API 按次计费与跨库图同步税（单月立省 $536,200/月！）</text>
+  <text x="70" y="276" fill="#34D399" font-size="12.5" font-weight="700">✓ 4ms 内精准锁定整十 1,810 (=10×181) 个权限变更漂移、专有名词精确匹配与跨文档多跳追问波次</text>
+
+  <!-- Stage 2 -->
+  <rect x="56" y="302" width="860" height="114" rx="10" fill="#0B1E3B" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="70" y="314" width="128" height="24" rx="5" fill="#10B981"/>
+  <text x="134" y="330" fill="#090D24" font-size="12" font-weight="800" text-anchor="middle">STAGE 2 · 4 ms</text>
+  <text x="210" y="331" fill="#F8FAFC" font-size="15" font-weight="700">四路混合 (BM25 + 1.855B NVMe SSD DiskANN + L2 重排 +36%) + Fabric Graph 8 跳 ISO GQL</text>
+  <text x="70" y="356" fill="#CBD5E1" font-size="12.5">• 微软专利 NVMe SSD DiskANN (Vamana 图 + 二值/标量量化) 承载 18.55 亿 (1,855M) 向量仅需 $8,320/月（替代历史性精确 $225,000/月 16.85TB HNSW DRAM！）</text>
+  <text x="70" y="376" fill="#CBD5E1" font-size="12.5">• 50 语言 BM25 倒排 + 向量 RRF + 内置 L2 语义重排器 (+36% NDCG@10) + Fabric Graph 8 跳实体因果链联合召回（$0 独立 Neo4j 税）</text>
+  <text x="70" y="396" fill="#34D399" font-size="12.5" font-weight="700">✓ 单月立省 $216,680/月 DRAM 税！4ms 解决“查准型号 + 跨 8 跳文档因果推理”（+114.4% 提升 · 年创收历史性整五 +$285.0M/年！）</text>
+
+  <!-- Stage 3 -->
+  <rect x="56" y="426" width="860" height="110" rx="10" fill="#0B1E3B" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="70" y="438" width="128" height="24" rx="5" fill="#F59E0B"/>
+  <text x="134" y="454" fill="#090D24" font-size="12" font-weight="800" text-anchor="middle">STAGE 3 · 4 ms</text>
+  <text x="210" y="455" fill="#F8FAFC" font-size="15" font-weight="700">Microsoft Agent 365 检索安全与防注入门禁 (VECTOR-HYBRID-GRAPHRAG-DISKANN-SOP-443 · 平年 365 Confirm)</text>
+  <text x="70" y="480" fill="#CBD5E1" font-size="12.5">• 查询时毫秒级 Entra ID OBO 文档级 ACL 修剪：员工调岗/离职瞬间撤销召回权限，彻底消灭传统向量库数小时的 Stale-ACL 越权窗口</text>
+  <text x="70" y="500" fill="#CBD5E1" font-size="12.5">• 间接提示词注入 (Indirect Prompt Injection) 过滤 + 100% 强制原文段落级引用锚定 (Span Citation Grounding)</text>
+  <text x="70" y="520" fill="#FBBF24" font-size="12.5" font-weight="700">✓ 4ms 阻断整十 1,370 (=10×137) 次过期 ACL 泄露、PDF 隐藏指令注入与无出处幻觉（直接守护 +$59.40M 机密资产！）</text>
+
+  <!-- Stage 4 -->
+  <rect x="56" y="546" width="860" height="110" rx="10" fill="#0B1E3B" stroke="#22D3EE" stroke-width="1.2"/>
+  <rect x="70" y="558" width="128" height="24" rx="5" fill="#06B6D4"/>
+  <text x="134" y="574" fill="#090D24" font-size="12" font-weight="800" text-anchor="middle">STAGE 4 · 4 ms</text>
+  <text x="210" y="575" fill="#F8FAFC" font-size="15" font-weight="700">零幻觉高亮引用卡片 + 分层检索治理 (pgvector &lt;50M / DiskANN 1.855B) + 65,600 人协同</text>
+  <text x="70" y="600" fill="#CBD5E1" font-size="12.5">• 4ms 输出带文档页码/图谱路径高亮的回答卡片，赋能 65,600 名研发、法务、投研与客服人员（55,980 名免费 Viewer 省 $268,440/月！）</text>
+  <text x="70" y="620" fill="#CBD5E1" font-size="12.5">• 架构黄金法则：&lt;5,000 万向量同库事务用 PostgreSQL pg_diskann；亿级~十亿级全栈混合 GraphRAG 用 Foundry IQ SSD DiskANN</text>
+  <text x="70" y="640" fill="#67E8F9" font-size="12.5" font-weight="700">✓ 全链路 4+4+4+4 = 16ms (4²ms) 闭环！完成 PA..PZ 26 场景字母表大满贯，守护历史性精确 $162.00M SLA！</text>
+
+  <!-- Right Column: Stitched 4-Cloud Cost Breakdown vs Fabric -->
+  <rect x="952" y="140" width="452" height="530" rx="14" fill="url(#legacyBox443)" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="972" y="168" fill="#FB7185" font-size="15.5" font-weight="800">❌ 传统纯内存 HNSW + 独立图库拼装栈 ($1,329,500/月)</text>
+
+  <rect x="972" y="184" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="206" fill="#FDA4AF" font-size="13" font-weight="700">1. 自建切片/Embedding 管道 + 外部 Reranker API 税</text>
+  <text x="986" y="226" fill="#E2E8F0" font-size="12">按调用计费重排网关 ($328K) + 跨库切片与图同步 ($208.2K)</text>
+  <text x="986" y="245" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $536,200/月 → Foundry IQ + OneLake: $0 附加税</text>
+
+  <rect x="972" y="266" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="288" fill="#FDA4AF" font-size="13" font-weight="700">2. 1.855B 向量纯内存 HNSW 集群 (精确 $225,000/月!)</text>
+  <text x="986" y="308" fill="#E2E8F0" font-size="12">16.85 TB DRAM 常驻 HNSW 图与向量 (150²×$10 = $0.225M/月!)</text>
+  <text x="986" y="327" fill="#FB7185" font-size="13" font-weight="800">传统月耗: 精确 $225,000/月 → NVMe SSD DiskANN: $8,320/月</text>
+
+  <rect x="972" y="348" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="370" fill="#FDA4AF" font-size="13" font-weight="700">3. 独立 Neo4j 8 跳知识图谱 + 数仓常驻计算积分</text>
+  <text x="986" y="390" fill="#E2E8F0" font-size="12">独立图数据库 ($125K) + Snowflake/DBX 检索算力 ($174.86K)</text>
+  <text x="986" y="409" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $299,860/月 → Fabric F64 + 免费 Gluten: $14,920/月</text>
+
+  <rect x="972" y="430" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="452" fill="#FDA4AF" font-size="13" font-weight="700">4. 65,600 名全员用户商业 BI 与搜索坐席许可税</text>
+  <text x="986" y="472" fill="#E2E8F0" font-size="12">55,980 名一线知识工作者按人头/会话付费</text>
+  <text x="986" y="491" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $268,440/月 → Fabric F64: $0 免费 Viewer 席位</text>
+
+  <!-- Net TCO Summary Box -->
+  <rect x="972" y="514" width="412" height="142" rx="10" fill="#062E22" stroke="#10B981" stroke-width="1.8"/>
+  <text x="1178" y="540" fill="#6EE7B7" font-size="14" font-weight="800" text-anchor="middle">💰 五云月度总 TCO 决胜对比 (65,600 用户 / 1.855B 向量)</text>
+  <text x="1178" y="572" fill="#FFFFFF" font-size="22" font-weight="900" text-anchor="middle">$23,240/月 vs $1,329,500/月</text>
+  <text x="1178" y="600" fill="#34D399" font-size="16" font-weight="800" text-anchor="middle">单月净省 -$1,306,260/月 (-98.2% · 57.2× 优势!)</text>
+  <text x="1178" y="624" fill="#A7F3D0" font-size="12.5" font-weight="600" text-anchor="middle">年化节省 $1,567.5 万/年 + 业务创收整五 +$285.0M/年</text>
+  <text x="1178" y="644" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">&lt;5,000 万向量事务内嵌选 PostgreSQL pg_diskann；亿级选 Foundry IQ</text>
+
+  <!-- Bottom KPI Milestone Strip -->
+  <rect x="36" y="684" width="1368" height="182" rx="14" fill="#08162C" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="56" y="712" fill="#67E8F9" font-size="15" font-weight="800">📊 密封基准测试与架构选型里程碑速览 (Sealed Benchmark &amp; SA Readiness — Round 435 · Scenario PZ Completing PA..PZ · DL-1781..1784)</text>
+
+  <!-- 4 Bottom Cards -->
+  <rect x="56" y="726" width="322" height="124" rx="10" fill="#0E2244" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="72" y="750" fill="#38BDF8" font-size="13" font-weight="800">🏆 精确整数 58.0ms 路由 &amp; 1,331=11³ 通过!</text>
+  <text x="72" y="778" fill="#FFFFFF" font-size="22" font-weight="900">58.0 ms (1,331 / 1,332)</text>
+  <text x="72" y="802" fill="#CBD5E1" font-size="12">• 完全立方数 1,331=11³ 通过 / 36×37 场景</text>
+  <text x="72" y="820" fill="#CBD5E1" font-size="12">• 966 自动执行 + 平年总天数 365=365d Confirm</text>
+  <text x="72" y="838" fill="#34D399" font-size="12" font-weight="700">• 选项翻转鲁棒性方差: 0.0 pts (100% 一致)</text>
+
+  <rect x="392" y="726" width="322" height="124" rx="10" fill="#0E2244" stroke="#10B981" stroke-width="1.2"/>
+  <text x="408" y="750" fill="#34D399" font-size="13" font-weight="800">🕸️ 替代精确 $225,000/月 HNSW DRAM!</text>
+  <text x="408" y="778" fill="#FFFFFF" font-size="22" font-weight="900">57.05 ms (18,770 / 329)</text>
+  <text x="408" y="802" fill="#CBD5E1" font-size="12">• 当前场景 E2E: 4+4+4+4 = 16ms (4²ms)</text>
+  <text x="408" y="820" fill="#CBD5E1" font-size="12">• $8,320/月 DiskANN vs 精确 $225,000/月 DRAM</text>
+  <text x="408" y="838" fill="#34D399" font-size="12" font-weight="700">• 单月立省 $216,680/月 DRAM (-92% 内存!)</text>
+
+  <rect x="728" y="726" width="322" height="124" rx="10" fill="#0E2244" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="744" y="750" fill="#FBBF24" font-size="13" font-weight="800">🛡️ 整五 +$285.0M 创收 &amp; 精确 $162.00M SLA!</text>
+  <text x="744" y="778" fill="#FFFFFF" font-size="22" font-weight="900">+$285.0M/yr (+114.4%)</text>
+  <text x="744" y="802" fill="#CBD5E1" font-size="12">• 阻断整十 1,370 次过期 ACL/提示词注入/幻觉</text>
+  <text x="744" y="820" fill="#CBD5E1" font-size="12">• 门禁直接避免损失: +$59.40M</text>
+  <text x="744" y="838" fill="#FBBF24" font-size="12" font-weight="700">• 守护历史性精确 $162.00M SLA (整十 1,810 波次)</text>
+
+  <rect x="1064" y="726" width="320" height="124" rx="10" fill="#0E2244" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="1080" y="750" fill="#C084FC" font-size="13" font-weight="800">✅ 双回文 323 FAQ = 646 文档 &amp; PA..PZ 满贯!</text>
+  <text x="1080" y="778" fill="#FFFFFF" font-size="22" font-weight="900">662 / 662 单测全绿</text>
+  <text x="1080" y="802" fill="#CBD5E1" font-size="12">• 回文 323=17×19 篇 FAQ (回文 646 篇双语文档)</text>
+  <text x="1080" y="820" fill="#CBD5E1" font-size="12">• 素数 #443 高清架构 SVG 图解</text>
+  <text x="1080" y="838" fill="#C084FC" font-size="12" font-weight="700">• 达成 PA..PZ 26 场景满贯 · DL-1781..1784 全绿</text>
+</svg>

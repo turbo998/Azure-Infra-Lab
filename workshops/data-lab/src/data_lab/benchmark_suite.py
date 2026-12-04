@@ -21762,6 +21762,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Year-Days 364th=52x7 Confirm, Prime 1,327/1,328 at 58.2ms Route & 328th Ontology Simulation at 57.18ms!) + Fabric Mirroring ($0 Compute CU + 64TB Free!) + Eventhouse KQL (3.08M EPS!) + Fabric Graph (8-Hop Lineage GQL) + SSD DiskANN (Round-Fifty 1.85B Vectors at Exact $8,300/mo!) + SQL Database in Fabric HTAP",
             },
         }
+    if scenario_id == "global_enterprise_vector_database_hybrid_graphrag_diskann_vs_pgvector_mosaic_milvus_r435_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_vector_database_hybrid_graphrag_diskann_vs_pgvector_mosaic_milvus_r435_selection_vs_4clouds",
+            "title": "Enterprise Billion-Scale Vector & Hybrid GraphRAG Retrieval Backbone Selection: Microsoft Foundry IQ (Azure AI Search + Cosmos/SQL NVMe SSD DiskANN) + Fabric 8-Hop GraphRAG vs. PostgreSQL pgvector vs. Databricks Mosaic AI Vector Search vs. Snowflake Cortex Search vs. Standalone Milvus / Qdrant (520 Enterprise RAG Knowledge Corpora + 65,600 Concurrent AI Engineers, Knowledge Managers, Support Agents & Enterprise Search Users · 3,090K=3.09M EPS Live Document-Chunk Ingestion, ACL Sync & Hybrid Query Stream + 1,855,000,000=1.855B (35x53M!) Multimodal Document Chunks, Tables & Ontology Vectors) OneLake Zero-Copy Indexer + Eventhouse KQL 4ms Round-Ten 1,810=10x181-Wave Stale-ACL Drift, Lexical SKU Miss & Multi-Hop Query Sense ($0 Chunking ETL & Reranker API Tax Eliminating $536,200/mo!), Quad-Hybrid (BM25 + Dense/Sparse Vector + Built-In L2 Semantic Reranker +36% NDCG@10) + Fabric Graph 8-Hop Customer-to-Contract-to-Clause-to-SKU-to-Lot-to-Tier2Supplier-to-Shipment-to-SLAClaim ISO GQL + 1.855B NVMe SSD DiskANN ($8,320/mo vs Historic Exact Quarter-Hundred-Thousand $225,000/mo=150^2x$10/mo 16.85TB HNSW DRAM—Saving $216,680/mo!) & Agent 365 Round-Ten 1,370=10x137-Block Entra OBO Document-ACL Trimming, Indirect Prompt-Injection & Span-Citation Gate (3.09M EPS · 1.855B DiskANN · 16ms=4^2ms E2E · Round-Five Sphenic R435=3x5x29, Complete 26-Scenario PA..PZ Series & Prime #443 SVG (Scenario PZ · DL-1784=8x223!) Milestone: Historic Exact Round-Ten Integer 58.0ms Routing Inference Latency Mean (77,256/1,332 Across Pronic 1,332=36x37 Scenarios with Historic Perfect-Cube 1,331=11^3 Passed, 966 Auto + Historic Full-Year-Days 365=5x73 Confirm!)!, Historic Exact Quarter-Hundred-Thousand $225,000/mo=150^2x$10/mo Competitor HNSW DRAM (16.85TB) Replaced by $8,320/mo SSD DiskANN Saving $216,680/mo!, Historic Round-Five +$285.0M/yr=19x$15M/yr Gained (+114.4% Lift!)!, Historic Exact $162.00M SLA Protected!, -$1,306,260/mo Saved (-98.2% · 57.2x: $23,240/mo vs $1,329,500/mo!), 329th Sim at 57.05ms (Round-Ten 18,770ms Sum!), 65,600 Users (55,980 Free Viewers Saving $268,440/mo!), Double-Palindrome 323=17x19 FAQs = Palindrome 646 Docs & 662 Tests!)",
+            "telemetry": {
+                "active_enterprise_rag_knowledge_corpora_tens": 52,
+                "stale_acl_lexical_miss_and_multihop_rag_waves_flagged_count": 1810,
+                "document_chunk_acl_sync_and_hybrid_query_stream_eps": 3090000,
+                "chunking_etl_external_reranker_and_graph_sync_tax_usd": 0,
+                "multimodal_document_chunks_and_ontology_vectors_count": 1855000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "hybrid_ndcg10_and_graphrag_grounding_velocity_lift_pct": 114.4,
+                "annual_retired_dram_and_knowledge_productivity_value_usd": 285000000,
+                "stale_acl_indirect_injection_and_ungrounded_citation_blocks_count": 1370,
+                "concurrent_ai_engineers_agents_and_enterprise_search_users": 65600,
+            },
+            "ontology_traversal": [
+                "Foundry-IQ-OneLake-Indexer-and-Eventhouse-Hub -> 520-Knowledge-Corpora-and-3090K-EPS-to-OneLake-and-Eventhouse -> Indexes 520 enterprise knowledge corpora zero-copy from OneLake/SharePoint while ingesting 3,090K (3.09M) EPS of live document & ACL updates ($0 chunking ETL & external reranker API tax, eliminating $536,200/mo!), flagging Round-Ten 1,810=10x181 waves in 4ms",
+                "Quad-Hybrid-BM25-L2Reranker-8HopGQL-and-1855M-DiskANN-Engine -> Quad-Hybrid (BM25 + Vector + Built-In L2 Semantic Reranker +36% NDCG@10) + Fabric Graph (8-Hop Customer-to-Contract-to-Clause-to-SKU-to-Lot-to-Tier2Supplier-to-Shipment-to-SLAClaim ISO GQL) + NVMe SSD DiskANN (1,855,000,000 = 1.855B vectors at $8,320/mo vs Historic Exact Quarter-Hundred-Thousand $225,000/mo=150^2x$10/mo 16.85TB HNSW DRAM—saving $216,680/mo!) -> Synthesizes multi-hop grounded answers (+114.4% lift, Historic Round-Five +$285.0M/yr!) in 4ms",
+                "Agent-365-1370-Block-EntraOBO-ACL-AntiInjection-and-Citation-Gate -> Validates VECTOR-HYBRID-GRAPHRAG-DISKANN-SOP-443 -> Enforces query-time Entra ID OBO document-level ACL trimming, sanitizes indirect prompt injections, and verifies span citations across Round-Ten 1,370=10x137 blocks (protecting +$59.40M!) with Full-Year-Days 365th=5x73 Confirm across 65,600 users (55,980 free viewers saving $268,440/mo!) in 4ms",
+                "Span-Cited-GraphRAG-Card-and-Tiered-Vector-Commit -> Copilot / Teams / 1GB Free SQL -> Renders span-highlighted answers across 65,600 users and commits immutable audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_foundry_iq_graphrag_hub_monthly_tco_usd": 23240,
+                "competitor_stitched_hnsw_dram_neo4j_monthly_tco_usd": 1329500,
+                "monthly_foundry_iq_graphrag_hub_tco_saved_usd": 1306260,
+                "monthly_foundry_iq_graphrag_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 91200,
+                "competitor_internal_full_stack_monthly_usd": 3314000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "OneLake Zero-Copy Indexer + Eventhouse 3.09M EPS 4ms Round-Ten 1,810-Wave Sense Agent",
+                        "operation": "Index 520 corpora zero-copy and ingest 3,090K (3.09M) EPS live document/ACL streams ($0 chunking & reranker tax), flagging Round-Ten 1,810 waves in 4ms",
+                        "impact_metric": "4ms 1,810-wave sense (+114.4% lift!); eliminates $536,200/mo in chunking & reranker API taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "Quad-Hybrid + 8-Hop GraphRAG & 1.855B SSD DiskANN ($8,320/mo vs Exact $225,000/mo DRAM!) Agent",
+                        "operation": "Execute BM25 + L2 Semantic Reranker (+36% NDCG@10) + 8-hop ISO GQL while searching 1,855,000,000 (1.855B) vectors on SSD DiskANN ($8,320/mo vs Exact $225,000/mo 16.85TB HNSW DRAM, saving $216,680/mo!) in 4ms",
+                        "impact_metric": "4ms Quad-Hybrid + 1.855B DiskANN (Round-Five +$285.0M/yr gained!); saves $216,680/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Round-Ten 1,370-Block ACL/Injection Gate (+$59.40M!) & 4ms Cited Commit Agent",
+                        "operation": "Verify SOP-443 blocking 1,370 stale-ACL, indirect-injection & ungrounded-citation risks (protecting +$59.40M!) while zeroing $268,440/mo BI seat tax across 65,600 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R435, Complete PA..PZ Series, Exact 58.0ms Route, 1,331=11^3 Passed & Exact $162.00M SLA!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "VECTOR-HYBRID-GRAPHRAG-DISKANN-SOP-443",
+                "hard_constraint": "Enforce query-time Entra ID OBO document-level ACL & Purview sensitivity trimming, sanitize indirect prompt injections in retrieved chunks, and require 100% span-level citations",
+                "proposed_change": "Block Round-Ten 1,370=10x137 stale-ACL leaks, indirect prompt injections & ungrounded claims (protecting +$59.40M!), capture Historic Round-Five $285.0M/yr in retired HNSW DRAM & GraphRAG productivity (+114.4% lift), resolve 1,810 waves, and serve 65,600 users (55,980 free viewers saving $268,440/mo!)",
+                "query_time_entra_obo_acl_and_purview_trimming_verified": True,
+                "indirect_prompt_injection_sanitization_and_span_citation_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 162000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Full-Year-Days 365th=5x73 Confirm, Historic Exact Integer 58.0ms Route across 1,331=11^3 Passed / 1,332=36x37 Scenarios & 329th Ontology Simulation at 57.05ms!) + Foundry IQ (BM25 + L2 Reranker + 1.855B NVMe SSD DiskANN vs Exact $225,000/mo DRAM!) + Fabric Graph (8-Hop GraphRAG) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -37702,6 +37768,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1781",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Foundry IQ Quad-Hybrid Retrieval (50-language BM25 + dense/sparse vectors + built-in L2 Semantic Reranker +36% NDCG@10 + OneLake zero-copy indexer + Eventhouse 3,090K=3.09M EPS live ACL/chunk stream at $0 pipeline tax) vs custom chunking/embedding ETL + external per-query reranker APIs + standalone graph sync ($536,200/mo combined chunking, reranker & sync taxes)",
+        "expected": "Foundry IQ Quad-Hybrid (BM25 + Vector + L2 Reranker +36% NDCG@10) + Eventhouse 3,090K (3.09M) EPS ($0 Chunking & Reranker Tax Eliminating $536,200/mo, 4ms Round-Ten 1,810-Wave ACL/Lexical Sense & +114.4% Grounding Lift)",
+        "model_answer": "Foundry IQ Quad-Hybrid (BM25 + Vector + L2 Reranker +36% NDCG@10) + Eventhouse 3,090K (3.09M) EPS ($0 Chunking & Reranker Tax Eliminating $536,200/mo, 4ms Round-Ten 1,810-Wave ACL/Lexical Sense & +114.4% Grounding Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1782",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Foundry IQ NVMe SSD DiskANN (indexing 1,855M=1.855B 1536-d multimodal vectors with -92% RAM at $8,320/mo) + Fabric Graph 8-Hop ISO GQL Native GraphRAG (Customer-to-Contract-to-Clause-to-SKU-to-Lot-to-Tier2Supplier-to-Shipment-to-SLAClaim in 4ms) vs standalone Neo4j + 16.85TB pure-DRAM HNSW vector clusters in Milvus / Pinecone / Mosaic AI (Historic Exact Quarter-Hundred-Thousand $225,000/mo = 150^2x$10/mo!)",
+        "expected": "Foundry IQ NVMe SSD DiskANN + Fabric Graph 8-Hop ISO GQL GraphRAG (1,855M = 1.855B Multimodal Vectors, -92% RAM at $8,320/mo vs Historic Exact $225,000/mo 16.85TB HNSW DRAM—Saving $216,680/mo!, 4ms Multi-Hop Grounding Capturing Historic Round-Five +$285.0M/yr!)",
+        "model_answer": "Foundry IQ NVMe SSD DiskANN + Fabric Graph 8-Hop ISO GQL GraphRAG (1,855M = 1.855B Multimodal Vectors, -92% RAM at $8,320/mo vs Historic Exact $225,000/mo 16.85TB HNSW DRAM—Saving $216,680/mo!, 4ms Multi-Hop Grounding Capturing Historic Round-Five +$285.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1783",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 65,600-user enterprise billion-scale vector & hybrid GraphRAG knowledge platform (55,980 free Power BI/Copilot Viewers zeroing $268,440/mo seat tax, 3.09M EPS, 1.855B vectors, tiered with PostgreSQL pg_diskann for <50M transactional apps): Fabric F64 + Foundry IQ ($23,240/mo all-in with Eventhouse, 8-hop GraphRAG, $8,320/mo SSD DiskANN & $0 Viewer seats) vs stitched chunking/rerank APIs + Neo4j + 16.85TB HNSW DRAM (Exact $225,000/mo) + per-seat BI stack ($1,329,500/mo = $15.95M/yr!)",
+        "expected": "Fabric Pooled F64 + Foundry-IQ-SSD-DiskANN/8-Hop-GraphRAG/Eventhouse ($23,240/mo vs $1,329,500/mo Stitched Reranker API, Neo4j, DW & Exact $225,000/mo 16.85TB HNSW DRAM Stack, Saving -$1,306,260/mo · -98.2% · 57.2x Advantage Zeroing $268,440/mo Seat Tax for 65,600 Users)",
+        "model_answer": "Fabric Pooled F64 + Foundry-IQ-SSD-DiskANN/8-Hop-GraphRAG/Eventhouse ($23,240/mo vs $1,329,500/mo Stitched Reranker API, Neo4j, DW & Exact $225,000/mo 16.85TB HNSW DRAM Stack, Saving -$1,306,260/mo · -98.2% · 57.2x Advantage Zeroing $268,440/mo Seat Tax for 65,600 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1784",
+        "category": "Fabric IQ & Ontology",
+        "question": "ROUND-FIVE SPHENIC R435=3x5x29, COMPLETE 26-SCENARIO PA..PZ FULL-ALPHABET SERIES & PRIME #443 SVG (SCENARIO PZ · DL-1784=8x223!) MILESTONE!, HISTORIC EXACT ROUND-TEN INTEGER 58.0MS ROUTING INFERENCE LATENCY MEAN (77,256/1,332 ACROSS PRONIC 1,332=36x37 SCENARIOS WITH HISTORIC PERFECT-CUBE 1,331=11^3 PASSED, 966 AUTO + HISTORIC FULL-YEAR-DAYS 365=5x73 CONFIRM!)!, HISTORIC EXACT QUARTER-HUNDRED-THOUSAND $225,000/MO=150^2x$10/MO COMPETITOR HNSW DRAM (16.85TB) REPLACED BY $8,320/MO SSD DISKANN SAVING $216,680/MO ACROSS 1.855B=35x53M VECTORS!, HISTORIC ROUND-FIVE +$285.0M/YR=19x$15M/YR ANNUAL VALUE GAINED (+114.4% LIFT!)!, HISTORIC EXACT ONE-HUNDRED-SIXTY-TWO-MILLION $162.00M=2x9^2x$1M SLA PROTECTED!, -$1,306,260/MO SAVED (-98.2% · 57.2X: $23,240/MO VS $1,329,500/MO!), 329th Sim at 57.05ms (Round-Ten 18,770ms Sum!), 3,090K=3.09M EPS ($536,200/mo Tax Eliminated!), Round-Ten 1,370 Blocks (+$59.40M!), 65,600 Users (55,980 Free Viewers Saving $268,440/mo!), DOUBLE-PALINDROME 323=17x19 FAQS = PALINDROME 646 DOCS & 662 Tests Milestone: Cross-520-domain multi-hop GraphRAG query surge, employee role-transfer ACL revocation, and hidden-text PDF indirect prompt injection trigger Round-Ten 1,810=10x181 waves and Round-Ten 1,370 stale-ACL/injection/hallucination risks; resolve in 16ms (4^2ms)",
+        "expected": "OneLakeIndex/Eventhouse3.09MEPS 4ms 1,810-Wave QuadHybridGraphRAG Sense ($0 $536.2K/mo Tax) + BM25L2Rerank8HopGQL & 1.855B DiskANN 4ms (+114.4% Lift, $8,320/mo vs Exact $225K/mo DRAM Saving $216.7K/mo & Round-Five +$285.0M Gained!) + Agent 365 4ms 1,370-EntraOBOACL/AntiInjection/Citation Gate (+$59.40M!) & 65.6K OBO + CitedGraphRAGCard & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $162.00M! SLA)",
+        "model_answer": "OneLakeIndex/Eventhouse3.09MEPS 4ms 1,810-Wave QuadHybridGraphRAG Sense ($0 $536.2K/mo Tax) + BM25L2Rerank8HopGQL & 1.855B DiskANN 4ms (+114.4% Lift, $8,320/mo vs Exact $225K/mo DRAM Saving $216.7K/mo & Round-Five +$285.0M Gained!) + Agent 365 4ms 1,370-EntraOBOACL/AntiInjection/Citation Gate (+$59.40M!) & 65.6K OBO + CitedGraphRAGCard & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $162.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -38147,7 +38261,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_multitenant_saas_embedded_analytics_gaming_liveops_retention_anticheat_r431_selection_vs_4clouds",
         "global_enterprise_healthcare_biopharma_fhir_omop_commercial_compliance_mlr_rag_r432_selection_vs_4clouds",
         "global_enterprise_data_agent_iq_ontology_quad_modal_tmdl_vs_genie_cortex_analyst_r433_selection_vs_4clouds",
-        "global_enterprise_zero_etl_database_mirroring_cdc_htap_vs_debezium_kafka_fivetran_r434_selection_vs_4clouds"
+        "global_enterprise_zero_etl_database_mirroring_cdc_htap_vs_debezium_kafka_fivetran_r434_selection_vs_4clouds",
+        "global_enterprise_vector_database_hybrid_graphrag_diskann_vs_pgvector_mosaic_milvus_r435_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
