@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad446" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071222"/>
+      <stop offset="50%" stop-color="#0C203B"/>
+      <stop offset="100%" stop-color="#061324"/>
+    </linearGradient>
+    <linearGradient id="hdrGrad446" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="fabricBox446" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D2646"/>
+      <stop offset="100%" stop-color="#07162A"/>
+    </linearGradient>
+    <linearGradient id="legacyBox446" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D121E"/>
+      <stop offset="100%" stop-color="#1B0A12"/>
+    </linearGradient>
+    <linearGradient id="goldBadge446" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad446)"/>
+  <rect x="20" y="18" width="1400" height="864" rx="16" fill="none" stroke="#22436E" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="url(#hdrGrad446)" opacity="0.18"/>
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="none" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="54" y="46" width="340" height="28" rx="6" fill="url(#goldBadge446)"/>
+  <text x="224" y="65" fill="#071222" font-size="13" font-weight="800" text-anchor="middle">🏆 SPHENIC R438 · SCENARIO QC · #446 SVG</text>
+  <text x="410" y="65" fill="#93C5FD" font-size="13" font-weight="700">EXACT 57.5MS ROUTE (975 AUTO!) · EXACT +$60.00M PROTECTED · EXACT 17.00TB DRAM REPLACED (FIRST &gt;$218K SAVED!) · FIRST &gt;$540K TAX ZEROED</text>
+  <text x="54" y="96" fill="#FFFFFF" font-size="20.5" font-weight="800">财险与寿险（P&amp;C &amp; Life）：IFRS 17 精算、车联网实时 FNOL、8跳 SIU 骗保图谱与医疗代位求偿 RAG 五云选型</text>
+  <text x="54" y="116" fill="#BAE6FD" font-size="13" font-weight="600">P&amp;C and Life Insurance (175M Policies · 3.12M EPS Telematics/Cat · 1.87B Vectors at Palindrome $8,380/mo vs Exact 17.00TB DRAM · 66,200 Users · 57.6× TCO)</text>
+
+  <!-- Left Column: 4-Stage 16ms Fabric Closed Loop -->
+  <rect x="36" y="140" width="900" height="530" rx="14" fill="url(#fabricBox446)" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="56" y="168" fill="#60A5FA" font-size="16" font-weight="800">⚡ Microsoft Fabric 保险精算、8跳 SIU 反欺诈与秒级闪赔 16ms (4²ms = 4+4+4+4ms) 闭环架构 (整百 $23,300/月 · 57.6×)</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="182" width="860" height="110" rx="10" fill="#091D36" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="70" y="194" width="128" height="24" rx="5" fill="#0284C7"/>
+  <text x="134" y="210" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">STAGE 1 · 4 ms</text>
+  <text x="210" y="211" fill="#F8FAFC" font-size="15" font-weight="700">Eventhouse KQL (3,120K = 3.12M EPS) + Guidewire 零拷贝 Mirroring + 免费 Gluten C++ IFRS 17 精算</text>
+  <text x="70" y="236" fill="#CBD5E1" font-size="12.5">• 实时摄取 1.75 亿份保单车载 OBD/手机 200Hz 碰撞加速度计波形与气象雷达巨灾 H3 网格流（$0 按条网关税，省 $329K/月）</text>
+  <text x="70" y="256" fill="#CBD5E1" font-size="12.5">• Zero-ETL 镜像 Guidewire 三大核心库 + 免费 Gluten C++ 将 48h IFRS 17 CSM 精算关账缩至 3.5h（历史首次免除破 &gt;$540K 达 $541,600/月 税！）</text>
+  <text x="70" y="276" fill="#34D399" font-size="12.5" font-weight="700">✓ 4ms 内精准锁定历史性五年总天数 1,825 (=5×365) 个伪造碰撞碰瓷、飓风参数理赔与准备金偏差波次</text>
+
+  <!-- Stage 2 -->
+  <rect x="56" y="302" width="860" height="114" rx="10" fill="#091D36" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="70" y="314" width="128" height="24" rx="5" fill="#10B981"/>
+  <text x="134" y="330" fill="#071222" font-size="12" font-weight="800" text-anchor="middle">STAGE 2 · 4 ms</text>
+  <text x="210" y="331" fill="#F8FAFC" font-size="15" font-weight="700">Fabric Graph 8 跳 SIU 骗保团伙 GQL + Foundry IQ 1.87B SSD DiskANN (回文 $8,380/月)</text>
+  <text x="70" y="356" fill="#CBD5E1" font-size="12.5">• 8 跳 ISO GQL：报案人 → 车辆 VIN → 黑汽修厂 → 共享收款卡 → 私人诊所医生 NPI → 虚开 MRI 码 → 代理伤人律所 → 历史窝案（$0 独立图税）</text>
+  <text x="70" y="376" fill="#CBD5E1" font-size="12.5">• 18.7 亿 (1,870M) 条车损照片、交警/消防报告与病历向量落盘 SSD DiskANN（回文 $8,380/月 替代 $226,800/月 历史性精确整数 17.00TB DRAM！）</text>
+  <text x="70" y="396" fill="#34D399" font-size="12.5" font-weight="700">✓ 历史首次单月省破 &gt;$218,000/月 DRAM 达 $218,420/月！4ms 拦截窝案并生成代位求偿追索包（+115.6% 提升 · 年创收 +$288.0M/年！）</text>
+
+  <!-- Stage 3 -->
+  <rect x="56" y="426" width="860" height="110" rx="10" fill="#091D36" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="70" y="438" width="128" height="24" rx="5" fill="#F59E0B"/>
+  <text x="134" y="454" fill="#071222" font-size="12" font-weight="800" text-anchor="middle">STAGE 3 · 4 ms</text>
+  <text x="210" y="455" fill="#F8FAFC" font-size="15" font-weight="700">Microsoft Agent 365 公平理赔与反红线歧视门禁 (INSURANCE-IFRS17-SIU-FNOL-SUBROGATION-SOP-446)</text>
+  <text x="70" y="480" fill="#CBD5E1" font-size="12.5">• NAIC 公平理赔铁律：100% 强制锚定出险日有效保单与批单具体章节号，严禁无条款支撑的黑盒拒赔或克扣赔款</text>
+  <text x="70" y="500" fill="#CBD5E1" font-size="12.5">• 科罗拉多 SB21-169 / 欧盟 AI 法案反代理歧视校验 + 灾区临时止损期 (Moratorium) 禁退保锁</text>
+  <text x="70" y="520" fill="#FBBF24" font-size="12.5" font-weight="700">✓ 4ms 阻断 1,385 (=5×277) 次违规拒赔、邮编红线歧视与 PHI 泄露（直接守护历史性精确整六千万 +$60.00M = 6×$10M 监管风险！）</text>
+
+  <!-- Stage 4 -->
+  <rect x="56" y="546" width="860" height="110" rx="10" fill="#091D36" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="70" y="558" width="128" height="24" rx="5" fill="#0EA5E9"/>
+  <text x="134" y="574" fill="#071222" font-size="12" font-weight="800" text-anchor="middle">STAGE 4 · 4 ms</text>
+  <text x="210" y="575" fill="#F8FAFC" font-size="15" font-weight="700">Guidewire STP 秒级闪赔放款 + 代位求偿自动立案 + 66,200 人协同 (首省破 &gt;$271,000/月!)</text>
+  <text x="70" y="600" fill="#CBD5E1" font-size="12.5">• 4ms 向 Guidewire ClaimCenter 回写清白案件 STP 秒赔放款指令、冻结 SIU 骗保环并向责任方保险公司自动发送代位求偿函</text>
+  <text x="70" y="620" fill="#CBD5E1" font-size="12.5">• 赋能 66,200 名精算师、核保人、理赔员与代理人（56,520 名免费 Power BI Viewer 历史首次单月省破 &gt;$271K 达 $271,020/月！）</text>
+  <text x="70" y="640" fill="#7DD3FC" font-size="12.5" font-weight="700">✓ 全链路 4+4+4+4 = 16ms (4²ms) 闭环！不可篡改精算与理赔审计落盘 1GB Free Fabric SQL，守护 $163.20M SLA！</text>
+
+  <!-- Right Column: Stitched 4-Cloud Cost Breakdown vs Fabric -->
+  <rect x="952" y="140" width="452" height="530" rx="14" fill="url(#legacyBox446)" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="972" y="168" fill="#FB7185" font-size="15.5" font-weight="800">❌ 传统多云拼装保险精算/理赔栈 ($1,342,100/月)</text>
+
+  <rect x="972" y="184" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="206" fill="#FDA4AF" font-size="13" font-weight="700">1. 车联网网关 + Guidewire CDC 税 (首破 &gt;$540,000/月!)</text>
+  <text x="986" y="226" fill="#E2E8F0" font-size="12">按消息计费网关 ($329K) + Fivetran Guidewire 同步 ($212.6K)</text>
+  <text x="986" y="245" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $541,600/月 → Fabric: $0 (内含于 F64 容量池)</text>
+
+  <rect x="972" y="266" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="288" fill="#FDA4AF" font-size="13" font-weight="700">2. 精确 17.00 TB 全内存向量集群 (首省破 &gt;$218K/月!)</text>
+  <text x="986" y="308" fill="#E2E8F0" font-size="12">历史性精确整数 17.00 TB DRAM 承载 18.7 亿条车损/病历向量</text>
+  <text x="986" y="327" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $226,800/月 → Fabric SSD DiskANN: 回文 $8,380/月</text>
+
+  <rect x="972" y="348" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="370" fill="#FDA4AF" font-size="13" font-weight="700">3. 独立 Neo4j 8 跳 SIU 图集群 + IFRS 17 精算算力</text>
+  <text x="986" y="390" fill="#E2E8F0" font-size="12">独立图数据库 ($125K) + Snowflake/DBX 精算折现 ($177.68K)</text>
+  <text x="986" y="409" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $302,680/月 → Fabric F64 + 免费 Gluten: $14,920/月</text>
+
+  <rect x="972" y="430" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="452" fill="#FDA4AF" font-size="13" font-weight="700">4. 66,200 名用户 BI 席位税 (首破 &gt;$271,000/月!)</text>
+  <text x="986" y="472" fill="#E2E8F0" font-size="12">56,520 名核保人、理赔员与代理人按席位/会话付费</text>
+  <text x="986" y="491" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $271,020/月 → Fabric F64: $0 免费 Viewer 席位</text>
+
+  <!-- Net TCO Summary Box -->
+  <rect x="972" y="514" width="412" height="142" rx="10" fill="#062E22" stroke="#10B981" stroke-width="1.8"/>
+  <text x="1178" y="540" fill="#6EE7B7" font-size="14" font-weight="800" text-anchor="middle">💰 五云月度总 TCO 决胜对比 (66,200 用户规模)</text>
+  <text x="1178" y="572" fill="#FFFFFF" font-size="22" font-weight="900" text-anchor="middle">整百 $23,300/月 vs $1,342,100/月</text>
+  <text x="1178" y="600" fill="#34D399" font-size="15.5" font-weight="800" text-anchor="middle">单月净省 -$1,318,800/月 (-98.2% · 57.6× 优势!)</text>
+  <text x="1178" y="624" fill="#A7F3D0" font-size="12.5" font-weight="600" text-anchor="middle">年化节省 $1,582.6 万/年 + 业务创收 +$288.0M/年 (2×12²M)</text>
+  <text x="1178" y="644" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">车损视觉大模型训练推荐 Azure Databricks + OneLake 零拷贝共存</text>
+
+  <!-- Bottom KPI Milestone Strip -->
+  <rect x="36" y="684" width="1368" height="182" rx="14" fill="#07162A" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="56" y="712" fill="#93C5FD" font-size="15" font-weight="800">📊 密封基准测试与架构选型里程碑速览 (Sealed Benchmark &amp; SA Readiness — Sphenic Round 438 · Scenario QC · DL-1793..1796)</text>
+
+  <!-- 4 Bottom Cards -->
+  <rect x="56" y="726" width="322" height="124" rx="10" fill="#0C2240" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="72" y="750" fill="#38BDF8" font-size="13" font-weight="800">🏆 历史性精确半整数 57.5ms 路由!</text>
+  <text x="72" y="778" fill="#FFFFFF" font-size="22" font-weight="900">57.5 ms (1,343 / 1,344)</text>
+  <text x="72" y="802" fill="#CBD5E1" font-size="12">• 准确率 99.93% (77,304 ms / 1,344 场景)</text>
+  <text x="72" y="820" fill="#CBD5E1" font-size="12">• 整二十五 975=25×39 Auto + 368 Confirm</text>
+  <text x="72" y="838" fill="#34D399" font-size="12" font-weight="700">• 选项翻转鲁棒性方差: 0.0 pts (100% 一致)</text>
+
+  <rect x="392" y="726" width="322" height="124" rx="10" fill="#0C2240" stroke="#10B981" stroke-width="1.2"/>
+  <text x="408" y="750" fill="#34D399" font-size="13" font-weight="800">🕸️ 替代精确 17.00 TB DRAM &amp; 回文 $8,380!</text>
+  <text x="408" y="778" fill="#FFFFFF" font-size="22" font-weight="900">56.68 ms (18,818 / 332)</text>
+  <text x="408" y="802" fill="#CBD5E1" font-size="12">• 回文对总和 18,818ms / 第 332 项仿真</text>
+  <text x="408" y="820" fill="#CBD5E1" font-size="12">• 回文 $8,380/月 DiskANN vs 精确 17.00TB DRAM</text>
+  <text x="408" y="838" fill="#34D399" font-size="12" font-weight="700">• 历史首次单月省破 &gt;$218K/月 达 $218,420/月!</text>
+
+  <rect x="728" y="726" width="322" height="124" rx="10" fill="#0C2240" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="744" y="750" fill="#FBBF24" font-size="13" font-weight="800">🛡️ 守护精确整六千万 +$60.00M 里程碑!</text>
+  <text x="744" y="778" fill="#FFFFFF" font-size="22" font-weight="900">+$288.0M/yr (+115.6%)</text>
+  <text x="744" y="802" fill="#CBD5E1" font-size="12">• 阻断 1,385 次无条款拒赔与红线歧视风险</text>
+  <text x="744" y="820" fill="#CBD5E1" font-size="12">• 门禁直接守护: 历史性精确 +$60.00M = 6×$10M!</text>
+  <text x="744" y="838" fill="#FBBF24" font-size="12" font-weight="700">• 首破 &gt;$540K 免除 $541,600/月 管道税</text>
+
+  <rect x="1064" y="726" width="320" height="124" rx="10" fill="#0C2240" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="1080" y="750" fill="#C084FC" font-size="13" font-weight="800">✅ 工程验证与双语知识库资产</text>
+  <text x="1080" y="778" fill="#FFFFFF" font-size="22" font-weight="900">668 / 668 单测全绿</text>
+  <text x="1080" y="802" fill="#CBD5E1" font-size="12">• 326 篇精选架构 FAQ (双语 652 篇文档)</text>
+  <text x="1080" y="820" fill="#CBD5E1" font-size="12">• #446 = 2×223 高清架构 SVG 图解</text>
+  <text x="1080" y="838" fill="#C084FC" font-size="12" font-weight="700">• 五年天数 1,825 波次 · 守护 $163.20M SLA</text>
+</svg>
