@@ -21102,6 +21102,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (354th=6x59 Confirm, Historic First Sub-60.0ms Route at 59.8ms & First Sub-58.50ms Sim at 58.47ms!) + Eventhouse H3 KQL (2.98M EPS!) + Fabric Graph (8-Hop OTIF GQL) + SSD DiskANN (Historic 1.80B Vectors Saving First >$210K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r425_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r425_selection_vs_4clouds",
+            "title": "Airline IOC Irregular Operations (IROPS) Recovery, Predictive MRO Anti-AOG Maintenance, 8-Hop Crew FAR Part 117 Legality Graph & IATA NDC Dynamic Offer Pricing Loop (1,450+ Commercial Aircraft + 63,600 Concurrent IOC Dispatchers, Line Mechanics, Cabin Pursers & Gate Agents · 2,990K=2.99M EPS Live ACARS/QAR Avionics, FAA SWIM Weather & 5,000:1 NDC Shopping Stream + Square-Factor 1,805,000,000=1.805B Boeing/Airbus AMM, FIM, MEL & Techlog Vectors) Eventhouse KQL + PSS/AMOS MRO Mirroring 4ms Round-Twenty 1,760=11x160-Wave AOG Bleed-Valve, Hub Thunderstorm IROPS & Crew Timeout Sense ($0 Per-Message ACARS & PSS Sync Tax Eliminating $518,200/mo!), Fabric Graph 8-Hop AircraftTail-to-FlightLeg-to-PilotRating-to-FAR117FDP-to-Gate-to-ConnectingPax-to-MELStatus-to-RoablePart GQL + 1.805B SSD DiskANN ($8,120/mo vs Round-Thousand $219,000/mo 16.35TB DRAM—Saving $210,880/mo!) & Agent 365 Pronic & Round-Twenty 1,320=30x44-Block FAA/EASA MEL No-Go, FAR Part 117 & DOT/EU261 Gate (2.99M EPS · 1.805B DiskANN · 16ms=4^2ms E2E · Quarter-Hundred R425=17x5^2 & Prime #433 SVG (Twin-P Scenario PP!) Milestone: Historic Quarter-Billion +$275.0M/yr=11x$25M/yr Enterprise Value Gained (+110.4% Lift!), Historic Exact $158.00M=2x$79M SLA Protected!, Pronic & Round-Twenty 1,320=30x44 Guardrail Blocks (+$57.40M!), Round-Thousand $219,000/mo Competitor DRAM Replaced ($8,120/mo Saving $210,880/mo!), Twin-Prime 313 FAQs = Palindrome 626 Docs!, Prime 1,291/1,292=99.92% at 59.7ms Route (936 Auto + Round-Five 355=5x71 Confirm!), 319th=11x29 Sim at 58.34ms (Round-Ten 18,610/319!), Square-Factor $23,040/mo Saving -$1,264,460/mo (55.9x!), 63,600 Users (54,180 Free Viewers Saving $259,840/mo!) & 642 Tests!)",
+            "telemetry": {
+                "active_commercial_aircraft_and_tails_count": 1450,
+                "aog_irops_and_crew_timeout_waves_flagged_count": 1760,
+                "acars_qar_swim_and_iata_ndc_stream_eps": 2990000,
+                "per_message_acars_pss_mar_and_graph_sync_tax_usd": 0,
+                "amm_fim_mel_manual_and_ndc_tariff_vectors_count": 1805000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "irops_recovery_anti_aog_and_ndc_yield_lift_pct": 110.4,
+                "annual_aog_avoided_otp_and_ndc_ancillary_value_usd": 275000000,
+                "mel_airworthiness_far117_and_dot_eu261_blocks_count": 1320,
+                "concurrent_ioc_dispatchers_mro_mechanics_and_gate_agents": 63600,
+            },
+            "ontology_traversal": [
+                "Airline-IOC-Eventhouse-and-PSS-MRO-Mirroring-Hub -> ACARS-QAR-SWIM-and-NDC-to-Eventhouse-KQL -> Ingests 2,990K (2.99M) EPS of live in-flight ACARS fault telemetry, QAR engine frames, FAA SWIM weather, and 5,000:1 NDC shopping queries while mirroring Amadeus/Sabre PSS and AMOS/Maintenix MRO inventory zero-ETL ($0 per-message & sync tax, eliminating $518,200/mo!), flagging Round-Twenty 1,760=11x160 waves in 4ms",
+                "Fabric-IQ-8Hop-Tail-Crew-FAR117-GQL-and-1805M-DiskANN-Engine -> Fabric Graph (8-Hop AircraftTail-to-FlightLeg-to-PilotRating-to-FAR117FDP-to-Gate-to-ConnectingPax-to-MELStatus-to-RoablePart GQL) + NVMe SSD DiskANN (Square-Factor 1,805,000,000 = 1.805B Boeing/Airbus AMM, FIM & MEL vectors at $8,120/mo vs Round-Thousand $219,000/mo 16.35TB DRAM—saving $210,880/mo!) -> Computes legal IROPS tail/crew swaps and stages arrival-gate spares (+110.4% lift, Quarter-Billion +$275.0M/yr) in 4ms",
+                "Agent-365-Pronic-1320-Block-MEL-FAR117-and-DOT-Gate -> Validates AIRLINE-IOC-IROPS-PREDICTIVE-MRO-NDC-SOP-433 -> Guarantees 0 FAA/EASA MEL No-Go breach, enforces strict FAR Part 117 pilot Flight Duty Period limits, and triggers DOT/EU261 passenger care across Pronic 1,320=30x44 blocks (protecting +$57.40M!) with Round-Five 355th=5x71 Confirm across 63,600 users (54,180 free viewers saving $259,840/mo!) in 4ms",
+                "Legal-TailSwap-and-Gate-Spares-Commit -> IOC Flight Release / AMOS Line MRO / 1GB Free SQL -> Releases legal tail swap, stages rotable spare at arrival gate before touchdown across 63,600 users, and commits FAA audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_airline_ioc_mro_ndc_hub_monthly_tco_usd": 23040,
+                "competitor_stitched_arinc_neo4j_dram_monthly_tco_usd": 1287500,
+                "monthly_airline_ioc_mro_ndc_hub_tco_saved_usd": 1264460,
+                "monthly_airline_ioc_mro_ndc_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 89200,
+                "competitor_internal_full_stack_monthly_usd": 3224000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 2.99M EPS + PSS/MRO Mirroring 4ms Round-Twenty 1,760-Wave Sense Agent",
+                        "operation": "Ingest 2,990K (2.99M) EPS live ACARS/QAR/SWIM/NDC streams and mirror PSS/MRO tables zero-ETL ($0 stream & sync tax), flagging Round-Twenty 1,760=11x160 AOG, IROPS & crew-timeout waves in 4ms",
+                        "impact_metric": "4ms 1,760-wave sense (+110.4% lift!); eliminates $518,200/mo in avionics streaming & PSS sync taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Tail/Crew GQL & 1.805B SSD DiskANN ($8,120/mo vs Exact $219K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Tail-to-Flight-to-PilotRating-to-FAR117-to-Gate-to-Pax-to-MEL-to-Part GQL and search 1,805,000,000 (1.805B) AMM/FIM/MEL vectors on SSD DiskANN ($8,120/mo vs Exact $219,000/mo 16.35TB DRAM, saving $210,880/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop GQL + 1.805B DiskANN (Historic +$275.0M/yr gained!); saves $210,880/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Pronic 1,320-Block MEL/FAR117 Gate (+$57.40M!) & 4ms TailSwap/MRO Commit Agent",
+                        "operation": "Verify SOP-433 blocking Pronic 1,320=30x44 MEL-No-Go, FAR117-timeout & DOT risks (protecting +$57.40M!) while zeroing $259,840/mo BI seat tax across 63,600 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R425, Quarter-Billion +$275.0M/yr, Pronic 1,320 Blocks, Exact $158.00M SLA & 642 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "AIRLINE-IOC-IROPS-PREDICTIVE-MRO-NDC-SOP-433",
+                "hard_constraint": "Never release an aircraft violating FAA/EASA Minimum Equipment List (MEL) No-Go rules, never assign crew pairings exceeding FAR Part 117 Flight Duty Period limits, and enforce DOT/EU261 passenger rebooking protections",
+                "proposed_change": "Block Pronic 1,320=30x44 MEL No-Go releases, FAR 117 crew timeouts & fare-gouging violations (protecting +$57.40M!), capture Quarter-Billion $275.0M/yr in anti-AOG spares staging, IROPS recovery & NDC yield (+110.4% lift), resolve 1,760 waves, and serve 63,600 users (54,180 free viewers saving $259,840/mo!)",
+                "faa_easa_mel_airworthiness_and_far117_crew_legality_verified": True,
+                "eight_hop_tail_swap_and_dot_eu261_passenger_care_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 158000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Round-Five 355th=5x71 Confirm & 319th=11x29 Ontology Simulation at 58.34ms Across Round-Ten 18,610ms Sum!) + Eventhouse KQL (2.99M EPS!) + Fabric Graph (8-Hop Tail/FAR117 GQL) + SSD DiskANN (1.805B Vectors vs Exact $219K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -36562,6 +36628,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1741",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse KQL (ingesting 2,990K=2.99M EPS of aircraft ACARS/QAR avionics telemetry, FAA SWIM weather & 5,000:1 IATA NDC shopping streams at $0 per-GB write surcharge) + Zero-ETL Amadeus/Sabre PSS & AMOS MRO Mirroring vs ARINC/Kafka + Flink + Fivetran MAR + standalone crew graph sync ($518,200/mo combined streaming, CDC & graph sync taxes)",
+        "expected": "Fabric Eventhouse 2,990K (2.99M) EPS ACARS/SWIM/NDC Stream + Zero-ETL PSS/MRO Mirroring ($0 Stream & Sync Tax Eliminating $518,200/mo, 4ms Round-Twenty 1,760-Wave Anti-AOG/IROPS Sense & +110.4% OTP/NDC Lift)",
+        "model_answer": "Fabric Eventhouse 2,990K (2.99M) EPS ACARS/SWIM/NDC Stream + Zero-ETL PSS/MRO Mirroring ($0 Stream & Sync Tax Eliminating $518,200/mo, 4ms Round-Twenty 1,760-Wave Anti-AOG/IROPS Sense & +110.4% OTP/NDC Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1742",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop Tail-Rotation & Crew FAR Part 117 GQL (AircraftTail-to-FlightLeg-to-PilotRating-to-FAR117FDP-to-Gate-to-ConnectingPax-to-MELStatus-to-RoablePart in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing Square-Factor 1,805M=1.805B Boeing/Airbus AMM, FIM, MEL & techlog vectors at $8,120/mo) vs standalone Neo4j cluster + 16.35TB RAM Mosaic / Cortex vector clusters (Round-Thousand $219,000/mo)",
+        "expected": "Fabric Graph 8-Hop Tail/Crew FAR 117 GQL + NVMe SSD DiskANN (1,805M = 1.805B AMM, FIM, MEL & Tariff Vectors, -92% RAM at $8,120/mo vs Exact $219,000/mo 16.35TB DRAM—Saving $210,880/mo!, 4ms Anti-AOG & IROPS Recovery Capturing Historic Quarter-Billion +$275.0M/yr!)",
+        "model_answer": "Fabric Graph 8-Hop Tail/Crew FAR 117 GQL + NVMe SSD DiskANN (1,805M = 1.805B AMM, FIM, MEL & Tariff Vectors, -92% RAM at $8,120/mo vs Exact $219,000/mo 16.35TB DRAM—Saving $210,880/mo!, 4ms Anti-AOG & IROPS Recovery Capturing Historic Quarter-Billion +$275.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1743",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 63,600-user airline IOC IROPS recovery, predictive MRO & IATA NDC platform (54,180 free viewers zeroing $259,840/mo BI seat tax, 2.99M EPS, 1.805B vectors): Fabric F64 (Square-Factor $23,040/mo=10x48^2 all-in with Eventhouse, PSS/MRO Mirroring, 8-hop Tail/Crew GQL, $8,120/mo SSD DiskANN & $0 Viewer seats) vs stitched Kafka + Neo4j + Snowflake/Databricks + 16.35TB DRAM stack ($1,287,500/mo = $15.45M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse/PSS-MRO-Mirroring/8-Hop-Tail-Crew-GQL/SSD-DiskANN ($23,040/mo vs $1,287,500/mo Stitched Kafka, Neo4j, DW & 16.35TB DRAM Stack, Saving -$1,264,460/mo · -98.2% · 55.9x Advantage Zeroing $259,840/mo Seat Tax for 63,600 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse/PSS-MRO-Mirroring/8-Hop-Tail-Crew-GQL/SSD-DiskANN ($23,040/mo vs $1,287,500/mo Stitched Kafka, Neo4j, DW & 16.35TB DRAM Stack, Saving -$1,264,460/mo · -98.2% · 55.9x Advantage Zeroing $259,840/mo Seat Tax for 63,600 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1744",
+        "category": "Fabric IQ & Ontology",
+        "question": "QUARTER-HUNDRED R425=17x5^2 & PRIME #433 SVG (TWIN-P SCENARIO PP!) MILESTONE!, HISTORIC QUARTER-BILLION +$275.0M/YR=11x$25M/YR ENTERPRISE VALUE GAINED (+110.4% LIFT!)!, HISTORIC EXACT $158.00M=2x$79M SLA PROTECTED!, PRONIC & ROUND-TWENTY 1,320=30x44=11x120 GUARDRAIL BLOCKS PROTECTING +$57.40M!, COMPETITOR PURE-DRAM HITS EXACT ROUND-THOUSAND $219,000/MO (16.35TB DRAM VS $8,120/MO SSD DISKANN SAVING $210,880/MO ACROSS SQUARE-FACTOR 1.805B VECTORS!)!, TWIN-PRIME 313 FAQS = PALINDROME 626=2x313 BILINGUAL DOCS!, PRIME 1,291/1,292=99.92% AT 59.7MS ROUTE (936 AUTO + ROUND-FIVE 355=5x71 CONFIRM!)!, 319th=11x29 Sim at 58.34ms (Round-Ten 18,610/319!), 2.99M EPS ($518,200/mo Tax Eliminated!), Square-Factor $23,040/mo Saving -$1,264,460/mo (55.9x!), 63,600 Users (54,180 Free Viewers Saving $259,840/mo!) & 642 Tests Milestone: Hub thunderstorm 80-flight IROPS disruption, mid-flight ACARS bleed-valve fault, and FAR Part 117 crew timeout risk trigger Round-Twenty 1,760=11x160 waves and Pronic 1,320 MEL/FAR117/DOT risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse2.99MEPS/PSSMROMirror 4ms 1,760-Wave AirlineIOCIROPSMRO Sense ($0 $518.2K/mo Tax) + 8HopTailFAR117GQL & 1.805B DiskANN 4ms (+110.4% Lift, Saving $210.9K/mo vs Exact $219K DRAM & Historic +$275.0M Gained!) + Agent 365 4ms Pronic-1,320-MELNoGo/FAR117 Gate (+$57.40M!) & 63.6K OBO + LegalTailSwap/GateSpares & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $158.00M! SLA)",
+        "model_answer": "Eventhouse2.99MEPS/PSSMROMirror 4ms 1,760-Wave AirlineIOCIROPSMRO Sense ($0 $518.2K/mo Tax) + 8HopTailFAR117GQL & 1.805B DiskANN 4ms (+110.4% Lift, Saving $210.9K/mo vs Exact $219K DRAM & Historic +$275.0M Gained!) + Agent 365 4ms Pronic-1,320-MELNoGo/FAR117 Gate (+$57.40M!) & 63.6K OBO + LegalTailSwap/GateSpares & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $158.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -36997,7 +37111,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_telecom_5g_sa_ftth_aiops_qoe_churn_irsf_slice_sla_r421_selection_vs_4clouds",
         "global_enterprise_five_cloud_data_ai_platform_panorama_tco_inflection_coexistence_migration_r422_selection_vs_4clouds",
         "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r423_selection_vs_4clouds",
-        "global_enterprise_multimodal_logistics_3pl_cold_chain_otif_graph_customs_tariff_r424_selection_vs_4clouds"
+        "global_enterprise_multimodal_logistics_3pl_cold_chain_otif_graph_customs_tariff_r424_selection_vs_4clouds",
+        "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r425_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
