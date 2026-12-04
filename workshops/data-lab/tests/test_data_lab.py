@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r423_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r423_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["ami_smart_meters_and_der_inverters_millions"], 65)
+        self.assertEqual(sim["telemetry"]["feeder_trip_transformer_overload_and_lmp_waves_flagged_count"], 1750)
+        self.assertEqual(sim["telemetry"]["ami_pmu_dga_and_spot_lmp_stream_eps"], 2970000)
+        self.assertEqual(sim["telemetry"]["transformer_dga_oscillography_and_ppa_vectors_count"], 1795000000)
+        self.assertEqual(sim["telemetry"]["per_tag_historian_stream_and_cim_graph_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["flisr_restoration_and_vpp_arbitrage_velocity_lift_pct"], 109.6)
+        self.assertEqual(sim["telemetry"]["annual_saidi_penalty_avoided_and_vpp_trading_value_usd"], 273000000)
+        self.assertEqual(sim["telemetry"]["medical_baseline_interlock_n1_thermal_and_nerc_cip_blocks_count"], 1310)
+        self.assertEqual(sim["telemetry"]["concurrent_grid_operators_line_crews_and_etrm_traders"], 63200)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_smart_grid_vpp_flisr_hub_monthly_tco_usd"], 23000)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_smart_grid_vpp_flisr_hub_tco_saved_usd"], 1256100)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_smart_grid_vpp_flisr_hub_tco_savings_pct"], 98.2)
+        self.assertTrue(sim["foundry_iq_guardrail"]["medical_baseline_zero_disconnect_and_n1_transformer_thermal_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["eight_hop_iec_cim_flisr_and_openadr_vpp_dispatch_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 157200000)
+
+
     def test_global_enterprise_five_cloud_data_ai_platform_panorama_tco_inflection_coexistence_migration_r422_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_five_cloud_data_ai_platform_panorama_tco_inflection_coexistence_migration_r422_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["federated_multi_cloud_business_domains_count"], 420)
@@ -5639,14 +5661,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1280)
-        self.assertEqual(matrix["passed_scenarios"], 1279)
+        self.assertEqual(matrix["total_scenarios"], 1284)
+        self.assertEqual(matrix["passed_scenarios"], 1283)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.92, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 60.2)
+        self.assertEqual(matrix["avg_latency_ms"], 60.0)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_power_utilities_smart_grid_ami_derms_vpp_flisr_r423_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1733", "DL-1734", "DL-1735", "DL-1736"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating $514,600/mo", by_id["DL-1733"]["expected"])
+        self.assertIn("Palindrome $8,080/mo vs $217,800/mo 16.25TB DRAM—Saving $209,720/mo!", by_id["DL-1734"]["expected"])
+        self.assertIn("Historic Exact $23,000/mo vs $1,279,100/mo", by_id["DL-1735"]["expected"])
+        self.assertIn("Protect $157.20M! SLA", by_id["DL-1736"]["expected"])
 
 
     def test_five_cloud_data_ai_platform_panorama_tco_migration_r422_scenarios(self) -> None:
@@ -9353,11 +9387,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1279)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1280)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 60.2)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 316)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 58.74)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1283)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1284)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 60.0)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 317)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 58.61)
 
 
 if __name__ == "__main__":
