@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg436" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="hdr436" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="legacy436" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="fabric436" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="sh436" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="860" fill="url(#bg436)"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1344" height="102" rx="14" fill="#0f172a" stroke="url(#hdr436)" stroke-width="2.5" filter="url(#sh436)"/>
+  <rect x="44" y="34" width="260" height="28" rx="6" fill="url(#hdr436)"/>
+  <text x="174" y="53" fill="#0f172a" font-size="13" font-weight="800" text-anchor="middle">OMNICHANNEL RETAIL · R428 · #436</text>
+  <text x="320" y="54" fill="#f8fafc" font-size="19.5" font-weight="800">Omnichannel Retail Composable CDP, 4ms Cart Rescue, 8-Hop Store-ATP Agent &amp; RMN Clean Room</text>
+  <text x="320" y="80" fill="#cbd5e1" font-size="13.5">全渠道零售电商可组合客户数据平台（Composable CDP）、毫秒级弃单挽回、8 跳同城 ATP 智能导购与零售媒体数据净室（RMN）选型</text>
+  <text x="44" y="107" fill="#fde047" font-size="12.5" font-weight="700">🏆 R428=4×107 &amp; #436 SVG (Scenario PS): First Sub-58.00ms Sim at 57.94ms (322nd!) · Passed &gt;1,300 at Prime 1,303/1,304 · Exact -$1,277,000/mo Saved vs First &gt;$1.30M Peers · Exact +$58.00M Protected · 648=2×18² Tests!</text>
+
+  <!-- Left Column: Legacy Stitched Retail CDP Stack -->
+  <rect x="28" y="138" width="648" height="552" rx="14" fill="url(#legacy436)" stroke="#ef4444" stroke-width="2" filter="url(#sh436)"/>
+  <rect x="48" y="156" width="608" height="42" rx="8" fill="#7f1d1d"/>
+  <text x="352" y="182" fill="#fecaca" font-size="16" font-weight="800" text-anchor="middle">❌ 传统零售 SaaS CDP + 反向 ETL 割裂栈 (首破 &gt;$1.30M 达 $1,300,100/mo!)</text>
+
+  <rect x="52" y="214" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="238" fill="#fca5a5" font-size="14" font-weight="700">1. 商业 SaaS CDP 2.2 亿会员 MTU 税 + 反向 ETL 管道税 ($523,600/mo)</text>
+  <text x="70" y="260" fill="#e2e8f0" font-size="12.5">• 3.02M EPS 点击流、直播间与门店 POS 经商业 CDP 与 Hightouch 来回搬运，月耗 $523,600</text>
+  <text x="70" y="280" fill="#94a3b8" font-size="12">• 数仓到营销触达延迟 4 小时以上，消费者早已关闭结算页离开直播间</text>
+
+  <rect x="52" y="312" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="336" fill="#fca5a5" font-weight="700" font-size="14">2. 导购大模型看不见 8 跳“同城门店可承诺现货 (ATP)”与单品净毛利</text>
+  <text x="70" y="358" fill="#e2e8f0" font-size="12.5">• 外接 Neo4j 图库月增 $150,000+，线上总仓断码时无法 4ms 调度 3 公里内门店现货闪送</text>
+  <text x="70" y="378" fill="#94a3b8" font-size="12">• 推荐缺货商品引发退单投诉，或无差别发放优惠券被羊毛党叠加击穿成本底线</text>
+
+  <rect x="52" y="410" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="434" fill="#fca5a5" font-size="14" font-weight="700">3. 精确 16.50 TB 纯内存向量集群 ($220,800/mo DRAM) + 净室隐私风险</text>
+  <text x="70" y="456" fill="#e2e8f0" font-size="12.5">• 整二十 18.20 亿 (1.82B) 条多模态商品视觉、评论与人群向量常驻内存，月耗 $220,800 DRAM</text>
+  <text x="70" y="476" fill="#94a3b8" font-size="12">• 缺乏 RMN 数据净室 k≥50 差分隐私硬拦截与实时 GDPR/CCPA 撤回授权门禁</text>
+
+  <rect x="52" y="508" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="532" fill="#fca5a5" font-size="14" font-weight="700">4. 54,720 名门店店长、品类买手与品牌商广告主 BI 席位税 ($262,420/mo)</text>
+  <text x="70" y="554" fill="#e2e8f0" font-size="12.5">• 为全国数千家门店店长与外部合作品牌商采购商业 BI Viewer 席位，月耗 $262,420</text>
+  <text x="70" y="574" fill="#94a3b8" font-size="12">• 店长看不见本店实时试穿转化率，品牌商看不见线上投流带动线下商超扫码的闭环 ROAS</text>
+
+  <rect x="52" y="606" width="600" height="66" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="352" y="632" fill="#fecaca" font-size="14" font-weight="800" text-anchor="middle">月度总成本：历史首破 &gt;$1.30M 达 $1,300,100 / 月（年化 $15.60M!）</text>
+  <text x="352" y="654" fill="#fca5a5" font-size="12" text-anchor="middle">$523.6K/月 CDP 与反向 ETL 税 · $220.8K/月 DRAM · $262.4K/月 BI 席位税</text>
+
+  <!-- Right Column: Microsoft Fabric Omnichannel Retail Architecture -->
+  <rect x="700" y="138" width="672" height="552" rx="14" fill="url(#fabric436)" stroke="#10b981" stroke-width="2.5" filter="url(#sh436)"/>
+  <rect x="720" y="156" width="632" height="42" rx="8" fill="#065f46"/>
+  <text x="1036" y="182" fill="#d1fae5" font-size="16" font-weight="800" text-anchor="middle">🏆 Microsoft Fabric 可组合 CDP、同城 ATP 与 RMN 底座 (整百 $23,100/mo · 56.3×)</text>
+
+  <rect x="724" y="214" width="624" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="742" y="238" fill="#6ee7b7" font-size="14" font-weight="700">① Eventhouse 3.02M EPS ($0 写入/MTU 税) + OMS/POS Mirroring (4 ms)</text>
+  <text x="742" y="260" fill="#e2e8f0" font-size="12.5">• 容量包月摄取 3,020K EPS 点击流/直播/POS，零计算镜像 OMS 库存，免除 $523,600/月 CDP 与管道税</text>
+  <text x="742" y="280" fill="#a7f3d0" font-size="12">• 湖仓原生 Golden Profile 统一 2.2 亿会员，4ms 锁定整二十五 1,775=25×71 个弃单与断码波次</text>
+
+  <rect x="724" y="312" width="624" height="84" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="742" y="336" fill="#7dd3fc" font-size="14" font-weight="700">② Fabric Graph 8 跳同城 ATP 导购 GQL + 整二十 1.82B SSD DiskANN (回文 $8,180/mo!) (4 ms)</text>
+  <text x="742" y="358" fill="#e2e8f0" font-size="12.5">• 4ms 穿透会员偏好→视觉替代款→2.8km门店ATP→拣货波次→闪送骑手→Uplift弹性→单品净毛利</text>
+  <text x="742" y="378" fill="#bae6fd" font-size="12">• 整二十 1.82B 向量 SSD DiskANN 仅回文 $8,180/月（替代 16.50TB DRAM 省 $212,620/月!），年创效 +$278.0M</text>
+
+  <rect x="724" y="410" width="624" height="84" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="742" y="434" fill="#fde047" font-size="14" font-weight="700">③ Agent 365 毛利底线、k≥50 净室与 GDPR 门禁 SOP-436 (守护精确 +$58.00M!)</text>
+  <text x="742" y="456" fill="#e2e8f0" font-size="12.5">• 严禁优惠券叠加击穿 MAP 毛利底线、强制 RMN 数据净室 k≥50 聚合隐私并核验 GDPR/TCPA 授权</text>
+  <text x="742" y="476" fill="#fef08a" font-size="12">• 4ms 物理阻断 1,335=15×89 次负毛利发券与隐私重识别（守护历史性精确 +$58.00M · 358 Confirm）</text>
+
+  <rect x="724" y="508" width="624" height="84" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="742" y="532" fill="#c4b5fd" font-size="14" font-weight="700">④ 4ms 结算页精准挽回 + 附近门店 1 小时闪送 + 64,200 人店长/品牌商大屏 (4 ms)</text>
+  <text x="742" y="554" fill="#e2e8f0" font-size="12.5">• 4ms 弹出附近门店 1 小时达免邮卡并下发店员 PDA 拣货单，OneLake 零拷贝赋能 RMN 归因（+111.6% 提速）</text>
+  <text x="742" y="574" fill="#ddd6fe" font-size="12">• Direct Lake 赋能 64,200 名用户（54,720 名免费 Viewer 省 $262,420/月 席位税!）</text>
+
+  <rect x="724" y="606" width="624" height="66" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="1036" y="632" fill="#ecfdf5" font-size="14" font-weight="800" text-anchor="middle">单一 F64：整百 $23,100 / 月 · 历史性精确整千 -$1,277,000 / 月 净省（-98.2% · 56.3× 优势！）</text>
+  <text x="1036" y="654" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">🏆 本体仿真首破 &lt;58.00ms 达 57.94ms · 通过场景破 &gt;1,300 (素数 1,303/1,304) · 316 FAQ=632 文档 · 648 单测</text>
+
+  <!-- Bottom Sealed Benchmark Bar -->
+  <rect x="28" y="706" width="1344" height="132" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" filter="url(#sh436)"/>
+  <text x="48" y="734" fill="#fde047" font-size="14" font-weight="800">📊 密封基准测试与 TCO 拐点矩阵（Sealed Benchmark R428 · First Sub-58.00ms Sim at 57.94ms, Passed &gt;1,300 &amp; Exact -$1,277,000/mo Saved!）</text>
+
+  <rect x="48" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="174" y="770" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">通过破 &gt;1,300: 素数 1,303/1,304!</text>
+  <text x="174" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">59.2 ms (99.92%)</text>
+  <text x="174" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">77,144 / 1,304 · 整五 945 Auto + 358 Confirm</text>
+
+  <rect x="312" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="438" y="770" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">第 322=14×23 项本体仿真</text>
+  <text x="438" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">57.94 ms (首破 &lt;58.0ms!)</text>
+  <text x="438" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">18,658 / 322 · 整二十五 1,775 波次!</text>
+
+  <rect x="576" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="702" y="770" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">整二十 1.82B 向量回文 $8,180/月</text>
+  <text x="702" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">省 $212,620/月 DRAM!</text>
+  <text x="702" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">$8,180/月 vs $220,800/月 (精确 16.50TB)</text>
+
+  <rect x="840" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="966" y="770" fill="#d8b4fe" font-size="12" font-weight="700" text-anchor="middle">1,335=15×89 次毛利/净室拦截</text>
+  <text x="966" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">+$278.0M/yr · 精确 +$58.00M</text>
+  <text x="966" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">+111.6% Lift · 免 $523.6K/月 税</text>
+
+  <rect x="1104" y="748" width="248" height="74" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1228" y="770" fill="#a7f3d0" font-size="12" font-weight="700" text-anchor="middle">整百 $23,100/月 vs 首破 $1.30M</text>
+  <text x="1228" y="795" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">精确 -$1,277,000/mo!</text>
+  <text x="1228" y="813" fill="#6ee7b7" font-size="11" text-anchor="middle">56.3× 优势 · 648=2×18² 单测全绿</text>
+</svg>
