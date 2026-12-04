@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad444" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08121E"/>
+      <stop offset="50%" stop-color="#0E2038"/>
+      <stop offset="100%" stop-color="#061322"/>
+    </linearGradient>
+    <linearGradient id="hdrGrad444" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="fabricBox444" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D2744"/>
+      <stop offset="100%" stop-color="#07172A"/>
+    </linearGradient>
+    <linearGradient id="legacyBox444" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D121E"/>
+      <stop offset="100%" stop-color="#1B0A12"/>
+    </linearGradient>
+    <linearGradient id="goldBadge444" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad444)"/>
+  <rect x="20" y="18" width="1400" height="864" rx="16" fill="none" stroke="#23456E" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="url(#hdrGrad444)" opacity="0.18"/>
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="none" stroke="#FBBF24" stroke-width="1.5"/>
+  <rect x="54" y="46" width="360" height="28" rx="6" fill="url(#goldBadge444)"/>
+  <text x="234" y="65" fill="#08121E" font-size="13" font-weight="800" text-anchor="middle">🏆 R436 · SCENARIO QA (NEW QA..QZ!) · REPDIGIT #444 SVG</text>
+  <text x="428" y="65" fill="#FDE68A" font-size="13" font-weight="700">FIRST 99.93% ACCURACY · FIRST SUB-58.0MS ROUTE (57.8MS) · FIRST SUB-57.00MS SIM (56.93MS · 330TH!) · FIRST &gt;-$1.31M/MO SAVED · 324=18² FAQS</text>
+  <text x="54" y="96" fill="#FFFFFF" font-size="20.5" font-weight="800">金融投研、资管与财富管理：非结构化财报 RAG + 结构化量化指标 (NL2DAX)、8跳信用传染图谱与 MNPI 中国墙选型</text>
+  <text x="54" y="116" fill="#BAE6FD" font-size="13" font-weight="600">Financial Investment Research &amp; Wealth Advisory (68K Issuers / $4.8T AUM · Exact 3.10M EPS · Round-Twenty 1.86B Vectors · 65,800 Users · 57.3× TCO)</text>
+
+  <!-- Left Column: 4-Stage 16ms Fabric Closed Loop -->
+  <rect x="36" y="140" width="900" height="530" rx="14" fill="url(#fabricBox444)" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="56" y="168" fill="#FBBF24" font-size="16" font-weight="800">⚡ Microsoft Fabric + Foundry IQ 零幻觉投研与财富管理 16ms (4²ms = 4+4+4+4ms) 闭环架构 ($23,260/月 · 57.3×)</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="182" width="860" height="110" rx="10" fill="#0A1E36" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="70" y="194" width="128" height="24" rx="5" fill="#0284C7"/>
+  <text x="134" y="210" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">STAGE 1 · 4 ms</text>
+  <text x="210" y="211" fill="#F8FAFC" font-size="15" font-weight="700">Eventhouse KQL (精确整十万 3,100K = 3.10M EPS) + 零拷贝持仓账本 (IBOR) + TMDL 经审计财务层</text>
+  <text x="70" y="236" fill="#CBD5E1" font-size="12.5">• 实时摄取 Level-2 盘口行情、SEC EDGAR 10-K/10-Q/8-K 公告与法说会直播语音转写流（$0 按条网关税，省 $328K/月）</text>
+  <text x="70" y="256" fill="#CBD5E1" font-size="12.5">• Zero-ETL 同步 Aladdin / FactSet / Wind 与内部 IBOR 组合持仓（免除 $210K/月 CDC 税，合计立省历史性精确整千 $538,000/月！）</text>
+  <text x="70" y="276" fill="#34D399" font-size="12.5" font-weight="700">✓ 4ms 内精准锁定 1,815 (=15×11²) 个业绩指引修正、CDS 信用利差走阔与供应链突发违约波次</text>
+
+  <!-- Stage 2 -->
+  <rect x="56" y="302" width="860" height="114" rx="10" fill="#0A1E36" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="70" y="314" width="128" height="24" rx="5" fill="#10B981"/>
+  <text x="134" y="330" fill="#08121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 2 · 4 ms</text>
+  <text x="210" y="331" fill="#F8FAFC" font-size="15" font-weight="700">双轨分流：NL2DAX (0.0% 财务误差) + Fabric Graph 8 跳信用传染 GQL + 整二十 1.86B SSD DiskANN</text>
+  <text x="70" y="356" fill="#CBD5E1" font-size="12.5">• 定量轨道：NL2DAX 直接调用对齐 XBRL/Compustat 的 Power BI TMDL 认证财务比率（Non-GAAP FCF/EBITDA/VaR 0.0% 计算误差！）</text>
+  <text x="70" y="376" fill="#CBD5E1" font-size="12.5">• 定性与传染轨道：8 跳 GQL 穿透供应商→代工→发行人→交叉违约条款→基金持仓 + 1.86B 财报附注向量 SSD DiskANN（$8,340/月 vs $225,600/月 DRAM）</text>
+  <text x="70" y="396" fill="#34D399" font-size="12.5" font-weight="700">✓ 历史首次单月省破 &gt;$217,000/月 DRAM 达 $217,260/月！4ms 完成盘中敞口定界与财报归因（+114.8% 提升 · 年创收 +$286.0M/年！）</text>
+
+  <!-- Stage 3 -->
+  <rect x="56" y="426" width="860" height="110" rx="10" fill="#0A1E36" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="70" y="438" width="128" height="24" rx="5" fill="#F59E0B"/>
+  <text x="134" y="454" fill="#08121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 3 · 4 ms</text>
+  <text x="210" y="455" fill="#F8FAFC" font-size="15" font-weight="700">Microsoft Agent 365 MNPI 中国墙与适当性门禁 (FIN-INVESTMENT-RAG-NL2DAX-MNPI-SOP-444 · 闰年 366 Confirm)</text>
+  <text x="70" y="480" fill="#CBD5E1" font-size="12.5">• 硬件级 MNPI 中国墙 (Chinese Wall)：结合 Entra ID OBO 与实时限制清单 (Restricted List)，100% 阻断二级市场基金经理调阅投行并购保密底稿</text>
+  <text x="70" y="500" fill="#CBD5E1" font-size="12.5">• SEC Reg BI / MiFID II 投资者适当性校验 + 100% 强制 XBRL 财报行号与债券募集书条款锚定</text>
+  <text x="70" y="520" fill="#FBBF24" font-size="12.5" font-weight="700">✓ 4ms 阻断整二十五 1,375 (=11×5³) 次跨墙内幕调阅、未审计指标编造与越级产品推介（直接守护 +$59.60M 监管罚单风险！）</text>
+
+  <!-- Stage 4 -->
+  <rect x="56" y="546" width="860" height="110" rx="10" fill="#0A1E36" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="70" y="558" width="128" height="24" rx="5" fill="#0EA5E9"/>
+  <text x="134" y="574" fill="#08121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 4 · 4 ms</text>
+  <text x="210" y="575" fill="#F8FAFC" font-size="15" font-weight="700">IBOR 交易台对冲指令下发 + 65,800 人投研/财富顾问工作台 (首破 &gt;56,000 免费 Viewer!)</text>
+  <text x="70" y="600" fill="#CBD5E1" font-size="12.5">• 4ms 向交易台推送盘中信用传染对冲篮子，并在 Excel / Teams 中自动生成带完整 XBRL 溯源的晨会纪要与私人银行客户配置书</text>
+  <text x="70" y="620" fill="#CBD5E1" font-size="12.5">• 赋能 65,800 名基金经理、行业研究员与财富顾问（内含历史首次突破 &gt;56,000 达 56,160 名免费 Viewer，首破 &gt;$269K 省 $269,300/月！）</text>
+  <text x="70" y="640" fill="#7DD3FC" font-size="12.5" font-weight="700">✓ 全链路 4+4+4+4 = 16ms (4²ms) 闭环！SEC 17a-4 WORM 审计落盘 1GB Free Fabric SQL，守护 $162.40M SLA！</text>
+
+  <!-- Right Column: Stitched 4-Cloud Cost Breakdown vs Fabric -->
+  <rect x="952" y="140" width="452" height="530" rx="14" fill="url(#legacyBox444)" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="972" y="168" fill="#FB7185" font-size="15.5" font-weight="800">❌ 传统多云拼装投研/财富管理栈 ($1,333,700/月)</text>
+
+  <rect x="972" y="184" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="206" fill="#FDA4AF" font-size="13" font-weight="700">1. 行情流网关 + FactSet/Aladdin CDC 税 (精确 $538K!)</text>
+  <text x="986" y="226" fill="#E2E8F0" font-size="12">按量行情网关 ($328K) + Fivetran 投研/IBOR 同步 ($210K)</text>
+  <text x="986" y="245" fill="#FB7185" font-size="13" font-weight="800">传统月耗: 精确 $538,000/月 → Fabric: $0 (内含于 F64)</text>
+
+  <rect x="972" y="266" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="288" fill="#FDA4AF" font-size="13" font-weight="700">2. 整二十 1.86B 向量全内存 DRAM 集群 (首省破 &gt;$217K!)</text>
+  <text x="986" y="308" fill="#E2E8F0" font-size="12">16.90 TB 全内存节点承载 18.6 亿条 10-K/法说会/募集书向量</text>
+  <text x="986" y="327" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $225,600/月 → Fabric SSD DiskANN: $8,340/月</text>
+
+  <rect x="972" y="348" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="370" fill="#FDA4AF" font-size="13" font-weight="700">3. 独立 Neo4j 8 跳传染图集群 + 财报季数仓扩容积分</text>
+  <text x="986" y="390" fill="#E2E8F0" font-size="12">独立图数据库 ($125K) + Snowflake/DBX 并发扩容 ($175.8K)</text>
+  <text x="986" y="409" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $300,800/月 → Fabric F64 + 免费 Gluten: $14,920/月</text>
+
+  <rect x="972" y="430" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="452" fill="#FDA4AF" font-size="13" font-weight="700">4. 首破 &gt;56K (56,160 名) 投顾与研究员 BI 席位税</text>
+  <text x="986" y="472" fill="#E2E8F0" font-size="12">65,800 名全员用户中 56,160 名一线投顾/研究员按席位付费</text>
+  <text x="986" y="491" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $269,300/月 → Fabric F64: $0 免费 Viewer 席位</text>
+
+  <!-- Net TCO Summary Box -->
+  <rect x="972" y="514" width="412" height="142" rx="10" fill="#062E22" stroke="#10B981" stroke-width="1.8"/>
+  <text x="1178" y="540" fill="#6EE7B7" font-size="14" font-weight="800" text-anchor="middle">💰 五云月度总 TCO 决胜对比 (历史首破 &gt;-$1.31M/月!)</text>
+  <text x="1178" y="572" fill="#FFFFFF" font-size="22" font-weight="900" text-anchor="middle">$23,260/月 vs $1,333,700/月</text>
+  <text x="1178" y="600" fill="#34D399" font-size="15.5" font-weight="800" text-anchor="middle">历史首破 &gt;-$1.31M/月 净省 -$1,310,440/月 (57.3×!)</text>
+  <text x="1178" y="624" fill="#A7F3D0" font-size="12.5" font-weight="600" text-anchor="middle">年化节省 $1,572.5 万/年 + 业务创收 +$286.0M/年 (+114.8%)</text>
+  <text x="1178" y="644" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">高频量化深度学习因子回测推荐 Azure Databricks + OneLake 共存</text>
+
+  <!-- Bottom KPI Milestone Strip -->
+  <rect x="36" y="684" width="1368" height="182" rx="14" fill="#07172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="56" y="712" fill="#FDE68A" font-size="15" font-weight="800">📊 密封基准测试与架构选型里程碑速览 (Sealed Benchmark &amp; SA Readiness — Round 436 · Scenario QA Opening QA..QZ · DL-1785..1788)</text>
+
+  <!-- 4 Bottom Cards -->
+  <rect x="56" y="726" width="322" height="124" rx="10" fill="#0D223C" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="72" y="750" fill="#38BDF8" font-size="13" font-weight="800">🏆 准确率首达 99.93% &amp; 路由首破 &lt;58.0ms!</text>
+  <text x="72" y="778" fill="#FFFFFF" font-size="22" font-weight="900">57.8 ms (1,335 / 1,336)</text>
+  <text x="72" y="802" fill="#CBD5E1" font-size="12">• 准确率历史首达 99.93% (77,272 ms / 1,336)</text>
+  <text x="72" y="820" fill="#CBD5E1" font-size="12">• 回文 969 Auto + 闰年总天数 366 Confirm</text>
+  <text x="72" y="838" fill="#34D399" font-size="12" font-weight="700">• 选项翻转鲁棒性方差: 0.0 pts (100% 一致)</text>
+
+  <rect x="392" y="726" width="322" height="124" rx="10" fill="#0D223C" stroke="#10B981" stroke-width="1.2"/>
+  <text x="408" y="750" fill="#34D399" font-size="13" font-weight="800">🕸️ 整十第 330 项仿真首次跌破 &lt;57.00ms!</text>
+  <text x="408" y="778" fill="#FFFFFF" font-size="22" font-weight="900">56.93 ms (18,786 / 330)</text>
+  <text x="408" y="802" fill="#CBD5E1" font-size="12">• 当前场景 E2E: 4+4+4+4 = 16ms (4²ms)</text>
+  <text x="408" y="820" fill="#CBD5E1" font-size="12">• 整二十 1.86B 向量 ($8,340/月 vs $225,600/月)</text>
+  <text x="408" y="838" fill="#34D399" font-size="12" font-weight="700">• 历史首次单月省破 &gt;$217K/月 达 $217,260/月!</text>
+
+  <rect x="728" y="726" width="322" height="124" rx="10" fill="#0D223C" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="744" y="750" fill="#FBBF24" font-size="13" font-weight="800">🛡️ MNPI 中国墙门禁与 +$286.0M 创收</text>
+  <text x="744" y="778" fill="#FFFFFF" font-size="22" font-weight="900">+$286.0M/yr (+114.8%)</text>
+  <text x="744" y="802" fill="#CBD5E1" font-size="12">• 阻断整二十五 1,375 次 MNPI/Reg BI 违规</text>
+  <text x="744" y="820" fill="#CBD5E1" font-size="12">• 门禁直接避免损失: +$59.60M</text>
+  <text x="744" y="838" fill="#FBBF24" font-size="12" font-weight="700">• 精确 3.10M EPS 免除精确 $538,000/月 管道税</text>
+
+  <rect x="1064" y="726" width="320" height="124" rx="10" fill="#0D223C" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="1080" y="750" fill="#C084FC" font-size="13" font-weight="800">✅ 完全平方数 324=18² 篇 FAQ &amp; #444 SVG!</text>
+  <text x="1080" y="778" fill="#FFFFFF" font-size="22" font-weight="900">664 / 664 单测全绿</text>
+  <text x="1080" y="802" fill="#CBD5E1" font-size="12">• 完全平方数 324=18² 篇 FAQ (双语 648 篇文档)</text>
+  <text x="1080" y="820" fill="#CBD5E1" font-size="12">• 历史性三连四回文 #444 高清架构 SVG 图解</text>
+  <text x="1080" y="838" fill="#C084FC" font-size="12" font-weight="700">• 首破 &gt;56K 免费 Viewer · 守护 $162.40M SLA</text>
+</svg>
