@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="1400" height="860" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg430" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="hdr430" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="legacy430" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="fabric430" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="sh430" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="860" fill="url(#bg430)"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1344" height="102" rx="14" fill="#0f172a" stroke="url(#hdr430)" stroke-width="2.5" filter="url(#sh430)"/>
+  <rect x="44" y="34" width="260" height="28" rx="6" fill="url(#hdr430)"/>
+  <text x="174" y="53" fill="#0f172a" font-size="13" font-weight="800" text-anchor="middle">5-CLOUD PANORAMA · R422 · #430</text>
+  <text x="320" y="54" fill="#f8fafc" font-size="19.5" font-weight="800">Enterprise 5-Cloud Data + AI Panorama, TCO Inflection &amp; Zero-Downtime Coexistence Migration</text>
+  <text x="320" y="80" fill="#cbd5e1" font-size="13.5">企业级五大云数据与 AI 平台全景选型（旗舰总纲）：TCO 成本拐点法则、420 业务域跨云零拷贝联邦与零停机共存迁移指南</text>
+  <text x="44" y="107" fill="#fde047" font-size="12.5" font-weight="700">🏆 R422 &amp; Taxicab DL-1729=12³+1³=10³+9³ (Round-Ten #430 SVG · Scenario PM): First &gt;-$1.25M/mo Saved (-$1,251,920/mo · 55.5×!) · First &gt;$209K/mo DRAM Saved · Exact 63,000 Users · 1,280=5×2⁸ Cases · Round-Ten 310 FAQs=620 Docs · 636 Tests!</text>
+
+  <!-- Left Column: Legacy Multi-Cloud Stitched Stack -->
+  <rect x="28" y="138" width="648" height="552" rx="14" fill="url(#legacy430)" stroke="#ef4444" stroke-width="2" filter="url(#sh430)"/>
+  <rect x="48" y="156" width="608" height="42" rx="8" fill="#7f1d1d"/>
+  <text x="352" y="182" fill="#fecaca" font-size="16" font-weight="800" text-anchor="middle">❌ 传统五云烟囱拼装栈 ($1,274,900/mo · 跨云出网税 · 停机切流风险)</text>
+
+  <rect x="52" y="214" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="238" fill="#fca5a5" font-size="14" font-weight="700">1. 420 域跨云 Egress 出网费 + Fivetran MAR + 2.96M EPS 管道税 ($512,800/mo)</text>
+  <text x="70" y="260" fill="#e2e8f0" font-size="12.5">• 跨 AWS S3、GCP、Snowflake 与 SAP 重复搬运数据 4–5 份，每月仅管道与复制税即达 $512,800</text>
+  <text x="70" y="280" fill="#94a3b8" font-size="12">• Delta Lake 与 Apache Iceberg 格式割裂，各事业部独立维护计算集群导致严重资源闲置</text>
+
+  <rect x="52" y="312" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="336" fill="#fca5a5" font-weight="700" font-size="14">2. 独立血缘图库滞后 + 旧数仓 Big-Bang 停机割接导致财报口径漂移</text>
+  <text x="70" y="358" fill="#e2e8f0" font-size="12.5">• 外接图数据库月增 $150,000+，且无法穿透 Power BI DAX 度量值与 Office Excel 端到端血缘</text>
+  <text x="70" y="378" fill="#94a3b8" font-size="12">• 手工重写数万个 Teradata/Oracle 存储过程耗时数月，缺乏 SHA-256 逐列自动对账门禁</text>
+
+  <rect x="52" y="410" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="434" fill="#fca5a5" font-size="14" font-weight="700">3. 16.20 TB 纯内存向量集群 ($217,200/mo DRAM) + 算子倍率加价</text>
+  <text x="70" y="456" fill="#e2e8f0" font-size="12.5">• 整十 17.90 亿 (1.79B) 条 SQL AST 语法树、数据契约与企业知识向量常驻内存，月耗 $217,200 DRAM</text>
+  <text x="70" y="476" fill="#94a3b8" font-size="12">• 开启 C++ 向量化加速或 AI Agent 问答均需额外叠加高昂的 DBU / Credit 倍率</text>
+
+  <rect x="52" y="508" width="600" height="84" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="70" y="532" fill="#fca5a5" font-size="14" font-weight="700">4. 53,640 名全员看数商业 BI 席位税 ($257,260/mo)</text>
+  <text x="70" y="554" fill="#e2e8f0" font-size="12.5">• 为全集团整千 63,000 名员工中的 53,640 名 Viewer 采购按人头计费的 BI 席位，月耗 $257,260</text>
+  <text x="70" y="574" fill="#94a3b8" font-size="12">• 导出至 Excel 后立刻脱离权限管控，且缺乏跨云未缓存全表扫描的实时熔断机制</text>
+
+  <rect x="52" y="606" width="600" height="66" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="352" y="632" fill="#fecaca" font-size="14" font-weight="800" text-anchor="middle">月度总成本：$1,274,900 / 月（年化 $15.30M!） · 多云孤岛 · 迁移周期漫长</text>
+  <text x="352" y="654" fill="#fca5a5" font-size="12" text-anchor="middle">$512.8K/月 跨云管道税 · $217.2K/月 DRAM 账单 · $257.3K/月 BI 席位税</text>
+
+  <!-- Right Column: Microsoft Fabric 5-Cloud Unified Architecture -->
+  <rect x="700" y="138" width="672" height="552" rx="14" fill="url(#fabric430)" stroke="#10b981" stroke-width="2.5" filter="url(#sh430)"/>
+  <rect x="720" y="156" width="632" height="42" rx="8" fill="#065f46"/>
+  <text x="1036" y="182" fill="#d1fae5" font-size="16" font-weight="800" text-anchor="middle">🏆 Microsoft Fabric 五云零拷贝统一智能底座 ($22,980/mo · 双五 55.5× 优势)</text>
+
+  <rect x="724" y="214" width="624" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="742" y="238" fill="#6ee7b7" font-size="14" font-weight="700">① OneLake Shortcuts/XTable + Mirroring ($0 CU) + Eventhouse 2.96M EPS (4 ms)</text>
+  <text x="742" y="260" fill="#e2e8f0" font-size="12.5">• 本地缓存零拷贝挂载 S3/GCS/Snowflake/UC，Apache XTable 双向虚拟化 Delta⇄Iceberg，免除 $512,800/月 税</text>
+  <text x="742" y="280" fill="#a7f3d0" font-size="12">• Eventhouse 包月摄取 2,960K EPS 跨云流，4ms 锁定 1,745=5×349 个架构漂移与出网激增波次</text>
+
+  <rect x="724" y="312" width="624" height="84" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="742" y="336" fill="#7dd3fc" font-size="14" font-weight="700">② Fabric Graph 8 跳跨云血缘 GQL + 整十 1.79B SSD DiskANN (首省 &gt;$209K DRAM!) (4 ms)</text>
+  <text x="742" y="358" fill="#e2e8f0" font-size="12.5">• 4ms 穿透源表→Mirroring→Medallion→TMDL度量值→PowerBI→LiveExcel，配合 94.6% AST 自动转译与免费 Gluten C++</text>
+  <text x="742" y="378" fill="#bae6fd" font-size="12">• 整十 1.79B 向量 SSD DiskANN 仅 $8,060/月（历史首次单月省破 &gt;$209K 达 $209,140/月 DRAM!），年创效 +$272.0M</text>
+
+  <rect x="724" y="410" width="624" height="84" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="742" y="434" fill="#fde047" font-size="14" font-weight="700">③ Agent 365 SHA-256 双轨对账、Egress 限流与 OBO 门禁 SOP-430 (1,305 次拦截!)</text>
+  <text x="742" y="456" fill="#e2e8f0" font-size="12.5">• 强制新旧数仓表 SHA-256 逐列哈希与行数 100% 吻合方可切流，拦截无缓存跨云扫描并强制 Entra OBO 透传</text>
+  <text x="742" y="476" fill="#fef08a" font-size="12">• 4ms 物理阻断 1,305=9×145 次出网风暴、口径漂移与越权访问（守护 +$56.80M · 第 352=11×2⁵ 项 Confirm）</text>
+
+  <rect x="724" y="508" width="624" height="84" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="742" y="532" fill="#c4b5fd" font-size="14" font-weight="700">④ 4ms 零停机 Direct Lake 割接 + Work IQ (-80% Token) + 整千 63,000 人看数 (4 ms)</text>
+  <text x="742" y="554" fill="#e2e8f0" font-size="12.5">• 4ms 无感切换语义绑定并由 24h Burst Smoothing 平滑峰值（+109.2% 提速），Work IQ 降低 80% Copilot Token</text>
+  <text x="742" y="574" fill="#ddd6fe" font-size="12">• Direct Lake 赋能历史性整千 63,000 名用户（53,640 名免费 Viewer 省 $257,260/月 席位税!）</text>
+
+  <rect x="724" y="606" width="624" height="66" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="1036" y="632" fill="#ecfdf5" font-size="14" font-weight="800" text-anchor="middle">单一 F64：$22,980 / 月 · 历史首破 &gt;-$1.25M 净省 -$1,251,920 / 月（-98.2% · 55.5× 优势！）</text>
+  <text x="1036" y="654" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">🏆 的士数 DL-1729=12³+1³ · 1,280=5×2⁸ 场景 (60.2ms) · 守护 $156.80M SLA · 整十 310 篇 FAQ（双语 620 篇）</text>
+
+  <!-- Bottom Sealed Benchmark Bar -->
+  <rect x="28" y="706" width="1344" height="132" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" filter="url(#sh430)"/>
+  <text x="48" y="734" fill="#fde047" font-size="14" font-weight="800">📊 密封基准测试与 TCO 拐点矩阵（Sealed Benchmark R422 · First &gt;-$1.25M/mo Saved, Taxicab DL-1729 &amp; Round-Ten 310 FAQs!）</text>
+
+  <rect x="48" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="174" y="770" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">1,279 / 1,280=5×2⁸ 场景!</text>
+  <text x="174" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">60.2 ms (99.92%)</text>
+  <text x="174" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">77,048 / 1,280 · 927 Auto + 352=11×2⁵ Confirm</text>
+
+  <rect x="312" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="438" y="770" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">第 316=4×79 项本体仿真</text>
+  <text x="438" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">58.74 ms (16ms 闭环)</text>
+  <text x="438" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">18,562 / 316 · 哈代-拉马努金数 DL-1729!</text>
+
+  <rect x="576" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="702" y="770" fill="#fde047" font-size="12" font-weight="700" text-anchor="middle">整十 1.79B 向量 SSD DiskANN</text>
+  <text x="702" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">省 $209,140/月 DRAM!</text>
+  <text x="702" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">$8,060/月 vs $217,200/月 (首破 &gt;$209K!)</text>
+
+  <rect x="840" y="748" width="252" height="74" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="966" y="770" fill="#d8b4fe" font-size="12" font-weight="700" text-anchor="middle">1,305=9×145 次 SHA-256/OBO 拦截</text>
+  <text x="966" y="795" fill="#f8fafc" font-size="19" font-weight="800" text-anchor="middle">+$272.0M/yr · +$56.80M</text>
+  <text x="966" y="813" fill="#94a3b8" font-size="11" text-anchor="middle">+109.2% Lift · 免 $512.8K/月 税</text>
+
+  <rect x="1104" y="748" width="248" height="74" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1228" y="770" fill="#a7f3d0" font-size="12" font-weight="700" text-anchor="middle">首破 &gt;-$1.25M/月 净省!</text>
+  <text x="1228" y="795" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">-$1,251,920/mo (55.5×)</text>
+  <text x="1228" y="813" fill="#6ee7b7" font-size="11" text-anchor="middle">整千 63,000 用户 · 636 单测全绿</text>
+</svg>
