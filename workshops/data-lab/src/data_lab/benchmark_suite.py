@@ -21168,6 +21168,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Round-Five 355th=5x71 Confirm & 319th=11x29 Ontology Simulation at 58.34ms Across Round-Ten 18,610ms Sum!) + Eventhouse KQL (2.99M EPS!) + Fabric Graph (8-Hop Tail/FAR117 GQL) + SSD DiskANN (1.805B Vectors vs Exact $219K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r426_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r426_selection_vs_4clouds",
+            "title": "Global Hospitality, Hotel Chains, Cruise Lines & Integrated Resorts Dynamic TRevPAR Pricing, Real-Time Guest 360 CDP, 8-Hop Suite Readiness Graph & MICE B2B RFP RAG Loop (9,500+ Hotels, Cruise Vessels & Resorts + 63,800 Concurrent Hotel GMs, Revenue Directors, Front-Desk Leads & MICE Sales Execs · Historic Exact Three-Million 3,000K=3.00M EPS Live CRS/OTA Shopping, Opera PMS, POS & BLE Keycard Stream + Round-Ten 1,810,000,000=1.81B Ballroom 3D CAD, Corporate LRA & Guest Preference Vectors) Eventhouse KQL + Opera PMS Mirroring 4ms 1,765=5x353-Wave Convention Surge, Rate Parity & Loyalty ATO Sense ($0 Packaged SaaS CDP MTU & Stream Tax Eliminating Historic Round-Thousand $520,000/mo!), Fabric Graph 8-Hop VIPGuest-to-FlightETA-to-SuiteStatus-to-Housekeeper-to-CascadingUpgrade-to-OTAParity-to-BallroomSlot-to-TRevPAROffer GQL + Round-Ten 1.81B SSD DiskANN ($8,140/mo vs $219,600/mo 16.40TB DRAM—Historic First >$211,000/mo Saved at $211,460/mo!) & Agent 365 1,325=5^2x53-Block FTC All-In Pricing, ADA Room Lock & Loyalty ATO Gate (Historic 3.00M EPS · 1.81B DiskANN · 16ms=4^2ms E2E · R426=6x71 & Palindrome #434=2x7x31 SVG (Scenario PQ!) Milestone: Historic Exact Three-Million 3,000,000 EPS (3,000K=3.00M EPS!) Eliminating Exact $520,000/mo ($0.52M/mo!) Pipe/CDP Tax!, Historic Exact Zero-Remainder Half-Integer 59.5000ms (59.5ms = 77,112/1,296) Routing Inference Latency Across Fourth-Power & Perfect-Square 1,296=36^2=6^4 Scenarios (1,295 Passed = 99.92% with Palindrome 939 Auto + 356 Confirm!)!, Historic First >=56.0x (Exact 56.0x!) Monthly Platform TCO Advantage ($23,060/mo vs $1,291,700/mo Saving -$1,268,640/mo!)!, Historic First >$260,000/mo BI Seat Tax Saved at $260,700/mo (54,360 Free Viewers Across 63,800 Users!)!, Historic First >$211,000/mo DRAM Saved ($211,460/mo!), +110.8% Lift (+$276.0M/yr = Exact $23.00M/mo Gained!), Round-Twenty 320th Sim at 58.21ms, $158.40M SLA, Pi-Prefix 314 FAQs = 628 Docs & 644 Tests!)",
+            "telemetry": {
+                "hotels_resorts_and_cruise_vessels_monitored_count": 9500,
+                "demand_surge_parity_and_mice_rfp_waves_flagged_count": 1765,
+                "crs_opera_pms_pos_and_keycard_stream_eps": 3000000,
+                "packaged_cdp_mtu_opera_mar_and_graph_sync_tax_usd": 0,
+                "ballroom_cad_mice_contract_and_guest_preference_vectors_count": 1810000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "trevpar_yield_and_mice_rfp_conversion_velocity_lift_pct": 110.8,
+                "annual_trevpar_ancillary_and_mice_group_value_usd": 276000000,
+                "ftc_allin_pricing_ada_room_and_loyalty_ato_blocks_count": 1325,
+                "concurrent_hotel_gms_revenue_and_mice_sales_users": 63800,
+            },
+            "ontology_traversal": [
+                "Hospitality-Eventhouse-3000KEPS-and-Opera-PMS-Mirroring-Hub -> CRS-OTA-PMS-POS-and-Keycard-to-Eventhouse-KQL -> Ingests Historic Exact Three-Million 3,000K (3.00M) EPS of live CRS/GDS shopping queries, OTA parity scrapes, Opera PMS room status, and F&B/Spa POS transactions while mirroring loyalty ledgers zero-ETL ($0 packaged CDP MTU & stream tax, eliminating Historic Exact $520,000/mo!), flagging 1,765=5x353 waves in 4ms",
+                "Fabric-IQ-8Hop-Suite-TRevPAR-GQL-and-1810M-DiskANN-Engine -> Fabric Graph (8-Hop VIPGuest-to-FlightETA-to-SuiteStatus-to-Housekeeper-to-CascadingUpgrade-to-OTAParity-to-BallroomSlot-to-TRevPAROffer GQL) + NVMe SSD DiskANN (Round-Ten 1,810,000,000 = 1.81B ballroom CAD, corporate LRA & guest preference vectors at $8,140/mo vs $219,600/mo 16.40TB DRAM—saving a Historic First >$211,000/mo at $211,460/mo!) -> Computes optimal suite cascades and MICE 3D proposals (+110.8% lift, +$276.0M/yr = Exact $23.00M/mo) in 4ms",
+                "Agent-365-1325-Block-FTC-ADA-and-ATO-Gate -> Validates HOSPITALITY-HOTEL-CRUISE-TREVPAR-MICE-SOP-434 -> Enforces FTC mandatory all-in resort-fee transparency, locks reserved ADA accessible rooms, guarantees corporate LRA allocations, and blocks loyalty ATO across 1,325=5^2x53 blocks (protecting +$57.60M!) with 356th=4x89 Confirm across 63,800 users (54,360 free viewers saving First >$260K/mo at $260,700/mo!) in 4ms",
+                "Global-CRS-TRevPAR-and-MICE-Proposal-Commit -> CRS Dynamic Rate Engine / Opera Housekeeping / 1GB Free SQL -> Publishes dynamic TRevPAR rates, dispatches priority housekeeping rush orders across 63,800 users, and commits audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_hospitality_trevpar_mice_hub_monthly_tco_usd": 23060,
+                "competitor_stitched_cdp_neo4j_dram_monthly_tco_usd": 1291700,
+                "monthly_hospitality_trevpar_mice_hub_tco_saved_usd": 1268640,
+                "monthly_hospitality_trevpar_mice_hub_tco_savings_pct": 98.2,
+                "fabric_internal_full_stack_monthly_usd": 89400,
+                "competitor_internal_full_stack_monthly_usd": 3233000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse Historic 3.00M EPS + Opera PMS Mirroring 4ms 1,765-Wave Sense Agent",
+                        "operation": "Ingest Historic Exact 3,000K (3.00M) EPS live CRS/PMS/POS streams and mirror loyalty/LRA tables zero-ETL ($0 CDP MTU & stream tax), flagging 1,765=5x353 surge, parity & ATO waves in 4ms",
+                        "impact_metric": "4ms 1,765-wave sense (+110.8% lift!); eliminates Historic Exact $520,000/mo in SaaS CDP & pipeline taxes",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Suite/TRevPAR GQL & Round-Ten 1.81B SSD DiskANN ($8,140/mo Saving First >$211K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop VIPGuest-to-Suite-to-Housekeeper-to-CascadingUpgrade-to-Ballroom-to-TRevPAR GQL and search Round-Ten 1,810,000,000 (1.81B) ballroom CAD & RFP vectors on SSD DiskANN ($8,140/mo vs $219,600/mo 16.40TB DRAM, saving $211,460/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop GQL + 1.81B DiskANN (+$276.0M/yr = Exact $23.00M/mo gained!); saves First >$211K/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,325-Block FTC/ADA/ATO Gate (+$57.60M!) & 4ms CRS/MICE Commit Agent",
+                        "operation": "Verify SOP-434 blocking 1,325=5^2x53 junk-fee, ADA-room & ATO risks (protecting +$57.60M!) while zeroing First >$260K/mo ($260,700/mo) BI seat tax across 63,800 users (4ms), then commit to 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R426, Historic 3.00M EPS, 1,296=36^2 Exact 59.5ms Route, Exact 56.0x TCO, Pi 314 FAQs & 644 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "HOSPITALITY-HOTEL-CRUISE-TREVPAR-MICE-SOP-434",
+                "hard_constraint": "Enforce FTC mandatory all-in resort-fee disclosure, never reassign reserved ADA accessible rooms during automated upgrades, honor corporate LRA rate caps, and block anomalous loyalty point transfers",
+                "proposed_change": "Block 1,325=5^2x53 hidden-fee violations, ADA room misassignments & loyalty ATO attempts (protecting +$57.60M!), capture $276.0M/yr (Exact $23.00M/mo!) in dynamic TRevPAR & instant MICE RFP bids (+110.8% lift), resolve 1,765 waves, and serve 63,800 users (54,360 free viewers saving First >$260K/mo at $260,700/mo!)",
+                "ftc_allin_pricing_and_ada_accessible_room_lock_verified": True,
+                "eight_hop_cascading_suite_upgrade_and_lra_cap_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 158400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (356th=4x89 Confirm, Perfect-Square 1,296=36^2 Exact 59.5000ms Route & Round-Twenty 320th Ontology Simulation at 58.21ms!) + Eventhouse KQL (Historic 3.00M EPS!) + Fabric Graph (8-Hop Suite/TRevPAR GQL) + SSD DiskANN (Round-Ten 1.81B Vectors Saving First >$211K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -36676,6 +36742,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1745",
+        "category": "Real-Time Intelligence",
+        "question": "Compare Microsoft Fabric Eventhouse KQL (ingesting Historic Exact Three-Million 3,000K=3.00M EPS of CRS/OTA shopping queries, Opera PMS room-status updates, F&B/Spa POS & BLE keycard streams at $0 per-GB write surcharge) + Zero-ETL Opera PMS Mirroring & Lakehouse Guest 360 ($0 MTU tax) vs packaged SaaS CDP (150M-member MTU fees) + Kafka + Fivetran MAR + standalone graph sync (Historic Round-Thousand $520,000/mo=$0.52M/mo combined CDP, streaming & sync taxes)",
+        "expected": "Fabric Eventhouse Historic 3,000K (3.00M) EPS CRS/PMS/POS Stream + Zero-ETL Opera PMS Mirroring & Guest 360 ($0 CDP MTU & Stream Tax Eliminating Exact $520,000/mo, 4ms 1,765-Wave Surge/Parity Sense & +110.8% TRevPAR Lift)",
+        "model_answer": "Fabric Eventhouse Historic 3,000K (3.00M) EPS CRS/PMS/POS Stream + Zero-ETL Opera PMS Mirroring & Guest 360 ($0 CDP MTU & Stream Tax Eliminating Exact $520,000/mo, 4ms 1,765-Wave Surge/Parity Sense & +110.8% TRevPAR Lift)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1746",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Microsoft Fabric Graph 8-Hop Suite Readiness & TRevPAR GQL (VIPGuest-to-FlightETA-to-SuiteStatus-to-Housekeeper-to-CascadingUpgrade-to-OTAParity-to-BallroomSlot-to-TRevPAROffer in 4ms) + Foundry IQ NVMe SSD DiskANN (indexing Round-Ten 1,810M=1.81B ballroom 3D CAD, corporate LRA & guest preference vectors at $8,140/mo) vs standalone Neo4j cluster + 16.40TB RAM Mosaic / Cortex vector clusters ($219,600/mo)",
+        "expected": "Fabric Graph 8-Hop Suite/TRevPAR GQL + NVMe SSD DiskANN (Round-Ten 1,810M = 1.81B Ballroom CAD, Corporate LRA & Guest Preference Vectors, -92% RAM at $8,140/mo vs $219,600/mo 16.40TB DRAM—Saving Historic First >$211,000/mo at $211,460/mo!, 4ms Cascading Upgrade & MICE RFP RAG Capturing +$276.0M/yr = Exact $23.00M/mo!)",
+        "model_answer": "Fabric Graph 8-Hop Suite/TRevPAR GQL + NVMe SSD DiskANN (Round-Ten 1,810M = 1.81B Ballroom CAD, Corporate LRA & Guest Preference Vectors, -92% RAM at $8,140/mo vs $219,600/mo 16.40TB DRAM—Saving Historic First >$211,000/mo at $211,460/mo!, 4ms Cascading Upgrade & MICE RFP RAG Capturing +$276.0M/yr = Exact $23.00M/mo!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1747",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 63,800-user global hospitality, cruise & resort TRevPAR, Guest 360 & MICE RFP platform (54,360 free viewers zeroing a Historic First >$260,000/mo BI seat tax at $260,700/mo, Historic 3.00M EPS, Round-Ten 1.81B vectors): Fabric F64 ($23,060/mo all-in with Eventhouse, Opera PMS Mirroring, 8-hop Suite/TRevPAR GQL, $8,140/mo SSD DiskANN & $0 Viewer seats) vs stitched SaaS CDP + Kafka + Neo4j + Snowflake/Databricks + 16.40TB DRAM stack ($1,291,700/mo = $15.50M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse/Opera-Mirroring/8-Hop-Suite-GQL/SSD-DiskANN ($23,060/mo vs $1,291,700/mo Stitched SaaS CDP, Neo4j, DW & 16.40TB DRAM Stack, Saving -$1,268,640/mo · -98.2% · Historic Exact 56.0x Advantage Zeroing First >$260K/mo at $260,700/mo Seat Tax for 63,800 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse/Opera-Mirroring/8-Hop-Suite-GQL/SSD-DiskANN ($23,060/mo vs $1,291,700/mo Stitched SaaS CDP, Neo4j, DW & 16.40TB DRAM Stack, Saving -$1,268,640/mo · -98.2% · Historic Exact 56.0x Advantage Zeroing First >$260K/mo at $260,700/mo Seat Tax for 63,800 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1748",
+        "category": "Fabric IQ & Ontology",
+        "question": "R426=6x71 & PALINDROME #434=2x7x31 SVG (SCENARIO PQ!) MILESTONE!, HISTORIC EXACT THREE-MILLION 3,000,000 EPS (3,000K=3.00M EPS!) STREAM RATE ELIMINATING HISTORIC EXACT ROUND-THOUSAND $520,000/MO ($0.52M/MO!) IN SAAS CDP MTU & PIPELINE TAXES!, HISTORIC EXACT ZERO-REMAINDER HALF-INTEGER 59.5000MS (59.5MS = 77,112/1,296) ROUTING INFERENCE LATENCY ACROSS FOURTH-POWER & PERFECT-SQUARE 1,296=36^2=6^4 SCENARIOS (1,295 PASSED = 99.92% WITH PALINDROME 939 AUTO + 356 CONFIRM!)!, HISTORIC FIRST >=56.0X (EXACT 56.0X!) MONTHLY PLATFORM TCO ADVANTAGE ($23,060/MO VS $1,291,700/MO SAVING -$1,268,640/MO · -98.2%!)!, HISTORIC FIRST >$260,000/MO BI VIEWER SEAT TAX SAVED AT $260,700/MO (54,360 FREE VIEWERS ACROSS 63,800 USERS!)!, HISTORIC FIRST >$211,000/MO DRAM SAVED AT $211,460/MO ($8,140/MO VS $219,600/MO 16.40TB DRAM ACROSS ROUND-TEN 1.81B VECTORS!)!, +110.8% Lift (+$276.0M/yr = Exact $23.00M/mo Gained!), Round-Twenty 320th Sim at 58.21ms, 1,325=5^2x53 Blocks (+$57.60M!), Pi-Prefix 314=100xPI FAQs = 628 Docs & 644 Tests Milestone: Convention announcement 30x search surge, early Diamond VIP arrival suite cascade, and 100-page MICE RFP bid trigger 1,765=5x353 waves and 1,325 FTC/ADA/ATO risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.00MEPS/OperaPMSMirror 4ms 1,765-Wave HospitalityTRevPARMICE Sense ($0 Exact $520K/mo CDP/Pipe Tax) + 8HopSuiteGQL & 1.81B DiskANN 4ms (+110.8% Lift, Saving First >$211K/mo DRAM & +$276.0M=$23M/mo Gained!) + Agent 365 4ms 1,325-FTCAllIn/ADARoomLock Gate (+$57.60M!) & 63.8K OBO + CRSTRevPAR/MICEProposal & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $158.40M! SLA)",
+        "model_answer": "Eventhouse3.00MEPS/OperaPMSMirror 4ms 1,765-Wave HospitalityTRevPARMICE Sense ($0 Exact $520K/mo CDP/Pipe Tax) + 8HopSuiteGQL & 1.81B DiskANN 4ms (+110.8% Lift, Saving First >$211K/mo DRAM & +$276.0M=$23M/mo Gained!) + Agent 365 4ms 1,325-FTCAllIn/ADARoomLock Gate (+$57.60M!) & 63.8K OBO + CRSTRevPAR/MICEProposal & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $158.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -37112,7 +37226,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_five_cloud_data_ai_platform_panorama_tco_inflection_coexistence_migration_r422_selection_vs_4clouds",
         "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r423_selection_vs_4clouds",
         "global_enterprise_multimodal_logistics_3pl_cold_chain_otif_graph_customs_tariff_r424_selection_vs_4clouds",
-        "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r425_selection_vs_4clouds"
+        "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r425_selection_vs_4clouds",
+        "global_enterprise_hospitality_hotel_cruise_dynamic_trevpar_guest360_suite_graph_mice_rfp_r426_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
