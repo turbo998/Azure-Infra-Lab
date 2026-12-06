@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "round": "R445",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Internal disjoint audience entitlement planner, not licensing assignment, access approval or capacity sizing",
+  "cases": [
+    {
+      "id": "f32-internal-audience",
+      "input": {
+        "mode": "fabric-small",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "pass",
+        "accessEvidence": "pass",
+        "nonBi": "yes"
+      },
+      "expected": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "actual": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "status": "pass"
+    },
+    {
+      "id": "f64-viewer-role",
+      "input": {
+        "mode": "fabric-large",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "pass",
+        "accessEvidence": "pass",
+        "nonBi": "yes"
+      },
+      "expected": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 0,
+        "readersFree": 900,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "actual": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 0,
+        "readersFree": 900,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "status": "pass"
+    },
+    {
+      "id": "f64-role-unresolved",
+      "input": {
+        "mode": "fabric-large",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "unknown",
+        "accessEvidence": "pass",
+        "nonBi": "yes"
+      },
+      "expected": {
+        "state": "viewer-role-review-required",
+        "authorsPaid": 20,
+        "readersPaid": null,
+        "readersFree": null,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "actual": {
+        "state": "viewer-role-review-required",
+        "authorsPaid": 20,
+        "readersPaid": null,
+        "readersFree": null,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "status": "pass"
+    },
+    {
+      "id": "ppu-bi-only",
+      "input": {
+        "mode": "ppu-only",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "pass",
+        "accessEvidence": "pass",
+        "nonBi": "no"
+      },
+      "expected": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "PPU",
+        "fabricCapacityProvided": false
+      },
+      "actual": {
+        "state": "quote-and-access-review-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "PPU",
+        "fabricCapacityProvided": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "ppu-non-bi-gap",
+      "input": {
+        "mode": "ppu-only",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "pass",
+        "accessEvidence": "pass",
+        "nonBi": "yes"
+      },
+      "expected": {
+        "state": "fabric-capacity-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "PPU",
+        "fabricCapacityProvided": false
+      },
+      "actual": {
+        "state": "fabric-capacity-required",
+        "authorsPaid": 20,
+        "readersPaid": 900,
+        "readersFree": 0,
+        "requiredLicense": "PPU",
+        "fabricCapacityProvided": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "f64-access-unknown",
+      "input": {
+        "mode": "fabric-large",
+        "authors": 20,
+        "readers": 900,
+        "viewerRole": "pass",
+        "accessEvidence": "unknown",
+        "nonBi": "yes"
+      },
+      "expected": {
+        "state": "access-evidence-incomplete",
+        "authorsPaid": 20,
+        "readersPaid": 0,
+        "readersFree": 900,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "actual": {
+        "state": "access-evidence-incomplete",
+        "authorsPaid": 20,
+        "readersPaid": 0,
+        "readersFree": 900,
+        "requiredLicense": "Pro-or-PPU",
+        "fabricCapacityProvided": true
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "capacity_price_usd": null,
+  "cloud_latency_ms": null,
+  "concurrency_capacity": null,
+  "source_access_date": "2026-12-07",
+  "pricing_evidence": "Azure pricing MCP lifecycle initialization timed out. Public Retail Prices API responded, but exact F32/F64 SKU meter selection remained unresolved. No workload meter rate was substituted.",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/fabric/enterprise/licenses",
+      "coverage": "Full Microsoft Learn fetch; licensing rules, not performance acceptance"
+    },
+    {
+      "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/warehouse-behavior",
+      "coverage": "AWS-specific SQL scaling excerpt; Azure availability not verified"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/user-guide/cost-understanding-compute",
+      "coverage": "Compute cost categories; credit/capacity equivalence not claimed"
+    },
+    {
+      "url": "https://aws.amazon.com/quick/quicksight/pricing/",
+      "coverage": "Official product spelling and author/reader choices; no contract price sealed"
+    },
+    {
+      "url": "https://cloud.google.com/looker/pricing",
+      "coverage": "Official search excerpts only; full fetch failed transport"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const render=require('../asset-renderer.cjs'),{escape,platforms,table}=render;
+const {inspect}=require('./licensing.cjs'),fixtures=require('./fixtures.json');
+const write=(name,text)=>fs.writeFileSync(path.join(__dirname,name),text);
+const cases=fixtures.cases.map(c=>{const actual=inspect(c.input);assert.deepEqual(actual,c.expected);return {...c,actual,status:'pass'};});
+const report={
+  schema_version:1,round:'R445',provenance:'synthetic',independently_reproduced:false,
+  scope:'Internal disjoint audience entitlement planner, not licensing assignment, access approval or capacity sizing',
+  cases,platforms,capacity_price_usd:null,cloud_latency_ms:null,concurrency_capacity:null,
+  source_access_date:'2026-12-07',
+  pricing_evidence:'Azure pricing MCP lifecycle initialization timed out. Public Retail Prices API responded, but exact F32/F64 SKU meter selection remained unresolved. No workload meter rate was substituted.',
+  sources:[
+    {url:'https://learn.microsoft.com/fabric/enterprise/licenses',coverage:'Full Microsoft Learn fetch; licensing rules, not performance acceptance'},
+    {url:'https://docs.databricks.com/aws/en/compute/sql-warehouse/warehouse-behavior',coverage:'AWS-specific SQL scaling excerpt; Azure availability not verified'},
+    {url:'https://docs.snowflake.com/en/user-guide/cost-understanding-compute',coverage:'Compute cost categories; credit/capacity equivalence not claimed'},
+    {url:'https://aws.amazon.com/quick/quicksight/pricing/',coverage:'Official product spelling and author/reader choices; no contract price sealed'},
+    {url:'https://cloud.google.com/looker/pricing',coverage:'Official search excerpts only; full fetch failed transport'}
+  ]
+};
+const bytes=JSON.stringify(report,null,2)+'\n';write('report.json',bytes);
+const digest=crypto.createHash('sha256').update(bytes).digest('hex'),code=fs.readFileSync(path.join(__dirname,'licensing.cjs'),'utf8');
+for(const lang of ['en','zh-CN']) {
+  const zh=lang==='zh-CN',t=(en,cn)=>zh?cn:en,cost=render.tco(lang);
+  const states=zh?{
+    'quote-and-access-review-required':'仍须报价与访问审核，不是上线批准',
+    'access-review-blocked':'访问审核被阻止',
+    'access-evidence-incomplete':'访问证据不完整',
+    'viewer-role-review-required':'须审核 Viewer 角色，读者许可人数未知',
+    'fabric-capacity-required':'仅 PPU 不提供非 Power BI Fabric 容量'
+  }:{
+    'quote-and-access-review-required':'Quote and access review still required; NOT rollout approval',
+    'access-review-blocked':'Access review blocked',
+    'access-evidence-incomplete':'Access evidence incomplete',
+    'viewer-role-review-required':'Viewer role review required; reader entitlements unknown',
+    'fabric-capacity-required':'PPU alone does not provide non-Power BI Fabric capacity'
+  };
+  const evidenceOptions=`<option value="unknown">${t('Unknown','未知')}</option><option value="pass">${t('Owner reports passed evidence','负责人填报证据通过')}</option><option value="fail">${t('Failed / unresolved','失败 / 未解决')}</option>`;
+  const body=`<section class="notice"><strong>${t('Internal named-user planning only; no license assignment, authorization or capacity guarantee.','仅内部具名用户规划，不分配许可/授权，也不保证容量。')}</strong><p>${t('Authors and readers must be disjoint. Counts are required entitlements to verify, not new purchases; inventory existing coverage. F64+ is a viewing eligibility boundary, not a concurrency benchmark.','作者与读者须互斥。人数是待核对资格，不是新增采购量；先盘点现有覆盖。F64+ 是阅读资格边界，不是并发基准。')}</p></section>
+<section class="panel"><h2>${t('Audience and licensing preflight','受众与许可预检')}</h2><div class="grid">
+<label>${t('Workspace/capacity scenario','工作区/容量情景')}<select id="bi-mode"><option value="fabric-small">${t('F-backed workspace below F64','F64 以下容量的 F 工作区')}</option><option value="fabric-large">${t('F-backed workspace on F64 or larger','F64 或以上的 F 工作区')}</option><option value="ppu-only">${t('PPU-only workspace (no F capacity)','仅 PPU 工作区（无 F 容量）')}</option></select></label>
+<label>${t('Publishing authors (disjoint cohort)','发布作者（互斥人群）')}<input id="bi-authors" type="number" min="1" max="1000000" step="1" value="20"></label>
+<label>${t('Read-only consumers (not concurrent queries)','只读消费者（不是并发查询）')}<input id="bi-readers" type="number" min="0" max="1000000" step="1" value="900"></label>
+<label>${t('Read-only Viewer-role evidence','只读 Viewer 角色证据')}<select id="bi-viewerRole">${evidenceOptions}</select></label>
+<label>${t('Model access/export evidence','模型访问/导出证据')}<select id="bi-accessEvidence">${evidenceOptions}</select></label>
+<label>${t('Non-Power BI Fabric workloads needed?','是否需要非 Power BI Fabric 工作负载？')}<select id="bi-nonBi"><option value="yes">${t('Yes','是')}</option><option value="no">${t('No, BI only','否，仅 BI')}</option></select></label></div>
+<output id="bi-result" role="status" aria-live="polite"></output></section>${cost.body}`;
+  const script=`${code}
+const states=${JSON.stringify(states)};
+function updateBi(){const input={};for(const f of ['mode','authors','readers','viewerRole','accessEvidence','nonBi'])input[f]=document.getElementById('bi-'+f).value;const output=document.getElementById('bi-result');try{const r=BiDistribution.inspect(input);const unknown='${t('unknown','未知')}';output.className='';output.textContent=states[r.state]+' · ${t('Author paid entitlements','作者付费资格')}: '+r.authorsPaid+' ('+r.requiredLicense+') · ${t('Reader paid entitlements','读者付费资格')}: '+(r.readersPaid===null?unknown:r.readersPaid)+' · ${t('Potential Free readers','潜在 Free 读者')}: '+(r.readersFree===null?unknown:r.readersFree);}catch(error){output.className='error';output.textContent='${t('Input blocked: ','输入未通过：')}'+error.message;}}
+document.querySelectorAll('input[id^="bi-"]').forEach(x=>x.addEventListener('input',updateBi));document.querySelectorAll('select[id^="bi-"]').forEach(x=>x.addEventListener('change',updateBi));updateBi();${cost.script}`;
+  write(`workbench.${lang}.html`,render.page({round:'R445',lang,title:t('Viewer eligibility and query capacity are separate decisions','阅读资格与查询容量是不同决策'),body,script}).replace('</style>','select{font:inherit;padding:10px;width:100%;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem}select:focus-visible{outline:3px solid var(--cp-accent)}</style>'));
+  const cards=[
+    ['HANDS-ON · BI DISTRIBUTION',t('Five serving paths need a separate audience bill','五条服务路径需要独立受众账单'),`<div class="three"><div class="box"><h2>${t('Audience','受众')}</h2><p>20 ${t('authors','作者')}<br>900 ${t('readers','读者')}</p></div><div class="box"><h2>${t('Contract','契约')}</h2><pre>workspace type\nrole / model policy\npeak traffic / cost</pre></div><div class="box"><h2>${t('Decision','决策')}</h2><p>${t('License eligibility does not size serving compute','许可资格不决定服务算力')}</p><span class="badge">${t('Latency unmeasured','时延未测')}</span></div></div><div class="box">${platforms.map(escape).join('<br>')}</div>`,t('SYNTHETIC local audience fixtures; Node.js only. No tenant access, license purchase, cloud replay or vendor-price ranking.','SYNTHETIC 本地受众样例，仅 Node.js。无租户访问、许可采购、云回放或厂商价格排名。')],
+    ['SCENARIO: INTERNAL VIEWERS',t('F64+ retains 20 author paid entitlements','F64+ 仍保留 20 名作者付费资格'),`<blockquote>${escape(JSON.stringify(cases[1].input))}</blockquote><div class="two"><div class="box"><h2>${t('Authors','作者')}</h2><p>20 Pro/PPU</p></div><div class="box"><h2>${t('Readers','读者')}</h2><p>900 ${t('potential Free-eligible','潜在 Free 资格')}</p></div></div><div class="box"><span class="badge">${t('Confirm quote and access','确认报价与访问')}</span><p>${t('Verified Viewer-role evidence is required; RLS/OLS and export approval remain separate.','须核对 Viewer 角色证据；RLS/OLS 与导出批准仍独立。')}</p></div>`,t('These are disjoint synthetic cohorts, not incremental purchases. Existing coverage, actual role assignment and current contracts still need review.','互斥合成人群不是新增采购量；仍需审核现有覆盖、实际角色分配与当前合同。')],
+    ['WHAT I TESTED',t(`${cases.length} fixtures separate licenses, roles and capacity`,`${cases.length} 个样例区分许可、角色与容量`),table(['SCENARIO','TASK','ANSWER','ACTION'],cases.map(c=>[c.id,'Audience entitlement',`${c.actual.authorsPaid} author / ${c.actual.readersPaid===null?'unknown':c.actual.readersPaid} reader paid`,c.actual.state])),t('Local fixture assertions pass; no cloud entitlement assignment was tested. Unknown is null, never a free-user assumption.','本地样例断言通过，未测试云许可分配。未知为 null，不假定免费用户。')],
+    ['UNDER THE HOOD',t('PPU alone cannot supply a Fabric lakehouse','仅 PPU 不能提供 Fabric 湖仓容量'),`<pre>${escape(JSON.stringify(cases[4].input,null,2))}</pre><p class="arrow">↓ ${t('deterministic entitlement planner','确定性资格规划')}</p><pre>${escape('authors → Pro/PPU (PPU workspace → PPU)\nsmall F → paid reader entitlement\nF64+ + Viewer → potential Free readers\nunknown Viewer → null reader counts\nPPU + non-Power BI → F CAPACITY NEEDED\nfailed access → BLOCK, never a license repair')}</pre>`,t('Workspace/capacity modes, Power BI authoring and model access are different controls. A paid license never grants a data row.','工作区/容量模式、Power BI 创作与模型访问是不同控制；付费许可不会授予数据行。')],
+    ['ROBUSTNESS CHECK',t('Unknown Viewer evidence keeps 900 readers unresolved','Viewer 证据未知时，900 名读者仍未解决'),table(['QUESTION','ORIGINAL','PERTURBED','CHANGE'],[
+      [t('Viewer-role evidence','Viewer 角色证据'),'pass','unknown',t('Free-eligible 900 → null','Free 资格 900 → null')],
+      [t('Access evidence','访问证据'),'pass','unknown',cases[5].actual.state],
+      [t('Non-BI under PPU','PPU 下非 BI'),'no','yes',cases[4].actual.state]
+    ]),t('Deterministic evidence perturbations, not model confidence or measured capacity. Licensing eligibility cannot repair failed access.','确定性证据扰动，不是模型置信度或容量实测；许可资格不能修复失败访问。')],
+    ['LATENCY · EVIDENCE GAP',t('No p95 or concurrency result has been measured','没有实测 p95 或并发结果'),table(['PATH','LOAD','P95','QUOTE'],platforms.map(p=>[p,'not replayed','not measured','not sealed'])),t('Replay refresh plus peak interactive traffic, measure queueing and failures, then compare complete quotes. No fabricated latency bars or savings coordinates.','回放刷新加峰值交互，测量排队和失败，再比较完整报价。不绘制虚构时延条或节省坐标。')],
+    ['MY TAKE',t('Select distribution roles before accepting capacity cost','先确定分发角色，再接受容量成本'),`<div class="two"><div class="box good"><h2>✅ ${t('Good fit','适用')}</h2><p>${t('Internal BI distribution, audience/license inventory, semantic ownership, quote normalization and pilot acceptance.','内部 BI 分发、受众/许可盘点、语义所有权、报价规范化与试点验收。')}</p></div><div class="box bad"><h2>⛔ ${t('Not for','不适用')}</h2><p>${t('Customer embedding, license assignment, legal certification, free-author claims or unmeasured F64 sizing.','客户嵌入、许可分配、法律认证、免费作者宣称或未经实测的 F64 容量选型。')}</p></div></div><pre>${t('Owners: BI + identity/security + finance/procurement\nReadiness: local reference design only\nProvenance: report.json + licensing.cjs\nCapacity price, p95 and concurrency = null','负责人：BI + 身份/安全 + 财务/采购\n就绪度：仅本地参考设计\n来源：report.json + licensing.cjs\n容量价格、p95、并发 = null')}</pre>`,t('SYNTHETIC · independently_reproduced=false. Full Microsoft licensing source fetched; GCP excerpt-only coverage is disclosed.','SYNTHETIC · independently_reproduced=false。完整获取 Microsoft 许可资料；披露 GCP 仅摘录覆盖。')]
+  ];
+  write(`cards.${lang}.html`,render.deck({round:'R445',lang,cards,digest}));
+}
+const serving=['Fabric + Power BI','SQL warehouse + BI','Warehouse + BI','Query engine + BI','Query engine + Looker'];
+write('architecture.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" role="img" aria-labelledby="title desc"><title id="title">R445 internal BI distribution alternatives</title><desc id="desc">Five data-platform serving paths feed distinct semantic and BI audience contracts. F64 viewing eligibility does not size concurrency or grant row access. PPU alone does not provide non-Power BI Fabric capacity. Quotes and workload acceptance remain separate.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#475569"/></marker></defs><rect width="2400" height="1500" fill="#f8fafc"/><g font-family="Segoe UI,Arial,sans-serif" fill="#0f172a"><text x="70" y="80" font-size="44" font-weight="700">Enterprise BI: audience eligibility is not serving capacity</text><text x="70" y="125" font-size="27">R445 · Alternative reference paths / 候选路径 · No license-price or workload equivalence claim</text><rect x="70" y="175" width="2260" height="130" rx="16" fill="#e2e8f0" stroke="#64748b"/><text x="110" y="225" font-size="30" font-weight="700">CONTROL PLANE / 控制平面</text><text x="110" y="270" font-size="27">Identity · disjoint audience / roles · workspace / capacity map · semantic policy · release / export · budget</text>
+${platforms.map((p,i)=>{const x=70+i*460;return `<rect x="${x}" y="365" width="420" height="540" rx="16" fill="#fff" stroke="#64748b"/><text x="${x+25}" y="415" font-size="28" font-weight="700">${escape(p)}</text><text x="${x+25}" y="485" font-size="25">Curated data + metrics</text><path d="M${x+210} 520V580" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><rect x="${x+20}" y="600" width="380" height="110" rx="12" fill="#eff6ff" stroke="#3b82f6"/><text x="${x+40}" y="650" font-size="25">${escape(serving[i])}</text><text x="${x+40}" y="687" font-size="23">Separate compute / BI bill</text><path d="M${x+210} 735V785" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><text x="${x+25}" y="835" font-size="25">Approved internal audience</text>`;}).join('')}
+<rect x="70" y="980" width="2260" height="170" rx="16" fill="#dcfce7" stroke="#15803d"/><text x="110" y="1030" font-size="30" font-weight="700">DISTRIBUTION / CAPACITY BOUNDARY / 分发与容量边界</text><text x="110" y="1080" font-size="27">F64+ + Viewer → potential Free viewing; authors still Pro/PPU; PPU alone is not Fabric capacity</text><text x="110" y="1125" font-size="27">License eligibility ≠ RLS/OLS approval ≠ concurrency acceptance ≠ lower TCO</text><rect x="70" y="1220" width="2260" height="130" rx="16" fill="#f1f5f9" stroke="#64748b"/><text x="110" y="1270" font-size="30" font-weight="700">ACCEPTANCE / 验收</text><text x="110" y="1315" font-size="27">Refresh + peak interactive replay · negative access / export tests · queueing / p95 · complete regional quotes</text><text x="70" y="1430" font-size="26">Text-labeled components only; no substitute vendor icons. / 仅使用文字组件，不绘制替代厂商图标。</text></g></svg>`);
+console.log(`R445: generated and verified synthetic report ${digest}`);

@@ -19,6 +19,8 @@
 
 [R444：跨企业伙伴共享与输出审核边界](docs/research/r444-partner-sharing/selection-faq.zh-CN.md) · [发布证据与 TCO 工作台](docs/research/r444-partner-sharing/workbench.zh-CN.html) · [七卡报告](docs/research/r444-partner-sharing/cards.zh-CN.html) · [高清 SVG](docs/research/r444-partner-sharing/architecture.svg)。最小群组阈值不证明匿名化，证据齐全也不批准披露。
 
+[R445：企业 BI 分发、F64 阅读资格与 PPU 容量边界](docs/research/r445-bi-distribution/selection-faq.zh-CN.md) · [受众与 TCO 工作台](docs/research/r445-bi-distribution/workbench.zh-CN.html) · [七卡报告](docs/research/r445-bi-distribution/cards.zh-CN.html) · [高清 SVG](docs/research/r445-bi-distribution/architecture.svg)。许可资格不是容量选型或数据授权，不宣称报价与节省。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

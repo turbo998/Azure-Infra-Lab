@@ -19,6 +19,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R444: B2B partner sharing and output-release boundaries](docs/research/r444-partner-sharing/selection-faq.en.md) · [Release evidence and TCO workbench](docs/research/r444-partner-sharing/workbench.en.html) · [Seven cards](docs/research/r444-partner-sharing/cards.en.html) · [HD SVG](docs/research/r444-partner-sharing/architecture.svg). A minimum cell does not prove anonymity; complete evidence does not approve disclosure.
 
+[R445: enterprise BI distribution, F64 viewer eligibility and PPU capacity](docs/research/r445-bi-distribution/selection-faq.en.md) · [Audience and TCO workbench](docs/research/r445-bi-distribution/workbench.en.html) · [Seven cards](docs/research/r445-bi-distribution/cards.en.html) · [HD SVG](docs/research/r445-bi-distribution/architecture.svg). License eligibility is not capacity sizing or data authorization; no quote or savings claims.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

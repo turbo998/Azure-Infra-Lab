@@ -1,0 +1,36 @@
+{
+  "provenance": "synthetic",
+  "scope": "Disjoint internal authors and read-only consumers; counts are entitlements to verify, not new purchases or authorization",
+  "cases": [
+    {
+      "id": "f32-internal-audience",
+      "input": {"mode":"fabric-small","authors":20,"readers":900,"viewerRole":"pass","accessEvidence":"pass","nonBi":"yes"},
+      "expected": {"state":"quote-and-access-review-required","authorsPaid":20,"readersPaid":900,"readersFree":0,"requiredLicense":"Pro-or-PPU","fabricCapacityProvided":true}
+    },
+    {
+      "id": "f64-viewer-role",
+      "input": {"mode":"fabric-large","authors":20,"readers":900,"viewerRole":"pass","accessEvidence":"pass","nonBi":"yes"},
+      "expected": {"state":"quote-and-access-review-required","authorsPaid":20,"readersPaid":0,"readersFree":900,"requiredLicense":"Pro-or-PPU","fabricCapacityProvided":true}
+    },
+    {
+      "id": "f64-role-unresolved",
+      "input": {"mode":"fabric-large","authors":20,"readers":900,"viewerRole":"unknown","accessEvidence":"pass","nonBi":"yes"},
+      "expected": {"state":"viewer-role-review-required","authorsPaid":20,"readersPaid":null,"readersFree":null,"requiredLicense":"Pro-or-PPU","fabricCapacityProvided":true}
+    },
+    {
+      "id": "ppu-bi-only",
+      "input": {"mode":"ppu-only","authors":20,"readers":900,"viewerRole":"pass","accessEvidence":"pass","nonBi":"no"},
+      "expected": {"state":"quote-and-access-review-required","authorsPaid":20,"readersPaid":900,"readersFree":0,"requiredLicense":"PPU","fabricCapacityProvided":false}
+    },
+    {
+      "id": "ppu-non-bi-gap",
+      "input": {"mode":"ppu-only","authors":20,"readers":900,"viewerRole":"pass","accessEvidence":"pass","nonBi":"yes"},
+      "expected": {"state":"fabric-capacity-required","authorsPaid":20,"readersPaid":900,"readersFree":0,"requiredLicense":"PPU","fabricCapacityProvided":false}
+    },
+    {
+      "id": "f64-access-unknown",
+      "input": {"mode":"fabric-large","authors":20,"readers":900,"viewerRole":"pass","accessEvidence":"unknown","nonBi":"yes"},
+      "expected": {"state":"access-evidence-incomplete","authorsPaid":20,"readersPaid":0,"readersFree":900,"requiredLicense":"Pro-or-PPU","fabricCapacityProvided":true}
+    }
+  ]
+}

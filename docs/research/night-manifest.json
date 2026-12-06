@@ -116,6 +116,24 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R445"
+    },
+    {
+      "round": "R445",
+      "topic": "Enterprise BI distribution: F64 viewer eligibility, PPU capacity boundaries, separate serving bills and five-platform TCO",
+      "path": "r445-bi-distribution",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "ee0df56a2336fe2e985457e4139310538d51d6b23a1ba3944a2a599db4023f4b",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 24,
+        "combined_node_tests_failed": 0,
+        "workbench_browser_checks": "passed; unknown access/roles, F64 author/reader boundary, failed access, PPU capacity and missing input",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R446"
     }
   ]
 }
