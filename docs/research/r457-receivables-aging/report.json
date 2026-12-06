@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "round": "R457",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "One nonnegative declared open item as of a caller-supplied balance cutoff; independent due-date aging; no settlement reconstruction, native report reproduction or collections action",
+  "native_snapshot_reproduced": false,
+  "live_query_latency_ms": null,
+  "cloud_throughput": null,
+  "collections_outcome": null,
+  "cases": [
+    {
+      "id": "30-days",
+      "input": {
+        "postingDate": "2026-10-01",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "100.00",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "31-days",
+      "input": {
+        "postingDate": "2026-10-01",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-07",
+        "openAmount": "100.00",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 31,
+        "bucket": "31-60",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "actual": {
+        "daysPastDue": 31,
+        "bucket": "31-60",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "outside-cutoff",
+      "input": {
+        "postingDate": "2026-12-07",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "100.00",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": false,
+        "eligibleOpenCents": 0,
+        "state": "outside-cutoff-review"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": false,
+        "eligibleOpenCents": 0,
+        "state": "outside-cutoff-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "cutoff-shift",
+      "input": {
+        "postingDate": "2026-12-07",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-07",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "100.00",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "past-due-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-open",
+      "input": {
+        "postingDate": "2026-10-01",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "0",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 0,
+        "state": "zero-balance-review"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 0,
+        "state": "zero-balance-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-balance",
+      "input": {
+        "postingDate": "2026-10-01",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "100.00",
+        "balanceEvidence": "unknown",
+        "releaseEvidence": "pass",
+        "dispute": "clear"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "disputed",
+      "input": {
+        "postingDate": "2026-10-01",
+        "dueDate": "2026-11-06",
+        "balanceAsOf": "2026-12-06",
+        "agingAsOf": "2026-12-06",
+        "openAmount": "100.00",
+        "balanceEvidence": "pass",
+        "releaseEvidence": "pass",
+        "dispute": "detected"
+      },
+      "expected": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "daysPastDue": 30,
+        "bucket": "1-30",
+        "inBalanceCutoff": true,
+        "eligibleOpenCents": 10000,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/customer-aging",
+      "coverage": "Fetched separate as-of dates, criteria, negative balances, currencies and payment positioning"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/customer-aging-snapshot",
+      "coverage": "Fetched point-in-time scope, centralized-payment company range, same-party conversion and credit calculation bypass"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/cm-collections-concepts",
+      "coverage": "Fetched snapshot/agent/pool scope and write-off settlement/journal consequences"
+    }
+  ]
+}

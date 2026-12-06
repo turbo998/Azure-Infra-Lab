@@ -43,6 +43,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R456: sales scenarios, native predictions and secured forecast columns](docs/research/r456-sales-scenarios/selection-faq.en.md) · [Scenario and TCO workbench](docs/research/r456-sales-scenarios/workbench.en.html) · [Seven cards](docs/research/r456-sales-scenarios/cards.en.html) · [HD SVG](docs/research/r456-sales-scenarios/architecture.svg). A uniform 60% open-basket weight is not predictive confidence; signed target gaps, adjustment lineage and source scope remain separate from accounting and employee actions.
 
+[R457: receivables aging, balance cutoff and native settlement boundaries](docs/research/r457-receivables-aging/selection-faq.en.md) · [Aging and TCO workbench](docs/research/r457-receivables-aging/workbench.en.html) · [Seven cards](docs/research/r457-receivables-aging/cards.en.html) · [HD SVG](docs/research/r457-receivables-aging/architecture.svg). Aging date can change a bucket without changing declared balance; cutoff inclusion does not reconstruct settlements or authorize collections.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

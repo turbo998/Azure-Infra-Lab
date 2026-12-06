@@ -346,6 +346,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R457"
+    },
+    {
+      "round": "R457",
+      "topic": "Receivables aging: independent balance cutoff and aging date, due-day buckets, settlement evidence, native entity/currency scope and five-platform TCO",
+      "path": "r457-receivables-aging",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "09a43fef3f3ffa882b9985f70126809ff24b45f8e981ecef9ce93ecbc05864c7",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 72,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; 30/31 days, independent cutoff inclusion, due-day/current/future signed age, leap date, explicit zero, known dispute and failed release despite zero TCO, unknown balance, missing date and subcent rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R458"
     }
   ]
 }

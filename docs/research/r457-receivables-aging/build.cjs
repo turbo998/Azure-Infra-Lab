@@ -1,0 +1,74 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const render=require('../asset-renderer.cjs'),{escape,platforms,table}=render,{inspect}=require('./aging.cjs'),fixtures=require('./fixtures.json');
+const write=(name,text)=>fs.writeFileSync(path.join(__dirname,name),text);
+const cases=fixtures.cases.map(c=>{const actual=inspect(c.input);assert.deepEqual(actual,c.expected);return {...c,actual,status:'pass'};});
+const report={schema_version:1,round:'R457',provenance:'synthetic',independently_reproduced:false,
+  scope:'One nonnegative declared open item as of a caller-supplied balance cutoff; independent due-date aging; no settlement reconstruction, native report reproduction or collections action',
+  native_snapshot_reproduced:false,live_query_latency_ms:null,cloud_throughput:null,collections_outcome:null,
+  cases,platforms,source_access_date:'2026-12-07',
+  sources:[
+    {url:'https://learn.microsoft.com/dynamics365/finance/accounts-receivable/customer-aging',coverage:'Fetched separate as-of dates, criteria, negative balances, currencies and payment positioning'},
+    {url:'https://learn.microsoft.com/dynamics365/finance/accounts-receivable/customer-aging-snapshot',coverage:'Fetched point-in-time scope, centralized-payment company range, same-party conversion and credit calculation bypass'},
+    {url:'https://learn.microsoft.com/dynamics365/finance/accounts-receivable/cm-collections-concepts',coverage:'Fetched snapshot/agent/pool scope and write-off settlement/journal consequences'}
+  ]};
+const bytes=JSON.stringify(report,null,2)+'\n';write('report.json',bytes);
+const digest=crypto.createHash('sha256').update(bytes).digest('hex'),code=fs.readFileSync(path.join(__dirname,'aging.cjs'),'utf8'),usd=n=>'$'+(n/100).toFixed(2);
+for(const lang of ['en','zh-CN']) {
+  const zh=lang==='zh-CN',t=(en,cn)=>zh?cn:en,cost=render.tco(lang);
+  const states=zh?{
+    'past-due-owner-review':'申报逾期项，交负责人审核；不是催收授权',
+    'current-balance-review':'本地非逾期项审核；不是余额/信用认证',
+    'zero-balance-review':'显式零余额审核；不是缺失值或核销批准',
+    'outside-cutoff-review':'过账日超出余额截至，本地排除；不是源余额为零',
+    'evidence-review-blocked':'余额/发布证据失败或已知争议，审核阻止',
+    'evidence-incomplete':'余额/发布/争议证据不完整'
+  }:{
+    'past-due-owner-review':'Declared past-due item; owner review, NOT collection authority',
+    'current-balance-review':'Locally current item review, NOT balance/credit certification',
+    'zero-balance-review':'Explicit zero balance review, NOT missing data or write-off approval',
+    'outside-cutoff-review':'Posting outside balance cutoff; locally excluded, NOT a zero source balance',
+    'evidence-review-blocked':'Failed balance/release evidence or known dispute; review blocked',
+    'evidence-incomplete':'Balance/release/dispute evidence incomplete'
+  };
+  const fields=[
+    ['postingDate',t('Posting business date','过账业务日期'),'date','2026-10-01'],
+    ['dueDate',t('Due business date','到期业务日期'),'date','2026-11-06'],
+    ['balanceAsOf',t('Balance as of · transaction cutoff','Balance as of · 交易截至'),'date','2026-12-06'],
+    ['agingAsOf',t('Aging as of · due-date bucket date','Aging as of · 到期分桶日期'),'date','2026-12-06'],
+    ['openAmount',t('Declared open balance AT CUTOFF · USD','截至时点申报开放余额 · USD'),'number','100.00']
+  ];
+  const options=`<option value="unknown">${t('Unknown','未知')}</option><option value="pass">${t('Owner reports passed evidence','负责人填报证据通过')}</option><option value="fail">${t('Failed / unresolved','失败 / 未解决')}</option>`;
+  const body=`<section class="notice"><strong>${t('Two as-of controls are independent. Declared balance review only; no native aging reconstruction or collections action.','两个截至控制独立。仅审核申报余额，不复原原生账龄，不执行催收。')}</strong><p>${t('One nonnegative item, due-date basis and civil calendar days. Credit balances, unapplied cash, FX, native period definitions and settlement replay are outside this local model.','一个非负项，到期日口径、民用日历天。贷方余额、未分配现金、FX、原生期间与结算重放不在本地模型。')}</p></section>
+<section class="panel"><h2>${t('Balance cutoff and due-date aging review','余额截至与到期账龄审核')}</h2><div class="grid">
+${fields.map(([id,label,type,value])=>`<label>${label}<input id="aging-${id}" type="${type}" ${type==='number'?'min="0" step="0.01"':'min="1900-01-01" max="9999-12-31"'} value="${value}"></label>`).join('')}
+<label>${t('Cutoff balance / settlement evidence','截至余额 / 结算证据')}<select id="aging-balanceEvidence">${options}</select></label>
+<label>${t('Analytical release / entity / currency evidence','分析发布 / 法人 / 币种证据')}<select id="aging-releaseEvidence">${options}</select></label>
+<label>${t('Dispute state','争议状态')}<select id="aging-dispute"><option value="unknown">${t('Unknown','未知')}</option><option value="clear">${t('Owner reports clear','负责人填报无争议')}</option><option value="detected">${t('Known dispute','已知争议')}</option></select></label></div>
+<output id="aging-result" role="status" aria-live="polite"></output></section>${cost.body}`;
+  const labels={days:t('Signed due-date days','有符号到期天数'),bucket:t('Local bucket','本地分桶'),amount:t('Locally included declared amount','本地纳入申报金额'),error:t('Input blocked: ','输入未通过：')};
+  const script=`${cost.script}\n${code}\nconst states=${JSON.stringify(states)},uiLabels=${JSON.stringify(labels)};
+function updateAging(){const input={};for(const f of ${JSON.stringify([...fields.map(f=>f[0]),'balanceEvidence','releaseEvidence','dispute'])})input[f]=document.getElementById('aging-'+f).value;const output=document.getElementById('aging-result');try{const r=ReceivablesAging.inspect(input);output.className='';output.textContent=[states[r.state],uiLabels.days+': '+r.daysPastDue,uiLabels.bucket+': '+r.bucket,uiLabels.amount+': $'+(r.eligibleOpenCents/100).toFixed(2)].join(' · ');}catch(error){output.className='error';output.textContent=uiLabels.error+error.message;}}
+document.querySelectorAll('input[id^="aging-"]').forEach(x=>x.addEventListener('input',updateAging));document.querySelectorAll('select[id^="aging-"]').forEach(x=>x.addEventListener('change',updateAging));updateAging();`;
+  write(`workbench.${lang}.html`,render.page({round:'R457',lang,title:t('Balance cutoff is not the aging-bucket date','余额截至日不是账龄分桶日'),body,script}).replace('</style>','select{font:inherit;padding:10px;width:100%;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem}select:focus-visible{outline:3px solid var(--cp-accent)}</style>'));
+  const a=cases[0],b=cases[1];
+  const cards=[
+    ['HANDS-ON · RECEIVABLES',t('Balance selection and due-date aging need different contracts','余额筛选与到期账龄需要不同契约'),`<div class="three"><div class="box"><h2>${t('Business','业务')}</h2><p>${t('AR / finance / collections-owner review','应收 / 财务 / 催收负责人审核')}</p></div><div class="box"><h2>${t('Contract','契约')}</h2><pre>balance cutoff / aging date\nentity / currency / settlement\nbasis / definition / release</pre></div><div class="box"><h2>${t('Boundary','边界')}</h2><p>${t('No emails, settlement or write-off journals','不发邮件、不结算、不作核销日记账')}</p></div></div><div class="box">${platforms.map(escape).join('<br>')}</div>`,t('SYNTHETIC local fixtures; not native aging reproduction, historical balance reconstruction, price quote or credit/collections approval.','SYNTHETIC 本地样例；不复现原生账龄、不复原历史余额，不是报价或信用/催收批准。')],
+    ['SCENARIO: AGING DATE',t(`${usd(a.actual.eligibleOpenCents)} stays unchanged as ${a.actual.daysPastDue} days become ${b.actual.daysPastDue}`,`${usd(a.actual.eligibleOpenCents)} 不变，${a.actual.daysPastDue} 天变为 ${b.actual.daysPastDue} 天`),`<blockquote><pre>${escape(JSON.stringify(a.input,null,2))}</pre></blockquote><div class="two"><div class="box"><h2>${t('Original','原始')}</h2><p>${a.input.agingAsOf} → ${a.actual.bucket}</p></div><div class="box"><h2>${t('Next day','次日')}</h2><p>${b.input.agingAsOf} → ${b.actual.bucket}</p></div></div>`,t('Only the aging date changes in this synthetic pair. An unchanged declared amount is not proof that a real ledger balance stayed unchanged.','此合成对只变账龄日期；申报金额不变不证明真实账簿余额未变。')],
+    ['WHAT I TESTED',t(`${cases.length} fixtures separate cutoff, zero and evidence failures`,`${cases.length} 个样例分离截至、零余额与证据失败`),table(['SCENARIO','TASK','ANSWER','ACTION'],cases.map(c=>[c.id,c.actual.bucket,usd(c.actual.eligibleOpenCents),c.actual.state])),t('Amounts are declared at the selected cutoff. Exclusion is deliberate cohort filtering, not a missing-to-zero fallback or collection approval.','金额申报于所选截至；排除是明确总体过滤，不是缺失转零或催收批准。')],
+    ['UNDER THE HOOD',t('Posting cutoff cannot reconstruct settlement history','过账截至不能复原结算历史'),`<pre>${escape(JSON.stringify({postingDate:a.input.postingDate,dueDate:a.input.dueDate,balanceAsOf:a.input.balanceAsOf,agingAsOf:a.input.agingAsOf,openAmount:a.input.openAmount},null,2))}</pre><p class="arrow">↓</p><pre>${escape('included = postingDate <= balanceAsOf\nsignedDays = agingAsOf - dueDate (civil days)\nbucket = current / 1-30 / 31-60 / 61-90 / 91+\namount = declaredOpenAtCutoff if included, else 0\nfailed evidence / known dispute → BLOCK\nunknown evidence → INCOMPLETE\notherwise → OWNER REVIEW ONLY')}</pre>`,t('The caller supplies cutoff balance evidence. Native currency, unapplied payments, negative balances and period definitions are not reproduced.','调用方提供截至余额证据；不复现原生币种、未分配付款、负余额与期间定义。')],
+    ['ROBUSTNESS CHECK',t('Changing cutoff includes $100 without changing 30-day age','改变余额截至纳入 $100，30 天账龄不变'),table(['QUESTION','ORIGINAL','PERTURBED','CHANGE'],[
+      [t('Aging date','账龄日期'),a.input.agingAsOf,b.input.agingAsOf,(b.actual.daysPastDue-a.actual.daysPastDue)+' day'],
+      [t('Balance cutoff','余额截至'),cases[2].input.balanceAsOf,cases[3].input.balanceAsOf,usd(cases[3].actual.eligibleOpenCents-cases[2].actual.eligibleOpenCents)],
+      [t('Due-date age','到期账龄'),String(cases[2].actual.daysPastDue),String(cases[3].actual.daysPastDue),'0 days'],
+      [t('Balance evidence','余额证据'),'pass','unknown',cases[5].actual.state]
+    ]),t('Two independent controls, not a timestamp timezone trick. Local fixture sensitivity is not native report parity or model accuracy.','两个独立控制，不是时间戳时区技巧；本地样例敏感性不等于原生报告一致性或模型准确率。')],
+    ['LATENCY · EVIDENCE GAP',t('Five paths have no measured snapshot or query latency','五条路径均无快照或查询时延实测'),table(['PATH','SNAPSHOT FRESHNESS','QUERY LATENCY','OUTCOME'],platforms.map(p=>[p,'not measured','not measured','not measured'])),t('Measure source/settlement-to-snapshot delay separately from BI query latency. Native credit-calculation bypass does not prove credit fields refreshed.','分别测源/结算到快照延迟与 BI 查询时延；原生信用计算 bypass 不证明信用字段已刷新。')],
+    ['MY TAKE',t('Aging explains a declared balance, not authority to collect','账龄解释申报余额，不赋予催收权'),`<div class="two"><div class="box good"><h2>✅ ${t('Good fit','适用')}</h2><p>${t('Cutoff/aging versioning, item-level reconciliation, dispute evidence and complete analytical TCO.','截至/账龄版本、逐项对账、争议证据与完整分析 TCO。')}</p></div><div class="box bad"><h2>⛔ ${t('Not for','不适用')}</h2><p>${t('Historical settlements, customer net credit, legal collectibility, automatic contact or write-offs.','复原历史结算、客户净信用、法律可催收性、自动联系或核销。')}</p></div></div><pre>${t('Owners: AR / finance / collections / security\nReadiness: local reference design only\nNative report reproduced = false\nLatency / collections outcome = null\nProvenance: report.json + aging.cjs','负责人：应收 / 财务 / 催收 / 安全\n就绪度：仅本地参考设计\n原生报告复现 = false\n时延 / 催收结果 = null\n来源：report.json + aging.cjs')}</pre>`,t('SYNTHETIC · independently_reproduced=false. Company range, party/currency conversion and native write-off consequences need owner acceptance.','SYNTHETIC · independently_reproduced=false。公司范围、party/币种转换与原生核销后果须负责人验收。')]
+  ];
+  write(`cards.${lang}.html`,render.deck({round:'R457',lang,cards,digest}));
+}
+write('architecture.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" role="img" aria-labelledby="title desc"><title id="title">R457 receivables aging reference architectures</title><desc id="desc">Finance owns settlement history, balance cutoff, aging date, basis, legal entity, currency and dispute evidence. Five alternative analytics paths serve authorized AR reports. Collection contact, settlement and write-off journals remain native owner-approved actions.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#475569"/></marker></defs><rect width="2400" height="1500" fill="#f8fafc"/><g font-family="Segoe UI,Arial,sans-serif" fill="#0f172a"><text x="70" y="80" font-size="43" font-weight="700">Receivables: balance cutoff is not the aging date</text><text x="70" y="125" font-size="27">R457 · Alternative reference paths / 候选路径 · Synthetic declared-item review</text><rect x="70" y="175" width="2260" height="130" rx="16" fill="#e2e8f0" stroke="#64748b"/><text x="110" y="225" font-size="30" font-weight="700">FINANCE / AR AUTHORITY / CONTROL PLANE / 财务与应收权威</text><text x="110" y="270" font-size="27">Settlement revision · balance cutoff / aging date · basis / definition · legal entity / currency / dispute / release</text>
+${platforms.map((p,i)=>{const x=70+i*460;return `<rect x="${x}" y="365" width="420" height="540" rx="16" fill="#fff" stroke="#64748b"/><text x="${x+25}" y="415" font-size="28" font-weight="700">${escape(p)}</text><text x="${x+25}" y="485" font-size="23">Approved ERP / settlement extracts</text><path d="M${x+210} 520V580" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><rect x="${x+20}" y="600" width="380" height="110" rx="12" fill="#eff6ff" stroke="#3b82f6"/><text x="${x+40}" y="650" font-size="24">Cutoff / open-item facts</text><text x="${x+40}" y="687" font-size="23">Basis / versions / scope</text><path d="M${x+210} 735V785" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><text x="${x+25}" y="835" font-size="24">Authorized AR / aging BI</text>`;}).join('')}
+<rect x="70" y="980" width="2260" height="170" rx="16" fill="#dcfce7" stroke="#15803d"/><text x="110" y="1030" font-size="30" font-weight="700">OWNER REVIEW / 负责人审核</text><text x="110" y="1080" font-size="27">Declared open item at cutoff → independent due-date aging → balance / release / dispute evidence</text><text x="110" y="1125" font-size="27">No automated debtor contact, settlement, fee waiver, credit certification or write-off journal.</text><rect x="70" y="1220" width="2260" height="130" rx="16" fill="#f1f5f9" stroke="#64748b"/><text x="110" y="1270" font-size="30" font-weight="700">NATIVE BOUNDARIES / 原生边界</text><text x="110" y="1315" font-size="27">Snapshot freshness ≠ cutoff replay ≠ unapplied cash / customer net balance ≠ collection authority</text><text x="70" y="1430" font-size="26">Text-labeled components only; no substitute vendor icons. / 仅使用文字组件，不绘制替代厂商图标。</text></g></svg>`);
+console.log('R457: generated and verified synthetic report '+digest);

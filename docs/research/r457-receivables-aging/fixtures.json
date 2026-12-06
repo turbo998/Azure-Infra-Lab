@@ -1,0 +1,12 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {"id":"30-days","input":{"postingDate":"2026-10-01","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-06","openAmount":"100.00","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":true,"eligibleOpenCents":10000,"state":"past-due-owner-review"}},
+    {"id":"31-days","input":{"postingDate":"2026-10-01","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-07","openAmount":"100.00","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":31,"bucket":"31-60","inBalanceCutoff":true,"eligibleOpenCents":10000,"state":"past-due-owner-review"}},
+    {"id":"outside-cutoff","input":{"postingDate":"2026-12-07","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-06","openAmount":"100.00","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":false,"eligibleOpenCents":0,"state":"outside-cutoff-review"}},
+    {"id":"cutoff-shift","input":{"postingDate":"2026-12-07","dueDate":"2026-11-06","balanceAsOf":"2026-12-07","agingAsOf":"2026-12-06","openAmount":"100.00","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":true,"eligibleOpenCents":10000,"state":"past-due-owner-review"}},
+    {"id":"zero-open","input":{"postingDate":"2026-10-01","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-06","openAmount":"0","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":true,"eligibleOpenCents":0,"state":"zero-balance-review"}},
+    {"id":"unknown-balance","input":{"postingDate":"2026-10-01","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-06","openAmount":"100.00","balanceEvidence":"unknown","releaseEvidence":"pass","dispute":"clear"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":true,"eligibleOpenCents":10000,"state":"evidence-incomplete"}},
+    {"id":"disputed","input":{"postingDate":"2026-10-01","dueDate":"2026-11-06","balanceAsOf":"2026-12-06","agingAsOf":"2026-12-06","openAmount":"100.00","balanceEvidence":"pass","releaseEvidence":"pass","dispute":"detected"},"expected":{"daysPastDue":30,"bucket":"1-30","inBalanceCutoff":true,"eligibleOpenCents":10000,"state":"evidence-review-blocked"}}
+  ]
+}
