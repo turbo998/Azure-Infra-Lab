@@ -53,6 +53,10 @@
 
 [R461：BI 刷新层与有效数据新鲜度](docs/research/r461-data-freshness/selection-faq.zh-CN.md) · [水位与 TCO 工作台](docs/research/r461-data-freshness/workbench.zh-CN.html) · [七卡报告](docs/research/r461-data-freshness/cards.zh-CN.html) · [高清 SVG](docs/research/r461-data-freshness/architecture.svg)。零流水线延迟可以与来源数据旧 30 分钟并存；刷新成功、视觉/文件同步不能认证来源完整性或业务新鲜度。
 
+主页导出：`node docs\research\build-night-site.cjs <隔离基线目录>` 验证报告封存哈希与固定提交的导航文件，仅导出清单所有的公开资产，并追加双语项目/文章入口，不复制主检出。公开清单排除本地执行状态；静态导出不是云基准。
+
+收官传输：`publish-night.cjs prepare|publish <会话文件目录>` 在 Git HTTPS 不可用时使用 GitHub Git Data。远程写入硬限制为 2026-12-07 05:15–05:45 BJT；树/提交对象哈希验证后，每个 `main` 只作一次非强制更新。保留独立主页基线、合并原生导航、不把私有并发修改复制到公开页面；记录不确定回执并映射 API 提交序列化差异，不访问或同步主检出。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

@@ -53,6 +53,10 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R461: BI refresh layers and effective-data freshness](docs/research/r461-data-freshness/selection-faq.en.md) · [Watermark and TCO workbench](docs/research/r461-data-freshness/workbench.en.html) · [Seven cards](docs/research/r461-data-freshness/cards.en.html) · [HD SVG](docs/research/r461-data-freshness/architecture.svg). Zero pipeline lag can coexist with 30-minute-old source data; successful refresh and visual/file synchronization do not certify source completeness or business freshness.
 
+Homepage export: `node docs\research\build-night-site.cjs <isolated-baseline-directory>` verifies report seals and pinned committed navigation files, exports only manifest-owned public assets, and adds bilingual project/writing entries without copying a primary checkout. The public manifest excludes local execution state. This static export is not a cloud benchmark.
+
+Closing transport: `publish-night.cjs prepare|publish <session-files-directory>` uses GitHub Git Data when Git HTTPS is unavailable. Remote writes are hard-gated to 2026-12-07 05:15–05:45 BJT; trees/commit objects are hash-verified before one non-force update per `main`. It preserves separate homepage baselines, merges native navigation without copying private changes to public pages, journals uncertain receipts and maps any API commit serialization changes. It does not access or synchronize primary checkouts.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:
