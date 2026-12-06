@@ -11,6 +11,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R440: reconciled revenue close, five-platform architecture and dual-run TCO](docs/research/r440-revenue-close/selection-faq.en.md) · [Interactive workbench](docs/research/r440-revenue-close/workbench.en.html) · [Seven architecture cards](docs/research/r440-revenue-close/cards.en.html) · [HD SVG](docs/research/r440-revenue-close/architecture.svg) · [Night manifest](docs/research/night-manifest.json). Synthetic arithmetic examples only; no vendor performance, price or savings claims.
 
+[R441: customer-support RAG, authorization and deletion evidence](docs/research/r441-support-rag/selection-faq.en.md) · [Evidence and TCO workbench](docs/research/r441-support-rag/workbench.en.html) · [Seven architecture cards](docs/research/r441-support-rag/cards.en.html) · [HD SVG](docs/research/r441-support-rag/architecture.svg). Reported evidence planning only; no actual authorization enforcement or production approval.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

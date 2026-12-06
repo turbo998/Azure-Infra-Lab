@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "round": "R441",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local evidence-state planning assertions, not access enforcement, cloud tests or model evaluation",
+  "platforms": [
+    "Microsoft / Fabric + Search",
+    "Databricks / AI Search",
+    "Snowflake / Cortex Search",
+    "AWS / Bedrock KB",
+    "GCP / Agent Search"
+  ],
+  "cases": [
+    {
+      "id": "all-unknown",
+      "input": {
+        "authorization": "unknown",
+        "residency": "unknown",
+        "deletion": "unknown",
+        "citations": "unknown"
+      },
+      "expected": "evidence-incomplete",
+      "actual": "evidence-incomplete",
+      "status": "pass"
+    },
+    {
+      "id": "deny-test-failed",
+      "input": {
+        "authorization": "fail",
+        "residency": "pass",
+        "deletion": "pass",
+        "citations": "pass"
+      },
+      "expected": "blocked",
+      "actual": "blocked",
+      "status": "pass"
+    },
+    {
+      "id": "evidence-reported",
+      "input": {
+        "authorization": "pass",
+        "residency": "pass",
+        "deletion": "pass",
+        "citations": "pass"
+      },
+      "expected": "ready-for-pilot-review",
+      "actual": "ready-for-pilot-review",
+      "status": "pass"
+    }
+  ],
+  "cost_sample": {
+    "input": {
+      "compute": 1000,
+      "storage": 200,
+      "ingestion": 100,
+      "networking": 50,
+      "bi": 150,
+      "ai": 100,
+      "operations": 800,
+      "horizon": 12,
+      "dual": 2,
+      "migration": 12000
+    },
+    "actual": {
+      "recurringCents": 240000,
+      "horizonCents": 4560000,
+      "effectiveMonthlyCents": 380000
+    },
+    "meaning": "Identical illustrative budgets for all candidates; not vendor prices"
+  },
+  "cloud_latency_ms": null,
+  "model_accuracy": null,
+  "deletion_latency_ms": null,
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search",
+    "https://docs.databricks.com/aws/en/ai-search/ai-search",
+    "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-overview",
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-config.html",
+    "https://docs.cloud.google.com/generative-ai-app-builder/docs/data-source-access-control"
+  ]
+}

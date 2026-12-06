@@ -35,6 +35,33 @@
         "report.json"
       ],
       "next_round": "R441"
+    },
+    {
+      "round": "R441",
+      "topic": "Customer-support knowledge RAG: authorization, deletion evidence, five-platform architecture and TCO",
+      "path": "r441-support-rag",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "3147c476d44dc21d2155fdf0a40b27649aa6eb4fd3d59fc2ae663ca8bded5529",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 8,
+        "combined_node_tests_failed": 0,
+        "workbench_gate_and_cost_browser_checks": "passed; costs cannot override failed access",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": [
+        "selection-faq.en.md",
+        "selection-faq.zh-CN.md",
+        "workbench.en.html",
+        "workbench.zh-CN.html",
+        "cards.en.html",
+        "cards.zh-CN.html",
+        "architecture.svg",
+        "report.json"
+      ],
+      "next_round": "R442"
     }
   ]
 }

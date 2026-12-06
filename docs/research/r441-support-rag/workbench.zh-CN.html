@@ -1,0 +1,135 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>R441 · 客服知识证据与 TCO</title>
+<script>(()=>{const param=new URLSearchParams(window.location.search).get("scoutTheme");const theme=param||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font-family:"Segoe UI",Aptos,Calibri,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6}
+main{max-width:1440px;margin:auto;padding:32px}h1{line-height:1.2;font-size:36px}h2{line-height:1.3}
+a{color:var(--cp-link)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.notice,.panel{padding:20px;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;margin:20px 0}
+.notice{border-left:6px solid var(--cp-accent)}.muted{color:var(--cp-text-muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+label{display:block;margin:12px 0}input{display:block;width:100%;padding:10px;margin-top:4px;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem;font:inherit}
+button{background:var(--cp-accent);color:var(--cp-accent-fg);border:0;border-radius:.625rem;padding:12px 20px;font:inherit;cursor:pointer}
+button:hover{background:var(--cp-accent-hover)}button.secondary{background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong)}
+output{display:block;font-size:20px;font-weight:700;overflow-wrap:anywhere}.error{color:var(--cp-danger);font-size:15px}nav{display:flex;gap:20px;flex-wrap:wrap}code{font-family:Consolas,"Courier New",Courier,monospace}
+@media(max-width:600px){main{padding:16px}h1{font-size:28px}}select{display:block;width:100%;padding:10px;margin-top:4px;font:inherit;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem}select:focus-visible{outline:3px solid var(--cp-accent)}</style></head><body><main>
+<nav><a href="selection-faq.zh-CN.md">六段式 FAQ</a><a href="cards.zh-CN.html">七卡报告</a><a href="architecture.svg">架构图</a><a href="workbench.en.html">English</a></nav>
+<p class="muted">R441 · OFFLINE · SYNTHETIC</p><h1>客服 AI 上线前，先准备权限与删除证据</h1>
+<div class="notice">本工具只记录填报证据，不认证用户、不测试云服务、不批准生产或发送客户消息。所有成本初始未知；示例预算为合成数据。</div>
+<section class="panel"><h2>试点评审证据门槛</h2><div class="grid"><label for="authorization">授权拒绝测试<select id="authorization"><option value="unknown">未知 / 无证据</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label><label for="residency">地区与驻留审批<select id="residency"><option value="unknown">未知 / 无证据</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label><label for="deletion">删除与撤权传播<select id="deletion"><option value="unknown">未知 / 无证据</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label><label for="citations">有权限的引用<select id="citations"><option value="unknown">未知 / 无证据</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label></div><output id="gate-result" role="status" aria-live="polite">证据不完整 — 未批准</output></section>
+<section class="panel grid"><label>周期（1–120 整数月）<input id="horizon" type="number" min="1" max="120" step="1" value="12"></label><label>额外双轨月数（0–周期）<input id="dual" type="number" min="0" max="120" step="1" value="2"></label></section>
+<p><button id="sample" type="button">加载相同合成预算</button> <button id="reset" class="secondary" type="button">清空成本</button></p>
+<div class="grid"><section class="panel"><h2>Microsoft / Fabric + Search</h2><label for="p0-compute">计算/检索 · USD/月<input id="p0-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-storage">存储/索引 · USD/月<input id="p0-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-ingestion">采集/重嵌入 · USD/月<input id="p0-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-networking">网络 · USD/月<input id="p0-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-bi">BI/操作许可 · USD/月<input id="p0-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-ai">AI/重排 · USD/月<input id="p0-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-operations">运维 · USD/月<input id="p0-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><label for="p0-migration">一次性迁移/验证 · USD<input id="p0-migration" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-0"></label><output id="result-0" class="error" role="status" aria-live="polite">未知：请填齐全部成本。</output></section><section class="panel"><h2>Databricks / AI Search</h2><label for="p1-compute">计算/检索 · USD/月<input id="p1-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-storage">存储/索引 · USD/月<input id="p1-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-ingestion">采集/重嵌入 · USD/月<input id="p1-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-networking">网络 · USD/月<input id="p1-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-bi">BI/操作许可 · USD/月<input id="p1-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-ai">AI/重排 · USD/月<input id="p1-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-operations">运维 · USD/月<input id="p1-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><label for="p1-migration">一次性迁移/验证 · USD<input id="p1-migration" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-1"></label><output id="result-1" class="error" role="status" aria-live="polite">未知：请填齐全部成本。</output></section><section class="panel"><h2>Snowflake / Cortex Search</h2><label for="p2-compute">计算/检索 · USD/月<input id="p2-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-storage">存储/索引 · USD/月<input id="p2-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-ingestion">采集/重嵌入 · USD/月<input id="p2-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-networking">网络 · USD/月<input id="p2-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-bi">BI/操作许可 · USD/月<input id="p2-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-ai">AI/重排 · USD/月<input id="p2-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-operations">运维 · USD/月<input id="p2-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><label for="p2-migration">一次性迁移/验证 · USD<input id="p2-migration" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-2"></label><output id="result-2" class="error" role="status" aria-live="polite">未知：请填齐全部成本。</output></section><section class="panel"><h2>AWS / Bedrock KB</h2><label for="p3-compute">计算/检索 · USD/月<input id="p3-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-storage">存储/索引 · USD/月<input id="p3-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-ingestion">采集/重嵌入 · USD/月<input id="p3-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-networking">网络 · USD/月<input id="p3-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-bi">BI/操作许可 · USD/月<input id="p3-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-ai">AI/重排 · USD/月<input id="p3-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-operations">运维 · USD/月<input id="p3-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><label for="p3-migration">一次性迁移/验证 · USD<input id="p3-migration" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-3"></label><output id="result-3" class="error" role="status" aria-live="polite">未知：请填齐全部成本。</output></section><section class="panel"><h2>GCP / Agent Search</h2><label for="p4-compute">计算/检索 · USD/月<input id="p4-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-storage">存储/索引 · USD/月<input id="p4-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-ingestion">采集/重嵌入 · USD/月<input id="p4-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-networking">网络 · USD/月<input id="p4-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-bi">BI/操作许可 · USD/月<input id="p4-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-ai">AI/重排 · USD/月<input id="p4-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-operations">运维 · USD/月<input id="p4-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><label for="p4-migration">一次性迁移/验证 · USD<input id="p4-migration" type="number" min="0" max="1000000000" step="0.01" aria-describedby="result-4"></label><output id="result-4" class="error" role="status" aria-live="polite">未知：请填齐全部成本。</output></section></div>
+<footer class="notice">TCO = 经常性月小计 ×（周期 + 额外双轨月数）+ 迁移费。请纳入索引服务、Token、副本、删除证据、灾备与人力。不计算税、汇率、贴现、增长。不提供厂商单价或自动排名。<br><a href="report.json">封存合成证据</a> · AI-assisted · 2026-12-07</footer>
+</main><script>(function (root) {
+  'use strict';
+  const fields = ['compute', 'storage', 'ingestion', 'networking', 'bi', 'ai', 'operations'];
+  function number(value, name, max, integer = false) {
+    if (value === null || value === undefined || (typeof value === 'string' && value.trim() === '')) {
+      throw new Error(`${name}: required; unknown is not zero`);
+    }
+    if (typeof value !== 'number' && typeof value !== 'string') {
+      throw new Error(`${name}: enter a number`);
+    }
+    const n = Number(value);
+    if (!Number.isFinite(n) || n < 0 || n > max || (integer && !Number.isInteger(n))) {
+      throw new Error(`${name}: invalid range or precision`);
+    }
+    return n;
+  }
+  function cents(value, name) {
+    const n = number(value, name, 1e9);
+    const rounded = Math.round(n * 100);
+    if (Math.abs(n * 100 - rounded) > 0.00001) {
+      throw new Error(`${name}: at most two decimal places`);
+    }
+    return rounded;
+  }
+  function calculate(input) {
+    const horizon = number(input.horizon, 'horizon', 120, true);
+    if (horizon < 1) throw new Error('horizon: minimum one month');
+    const dual = number(input.dual, 'dual', horizon, true);
+    const migrationCents = cents(input.migration, 'migration');
+    const recurringCents = fields.reduce((sum, field) => sum + cents(input[field], field), 0);
+    const horizonCents = recurringCents * (horizon + dual) + migrationCents;
+    return { recurringCents, horizonCents, effectiveMonthlyCents: horizonCents / horizon };
+  }
+  const api = { fields, calculate };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.RevenueTco = api;
+})(globalThis);
+(function(root) {
+  'use strict';
+  const fields = ['authorization', 'residency', 'deletion', 'citations'];
+  function assess(input) {
+    for (const field of fields) {
+      if (!['unknown', 'pass', 'fail'].includes(input[field])) throw new Error(`${field}: invalid evidence state`);
+    }
+    if (fields.some(field => input[field] === 'fail')) return 'blocked';
+    if (fields.some(field => input[field] === 'unknown')) return 'evidence-incomplete';
+    return 'ready-for-pilot-review';
+  }
+  const api = { fields, assess };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.SupportEvidence = api;
+})(globalThis);
+
+const gateText={"blocked":"阻止评审 — 存在未解决失败","evidence-incomplete":"证据不完整 — 未批准","ready-for-pilot-review":"可提交试点评审 — 不是生产批准"};
+function updateGate(){const input={};for(const field of SupportEvidence.fields)input[field]=document.getElementById(field).value;document.getElementById('gate-result').textContent=gateText[SupportEvidence.assess(input)];}
+document.querySelectorAll('select').forEach(x=>x.addEventListener('change',updateGate));
+const money=n=>new Intl.NumberFormat('zh-CN',{style:'currency',currency:'USD'}).format(n/100);
+function updateCosts(){for(let i=0;i<5;i++){const input={horizon:document.getElementById('horizon').value,dual:document.getElementById('dual').value};for(const c of [...RevenueTco.fields,'migration'])input[c]=document.getElementById('p'+i+'-'+c).value;const output=document.getElementById('result-'+i);try{const r=RevenueTco.calculate(input);output.className='';output.textContent='周期 TCO：'+money(r.horizonCents)+' · 等效每月：'+money(r.effectiveMonthlyCents);}catch(error){output.className='error';output.textContent='输入未通过：'+error.message;}}}
+document.querySelectorAll('input').forEach(x=>x.addEventListener('input',updateCosts));
+document.getElementById('sample').addEventListener('click',()=>{const s={"compute":1000,"storage":200,"ingestion":100,"networking":50,"bi":150,"ai":100,"operations":800,"horizon":12,"dual":2,"migration":12000};for(const f of ['horizon','dual'])document.getElementById(f).value=s[f];for(let i=0;i<5;i++)for(const c of [...RevenueTco.fields,'migration'])document.getElementById('p'+i+'-'+c).value=s[c];updateCosts();});
+document.getElementById('reset').addEventListener('click',()=>{for(let i=0;i<5;i++)for(const c of [...RevenueTco.fields,'migration'])document.getElementById('p'+i+'-'+c).value='';updateCosts();});
+</script></body></html>
