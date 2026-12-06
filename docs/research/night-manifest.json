@@ -326,6 +326,26 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R456"
+    },
+    {
+      "round": "R456",
+      "topic": "Sales scenarios: disjoint won/open baskets, uniform weights versus native predictions, secured columns, signed target gaps and five-platform TCO",
+      "path": "r456-sales-scenarios",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "8d428d6a4bdc21d296ecd1cf4ed97b92073cff6b82bdc93d7b5835650c190988",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 68,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; 60/61/0/100 weights, signed gaps, half-cent basket rounding, explicit zero, missing/fractional/out-of-range weights and failed scope/currency despite zero cost",
+        "shared_money_parser_regression": "passed; digit-based integer cents reject tiny subcent and excess precision, preserve 0.29 and maximum-range cents; all 17 workbench pairs regenerated",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow; sealed assumption bar 60%, not confidence",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R457"
     }
   ]
 }

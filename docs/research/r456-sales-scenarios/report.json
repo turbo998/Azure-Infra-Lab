@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "round": "R456",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "One uniform open-basket scenario plus disjoint won amount; not native rollups/adjustments, predictive forecast, calibrated win probability, accounting or employee action",
+  "rounding": "Exact USD cents; whole 0..100 weight; half-up once at basket level",
+  "cases": [
+    {
+      "id": "sixty-percent-uniform-scenario",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 60,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "below-target-scenario-review"
+      },
+      "actual": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "below-target-scenario-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-point-more-weight",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 61,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "weightedOpenCents": 3050000,
+        "scenarioCents": 4050000,
+        "targetGapCents": 950000,
+        "state": "below-target-scenario-review"
+      },
+      "actual": {
+        "weightedOpenCents": 3050000,
+        "scenarioCents": 4050000,
+        "targetGapCents": 950000,
+        "state": "below-target-scenario-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-weight-keeps-only-won",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 0,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "weightedOpenCents": 0,
+        "scenarioCents": 1000000,
+        "targetGapCents": 4000000,
+        "state": "below-target-scenario-review"
+      },
+      "actual": {
+        "weightedOpenCents": 0,
+        "scenarioCents": 1000000,
+        "targetGapCents": 4000000,
+        "state": "below-target-scenario-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "full-weight-above-target",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 100,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "weightedOpenCents": 5000000,
+        "scenarioCents": 6000000,
+        "targetGapCents": -1000000,
+        "state": "scenario-owner-review"
+      },
+      "actual": {
+        "weightedOpenCents": 5000000,
+        "scenarioCents": 6000000,
+        "targetGapCents": -1000000,
+        "state": "scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-disjoint-opportunity-scope",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 60,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "unknown",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-currency-period",
+      "input": {
+        "wonAmount": "10000.00",
+        "openAmount": "50000.00",
+        "weightPct": 60,
+        "targetAmount": "50000.00",
+        "scopeEvidence": "pass",
+        "currencyPeriodEvidence": "fail"
+      },
+      "expected": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "weightedOpenCents": 3000000,
+        "scenarioCents": 4000000,
+        "targetGapCents": 1000000,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_prediction": null,
+  "win_probability_calibration": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/sales/choose-layout-and-columns-forecast",
+      "coverage": "Full fetch; column types, option sets and authorized forecasting-system-user field-security dependency"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/sales/adjust-values-in-forecast",
+      "coverage": "Fetched direct/indirect/calculated adjustments and hierarchy constraints"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/sales/analyze-revenue-outcome-using-predictive-forecasting",
+      "coverage": "Full fetch; scoring/premium prerequisites, empty predictions, open/new components and seven-day recalculation"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/sales/project-accurate-revenue-sales-forecasting",
+      "coverage": "Fetched usage restriction against employment-impact decisions"
+    }
+  ]
+}

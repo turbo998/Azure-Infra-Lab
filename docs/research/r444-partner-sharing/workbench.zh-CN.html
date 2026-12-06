@@ -108,12 +108,14 @@ document.querySelectorAll('input[id^="release-"]').forEach(x=>x.addEventListener
     return n;
   }
   function cents(value, name) {
-    const n = number(value, name, 1e9);
-    const rounded = Math.round(n * 100);
-    if (Math.abs(n * 100 - rounded) > 0.00001) {
-      throw new Error(`${name}: at most two decimal places`);
+    number(value, name, 1e9);
+    const match = /^(?:([0-9]+)(?:\.([0-9]{0,2}))?|\.([0-9]{1,2}))$/.exec(String(value).trim());
+    if (!match) {
+      throw new Error(`${name}: at most two decimal places; use plain decimal notation`);
     }
-    return rounded;
+    const whole = match[1] || '0';
+    const fraction = match[2] || match[3] || '';
+    return Number(whole) * 100 + Number(fraction.padEnd(2, '0'));
   }
   function calculate(input) {
     const horizon = number(input.horizon, 'horizon', 120, true);

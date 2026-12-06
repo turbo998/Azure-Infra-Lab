@@ -52,6 +52,8 @@ Dual-run duplication here is a deliberately conservative **incremental recurring
 
 Empty costs are **unknown**, not zero. Zero is allowed only as an explicit user entry. No candidate gets a total until all seven costs are supplied. The illustrative fixture gives all five paths identical inputs, so it does **not** establish a cheapest vendor: R = USD 2,400, H = 12, D = 2, M = USD 12,000 produces USD 45,600 horizon TCO and USD 3,800 effective monthly. These are synthetic arithmetic examples, not prices, savings or measured capacity.
 
+Monetary inputs use plain nonnegative decimal notation with at most two decimal places; scientific notation is not accepted in monetary strings. The shared parser constructs integer cents from the decimal digits. Tiny subcent values and excess fractional digits are rejected, not silently rounded to zero or to a nearby cent.
+
 ## 5. What pilot evidence is required before cutover?
 
 Run the same governed source snapshot, reconciliation rules and query mix on shortlisted paths. Include normal close, late refund, FX restatement, duplicate CDC replay and unauthorized-user cases. Compare output at the approved grain; aggregate agreement alone is insufficient.

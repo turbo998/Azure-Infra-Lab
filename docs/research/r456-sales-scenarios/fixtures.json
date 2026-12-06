@@ -1,0 +1,35 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {
+      "id": "sixty-percent-uniform-scenario",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":60,"targetAmount":"50000.00","scopeEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected": {"weightedOpenCents":3000000,"scenarioCents":4000000,"targetGapCents":1000000,"state":"below-target-scenario-review"}
+    },
+    {
+      "id": "one-point-more-weight",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":61,"targetAmount":"50000.00","scopeEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected": {"weightedOpenCents":3050000,"scenarioCents":4050000,"targetGapCents":950000,"state":"below-target-scenario-review"}
+    },
+    {
+      "id": "zero-weight-keeps-only-won",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":0,"targetAmount":"50000.00","scopeEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected": {"weightedOpenCents":0,"scenarioCents":1000000,"targetGapCents":4000000,"state":"below-target-scenario-review"}
+    },
+    {
+      "id": "full-weight-above-target",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":100,"targetAmount":"50000.00","scopeEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected": {"weightedOpenCents":5000000,"scenarioCents":6000000,"targetGapCents":-1000000,"state":"scenario-owner-review"}
+    },
+    {
+      "id": "unknown-disjoint-opportunity-scope",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":60,"targetAmount":"50000.00","scopeEvidence":"unknown","currencyPeriodEvidence":"pass"},
+      "expected": {"weightedOpenCents":3000000,"scenarioCents":4000000,"targetGapCents":1000000,"state":"evidence-incomplete"}
+    },
+    {
+      "id": "failed-currency-period",
+      "input": {"wonAmount":"10000.00","openAmount":"50000.00","weightPct":60,"targetAmount":"50000.00","scopeEvidence":"pass","currencyPeriodEvidence":"fail"},
+      "expected": {"weightedOpenCents":3000000,"scenarioCents":4000000,"targetGapCents":1000000,"state":"evidence-review-blocked"}
+    }
+  ]
+}
