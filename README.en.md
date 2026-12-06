@@ -15,6 +15,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R442: retail inventory promises, forecasting and reservation boundaries](docs/research/r442-retail-inventory/selection-faq.en.md) · [Snapshot and TCO workbench](docs/research/r442-retail-inventory/workbench.en.html) · [Seven architecture cards](docs/research/r442-retail-inventory/cards.en.html) · [HD SVG](docs/research/r442-retail-inventory/architecture.svg). A single-snapshot indication is not full ATP or order approval.
 
+[R443: procurement invoice exceptions and payment separation](docs/research/r443-procurement-invoices/selection-faq.en.md) · [Precheck and TCO workbench](docs/research/r443-procurement-invoices/workbench.en.html) · [Seven cards](docs/research/r443-procurement-invoices/cards.en.html) · [HD SVG](docs/research/r443-procurement-invoices/architecture.svg). Extraction or precheck success is not payment approval.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

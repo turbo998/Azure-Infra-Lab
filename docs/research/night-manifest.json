@@ -80,6 +80,24 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R443"
+    },
+    {
+      "round": "R443",
+      "topic": "Purchase-to-pay invoice exceptions: extraction, receipt/price evidence, approval separation and five-platform TCO",
+      "path": "r443-procurement-invoices",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "b5494f1225ba28a56be6ec648305bff228838ab2efa8248dbbf763368f843840",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 16,
+        "combined_node_tests_failed": 0,
+        "workbench_browser_checks": "passed; duplicate evidence, price tolerance, receipt balance and missing input",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R444"
     }
   ]
 }

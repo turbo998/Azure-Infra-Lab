@@ -1,0 +1,12 @@
+{
+  "provenance":"synthetic",
+  "cases":[
+    {"id":"at-price-tolerance","input":{"receiptQty":20,"previouslyInvoicedQty":10,"invoiceQty":10,"poUnitCents":1000,"invoiceUnitCents":1010,"toleranceBps":100,"duplicateCheck":"clear"},"expected":{"receiptBalance":10,"unitDifferenceCents":10,"priceWithinPolicy":true,"state":"ap-review-required"}},
+    {"id":"one-cent-beyond","input":{"receiptQty":20,"previouslyInvoicedQty":10,"invoiceQty":10,"poUnitCents":1000,"invoiceUnitCents":1011,"toleranceBps":100,"duplicateCheck":"clear"},"expected":{"receiptBalance":10,"unitDifferenceCents":11,"priceWithinPolicy":false,"state":"price-exception-required"}},
+    {"id":"receipt-already-consumed","input":{"receiptQty":20,"previouslyInvoicedQty":10,"invoiceQty":11,"poUnitCents":1000,"invoiceUnitCents":1000,"toleranceBps":100,"duplicateCheck":"clear"},"expected":{"receiptBalance":10,"unitDifferenceCents":0,"priceWithinPolicy":true,"state":"receipt-exception-required"}},
+    {"id":"duplicate-unknown","input":{"receiptQty":20,"previouslyInvoicedQty":10,"invoiceQty":10,"poUnitCents":1000,"invoiceUnitCents":1000,"toleranceBps":100,"duplicateCheck":"unknown"},"expected":{"receiptBalance":10,"unitDifferenceCents":0,"priceWithinPolicy":true,"state":"duplicate-evidence-required"}}
+  ],
+  "extraction_accuracy":null,
+  "cloud_latency_ms":null,
+  "straight_through_processing_rate":null
+}
