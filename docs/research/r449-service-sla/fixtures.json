@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Same-window reported minutes and editable budget; not a calendar engine, native SLA field mapper, failure classifier or escalation permission",
+  "cases":[
+    {
+      "id":"wall-clock-is-not-business-time",
+      "input":{"wallMinutes":2880,"eligibleMinutes":30,"targetMinutes":60,"calendarEvidence":"pass","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":2850,"remainingBudgetMinutes":30,"budgetVarianceMinutes":-30,"state":"reported-budget-remaining"}
+    },
+    {
+      "id":"one-minute-before-budget",
+      "input":{"wallMinutes":120,"eligibleMinutes":59,"targetMinutes":60,"calendarEvidence":"pass","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":61,"remainingBudgetMinutes":1,"budgetVarianceMinutes":-1,"state":"reported-budget-remaining"}
+    },
+    {
+      "id":"exact-budget-not-native-breach",
+      "input":{"wallMinutes":120,"eligibleMinutes":60,"targetMinutes":60,"calendarEvidence":"pass","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":60,"remainingBudgetMinutes":0,"budgetVarianceMinutes":0,"state":"reported-budget-owner-review"}
+    },
+    {
+      "id":"one-minute-over-budget",
+      "input":{"wallMinutes":120,"eligibleMinutes":61,"targetMinutes":60,"calendarEvidence":"pass","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":59,"remainingBudgetMinutes":0,"budgetVarianceMinutes":1,"state":"reported-budget-owner-review"}
+    },
+    {
+      "id":"unverified-calendar-version",
+      "input":{"wallMinutes":2880,"eligibleMinutes":30,"targetMinutes":60,"calendarEvidence":"unknown","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":2850,"remainingBudgetMinutes":30,"budgetVarianceMinutes":-30,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"explicit-zero-eligible-minutes",
+      "input":{"wallMinutes":120,"eligibleMinutes":0,"targetMinutes":60,"calendarEvidence":"pass","kpiEvidence":"pass"},
+      "expected":{"wallEligibleGapMinutes":120,"remainingBudgetMinutes":60,"budgetVarianceMinutes":-60,"state":"reported-budget-remaining"}
+    }
+  ]
+}

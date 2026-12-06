@@ -192,6 +192,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R449"
+    },
+    {
+      "round": "R449",
+      "topic": "Customer-service SLA operations: wall-clock versus business-active minutes, native KPI/calendar versions, source authority and five-platform TCO",
+      "path": "r449-service-sla",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "128518004e3357246f80c5884e6c72b4a5df29ed5ac2fe0090df97ebba51b749",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 40,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown calendar/KPI evidence, exact/one-minute budget, wall-clock gap, failed mapping, zero/null eligible minutes, inconsistent windows and shared TCO",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R450"
     }
   ]
 }

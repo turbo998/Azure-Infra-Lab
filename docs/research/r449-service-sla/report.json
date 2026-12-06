@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "round": "R449",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported same-window business-active minutes and editable budget; not a calendar engine, native field mapper, failure classifier or escalation",
+  "cases": [
+    {
+      "id": "wall-clock-is-not-business-time",
+      "input": {
+        "wallMinutes": 2880,
+        "eligibleMinutes": 30,
+        "targetMinutes": 60,
+        "calendarEvidence": "pass",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 2850,
+        "remainingBudgetMinutes": 30,
+        "budgetVarianceMinutes": -30,
+        "state": "reported-budget-remaining"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 2850,
+        "remainingBudgetMinutes": 30,
+        "budgetVarianceMinutes": -30,
+        "state": "reported-budget-remaining"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-minute-before-budget",
+      "input": {
+        "wallMinutes": 120,
+        "eligibleMinutes": 59,
+        "targetMinutes": 60,
+        "calendarEvidence": "pass",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 61,
+        "remainingBudgetMinutes": 1,
+        "budgetVarianceMinutes": -1,
+        "state": "reported-budget-remaining"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 61,
+        "remainingBudgetMinutes": 1,
+        "budgetVarianceMinutes": -1,
+        "state": "reported-budget-remaining"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "exact-budget-not-native-breach",
+      "input": {
+        "wallMinutes": 120,
+        "eligibleMinutes": 60,
+        "targetMinutes": 60,
+        "calendarEvidence": "pass",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 60,
+        "remainingBudgetMinutes": 0,
+        "budgetVarianceMinutes": 0,
+        "state": "reported-budget-owner-review"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 60,
+        "remainingBudgetMinutes": 0,
+        "budgetVarianceMinutes": 0,
+        "state": "reported-budget-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-minute-over-budget",
+      "input": {
+        "wallMinutes": 120,
+        "eligibleMinutes": 61,
+        "targetMinutes": 60,
+        "calendarEvidence": "pass",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 59,
+        "remainingBudgetMinutes": 0,
+        "budgetVarianceMinutes": 1,
+        "state": "reported-budget-owner-review"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 59,
+        "remainingBudgetMinutes": 0,
+        "budgetVarianceMinutes": 1,
+        "state": "reported-budget-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unverified-calendar-version",
+      "input": {
+        "wallMinutes": 2880,
+        "eligibleMinutes": 30,
+        "targetMinutes": 60,
+        "calendarEvidence": "unknown",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 2850,
+        "remainingBudgetMinutes": 30,
+        "budgetVarianceMinutes": -30,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 2850,
+        "remainingBudgetMinutes": 30,
+        "budgetVarianceMinutes": -30,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "explicit-zero-eligible-minutes",
+      "input": {
+        "wallMinutes": 120,
+        "eligibleMinutes": 0,
+        "targetMinutes": 60,
+        "calendarEvidence": "pass",
+        "kpiEvidence": "pass"
+      },
+      "expected": {
+        "wallEligibleGapMinutes": 120,
+        "remainingBudgetMinutes": 60,
+        "budgetVarianceMinutes": -60,
+        "state": "reported-budget-remaining"
+      },
+      "actual": {
+        "wallEligibleGapMinutes": 120,
+        "remainingBudgetMinutes": 60,
+        "budgetVarianceMinutes": -60,
+        "state": "reported-budget-remaining"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_sla_status": null,
+  "breach_rate_pct": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-service/use/customer-service-hub-user-guide-case-sla",
+      "coverage": "Full fetch; native KPI/instance statuses, Active Duration versus paused Elapsed Time, null/state/asynchronous population, legacy exclusions"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-service/administer/change-schedules",
+      "coverage": "Full fetch; existing-instance warning/failure times, event-triggered recalculation and mixed-calendar cautions"
+    },
+    {
+      "url": "https://learn.microsoft.com/power-apps/maker/data-platform/fabric-link-to-data-platform",
+      "coverage": "Fetched prerequisites and current identity/table-selection flow; exact SLA table eligibility and live freshness not verified"
+    }
+  ]
+}

@@ -27,6 +27,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R448: enterprise records retention, legal holds and copy-specific disposition](docs/research/r448-records-retention/selection-faq.en.md) · [Retention review and TCO workbench](docs/research/r448-records-retention/workbench.en.html) · [Seven cards](docs/research/r448-records-retention/cards.en.html) · [HD SVG](docs/research/r448-records-retention/architecture.svg). Technical expiry is not deletion authorization; history access is not immutable archival or legal certification.
 
+[R449: customer-service SLA, business minutes and native KPI/calendar versions](docs/research/r449-service-sla/selection-faq.en.md) · [Minute evidence and TCO workbench](docs/research/r449-service-sla/workbench.en.html) · [Seven cards](docs/research/r449-service-sla/cards.en.html) · [HD SVG](docs/research/r449-service-sla/architecture.svg). Wall-clock age is not native SLA failure; paused Elapsed Time is not active duration.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:
