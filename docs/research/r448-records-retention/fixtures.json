@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Whole-day reported policy review, not a statutory period, native cloud API validator, timestamp deadline or deletion authorization",
+  "cases":[
+    {
+      "id":"one-day-remaining",
+      "input":{"ageDays":364,"policyDays":365,"hold":"clear","policyEvidence":"pass","copiesEvidence":"pass"},
+      "expected":{"remainingDays":1,"state":"retention-not-elapsed"}
+    },
+    {
+      "id":"exact-duration-still-review",
+      "input":{"ageDays":365,"policyDays":365,"hold":"clear","policyEvidence":"pass","copiesEvidence":"pass"},
+      "expected":{"remainingDays":0,"state":"records-owner-disposal-review-required"}
+    },
+    {
+      "id":"expired-with-active-hold",
+      "input":{"ageDays":500,"policyDays":365,"hold":"active","policyEvidence":"pass","copiesEvidence":"pass"},
+      "expected":{"remainingDays":0,"state":"hold-active-blocked"}
+    },
+    {
+      "id":"unknown-downstream-copies",
+      "input":{"ageDays":500,"policyDays":365,"hold":"clear","policyEvidence":"pass","copiesEvidence":"unknown"},
+      "expected":{"remainingDays":0,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"unknown-hold",
+      "input":{"ageDays":500,"policyDays":365,"hold":"unknown","policyEvidence":"pass","copiesEvidence":"pass"},
+      "expected":{"remainingDays":0,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"new-record-explicit-zero-age",
+      "input":{"ageDays":0,"policyDays":365,"hold":"clear","policyEvidence":"pass","copiesEvidence":"pass"},
+      "expected":{"remainingDays":365,"state":"retention-not-elapsed"}
+    }
+  ]
+}

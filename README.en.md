@@ -25,6 +25,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R447: campaign experiments, descriptive conversions and consent](docs/research/r447-campaign-experiments/selection-faq.en.md) · [Two-arm evidence and TCO workbench](docs/research/r447-campaign-experiments/workbench.en.html) · [Seven cards](docs/research/r447-campaign-experiments/cards.en.html) · [HD SVG](docs/research/r447-campaign-experiments/architecture.svg). An observed difference is not a causal effect; no winner or customer activation is authorized.
 
+[R448: enterprise records retention, legal holds and copy-specific disposition](docs/research/r448-records-retention/selection-faq.en.md) · [Retention review and TCO workbench](docs/research/r448-records-retention/workbench.en.html) · [Seven cards](docs/research/r448-records-retention/cards.en.html) · [HD SVG](docs/research/r448-records-retention/architecture.svg). Technical expiry is not deletion authorization; history access is not immutable archival or legal certification.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

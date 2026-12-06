@@ -25,6 +25,8 @@
 
 [R447：营销实验、描述性转化与同意边界](docs/research/r447-campaign-experiments/selection-faq.zh-CN.md) · [双臂证据与 TCO 工作台](docs/research/r447-campaign-experiments/workbench.zh-CN.html) · [七卡报告](docs/research/r447-campaign-experiments/cards.zh-CN.html) · [高清 SVG](docs/research/r447-campaign-experiments/architecture.svg)。观测差异不是因果效果，不确定赢家、不授权触达。
 
+[R448：企业记录保留、法律保全与逐副本处置证据](docs/research/r448-records-retention/selection-faq.zh-CN.md) · [保留审核与 TCO 工作台](docs/research/r448-records-retention/workbench.zh-CN.html) · [七卡报告](docs/research/r448-records-retention/cards.zh-CN.html) · [高清 SVG](docs/research/r448-records-retention/architecture.svg)。技术期限到期不是删除授权，历史查询不是不可变归档或法律认证。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

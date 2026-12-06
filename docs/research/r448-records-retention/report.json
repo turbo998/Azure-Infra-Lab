@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "round": "R448",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Whole-day reported retention/hold review; not a statutory period, cloud policy/timestamp validator, legal certification or deletion",
+  "cases": [
+    {
+      "id": "one-day-remaining",
+      "input": {
+        "ageDays": 364,
+        "policyDays": 365,
+        "hold": "clear",
+        "policyEvidence": "pass",
+        "copiesEvidence": "pass"
+      },
+      "expected": {
+        "remainingDays": 1,
+        "state": "retention-not-elapsed"
+      },
+      "actual": {
+        "remainingDays": 1,
+        "state": "retention-not-elapsed"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "exact-duration-still-review",
+      "input": {
+        "ageDays": 365,
+        "policyDays": 365,
+        "hold": "clear",
+        "policyEvidence": "pass",
+        "copiesEvidence": "pass"
+      },
+      "expected": {
+        "remainingDays": 0,
+        "state": "records-owner-disposal-review-required"
+      },
+      "actual": {
+        "remainingDays": 0,
+        "state": "records-owner-disposal-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "expired-with-active-hold",
+      "input": {
+        "ageDays": 500,
+        "policyDays": 365,
+        "hold": "active",
+        "policyEvidence": "pass",
+        "copiesEvidence": "pass"
+      },
+      "expected": {
+        "remainingDays": 0,
+        "state": "hold-active-blocked"
+      },
+      "actual": {
+        "remainingDays": 0,
+        "state": "hold-active-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-downstream-copies",
+      "input": {
+        "ageDays": 500,
+        "policyDays": 365,
+        "hold": "clear",
+        "policyEvidence": "pass",
+        "copiesEvidence": "unknown"
+      },
+      "expected": {
+        "remainingDays": 0,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "remainingDays": 0,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-hold",
+      "input": {
+        "ageDays": 500,
+        "policyDays": 365,
+        "hold": "unknown",
+        "policyEvidence": "pass",
+        "copiesEvidence": "pass"
+      },
+      "expected": {
+        "remainingDays": 0,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "remainingDays": 0,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "new-record-explicit-zero-age",
+      "input": {
+        "ageDays": 0,
+        "policyDays": 365,
+        "hold": "clear",
+        "policyEvidence": "pass",
+        "copiesEvidence": "pass"
+      },
+      "expected": {
+        "remainingDays": 365,
+        "state": "retention-not-elapsed"
+      },
+      "actual": {
+        "remainingDays": 365,
+        "state": "retention-not-elapsed"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "legal_guarantee": null,
+  "copy_purge_latency_ms": null,
+  "cloud_query_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/azure/storage/blobs/immutable-storage-overview",
+      "coverage": "Microsoft Learn fetch; time-based and legal-hold policies, container/version-specific scope"
+    },
+    {
+      "url": "https://learn.microsoft.com/purview/retention",
+      "coverage": "Microsoft 365 workload and in-place retained-copy scope; external analytical enforcement not assumed"
+    },
+    {
+      "url": "https://docs.databricks.com/aws/en/tables/history",
+      "coverage": "Official AWS-specific warning against table history as long-term archival backup"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+      "coverage": "Bounded historical access/restore; not an end-to-end immutable records certification"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+      "coverage": "S3 retention/legal holds protect specific object versions; other versions have their own lifecycle"
+    },
+    {
+      "url": "https://docs.cloud.google.com/storage/docs/bucket-lock",
+      "coverage": "Official current search excerpts; full fetch failed transport"
+    }
+  ]
+}
