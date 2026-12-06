@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "round": "R452",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported candidate/anchor/scope/conflict evidence; not matching accuracy, native analytical unification, CRM merge, consent inheritance or activation",
+  "cases": [
+    {
+      "id": "single-candidate-still-review",
+      "input": {
+        "candidateCount": 1,
+        "anchorEvidence": "pass",
+        "scopeEvidence": "pass",
+        "fieldConflict": "clear"
+      },
+      "expected": {
+        "candidateCount": 1,
+        "state": "single-candidate-steward-review"
+      },
+      "actual": {
+        "candidateCount": 1,
+        "state": "single-candidate-steward-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "multiple-candidates-not-a-winner",
+      "input": {
+        "candidateCount": 2,
+        "anchorEvidence": "pass",
+        "scopeEvidence": "pass",
+        "fieldConflict": "clear"
+      },
+      "expected": {
+        "candidateCount": 2,
+        "state": "multiple-candidates-steward-review"
+      },
+      "actual": {
+        "candidateCount": 2,
+        "state": "multiple-candidates-steward-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-candidates-not-create-permission",
+      "input": {
+        "candidateCount": 0,
+        "anchorEvidence": "pass",
+        "scopeEvidence": "pass",
+        "fieldConflict": "clear"
+      },
+      "expected": {
+        "candidateCount": 0,
+        "state": "no-candidate-steward-review"
+      },
+      "actual": {
+        "candidateCount": 0,
+        "state": "no-candidate-steward-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "shared-identifier-unverified-anchor",
+      "input": {
+        "candidateCount": 1,
+        "anchorEvidence": "unknown",
+        "scopeEvidence": "pass",
+        "fieldConflict": "clear"
+      },
+      "expected": {
+        "candidateCount": 1,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "candidateCount": 1,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "conflicting-attribute-evidence",
+      "input": {
+        "candidateCount": 1,
+        "anchorEvidence": "pass",
+        "scopeEvidence": "pass",
+        "fieldConflict": "detected"
+      },
+      "expected": {
+        "candidateCount": 1,
+        "state": "conflicting-fields-review-blocked"
+      },
+      "actual": {
+        "candidateCount": 1,
+        "state": "conflicting-fields-review-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-source-recipient-scope",
+      "input": {
+        "candidateCount": 1,
+        "anchorEvidence": "pass",
+        "scopeEvidence": "fail",
+        "fieldConflict": "clear"
+      },
+      "expected": {
+        "candidateCount": 1,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "candidateCount": 1,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "match_precision_pct": null,
+  "native_crm_merge": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/data/data-unification-update",
+      "coverage": "Fetched matching-only, profile-only and profile-plus-dependencies run modes"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/data/data-unification-merge-tables",
+      "coverage": "Fetched field/group winner policies, clusters and optional input-based CustomerId generation"
+    },
+    {
+      "url": "https://learn.microsoft.com/power-platform/admin/merge-data",
+      "coverage": "Full fetch; master/subordinate, child inheritance and ownership/sharing/access-team consequences"
+    }
+  ]
+}

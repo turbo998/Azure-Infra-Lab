@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Reported candidate and anchor/scope/conflict evidence; not matching accuracy, native profile unification, CRM merge, consent inheritance or customer activation",
+  "cases":[
+    {
+      "id":"single-candidate-still-review",
+      "input":{"candidateCount":1,"anchorEvidence":"pass","scopeEvidence":"pass","fieldConflict":"clear"},
+      "expected":{"candidateCount":1,"state":"single-candidate-steward-review"}
+    },
+    {
+      "id":"multiple-candidates-not-a-winner",
+      "input":{"candidateCount":2,"anchorEvidence":"pass","scopeEvidence":"pass","fieldConflict":"clear"},
+      "expected":{"candidateCount":2,"state":"multiple-candidates-steward-review"}
+    },
+    {
+      "id":"zero-candidates-not-create-permission",
+      "input":{"candidateCount":0,"anchorEvidence":"pass","scopeEvidence":"pass","fieldConflict":"clear"},
+      "expected":{"candidateCount":0,"state":"no-candidate-steward-review"}
+    },
+    {
+      "id":"shared-identifier-unverified-anchor",
+      "input":{"candidateCount":1,"anchorEvidence":"unknown","scopeEvidence":"pass","fieldConflict":"clear"},
+      "expected":{"candidateCount":1,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"conflicting-attribute-evidence",
+      "input":{"candidateCount":1,"anchorEvidence":"pass","scopeEvidence":"pass","fieldConflict":"detected"},
+      "expected":{"candidateCount":1,"state":"conflicting-fields-review-blocked"}
+    },
+    {
+      "id":"failed-source-recipient-scope",
+      "input":{"candidateCount":1,"anchorEvidence":"pass","scopeEvidence":"fail","fieldConflict":"clear"},
+      "expected":{"candidateCount":1,"state":"evidence-review-blocked"}
+    }
+  ]
+}

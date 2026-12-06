@@ -250,6 +250,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R452"
+    },
+    {
+      "round": "R452",
+      "topic": "Customer 360 identity: analytical unification versus CRM merge, field/key/dependency provenance, steward review and five-platform TCO",
+      "path": "r452-customer-identity",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "aee0897dcb3e9a7f5eaf742f602dbbb271c52669c419ac4756e1ce80f7be181f",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 52,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown anchors/scope, single/multiple/zero candidate review boundaries, known conflicts, failed scope despite zero cost and fractional/blank rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R453"
     }
   ]
 }

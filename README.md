@@ -33,6 +33,8 @@
 
 [R451：订阅留存、GRR/NRR 与新客户排除](docs/research/r451-subscription-retention/selection-faq.zh-CN.md) · [精确分币与 TCO 工作台](docs/research/r451-subscription-retention/workbench.zh-CN.html) · [七卡报告](docs/research/r451-subscription-retention/cards.zh-CN.html) · [高清 SVG](docs/research/r451-subscription-retention/architecture.svg)。110% NRR 可与 80% GRR 同时出现；经常性群组不是会计收入或个体流失预测。
 
+[R452：Customer 360 身份、字段/键来源与 CRM 合并边界](docs/research/r452-customer-identity/selection-faq.zh-CN.md) · [管家审核与 TCO 工作台](docs/research/r452-customer-identity/workbench.zh-CN.html) · [七卡报告](docs/research/r452-customer-identity/cards.zh-CN.html) · [高清 SVG](docs/research/r452-customer-identity/architecture.svg)。单候选不是身份或合并授权；分析档案、依赖刷新与原生子记录/访问后果不同。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

@@ -33,6 +33,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R451: subscription retention, GRR/NRR and new-customer exclusion](docs/research/r451-subscription-retention/selection-faq.en.md) · [Exact-cents cohort and TCO workbench](docs/research/r451-subscription-retention/workbench.en.html) · [Seven cards](docs/research/r451-subscription-retention/cards.en.html) · [HD SVG](docs/research/r451-subscription-retention/architecture.svg). 110% NRR can coexist with 80% GRR; recurring cohorts are not accounting revenue or individual churn predictions.
 
+[R452: Customer 360 identity, field/key provenance and CRM merge boundaries](docs/research/r452-customer-identity/selection-faq.en.md) · [Stewardship and TCO workbench](docs/research/r452-customer-identity/workbench.en.html) · [Seven cards](docs/research/r452-customer-identity/cards.en.html) · [HD SVG](docs/research/r452-customer-identity/architecture.svg). One candidate is not identity or merge approval; profiles, dependency refresh and native child/access consequences are distinct.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:
