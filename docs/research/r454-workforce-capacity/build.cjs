@@ -1,0 +1,75 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const render=require('../asset-renderer.cjs'),{escape,platforms,table}=render;
+const {inspect}=require('./workforce.cjs'),fixtures=require('./fixtures.json');
+const write=(name,text)=>fs.writeFileSync(path.join(__dirname,name),text);
+const cases=fixtures.cases.map(c=>{const actual=inspect(c.input);assert.deepEqual(actual,c.expected);return {...c,actual,status:'pass'};});
+const report={
+  schema_version:1,round:'R454',provenance:'synthetic',independently_reproduced:false,
+  scope:'Reported aggregate worker/position/FTE funding snapshot; not native HR counts, working hours, payroll/leave calculation, individual productivity or employment action',
+  fte_unit:fixtures.fte_unit,cases,platforms,native_headcount:null,worker_productivity_score:null,live_latency_ms:null,
+  source_access_date:'2026-12-07',
+  sources:[
+    {url:'https://learn.microsoft.com/dynamics365/human-resources/hr-personnel-positions',coverage:'Full fetch; effective assignment/duration/reporting dates, job-derived FTE'},
+    {url:'https://learn.microsoft.com/dynamics365/human-resources/hr-personnel-set-up-positions',coverage:'Full fetch; position grain and job-derived FTE'},
+    {url:'https://learn.microsoft.com/dynamics365/human-resources/stream-employee-entry',coverage:'Full fetch; employee/contractor, status/legal-entity filters, conditional advanced security and position history'}
+  ]
+};
+const bytes=JSON.stringify(report,null,2)+'\n';write('report.json',bytes);
+const digest=crypto.createHash('sha256').update(bytes).digest('hex'),code=fs.readFileSync(path.join(__dirname,'workforce.cjs'),'utf8');
+for(const lang of ['en','zh-CN']) {
+  const zh=lang==='zh-CN',t=(en,cn)=>zh?cn:en,cost=render.tco(lang);
+  const states=zh?{
+    'workforce-owner-review':'仍需人力负责人审核；不是招聘或人事行动授权',
+    'funding-overrun-review':'在岗 FTE 超资金容量，交负责人审核；不作人事决定',
+    'funding-baseline-review':'资金基线为零，占比未定义，交负责人审核',
+    'evidence-review-blocked':'快照/HR 发布范围证据失败，审核被阻止',
+    'evidence-incomplete':'快照/HR 发布范围证据不完整'
+  }:{
+    'workforce-owner-review':'Workforce-owner review; NOT hiring or employment-action permission',
+    'funding-overrun-review':'Staffed FTE exceeds funded capacity; owner review, not an employment decision',
+    'funding-baseline-review':'Zero funding baseline; share undefined, owner review',
+    'evidence-review-blocked':'Failed snapshot/HR release-scope evidence; review blocked',
+    'evidence-incomplete':'Snapshot/HR release-scope evidence incomplete'
+  };
+  const evidenceOptions=`<option value="unknown">${t('Unknown','未知')}</option><option value="pass">${t('Owner reports passed evidence','负责人填报证据通过')}</option><option value="fail">${t('Failed / unresolved','失败 / 未解决')}</option>`;
+  const fields=[
+    ['headcount',t('Included distinct workers · whole count','纳入去重人员 · 整数人数'),3],
+    ['occupiedPositions',t('Included occupied positions · whole count','纳入占用职位 · 整数数量'),3],
+    ['fundedUnits',t('Funded capacity · 0.01 FTE units','资金容量 · 0.01 FTE 单位'),300],
+    ['staffedUnits',t('Staffed capacity · 0.01 FTE units','在岗容量 · 0.01 FTE 单位'),240]
+  ];
+  const body=`<section class="notice"><strong>${t('Synthetic aggregate capacity review only. No personal records, payroll/leave calculation, productivity score or employment action.','仅合成汇总容量审核。无个人记录、不计算工资/休假、不评分个人生产力、不作人事行动。')}</strong><p>${t('Workers, occupied positions and FTE are different grains. One capacity unit means 0.01 FTE, not one person/hour. Funded/staffed capacity must share the approved snapshot and scope.','人员、占用职位与 FTE 粒度不同；一个容量单位为 0.01 FTE，不是一人/小时。资金与在岗容量须采用批准的共同快照和范围。')}</p></section>
+<section class="panel"><h2>${t('Workforce snapshot and funded FTE review','人力快照与资金 FTE 审核')}</h2><div class="grid">
+${fields.map(([id,label,value])=>`<label>${label}<input id="workforce-${id}" type="number" min="0" max="1000000000" step="1" value="${value}"></label>`).join('')}
+<label>${t('Effective snapshot/normalization evidence','生效快照/归一化证据')}<select id="workforce-snapshotEvidence">${evidenceOptions}</select></label>
+<label>${t('Approved legal-entity/HR release-scope evidence','批准法人/HR 发布范围证据')}<select id="workforce-scopeEvidence">${evidenceOptions}</select></label></div>
+<output id="workforce-result" role="status" aria-live="polite"></output></section>${cost.body}`;
+  const labels={workers:t('Workers','人员'),positions:t('Occupied positions','占用职位'),funded:t('Funded FTE','资金 FTE'),staffed:t('Staffed FTE','在岗 FTE'),gap:t('FTE gap','FTE 缺口'),pct:t('Staffed share','在岗占比'),unknown:t('undefined (zero funding)','未定义（零资金）'),error:t('Input blocked: ','输入未通过：')};
+  const script=`${cost.script}
+${code}
+const states=${JSON.stringify(states)},uiLabels=${JSON.stringify(labels)};
+function updateWorkforce(){const input={};for(const f of ['headcount','occupiedPositions','fundedUnits','staffedUnits','snapshotEvidence','scopeEvidence'])input[f]=document.getElementById('workforce-'+f).value;const output=document.getElementById('workforce-result');try{const r=WorkforceCapacity.inspect(input);output.className='';output.textContent=[states[r.state],uiLabels.workers+': '+r.headcount,uiLabels.positions+': '+r.occupiedPositions,uiLabels.funded+': '+(Number(input.fundedUnits)/100).toFixed(2),uiLabels.staffed+': '+(Number(input.staffedUnits)/100).toFixed(2),uiLabels.gap+': '+(r.gapUnits/100).toFixed(2),uiLabels.pct+': '+(r.staffedPct===null?uiLabels.unknown:r.staffedPct.toFixed(2)+'%')].join(' · ');}catch(error){output.className='error';output.textContent=uiLabels.error+error.message;}}
+document.querySelectorAll('input[id^="workforce-"]').forEach(x=>x.addEventListener('input',updateWorkforce));document.querySelectorAll('select[id^="workforce-"]').forEach(x=>x.addEventListener('change',updateWorkforce));updateWorkforce();`;
+  write(`workbench.${lang}.html`,render.page({round:'R454',lang,title:t('Three workers are not three staffed FTE','三名人员不等于三份在岗 FTE'),body,script}).replace('</style>','select{font:inherit;padding:10px;width:100%;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem}select:focus-visible{outline:3px solid var(--cp-accent)}</style>'));
+  const c=cases[0];
+  const cards=[
+    ['HANDS-ON · WORKFORCE CAPACITY',t('Five analytics paths must separate workers, positions and FTE','五条分析路径须区分人员、职位与 FTE'),`<div class="three"><div class="box"><h2>${t('Business','业务')}</h2><p>${t('HR / finance funded capacity review','HR / 财务资金容量审核')}</p></div><div class="box"><h2>${t('Contract','契约')}</h2><pre>snapshot / effective dates\nworker + position grain\nfunded / staffed FTE</pre></div><div class="box"><h2>${t('Decision','决策')}</h2><p>${t('Workforce-owner review, not hiring permission','人力负责人审核，不授权招聘')}</p><span class="badge">${t('Aggregate only','仅汇总')}</span></div></div><div class="box">${platforms.map(escape).join('<br>')}</div>`,t('SYNTHETIC local Node.js fixtures; no actual worker records, native HR calculation, payroll/leave change or employment action.','SYNTHETIC 本地 Node.js 样例；无真实人员记录、不计算原生 HR、不修改工资/休假、不作人事行动。')],
+    ['SCENARIO: FUNDED CAPACITY',t(`${c.input.headcount} workers, ${(c.input.staffedUnits/100).toFixed(2)} staffed FTE and ${c.actual.staffedPct}% funded share`,`${c.input.headcount} 名人员、${(c.input.staffedUnits/100).toFixed(2)} 在岗 FTE、${c.actual.staffedPct}% 资金占比`),`<blockquote><pre>${escape(JSON.stringify(c.input,null,2))}</pre></blockquote><div class="two"><div class="box"><h2>${t('FTE capacity gap','FTE 容量缺口')}</h2><p>${(c.input.fundedUnits/100).toFixed(2)} − ${(c.input.staffedUnits/100).toFixed(2)} = ${(c.actual.gapUnits/100).toFixed(2)}</p></div><div class="box"><h2>${t('Staffed share','在岗占比')}</h2><p>${c.actual.staffedPct}%</p><div class="bar"><span style="width:${c.actual.staffedPct}%"></span></div></div></div><div class="box"><span class="badge">${t('Not hours, productivity or hiring approval','不是工时、生产力或招聘批准')}</span></div>`,t('Synthetic scope-normalized quantities. One unit is 0.01 FTE; a worker count is not a substitute for staffed capacity.','合成、范围归一化数量；一个单位为 0.01 FTE。人数不能替代在岗容量。')],
+    ['WHAT I TESTED',t(`${cases.length} fixtures preserve FTE gaps, zero funding and scope`,`${cases.length} 个样例保留 FTE 缺口、零资金及范围`),table(['SCENARIO','TASK','ANSWER','ACTION'],cases.map(x=>[x.id,'Capacity review',`${(x.actual.gapUnits/100).toFixed(2)} FTE / ${x.actual.staffedPct===null?'undefined':x.actual.staffedPct+'%'}`,x.actual.state])),t('Negative gaps and over-100% shares stay visible. Zero funding is undefined, not zero performance; source/scope evidence still gates owner review.','负缺口与超过 100% 占比保持可见；零资金未定义，不是零绩效。源/范围证据仍控制负责人审核。')],
+    ['UNDER THE HOOD',t('Effective assignments are not raw worker-list rows','生效任职不是人员清单原始行数'),`<pre>${escape(JSON.stringify(cases[5].input,null,2))}</pre><p class="arrow">↓ ${t('aggregate capacity review','汇总容量审核')}</p><pre>${escape('gap = fundedUnits - staffedUnits\nfundedUnits == 0 → share = null\notherwise share = staffedUnits / fundedUnits\nfailed snapshot/release scope → BLOCK\nunknown evidence → INCOMPLETE\nnegative gap → FUNDING OVERRUN REVIEW\notherwise → WORKFORCE OWNER REVIEW\nNever change payroll, leave or employment')}</pre>`,t('Native effective dates, legal-entity/status filters and approved FTE normalization are source contracts, not inferred by this arithmetic.','原生生效日期、法人/状态筛选和批准 FTE 归一化是源契约，不由算术推断。')],
+    ['ROBUSTNESS CHECK',t('One more worker can leave staffed FTE and funded share unchanged','增加一名人员可不改变在岗 FTE 与资金占比'),table(['QUESTION','ORIGINAL','PERTURBED','CHANGE'],[
+      [t('Workers','人员'),String(cases[0].input.headcount),String(cases[1].input.headcount),'1'],
+      [t('Staffed FTE','在岗 FTE'),(cases[0].input.staffedUnits/100).toFixed(2),(cases[1].input.staffedUnits/100).toFixed(2),'0'],
+      [t('Funded share','资金占比'),cases[0].actual.staffedPct+'%',cases[1].actual.staffedPct+'%','0 pts'],
+      [t('Approved HR release','批准 HR 发布'),'pass','fail',cases[5].actual.state]
+    ]),t('No one-FTE-per-person assumption. Unknown effective dates and a valid source screen do not prove authorized analytical disclosure.','不假设每人一份 FTE；未知生效日期或可访问源页面不证明分析披露获授权。')],
+    ['LATENCY · EVIDENCE GAP',t('No native workforce query latency is measured on five paths','五条路径均未测量原生人力查询时延'),table(['PATH','NATIVE HEADCOUNT','QUERY LATENCY','PERSONNEL ACTION'],platforms.map(p=>[p,'not reproduced','not measured','not executed'])),t('Measure source extraction, effective-date reconciliation and authorized aggregate BI separately. No invented productivity, salary savings or vendor ranking.','分别测量源提取、生效日期对账与授权汇总 BI；不虚构生产力、薪资节省或厂商排名。')],
+    ['MY TAKE',t('Funded FTE variance is a planning review, not an employment decision','资金 FTE 差异是计划审核，不是人事决定'),`<div class="two"><div class="box good"><h2>✅ ${t('Good fit','适用')}</h2><p>${t('Separate worker/position/FTE facts, effective snapshots, signed funding scope and complete governed analytics TCO.','独立人员/职位/FTE 事实、生效快照、签署资金范围与治理分析完整 TCO。')}</p></div><div class="box bad"><h2>⛔ ${t('Not for','不适用')}</h2><p>${t('Individual productivity, compensation/leave formulas, universal native headcount or hiring/termination approval.','个人生产力、工资/休假公式、统一原生人数或招聘/离职批准。')}</p></div></div><pre>${t('Owners: HR steward + finance + security/privacy + BI\nReadiness: local reference design only\nProvenance: report.json + workforce.cjs\nNative headcount / productivity / live latency = null','负责人：HR 管家 + 财务 + 安全/隐私 + BI\n就绪度：仅本地参考设计\n来源：report.json + workforce.cjs\n原生人数 / 生产力 / 实际时延 = null')}</pre>`,t('SYNTHETIC · independently_reproduced=false. HR source access is not proof exported semantic data inherits the same restrictions.','SYNTHETIC · independently_reproduced=false。HR 源访问不证明导出语义数据继承相同限制。')]
+  ];
+  write(`cards.${lang}.html`,render.deck({round:'R454',lang,cards,digest}));
+}
+write('architecture.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" role="img" aria-labelledby="title desc"><title id="title">R454 workforce capacity reference architectures</title><desc id="desc">HR and finance own effective worker and position scope, normalized FTE and approved funding. Five alternative analytics paths maintain separate worker, position and FTE facts and authorized aggregate serving. Local capacity variance is not individual productivity or permission for employment action.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#475569"/></marker></defs><rect width="2400" height="1500" fill="#f8fafc"/><g font-family="Segoe UI,Arial,sans-serif" fill="#0f172a"><text x="70" y="80" font-size="43" font-weight="700">Workforce capacity: workers, positions and FTE are different grains</text><text x="70" y="125" font-size="27">R454 · Alternative reference paths / 候选路径 · Synthetic aggregate review; no personal records</text><rect x="70" y="175" width="2260" height="130" rx="16" fill="#e2e8f0" stroke="#64748b"/><text x="110" y="225" font-size="30" font-weight="700">HR / FINANCE AUTHORITY / CONTROL PLANE / HR 与财务权威</text><text x="110" y="270" font-size="27">Worker / position grain · legal entity / status · effective cutoff · funded budget version · FTE normalization</text>
+${platforms.map((p,i)=>{const x=70+i*460;return `<rect x="${x}" y="365" width="420" height="540" rx="16" fill="#fff" stroke="#64748b"/><text x="${x+25}" y="415" font-size="28" font-weight="700">${escape(p)}</text><text x="${x+25}" y="485" font-size="23">Approved HR / budget extracts</text><path d="M${x+210} 520V580" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><rect x="${x+20}" y="600" width="380" height="110" rx="12" fill="#eff6ff" stroke="#3b82f6"/><text x="${x+40}" y="650" font-size="24">Effective snapshot facts</text><text x="${x+40}" y="687" font-size="23">Worker / position / FTE</text><path d="M${x+210} 735V785" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/><text x="${x+25}" y="835" font-size="24">Authorized aggregate BI</text>`;}).join('')}
+<rect x="70" y="980" width="2260" height="170" rx="16" fill="#dcfce7" stroke="#15803d"/><text x="110" y="1030" font-size="30" font-weight="700">CAPACITY REVIEW / 容量审核</text><text x="110" y="1080" font-size="27">Funded FTE − staffed FTE → signed capacity variance; source / HR release evidence → owner review only</text><text x="110" y="1125" font-size="27">No local personal data, productivity score, payroll / leave calculation or hiring / termination decision.</text><rect x="70" y="1220" width="2260" height="130" rx="16" fill="#f1f5f9" stroke="#64748b"/><text x="110" y="1270" font-size="30" font-weight="700">SOURCE / SERVING BOUNDARIES / 源与服务边界</text><text x="110" y="1315" font-size="27">Raw join rows ≠ distinct workers ≠ occupied positions ≠ FTE ≠ paid hours ≠ employment authority</text><text x="70" y="1430" font-size="26">Text-labeled components only; no substitute vendor icons. / 仅使用文字组件，不绘制替代厂商图标。</text></g></svg>`);
+console.log(`R454: generated and verified synthetic report ${digest}`);

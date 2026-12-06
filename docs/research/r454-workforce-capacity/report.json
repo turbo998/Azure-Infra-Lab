@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "round": "R454",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported aggregate worker/position/FTE funding snapshot; not native HR counts, working hours, payroll/leave calculation, individual productivity or employment action",
+  "fte_unit": "one hundredth of a full-time equivalent",
+  "cases": [
+    {
+      "id": "three-workers-not-three-staffed-fte",
+      "input": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "fundedUnits": 300,
+        "staffedUnits": 240,
+        "snapshotEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "workforce-owner-review"
+      },
+      "actual": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "workforce-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "four-workers-same-staffed-fte",
+      "input": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "fundedUnits": 300,
+        "staffedUnits": 240,
+        "snapshotEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "workforce-owner-review"
+      },
+      "actual": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "workforce-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-hundred-twenty-percent-funded-capacity",
+      "input": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "fundedUnits": 300,
+        "staffedUnits": 360,
+        "snapshotEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "gapUnits": -60,
+        "staffedPct": 120,
+        "state": "funding-overrun-review"
+      },
+      "actual": {
+        "headcount": 4,
+        "occupiedPositions": 4,
+        "gapUnits": -60,
+        "staffedPct": 120,
+        "state": "funding-overrun-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "staffed-without-funding-baseline",
+      "input": {
+        "headcount": 1,
+        "occupiedPositions": 1,
+        "fundedUnits": 0,
+        "staffedUnits": 50,
+        "snapshotEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "headcount": 1,
+        "occupiedPositions": 1,
+        "gapUnits": -50,
+        "staffedPct": null,
+        "state": "funding-baseline-review"
+      },
+      "actual": {
+        "headcount": 1,
+        "occupiedPositions": 1,
+        "gapUnits": -50,
+        "staffedPct": null,
+        "state": "funding-baseline-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-effective-snapshot",
+      "input": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "fundedUnits": 300,
+        "staffedUnits": 240,
+        "snapshotEvidence": "unknown",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-hr-release-scope",
+      "input": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "fundedUnits": 300,
+        "staffedUnits": 240,
+        "snapshotEvidence": "pass",
+        "scopeEvidence": "fail"
+      },
+      "expected": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "headcount": 3,
+        "occupiedPositions": 3,
+        "gapUnits": 60,
+        "staffedPct": 80,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_headcount": null,
+  "worker_productivity_score": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/human-resources/hr-personnel-positions",
+      "coverage": "Full fetch; effective assignment/duration/reporting dates, job-derived FTE"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/human-resources/hr-personnel-set-up-positions",
+      "coverage": "Full fetch; position grain and job-derived FTE"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/human-resources/stream-employee-entry",
+      "coverage": "Full fetch; employee/contractor, status/legal-entity filters, conditional advanced security and position history"
+    }
+  ]
+}

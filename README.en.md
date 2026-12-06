@@ -37,6 +37,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R453: business reporting continuity, RPO/RTO and native DR scope](docs/research/r453-reporting-continuity/selection-faq.en.md) · [Exercise-budget and TCO workbench](docs/research/r453-reporting-continuity/workbench.en.html) · [Seven cards](docs/research/r453-reporting-continuity/cards.en.html) · [HD SVG](docs/research/r453-reporting-continuity/architecture.svg). Data recovery is not fresh authorized reporting; managed DR eligibility, editions and external-data coverage require separate acceptance.
 
+[R454: workforce capacity, distinct workers and funded/staffed FTE](docs/research/r454-workforce-capacity/selection-faq.en.md) · [Aggregate capacity and TCO workbench](docs/research/r454-workforce-capacity/workbench.en.html) · [Seven cards](docs/research/r454-workforce-capacity/cards.en.html) · [HD SVG](docs/research/r454-workforce-capacity/architecture.svg). Three workers are not three FTE; signed capacity gaps and over-100% funded shares stay visible without employment decisions.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

@@ -37,6 +37,8 @@
 
 [R453：业务报表连续性、RPO/RTO 与原生 DR 覆盖](docs/research/r453-reporting-continuity/selection-faq.zh-CN.md) · [演练预算与 TCO 工作台](docs/research/r453-reporting-continuity/workbench.zh-CN.html) · [七卡报告](docs/research/r453-reporting-continuity/cards.zh-CN.html) · [高清 SVG](docs/research/r453-reporting-continuity/architecture.svg)。数据恢复不等于授权新鲜报表恢复；托管 DR 资格、版本和外部数据边界必须单独验收。
 
+[R454：人力容量、去重人数与资金/在岗 FTE](docs/research/r454-workforce-capacity/selection-faq.zh-CN.md) · [汇总容量与 TCO 工作台](docs/research/r454-workforce-capacity/workbench.zh-CN.html) · [七卡报告](docs/research/r454-workforce-capacity/cards.zh-CN.html) · [高清 SVG](docs/research/r454-workforce-capacity/architecture.svg)。三名人员不是三份 FTE；保留负容量缺口和超 100% 资金占比，不作人事决定。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

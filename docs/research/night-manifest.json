@@ -288,6 +288,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R454"
+    },
+    {
+      "round": "R454",
+      "topic": "Workforce capacity: distinct workers versus occupied positions and funded/staffed FTE, effective snapshots, HR release scope and five-platform TCO",
+      "path": "r454-workforce-capacity",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "045bd54f22c37616e6c1e42500f1ef00f64f8906d313498755e8fd876b711db3",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 60,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; distinct headcount/FTE, signed overfunded gap and 120% share, null/zero funding, failed HR release despite zero cost and inconsistent/missing/fractional-unit rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow; sealed staffed-share bar 80%",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R455"
     }
   ]
 }
