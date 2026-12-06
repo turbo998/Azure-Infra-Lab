@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"id":"partial-completion","input":{"requested":10,"decided":6,"timely":5,"cohortEvidence":"pass","releaseEvidence":"pass"},"expected":{"pending":4,"completionPct":60,"timelyAmongDecidedPct":83.33333333333334,"timelyAmongRequestedPct":50,"state":"cohort-owner-review"}},
+    {"id":"all-decided-timely","input":{"requested":10,"decided":6,"timely":6,"cohortEvidence":"pass","releaseEvidence":"pass"},"expected":{"pending":4,"completionPct":60,"timelyAmongDecidedPct":100,"timelyAmongRequestedPct":60,"state":"cohort-owner-review"}},
+    {"id":"no-decisions","input":{"requested":10,"decided":0,"timely":0,"cohortEvidence":"pass","releaseEvidence":"pass"},"expected":{"pending":10,"completionPct":0,"timelyAmongDecidedPct":null,"timelyAmongRequestedPct":0,"state":"cohort-owner-review"}},
+    {"id":"empty-cohort","input":{"requested":0,"decided":0,"timely":0,"cohortEvidence":"pass","releaseEvidence":"pass"},"expected":{"pending":0,"completionPct":null,"timelyAmongDecidedPct":null,"timelyAmongRequestedPct":null,"state":"empty-cohort-owner-review"}},
+    {"id":"unknown-cohort","input":{"requested":10,"decided":6,"timely":5,"cohortEvidence":"unknown","releaseEvidence":"pass"},"expected":{"pending":4,"completionPct":60,"timelyAmongDecidedPct":83.33333333333334,"timelyAmongRequestedPct":50,"state":"evidence-incomplete"}},
+    {"id":"failed-release-empty","input":{"requested":0,"decided":0,"timely":0,"cohortEvidence":"pass","releaseEvidence":"fail"},"expected":{"pending":0,"completionPct":null,"timelyAmongDecidedPct":null,"timelyAmongRequestedPct":null,"state":"evidence-review-blocked"}}
+  ]
+}

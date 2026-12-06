@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "round": "R460",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Declared eligible approval-request snapshot: active plus final approved/rejected requests only; owner separately classifies/excludes cancellation, withdrawal, timeout and other states. Request counts, not response events. Descriptive rates only; no approval/denial or employee action.",
+  "native_lifecycle_reproduced": false,
+  "cloud_latency_ms": null,
+  "cloud_throughput": null,
+  "savings": null,
+  "cases": [
+    {
+      "id": "partial-completion",
+      "input": {
+        "requested": 10,
+        "decided": 6,
+        "timely": 5,
+        "cohortEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 83.33333333333334,
+        "timelyAmongRequestedPct": 50,
+        "state": "cohort-owner-review"
+      },
+      "actual": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 83.33333333333334,
+        "timelyAmongRequestedPct": 50,
+        "state": "cohort-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "all-decided-timely",
+      "input": {
+        "requested": 10,
+        "decided": 6,
+        "timely": 6,
+        "cohortEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 100,
+        "timelyAmongRequestedPct": 60,
+        "state": "cohort-owner-review"
+      },
+      "actual": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 100,
+        "timelyAmongRequestedPct": 60,
+        "state": "cohort-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "no-decisions",
+      "input": {
+        "requested": 10,
+        "decided": 0,
+        "timely": 0,
+        "cohortEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "pending": 10,
+        "completionPct": 0,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": 0,
+        "state": "cohort-owner-review"
+      },
+      "actual": {
+        "pending": 10,
+        "completionPct": 0,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": 0,
+        "state": "cohort-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "empty-cohort",
+      "input": {
+        "requested": 0,
+        "decided": 0,
+        "timely": 0,
+        "cohortEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "pending": 0,
+        "completionPct": null,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": null,
+        "state": "empty-cohort-owner-review"
+      },
+      "actual": {
+        "pending": 0,
+        "completionPct": null,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": null,
+        "state": "empty-cohort-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-cohort",
+      "input": {
+        "requested": 10,
+        "decided": 6,
+        "timely": 5,
+        "cohortEvidence": "unknown",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 83.33333333333334,
+        "timelyAmongRequestedPct": 50,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "pending": 4,
+        "completionPct": 60,
+        "timelyAmongDecidedPct": 83.33333333333334,
+        "timelyAmongRequestedPct": 50,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-release-empty",
+      "input": {
+        "requested": 0,
+        "decided": 0,
+        "timely": 0,
+        "cohortEvidence": "pass",
+        "releaseEvidence": "fail"
+      },
+      "expected": {
+        "pending": 0,
+        "completionPct": null,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": null,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "pending": 0,
+        "completionPct": null,
+        "timelyAmongDecidedPct": null,
+        "timelyAmongRequestedPct": null,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "robustness": {
+    "original": {
+      "pending": 4,
+      "completionPct": 60,
+      "timelyAmongDecidedPct": 83.33333333333334,
+      "timelyAmongRequestedPct": 50,
+      "state": "cohort-owner-review"
+    },
+    "scaled_input": {
+      "requested": 100,
+      "decided": 60,
+      "timely": 50,
+      "cohortEvidence": "pass",
+      "releaseEvidence": "pass"
+    },
+    "scaled": {
+      "pending": 40,
+      "completionPct": 60,
+      "timelyAmongDecidedPct": 83.33333333333334,
+      "timelyAmongRequestedPct": 50,
+      "state": "cohort-owner-review"
+    },
+    "rate_delta_points": 0
+  },
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/troubleshoot/power-platform/power-automate/approvals/differences-between-flow-approval-actions",
+      "coverage": "Full fetch; create versus blocking wait, Dataverse records and response outputs"
+    },
+    {
+      "url": "https://learn.microsoft.com/power-automate/all-assigned-must-approve",
+      "coverage": "Full fetch; all approve or one rejects; first-to-respond and custom-response type table"
+    },
+    {
+      "url": "https://learn.microsoft.com/power-automate/modern-approvals",
+      "coverage": "Full fetch; Dataverse/two-flow design beyond 30 days and cancellation"
+    }
+  ]
+}

@@ -49,6 +49,8 @@
 
 [R459：分析成本归因、原生账单范围与明确剩余](docs/research/r459-cost-attribution/selection-faq.zh-CN.md) · [分摊与 TCO 工作台](docs/research/r459-cost-attribution/workbench.zh-CN.html) · [七卡报告](docs/research/r459-cost-attribution/cards.zh-CN.html) · [高清 SVG](docs/research/r459-cost-attribution/architecture.svg)。查询归因不是完整净账单；精确向下分摊守恒分币、保留剩余，不授权内部收费。
 
+[R460：审批请求群体、最终决策与待办分母](docs/research/r460-approval-cohorts/selection-faq.zh-CN.md) · [群体与 TCO 工作台](docs/research/r460-approval-cohorts/workbench.zh-CN.html) · [七卡报告](docs/research/r460-approval-cohorts/cards.zh-CN.html) · [高清 SVG](docs/research/r460-approval-cohorts/architecture.svg)。已决请求 100% 及时可以与 60% 完成率并存；待决不自动等于迟到或拒绝，流超时不是最终决策。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

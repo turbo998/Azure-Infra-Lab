@@ -49,6 +49,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R459: analytics cost attribution, native billing scope and explicit residuals](docs/research/r459-cost-attribution/selection-faq.en.md) · [Allocation and TCO workbench](docs/research/r459-cost-attribution/workbench.en.html) · [Seven cards](docs/research/r459-cost-attribution/cards.en.html) · [HD SVG](docs/research/r459-cost-attribution/architecture.svg). Query attribution is not a complete net bill; exact floor allocations conserve cents, retain residuals and do not authorize chargeback.
 
+[R460: approval request cohorts, final decisions and pending-work denominators](docs/research/r460-approval-cohorts/selection-faq.en.md) · [Cohort and TCO workbench](docs/research/r460-approval-cohorts/workbench.en.html) · [Seven cards](docs/research/r460-approval-cohorts/cards.en.html) · [HD SVG](docs/research/r460-approval-cohorts/architecture.svg). 100% timely decided requests can coexist with 60% completion; pending is not automatically late or rejected, and flow timeout is not a final decision.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

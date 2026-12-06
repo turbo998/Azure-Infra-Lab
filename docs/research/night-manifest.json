@@ -404,6 +404,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R460"
+    },
+    {
+      "round": "R460",
+      "topic": "Enterprise approvals: request versus response/final decision/flow, native everyone/first-response semantics, pending versus late, explicit cohort denominators and five-platform TCO",
+      "path": "r460-approval-cohorts",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "7b6e45d3628fd31c18d27bc3e6e1e0370649069775ba9cf24f6c1a259a544546",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 84,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; initial unknown, 60/83.33/50 rates and four pending, 100% timely with only 60% completion, no decisions versus empty null denominators, failed release dominates unknown/zero counts/zero TCO, blank/fractional/incoherent counts blocked and large scaling preserves rates",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow; sealed declared cohort bars 60%/100%, not confidence",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R461"
     }
   ]
 }
