@@ -23,6 +23,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R446: project portfolio economics, baseline versions and forecast review](docs/research/r446-project-economics/selection-faq.en.md) · [Forecast and TCO workbench](docs/research/r446-project-economics/workbench.en.html) · [Seven cards](docs/research/r446-project-economics/cards.en.html) · [HD SVG](docs/research/r446-project-economics/architecture.svg). One cent can change the exact policy gate; a forecast does not revise a budget or recognize accounting revenue.
 
+[R447: campaign experiments, descriptive conversions and consent](docs/research/r447-campaign-experiments/selection-faq.en.md) · [Two-arm evidence and TCO workbench](docs/research/r447-campaign-experiments/workbench.en.html) · [Seven cards](docs/research/r447-campaign-experiments/cards.en.html) · [HD SVG](docs/research/r447-campaign-experiments/architecture.svg). An observed difference is not a causal effect; no winner or customer activation is authorized.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

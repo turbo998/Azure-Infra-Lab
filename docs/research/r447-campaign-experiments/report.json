@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "round": "R447",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Descriptive two-arm assigned-cohort frequencies; no causal estimate, statistical winner, native A/B reproduction or customer activation",
+  "cases": [
+    {
+      "id": "observed-two-points",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 100,
+        "bAssigned": 1000,
+        "bConverted": 120,
+        "assignmentEvidence": "pass",
+        "windowEvidence": "pass",
+        "consentEvidence": "pass"
+      },
+      "expected": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "experiment-owner-review-required"
+      },
+      "actual": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "experiment-owner-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "equal-rates-different-sizes",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 100,
+        "bAssigned": 2000,
+        "bConverted": 200,
+        "assignmentEvidence": "pass",
+        "windowEvidence": "pass",
+        "consentEvidence": "pass"
+      },
+      "expected": {
+        "rateAPct": 10,
+        "rateBPct": 10,
+        "observedDifferencePp": 0,
+        "state": "experiment-owner-review-required"
+      },
+      "actual": {
+        "rateAPct": 10,
+        "rateBPct": 10,
+        "observedDifferencePp": 0,
+        "state": "experiment-owner-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "reversed-variant",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 120,
+        "bAssigned": 1000,
+        "bConverted": 100,
+        "assignmentEvidence": "pass",
+        "windowEvidence": "pass",
+        "consentEvidence": "pass"
+      },
+      "expected": {
+        "rateAPct": 12,
+        "rateBPct": 10,
+        "observedDifferencePp": -2,
+        "state": "experiment-owner-review-required"
+      },
+      "actual": {
+        "rateAPct": 12,
+        "rateBPct": 10,
+        "observedDifferencePp": -2,
+        "state": "experiment-owner-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "assignment-unknown",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 100,
+        "bAssigned": 1000,
+        "bConverted": 120,
+        "assignmentEvidence": "unknown",
+        "windowEvidence": "pass",
+        "consentEvidence": "pass"
+      },
+      "expected": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "consent-failed",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 100,
+        "bAssigned": 1000,
+        "bConverted": 120,
+        "assignmentEvidence": "pass",
+        "windowEvidence": "pass",
+        "consentEvidence": "fail"
+      },
+      "expected": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "activation-review-blocked"
+      },
+      "actual": {
+        "rateAPct": 10,
+        "rateBPct": 12,
+        "observedDifferencePp": 2,
+        "state": "activation-review-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "explicit-zero-conversions",
+      "input": {
+        "aAssigned": 1000,
+        "aConverted": 0,
+        "bAssigned": 1000,
+        "bConverted": 0,
+        "assignmentEvidence": "pass",
+        "windowEvidence": "pass",
+        "consentEvidence": "pass"
+      },
+      "expected": {
+        "rateAPct": 0,
+        "rateBPct": 0,
+        "observedDifferencePp": 0,
+        "state": "experiment-owner-review-required"
+      },
+      "actual": {
+        "rateAPct": 0,
+        "rateBPct": 0,
+        "observedDifferencePp": 0,
+        "state": "experiment-owner-review-required"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "causal_effect": null,
+  "confidence_band": null,
+  "cloud_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/journeys/real-time-marketing-ab-tests-in-marketing-journeys",
+      "coverage": "Full Microsoft Learn fetch; native A/B confidence/winner lifecycle is not reproduced"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/journeys/fabric-integration",
+      "coverage": "Journeys interaction folder, delegated credential and GA/preview transition; preview removal notice lacks a year"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/journeys/real-time-marketing-email-text-consent",
+      "coverage": "Contact-point email and tracking purposes; configured technical checks are not legal certification"
+    },
+    {
+      "url": "../r445-bi-distribution/selection-faq.en.md",
+      "coverage": "Cross-platform serving/BI cost sources; live source export and connector availability remain unverified"
+    }
+  ]
+}

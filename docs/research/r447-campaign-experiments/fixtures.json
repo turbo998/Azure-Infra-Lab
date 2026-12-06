@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Two disjoint assigned cohorts, unique converted people, common goal/cutoff; descriptive difference only, not a causal effect or significance test",
+  "cases":[
+    {
+      "id":"observed-two-points",
+      "input":{"aAssigned":1000,"aConverted":100,"bAssigned":1000,"bConverted":120,"assignmentEvidence":"pass","windowEvidence":"pass","consentEvidence":"pass"},
+      "expected":{"rateAPct":10,"rateBPct":12,"observedDifferencePp":2,"state":"experiment-owner-review-required"}
+    },
+    {
+      "id":"equal-rates-different-sizes",
+      "input":{"aAssigned":1000,"aConverted":100,"bAssigned":2000,"bConverted":200,"assignmentEvidence":"pass","windowEvidence":"pass","consentEvidence":"pass"},
+      "expected":{"rateAPct":10,"rateBPct":10,"observedDifferencePp":0,"state":"experiment-owner-review-required"}
+    },
+    {
+      "id":"reversed-variant",
+      "input":{"aAssigned":1000,"aConverted":120,"bAssigned":1000,"bConverted":100,"assignmentEvidence":"pass","windowEvidence":"pass","consentEvidence":"pass"},
+      "expected":{"rateAPct":12,"rateBPct":10,"observedDifferencePp":-2,"state":"experiment-owner-review-required"}
+    },
+    {
+      "id":"assignment-unknown",
+      "input":{"aAssigned":1000,"aConverted":100,"bAssigned":1000,"bConverted":120,"assignmentEvidence":"unknown","windowEvidence":"pass","consentEvidence":"pass"},
+      "expected":{"rateAPct":10,"rateBPct":12,"observedDifferencePp":2,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"consent-failed",
+      "input":{"aAssigned":1000,"aConverted":100,"bAssigned":1000,"bConverted":120,"assignmentEvidence":"pass","windowEvidence":"pass","consentEvidence":"fail"},
+      "expected":{"rateAPct":10,"rateBPct":12,"observedDifferencePp":2,"state":"activation-review-blocked"}
+    },
+    {
+      "id":"explicit-zero-conversions",
+      "input":{"aAssigned":1000,"aConverted":0,"bAssigned":1000,"bConverted":0,"assignmentEvidence":"pass","windowEvidence":"pass","consentEvidence":"pass"},
+      "expected":{"rateAPct":0,"rateBPct":0,"observedDifferencePp":0,"state":"experiment-owner-review-required"}
+    }
+  ]
+}

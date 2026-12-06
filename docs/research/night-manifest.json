@@ -153,6 +153,26 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R447"
+    },
+    {
+      "round": "R447",
+      "topic": "Campaign experiments: normalized descriptive cohorts, native statistical/consent boundaries, delegated analytics access and five-platform TCO",
+      "path": "r447-campaign-experiments",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "274a4d0a1bf5c7c003bc0171b93583c76d5f26443f1da2f53123accdaaa3798f",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 32,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown evidence, no-winner boundary, unequal denominators, consent/window failure, zero denominator/conversions and missing input",
+        "sealed_conversion_bar_widths": "10% and 12%; synthetic assigned-cohort rates, not confidence",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R448"
     }
   ]
 }

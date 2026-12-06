@@ -31,7 +31,7 @@
     const horizonCents = recurringCents * (horizon + dual) + migrationCents;
     return { recurringCents, horizonCents, effectiveMonthlyCents: horizonCents / horizon };
   }
-  const api = { fields, calculate, cents };
+  const api = { fields, calculate, cents, number };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.RevenueTco = api;
 })(globalThis);

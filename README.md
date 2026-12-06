@@ -23,6 +23,8 @@
 
 [R446：项目组合经济性、基线版本与预测审核](docs/research/r446-project-economics/selection-faq.zh-CN.md) · [预测与 TCO 工作台](docs/research/r446-project-economics/workbench.zh-CN.html) · [七卡报告](docs/research/r446-project-economics/cards.zh-CN.html) · [高清 SVG](docs/research/r446-project-economics/architecture.svg)。一分钱可改变精确政策门控；预测不修订预算、不确认会计收入。
 
+[R447：营销实验、描述性转化与同意边界](docs/research/r447-campaign-experiments/selection-faq.zh-CN.md) · [双臂证据与 TCO 工作台](docs/research/r447-campaign-experiments/workbench.zh-CN.html) · [七卡报告](docs/research/r447-campaign-experiments/cards.zh-CN.html) · [高清 SVG](docs/research/r447-campaign-experiments/architecture.svg)。观测差异不是因果效果，不确定赢家、不授权触达。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：
