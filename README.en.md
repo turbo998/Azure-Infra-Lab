@@ -45,6 +45,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R457: receivables aging, balance cutoff and native settlement boundaries](docs/research/r457-receivables-aging/selection-faq.en.md) · [Aging and TCO workbench](docs/research/r457-receivables-aging/workbench.en.html) · [Seven cards](docs/research/r457-receivables-aging/cards.en.html) · [HD SVG](docs/research/r457-receivables-aging/architecture.svg). Aging date can change a bucket without changing declared balance; cutoff inclusion does not reconstruct settlements or authorize collections.
 
+[R458: retail discounts, price basis and native concurrency/eligibility](docs/research/r458-retail-discounts/selection-faq.en.md) · [Price-scenario and TCO workbench](docs/research/r458-retail-discounts/workbench.en.html) · [Seven cards](docs/research/r458-retail-discounts/cards.en.html) · [HD SVG](docs/research/r458-retail-discounts/architecture.svg). The same discounts yield $72 or $70 under different assumptions; staged cent rounding can depend on order, and analytical prices do not authorize checkout offers.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

@@ -45,6 +45,8 @@
 
 [R457：应收账龄、余额截至与原生结算边界](docs/research/r457-receivables-aging/selection-faq.zh-CN.md) · [账龄与 TCO 工作台](docs/research/r457-receivables-aging/workbench.zh-CN.html) · [七卡报告](docs/research/r457-receivables-aging/cards.zh-CN.html) · [高清 SVG](docs/research/r457-receivables-aging/architecture.svg)。账龄日期可改变分桶而不改变申报余额；截至纳入不复原结算，也不授权催收。
 
+[R458：零售折扣、价格基准与原生并发/资格](docs/research/r458-retail-discounts/selection-faq.zh-CN.md) · [价格情景与 TCO 工作台](docs/research/r458-retail-discounts/workbench.zh-CN.html) · [七卡报告](docs/research/r458-retail-discounts/cards.zh-CN.html) · [高清 SVG](docs/research/r458-retail-discounts/architecture.svg)。相同折扣在不同假设下得到 $72 或 $70，阶段分币舍入可依赖顺序；分析价格不批准结账报价。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

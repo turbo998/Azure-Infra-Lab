@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "round": "R458",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "One declared base amount and two whole percentage assumptions; local sequential/original-base/single-best scenarios, not native discount eligibility, allocation, cart rounding or offer approval",
+  "rounding": "Sequential A then B: half-up after each stage; original-base and single candidates: half-up at local calculation",
+  "native_engine_reproduced": false,
+  "live_pricing_latency_ms": null,
+  "cloud_throughput": null,
+  "conversion_uplift": null,
+  "cases": [
+    {
+      "id": "sequential",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 20,
+        "discountBPct": 10,
+        "mode": "sequential",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "original-base",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 20,
+        "discountBPct": 10,
+        "mode": "original-base",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 7000,
+        "discountCents": 3000,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 7000,
+        "discountCents": 3000,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "single-best",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 20,
+        "discountBPct": 10,
+        "mode": "single-best",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 8000,
+        "discountCents": 2000,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 8000,
+        "discountCents": 2000,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-rule",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 20,
+        "discountBPct": 10,
+        "mode": "sequential",
+        "ruleEvidence": "unknown",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-context",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 20,
+        "discountBPct": 10,
+        "mode": "sequential",
+        "ruleEvidence": "pass",
+        "contextEvidence": "fail"
+      },
+      "expected": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "priceCents": 7200,
+        "discountCents": 2800,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-scenario",
+      "input": {
+        "baseAmount": "100.00",
+        "discountAPct": 100,
+        "discountBPct": 0,
+        "mode": "sequential",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 0,
+        "discountCents": 10000,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 0,
+        "discountCents": 10000,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "three-cents-ab",
+      "input": {
+        "baseAmount": "0.03",
+        "discountAPct": 50,
+        "discountBPct": 20,
+        "mode": "sequential",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 2,
+        "discountCents": 1,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 2,
+        "discountCents": 1,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "three-cents-ba",
+      "input": {
+        "baseAmount": "0.03",
+        "discountAPct": 20,
+        "discountBPct": 50,
+        "mode": "sequential",
+        "ruleEvidence": "pass",
+        "contextEvidence": "pass"
+      },
+      "expected": {
+        "priceCents": 1,
+        "discountCents": 2,
+        "state": "price-scenario-owner-review"
+      },
+      "actual": {
+        "priceCents": 1,
+        "discountCents": 2,
+        "state": "price-scenario-owner-review"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/commerce/price-settings",
+      "coverage": "Fetched concurrency/compound controls, official 72/70 example, exclusive-threshold competition and manual interactions"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/commerce/retail-discounts-overview",
+      "coverage": "Fetched status/currency/UoM filters, coupon/price-group eligibility and concurrency/priority"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/commerce/dev-itpro/apply-multiple-retail-discounts",
+      "coverage": "Fetched priority/concurrency/type ordering examples; interpreted with current pricing-settings conditions"
+    }
+  ]
+}

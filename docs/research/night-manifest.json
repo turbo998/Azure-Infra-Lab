@@ -365,6 +365,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R458"
+    },
+    {
+      "round": "R458",
+      "topic": "Retail discounts: price basis versus native concurrency/eligibility, sequential and original-base assumptions, ordered cent rounding and five-platform TCO",
+      "path": "r458-retail-discounts",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "dea1d9162a86632c8cb0d1838d90fae734a5edb03e94cde6724376eff79ce45a",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 76,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; 72/70/80 scenarios, three-cent A/B stage reversal, over-100 original-base rejection, missing/fractional/out-of-range percentages, full/zero price and failed context despite zero TCO, unknown rules and subcent rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R459"
     }
   ]
 }

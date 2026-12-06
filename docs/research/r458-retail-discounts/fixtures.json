@@ -1,0 +1,13 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {"id":"sequential","input":{"baseAmount":"100.00","discountAPct":20,"discountBPct":10,"mode":"sequential","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":7200,"discountCents":2800,"state":"price-scenario-owner-review"}},
+    {"id":"original-base","input":{"baseAmount":"100.00","discountAPct":20,"discountBPct":10,"mode":"original-base","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":7000,"discountCents":3000,"state":"price-scenario-owner-review"}},
+    {"id":"single-best","input":{"baseAmount":"100.00","discountAPct":20,"discountBPct":10,"mode":"single-best","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":8000,"discountCents":2000,"state":"price-scenario-owner-review"}},
+    {"id":"unknown-rule","input":{"baseAmount":"100.00","discountAPct":20,"discountBPct":10,"mode":"sequential","ruleEvidence":"unknown","contextEvidence":"pass"},"expected":{"priceCents":7200,"discountCents":2800,"state":"evidence-incomplete"}},
+    {"id":"failed-context","input":{"baseAmount":"100.00","discountAPct":20,"discountBPct":10,"mode":"sequential","ruleEvidence":"pass","contextEvidence":"fail"},"expected":{"priceCents":7200,"discountCents":2800,"state":"evidence-review-blocked"}},
+    {"id":"zero-scenario","input":{"baseAmount":"100.00","discountAPct":100,"discountBPct":0,"mode":"sequential","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":0,"discountCents":10000,"state":"price-scenario-owner-review"}},
+    {"id":"three-cents-ab","input":{"baseAmount":"0.03","discountAPct":50,"discountBPct":20,"mode":"sequential","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":2,"discountCents":1,"state":"price-scenario-owner-review"}},
+    {"id":"three-cents-ba","input":{"baseAmount":"0.03","discountAPct":20,"discountBPct":50,"mode":"sequential","ruleEvidence":"pass","contextEvidence":"pass"},"expected":{"priceCents":1,"discountCents":2,"state":"price-scenario-owner-review"}}
+  ]
+}
