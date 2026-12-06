@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "round": "R444",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported release evidence states; not access control, anonymization or legal certification",
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "cases": [
+    {
+      "id": "at-cell-policy",
+      "input": {
+        "population": 10,
+        "minimumCell": 10,
+        "purpose": "pass",
+        "recipientScope": "approved",
+        "revocation": "pass"
+      },
+      "expected": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "release-review-required"
+      },
+      "actual": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "release-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "small-cell",
+      "input": {
+        "population": 9,
+        "minimumCell": 10,
+        "purpose": "pass",
+        "recipientScope": "approved",
+        "revocation": "pass"
+      },
+      "expected": {
+        "population": 9,
+        "minimumCell": 10,
+        "state": "suppress-review-required"
+      },
+      "actual": {
+        "population": 9,
+        "minimumCell": 10,
+        "state": "suppress-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "purpose-unknown",
+      "input": {
+        "population": 10,
+        "minimumCell": 10,
+        "purpose": "unknown",
+        "recipientScope": "approved",
+        "revocation": "pass"
+      },
+      "expected": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "broad-recipient",
+      "input": {
+        "population": 10,
+        "minimumCell": 10,
+        "purpose": "pass",
+        "recipientScope": "tenant-wide",
+        "revocation": "pass"
+      },
+      "expected": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "scope-redesign-required"
+      },
+      "actual": {
+        "population": 10,
+        "minimumCell": 10,
+        "state": "scope-redesign-required"
+      },
+      "status": "pass"
+    }
+  ],
+  "cloud_latency_ms": null,
+  "privacy_guarantee": null,
+  "revocation_latency_ms": null
+}

@@ -17,6 +17,8 @@
 
 [R443：采购发票异常与付款审批分离](docs/research/r443-procurement-invoices/selection-faq.zh-CN.md) · [预检与 TCO 工作台](docs/research/r443-procurement-invoices/workbench.zh-CN.html) · [七卡报告](docs/research/r443-procurement-invoices/cards.zh-CN.html) · [高清 SVG](docs/research/r443-procurement-invoices/architecture.svg)。抽取或预检通过不构成付款批准。
 
+[R444：跨企业伙伴共享与输出审核边界](docs/research/r444-partner-sharing/selection-faq.zh-CN.md) · [发布证据与 TCO 工作台](docs/research/r444-partner-sharing/workbench.zh-CN.html) · [七卡报告](docs/research/r444-partner-sharing/cards.zh-CN.html) · [高清 SVG](docs/research/r444-partner-sharing/architecture.svg)。最小群组阈值不证明匿名化，证据齐全也不批准披露。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

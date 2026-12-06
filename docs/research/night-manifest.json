@@ -98,6 +98,24 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R444"
+    },
+    {
+      "round": "R444",
+      "topic": "B2B partner data sharing: recipient scope, release evidence, clean-room boundaries and five-platform TCO",
+      "path": "r444-partner-sharing",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "4e511ab719c53c4b2c048aa87a46e9c885b91988b50bce4f8e39ff550db466d7",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 20,
+        "combined_node_tests_failed": 0,
+        "workbench_browser_checks": "passed; unknown evidence, release-review boundary, minimum cell and tenant-wide rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R445"
     }
   ]
 }

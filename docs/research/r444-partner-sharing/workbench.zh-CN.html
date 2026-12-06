@@ -1,0 +1,133 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>R444 · 合作方共享需要明确接收方边界</title>
+<script>(()=>{const param=new URLSearchParams(window.location.search).get("scoutTheme");const theme=param||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script><style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font-family:"Segoe UI",Aptos,Calibri,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6}
+main{max-width:1440px;margin:auto;padding:32px}h1{line-height:1.2;font-size:36px}h2{line-height:1.3}
+a{color:var(--cp-link)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.notice,.panel{padding:20px;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;margin:20px 0}
+.notice{border-left:6px solid var(--cp-accent)}.muted{color:var(--cp-text-muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+label{display:block;margin:12px 0}input{display:block;width:100%;padding:10px;margin-top:4px;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem;font:inherit}
+button{background:var(--cp-accent);color:var(--cp-accent-fg);border:0;border-radius:.625rem;padding:12px 20px;font:inherit;cursor:pointer}
+button:hover{background:var(--cp-accent-hover)}button.secondary{background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong)}
+output{display:block;font-size:20px;font-weight:700;overflow-wrap:anywhere}.error{color:var(--cp-danger);font-size:15px}nav{display:flex;gap:20px;flex-wrap:wrap}code{font-family:Consolas,"Courier New",Courier,monospace}
+@media(max-width:600px){main{padding:16px}h1{font-size:28px}}select{font:inherit;padding:10px;width:100%;background:var(--cp-surface);color:var(--cp-text);border:1px solid var(--cp-border-strong);border-radius:.625rem}select:focus-visible{outline:3px solid var(--cp-accent)}</style></head><body><main>
+<nav><a href="selection-faq.zh-CN.md">六段式 FAQ</a><a href="cards.zh-CN.html">七卡报告</a><a href="architecture.svg">高清架构图</a><a href="workbench.en.html">English</a></nav><p class="muted">R444 · SYNTHETIC · OFFLINE</p><h1>合作方共享需要明确接收方边界</h1><section class="notice"><strong>仅填报证据，不执行共享/授权，也不保证匿名化。</strong><p>最小单元只是一个控制，不是法律批准。接收租户广泛访问可能不满足具名用户合同。分别审核输出、导出、保留与撤权。</p></section><section class="panel"><h2>发布证据预检</h2><div class="grid"><label>单元人数（合成整数）<input id="release-population" type="number" min="0" max="1000000000" step="1" value="10"></label><label>已审核最小单元（示例，非法律）<input id="release-minimumCell" type="number" min="1" max="1000000000" step="1" value="10"></label><label>用途审批证据<select id="purpose"><option value="unknown">未知</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label><label>接收范围<select id="recipientScope"><option value="unknown">未知</option><option value="approved">负责人填报批准范围</option><option value="tenant-wide">整个租户广泛访问</option></select></label><label>撤权证据<select id="revocation"><option value="unknown">未知</option><option value="pass">负责人填报证据通过</option><option value="fail">失败 / 未解决</option></select></label></div><output id="release-result" role="status" aria-live="polite"></output></section><section class="notice"><h2>五平台完整 TCO</h2><p>填写同币种 USD 月度报价小计；空白不是零。总成本 = 经常性小计 ×（周期 + 额外双轨月数）+ 迁移费。双轨重复整月小计；不计算税、汇率、贴现与增长。</p></section>
+<div class="panel grid"><label>周期（整数月）<input id="horizon" type="number" min="1" max="120" step="1" value="12"></label><label>额外双轨月数<input id="dual" type="number" min="0" max="120" step="1" value="0"></label></div><div class="grid"><section class="panel"><h2>Microsoft Fabric</h2><label for="p0-compute">计算 · USD/月<input id="p0-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-storage">存储 · USD/月<input id="p0-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-ingestion">采集 · USD/月<input id="p0-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-networking">网络 · USD/月<input id="p0-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-bi">BI · USD/月<input id="p0-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-ai">AI · USD/月<input id="p0-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-operations">运维 · USD/月<input id="p0-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-0"></label><label for="p0-migration">一次性迁移/验证 · USD<input id="p0-migration" type="number" min="0" max="1000000000" step="0.01"></label><output id="cost-0" class="error" role="status" aria-live="polite">未知：请填齐成本。</output></section><section class="panel"><h2>Azure Databricks</h2><label for="p1-compute">计算 · USD/月<input id="p1-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-storage">存储 · USD/月<input id="p1-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-ingestion">采集 · USD/月<input id="p1-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-networking">网络 · USD/月<input id="p1-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-bi">BI · USD/月<input id="p1-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-ai">AI · USD/月<input id="p1-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-operations">运维 · USD/月<input id="p1-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-1"></label><label for="p1-migration">一次性迁移/验证 · USD<input id="p1-migration" type="number" min="0" max="1000000000" step="0.01"></label><output id="cost-1" class="error" role="status" aria-live="polite">未知：请填齐成本。</output></section><section class="panel"><h2>Snowflake</h2><label for="p2-compute">计算 · USD/月<input id="p2-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-storage">存储 · USD/月<input id="p2-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-ingestion">采集 · USD/月<input id="p2-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-networking">网络 · USD/月<input id="p2-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-bi">BI · USD/月<input id="p2-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-ai">AI · USD/月<input id="p2-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-operations">运维 · USD/月<input id="p2-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-2"></label><label for="p2-migration">一次性迁移/验证 · USD<input id="p2-migration" type="number" min="0" max="1000000000" step="0.01"></label><output id="cost-2" class="error" role="status" aria-live="polite">未知：请填齐成本。</output></section><section class="panel"><h2>AWS composition</h2><label for="p3-compute">计算 · USD/月<input id="p3-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-storage">存储 · USD/月<input id="p3-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-ingestion">采集 · USD/月<input id="p3-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-networking">网络 · USD/月<input id="p3-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-bi">BI · USD/月<input id="p3-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-ai">AI · USD/月<input id="p3-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-operations">运维 · USD/月<input id="p3-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-3"></label><label for="p3-migration">一次性迁移/验证 · USD<input id="p3-migration" type="number" min="0" max="1000000000" step="0.01"></label><output id="cost-3" class="error" role="status" aria-live="polite">未知：请填齐成本。</output></section><section class="panel"><h2>GCP composition</h2><label for="p4-compute">计算 · USD/月<input id="p4-compute" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-storage">存储 · USD/月<input id="p4-storage" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-ingestion">采集 · USD/月<input id="p4-ingestion" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-networking">网络 · USD/月<input id="p4-networking" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-bi">BI · USD/月<input id="p4-bi" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-ai">AI · USD/月<input id="p4-ai" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-operations">运维 · USD/月<input id="p4-operations" type="number" min="0" max="1000000000" step="0.01" aria-describedby="cost-4"></label><label for="p4-migration">一次性迁移/验证 · USD<input id="p4-migration" type="number" min="0" max="1000000000" step="0.01"></label><output id="cost-4" class="error" role="status" aria-live="polite">未知：请填齐成本。</output></section></div><footer class="notice">仅合成参考设计；没有厂商性能、报价或业务收益承诺。 · <a href="report.json">封存证据</a> · AI-assisted</footer></main><script>(function(root) {
+  'use strict';
+  const fields=['population','minimumCell','purpose','recipientScope','revocation'];
+  function inspect(input) {
+    const n={};
+    for(const field of ['population','minimumCell']) {
+      const value=input[field];
+      if(value===undefined || value===null || (typeof value==='string' && value.trim()===''))throw new Error(`${field}: required`);
+      if(typeof value!=='number' && typeof value!=='string')throw new Error(`${field}: numeric input required`);
+      n[field]=Number(value);
+      if(!Number.isSafeInteger(n[field]) || n[field]<0 || n[field]>1e9)throw new Error(`${field}: nonnegative whole number required`);
+    }
+    if(n.minimumCell<1)throw new Error('minimumCell: positive reviewed policy required');
+    for(const field of ['purpose','revocation'])if(!['pass','unknown','fail'].includes(input[field]))throw new Error(`${field}: invalid evidence state`);
+    if(!['approved','unknown','tenant-wide'].includes(input.recipientScope))throw new Error('recipientScope: invalid scope state');
+    const state=input.recipientScope==='tenant-wide'?'scope-redesign-required':
+      input.purpose==='fail' || input.revocation==='fail'?'release-blocked':
+      input.recipientScope==='unknown' || input.purpose==='unknown' || input.revocation==='unknown'?'evidence-incomplete':
+      n.population<n.minimumCell?'suppress-review-required':'release-review-required';
+    return {population:n.population,minimumCell:n.minimumCell,state};
+  }
+  const api={fields,inspect};
+  if(typeof module!=='undefined' && module.exports)module.exports=api;
+  else root.PartnerRelease=api;
+})(globalThis);
+
+const states={"scope-redesign-required":"接收范围过宽，须重设计","release-blocked":"发布评审被阻止","evidence-incomplete":"证据不完整","suppress-review-required":"小单元，须抑制审核","release-review-required":"仍须发布审核，不是披露批准"};
+function updateRelease(){const input={};for(const f of ['population','minimumCell'])input[f]=document.getElementById('release-'+f).value;for(const f of ['purpose','recipientScope','revocation'])input[f]=document.getElementById(f).value;const output=document.getElementById('release-result');try{const r=PartnerRelease.inspect(input);output.className='';output.textContent=states[r.state];}catch(error){output.className='error';output.textContent='输入未通过：'+error.message;}}
+document.querySelectorAll('input[id^="release-"]').forEach(x=>x.addEventListener('input',updateRelease));document.querySelectorAll('select').forEach(x=>x.addEventListener('change',updateRelease));updateRelease();(function (root) {
+  'use strict';
+  const fields = ['compute', 'storage', 'ingestion', 'networking', 'bi', 'ai', 'operations'];
+  function number(value, name, max, integer = false) {
+    if (value === null || value === undefined || (typeof value === 'string' && value.trim() === '')) {
+      throw new Error(`${name}: required; unknown is not zero`);
+    }
+    if (typeof value !== 'number' && typeof value !== 'string') {
+      throw new Error(`${name}: enter a number`);
+    }
+    const n = Number(value);
+    if (!Number.isFinite(n) || n < 0 || n > max || (integer && !Number.isInteger(n))) {
+      throw new Error(`${name}: invalid range or precision`);
+    }
+    return n;
+  }
+  function cents(value, name) {
+    const n = number(value, name, 1e9);
+    const rounded = Math.round(n * 100);
+    if (Math.abs(n * 100 - rounded) > 0.00001) {
+      throw new Error(`${name}: at most two decimal places`);
+    }
+    return rounded;
+  }
+  function calculate(input) {
+    const horizon = number(input.horizon, 'horizon', 120, true);
+    if (horizon < 1) throw new Error('horizon: minimum one month');
+    const dual = number(input.dual, 'dual', horizon, true);
+    const migrationCents = cents(input.migration, 'migration');
+    const recurringCents = fields.reduce((sum, field) => sum + cents(input[field], field), 0);
+    const horizonCents = recurringCents * (horizon + dual) + migrationCents;
+    return { recurringCents, horizonCents, effectiveMonthlyCents: horizonCents / horizon };
+  }
+  const api = { fields, calculate };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.RevenueTco = api;
+})(globalThis);
+
+function updateTco(){for(let i=0;i<5;i++){const input={horizon:document.getElementById('horizon').value,dual:document.getElementById('dual').value};for(const f of [...RevenueTco.fields,'migration'])input[f]=document.getElementById('p'+i+'-'+f).value;const output=document.getElementById('cost-'+i);try{const result=RevenueTco.calculate(input);output.className='';output.textContent='周期 TCO：'+new Intl.NumberFormat('zh-CN',{style:'currency',currency:'USD'}).format(result.horizonCents/100);}catch(error){output.className='error';output.textContent='输入未通过：'+error.message;}}}
+document.querySelectorAll('input[id^="p"],#horizon,#dual').forEach(x=>x.addEventListener('input',updateTco));</script></body></html>

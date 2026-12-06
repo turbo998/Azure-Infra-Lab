@@ -17,6 +17,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R443: procurement invoice exceptions and payment separation](docs/research/r443-procurement-invoices/selection-faq.en.md) · [Precheck and TCO workbench](docs/research/r443-procurement-invoices/workbench.en.html) · [Seven cards](docs/research/r443-procurement-invoices/cards.en.html) · [HD SVG](docs/research/r443-procurement-invoices/architecture.svg). Extraction or precheck success is not payment approval.
 
+[R444: B2B partner sharing and output-release boundaries](docs/research/r444-partner-sharing/selection-faq.en.md) · [Release evidence and TCO workbench](docs/research/r444-partner-sharing/workbench.en.html) · [Seven cards](docs/research/r444-partner-sharing/cards.en.html) · [HD SVG](docs/research/r444-partner-sharing/architecture.svg). A minimum cell does not prove anonymity; complete evidence does not approve disclosure.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:
