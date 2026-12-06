@@ -39,6 +39,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R454: workforce capacity, distinct workers and funded/staffed FTE](docs/research/r454-workforce-capacity/selection-faq.en.md) · [Aggregate capacity and TCO workbench](docs/research/r454-workforce-capacity/workbench.en.html) · [Seven cards](docs/research/r454-workforce-capacity/cards.en.html) · [HD SVG](docs/research/r454-workforce-capacity/architecture.svg). Three workers are not three FTE; signed capacity gaps and over-100% funded shares stay visible without employment decisions.
 
+[R455: return disposition, credit-only and paid-funds refund caps](docs/research/r455-returns-refunds/selection-faq.en.md) · [Exact-cents and TCO workbench](docs/research/r455-returns-refunds/workbench.en.html) · [Seven cards](docs/research/r455-returns-refunds/cards.en.html) · [HD SVG](docs/research/r455-returns-refunds/architecture.svg). Credit-only does not require physical receipt; native advance-credit/payment effects differ, and analytics neither executes nor reserves refunds.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

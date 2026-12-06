@@ -1,0 +1,35 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {
+      "id": "exact-remaining-paid-cap",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.00","category":"ordinary-physical","fundsEvidence":"pass","policyEvidence":"pass","receiptEvidence":"pass"},
+      "expected": {"remainingCents":6000,"afterRequestCents":0,"physicalReceiptRequired":true,"state":"refund-owner-review"}
+    },
+    {
+      "id": "one-cent-cap-miss",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.01","category":"ordinary-physical","fundsEvidence":"pass","policyEvidence":"pass","receiptEvidence":"pass"},
+      "expected": {"remainingCents":6000,"afterRequestCents":-1,"physicalReceiptRequired":true,"state":"paid-cap-miss-review"}
+    },
+    {
+      "id": "reviewed-credit-only-no-physical-receipt",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.00","category":"credit-only","fundsEvidence":"pass","policyEvidence":"pass","receiptEvidence":"unknown"},
+      "expected": {"remainingCents":6000,"afterRequestCents":0,"physicalReceiptRequired":false,"state":"refund-owner-review"}
+    },
+    {
+      "id": "unknown-settled-funds",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.00","category":"ordinary-physical","fundsEvidence":"unknown","policyEvidence":"pass","receiptEvidence":"pass"},
+      "expected": {"remainingCents":6000,"afterRequestCents":0,"physicalReceiptRequired":true,"state":"evidence-incomplete"}
+    },
+    {
+      "id": "failed-refund-policy-scope",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.00","category":"credit-only","fundsEvidence":"pass","policyEvidence":"fail","receiptEvidence":"unknown"},
+      "expected": {"remainingCents":6000,"afterRequestCents":0,"physicalReceiptRequired":false,"state":"evidence-review-blocked"}
+    },
+    {
+      "id": "known-receipt-dispute",
+      "input": {"paidAmount":"100.00","usedAmount":"40.00","requestAmount":"60.00","category":"credit-only","fundsEvidence":"pass","policyEvidence":"pass","receiptEvidence":"fail"},
+      "expected": {"remainingCents":6000,"afterRequestCents":0,"physicalReceiptRequired":false,"state":"evidence-review-blocked"}
+    }
+  ]
+}

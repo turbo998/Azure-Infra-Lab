@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "round": "R455",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported ordinary-physical/credit-only return and bounded eligible paid-cap review; not native credit notes, complete refund policy, reservations, processor/bank execution or inventory posting",
+  "cases": [
+    {
+      "id": "exact-remaining-paid-cap",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.00",
+        "category": "ordinary-physical",
+        "fundsEvidence": "pass",
+        "policyEvidence": "pass",
+        "receiptEvidence": "pass"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": true,
+        "state": "refund-owner-review"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": true,
+        "state": "refund-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-cent-cap-miss",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.01",
+        "category": "ordinary-physical",
+        "fundsEvidence": "pass",
+        "policyEvidence": "pass",
+        "receiptEvidence": "pass"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": -1,
+        "physicalReceiptRequired": true,
+        "state": "paid-cap-miss-review"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": -1,
+        "physicalReceiptRequired": true,
+        "state": "paid-cap-miss-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "reviewed-credit-only-no-physical-receipt",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.00",
+        "category": "credit-only",
+        "fundsEvidence": "pass",
+        "policyEvidence": "pass",
+        "receiptEvidence": "unknown"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "refund-owner-review"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "refund-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-settled-funds",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.00",
+        "category": "ordinary-physical",
+        "fundsEvidence": "unknown",
+        "policyEvidence": "pass",
+        "receiptEvidence": "pass"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": true,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": true,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-refund-policy-scope",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.00",
+        "category": "credit-only",
+        "fundsEvidence": "pass",
+        "policyEvidence": "fail",
+        "receiptEvidence": "unknown"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "known-receipt-dispute",
+      "input": {
+        "paidAmount": "100.00",
+        "usedAmount": "40.00",
+        "requestAmount": "60.00",
+        "category": "credit-only",
+        "fundsEvidence": "pass",
+        "policyEvidence": "pass",
+        "receiptEvidence": "fail"
+      },
+      "expected": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "remainingCents": 6000,
+        "afterRequestCents": 0,
+        "physicalReceiptRequired": false,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_credit_note": null,
+  "payment_execution": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/supply-chain/sales-marketing/sales-returns",
+      "coverage": "Full fetch; physical versus credit-only return and disposition/invoice effects"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/refund-customers",
+      "coverage": "Full fetch; configured credit-note, prepayment and manual refunds"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/commerce/call-center-refund-payments",
+      "coverage": "Fetched processor invoicing, advance-credit exception and replacement Apply credit ordering"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/customer-payments-partial-amount",
+      "coverage": "Fetched credit-note cash discount and settlement difference"
+    }
+  ]
+}

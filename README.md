@@ -39,6 +39,8 @@
 
 [R454：人力容量、去重人数与资金/在岗 FTE](docs/research/r454-workforce-capacity/selection-faq.zh-CN.md) · [汇总容量与 TCO 工作台](docs/research/r454-workforce-capacity/workbench.zh-CN.html) · [七卡报告](docs/research/r454-workforce-capacity/cards.zh-CN.html) · [高清 SVG](docs/research/r454-workforce-capacity/architecture.svg)。三名人员不是三份 FTE；保留负容量缺口和超 100% 资金占比，不作人事决定。
 
+[R455：退货处置、仅贷记与已收款退款上限](docs/research/r455-returns-refunds/selection-faq.zh-CN.md) · [精确分币与 TCO 工作台](docs/research/r455-returns-refunds/workbench.zh-CN.html) · [七卡报告](docs/research/r455-returns-refunds/cards.zh-CN.html) · [高清 SVG](docs/research/r455-returns-refunds/architecture.svg)。仅贷记不要求实物收货；原生提前贷记和支付后果不同，分析不执行或预留退款。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：
