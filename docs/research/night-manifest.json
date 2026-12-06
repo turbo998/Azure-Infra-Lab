@@ -423,6 +423,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R461"
+    },
+    {
+      "round": "R461",
+      "topic": "Enterprise BI freshness: native data/file/visual refresh and scheduled/API scope, comparable effective watermarks, source age versus pipeline lag, independent budgets and five-platform TCO",
+      "path": "r461-data-freshness",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "a066186192657cb538bbbd81cc7a4a91a360810e6d59ff7fa17cc2834524c5ad",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 88,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; initial unknown, exact 300/300/600 seconds at equality, one-second source miss, stale 1800-second source with zero pipeline lag, fresh source with lagging pipeline, explicit zero budgets, fail dominates zero/unknown/TCO, invalid/missing/offset/incoherent timestamps and fractional budget blocked",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow; no invented latency/percentage bars",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R462"
     }
   ]
 }

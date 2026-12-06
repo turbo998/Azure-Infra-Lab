@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "round": "R461",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Comparable owner-declared effective business-data watermarks, not refresh/ingestion/visual timestamps. Separate source age and pipeline lag; no completeness certification or production SLA.",
+  "native_refresh_reproduced": false,
+  "cloud_latency_ms": null,
+  "cloud_throughput": null,
+  "savings": null,
+  "cases": [
+    {
+      "id": "equal-budget-boundaries",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:25:00Z",
+        "reportWatermark": "2026-12-06T16:20:00Z",
+        "sourceBudgetMinutes": 5,
+        "pipelineBudgetMinutes": 5,
+        "watermarkEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 300,
+        "reportAgeSeconds": 600,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review"
+      },
+      "actual": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 300,
+        "reportAgeSeconds": 600,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "stale-source-zero-pipeline-lag",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:00:00Z",
+        "reportWatermark": "2026-12-06T16:00:00Z",
+        "sourceBudgetMinutes": 5,
+        "pipelineBudgetMinutes": 5,
+        "watermarkEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "sourceAgeSeconds": 1800,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 1800,
+        "sourceWithinBudget": false,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review-required"
+      },
+      "actual": {
+        "sourceAgeSeconds": 1800,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 1800,
+        "sourceWithinBudget": false,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "fresh-source-lagging-pipeline",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:25:00Z",
+        "reportWatermark": "2026-12-06T16:15:00Z",
+        "sourceBudgetMinutes": 5,
+        "pipelineBudgetMinutes": 5,
+        "watermarkEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 600,
+        "reportAgeSeconds": 900,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": false,
+        "state": "freshness-owner-review-required"
+      },
+      "actual": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 600,
+        "reportAgeSeconds": 900,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": false,
+        "state": "freshness-owner-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "explicit-zero-budgets",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:30:00Z",
+        "reportWatermark": "2026-12-06T16:30:00Z",
+        "sourceBudgetMinutes": 0,
+        "pipelineBudgetMinutes": 0,
+        "watermarkEvidence": "pass",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "sourceAgeSeconds": 0,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 0,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review"
+      },
+      "actual": {
+        "sourceAgeSeconds": 0,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 0,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "freshness-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-watermark",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:25:00Z",
+        "reportWatermark": "2026-12-06T16:20:00Z",
+        "sourceBudgetMinutes": 5,
+        "pipelineBudgetMinutes": 5,
+        "watermarkEvidence": "unknown",
+        "releaseEvidence": "pass"
+      },
+      "expected": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 300,
+        "reportAgeSeconds": 600,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "sourceAgeSeconds": 300,
+        "pipelineLagSeconds": 300,
+        "reportAgeSeconds": 600,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-release-zero",
+      "input": {
+        "asOf": "2026-12-06T16:30:00Z",
+        "sourceWatermark": "2026-12-06T16:30:00Z",
+        "reportWatermark": "2026-12-06T16:30:00Z",
+        "sourceBudgetMinutes": 0,
+        "pipelineBudgetMinutes": 0,
+        "watermarkEvidence": "pass",
+        "releaseEvidence": "fail"
+      },
+      "expected": {
+        "sourceAgeSeconds": 0,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 0,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "sourceAgeSeconds": 0,
+        "pipelineLagSeconds": 0,
+        "reportAgeSeconds": 0,
+        "sourceWithinBudget": true,
+        "pipelineWithinBudget": true,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "robustness": {
+    "original": {
+      "sourceAgeSeconds": 300,
+      "pipelineLagSeconds": 300,
+      "reportAgeSeconds": 600,
+      "sourceWithinBudget": true,
+      "pipelineWithinBudget": true,
+      "state": "freshness-owner-review"
+    },
+    "shifted_input": {
+      "asOf": "2026-12-07T16:30:00Z",
+      "sourceWatermark": "2026-12-07T16:25:00Z",
+      "reportWatermark": "2026-12-07T16:20:00Z",
+      "sourceBudgetMinutes": 5,
+      "pipelineBudgetMinutes": 5,
+      "watermarkEvidence": "pass",
+      "releaseEvidence": "pass"
+    },
+    "shifted": {
+      "sourceAgeSeconds": 300,
+      "pipelineLagSeconds": 300,
+      "reportAgeSeconds": 600,
+      "sourceWithinBudget": true,
+      "pipelineWithinBudget": true,
+      "state": "freshness-owner-review"
+    },
+    "age_delta_seconds": 0
+  },
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/power-bi/connect-data/refresh-data",
+      "coverage": "Full fetch; storage modes, data/file/visual refresh layers, shared scheduled/API versus manual count, Premium/PPU/Fabric scheduling and resource/concurrency scope"
+    }
+  ]
+}

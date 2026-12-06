@@ -51,6 +51,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R460: approval request cohorts, final decisions and pending-work denominators](docs/research/r460-approval-cohorts/selection-faq.en.md) · [Cohort and TCO workbench](docs/research/r460-approval-cohorts/workbench.en.html) · [Seven cards](docs/research/r460-approval-cohorts/cards.en.html) · [HD SVG](docs/research/r460-approval-cohorts/architecture.svg). 100% timely decided requests can coexist with 60% completion; pending is not automatically late or rejected, and flow timeout is not a final decision.
 
+[R461: BI refresh layers and effective-data freshness](docs/research/r461-data-freshness/selection-faq.en.md) · [Watermark and TCO workbench](docs/research/r461-data-freshness/workbench.en.html) · [Seven cards](docs/research/r461-data-freshness/cards.en.html) · [HD SVG](docs/research/r461-data-freshness/architecture.svg). Zero pipeline lag can coexist with 30-minute-old source data; successful refresh and visual/file synchronization do not certify source completeness or business freshness.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

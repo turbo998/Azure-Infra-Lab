@@ -51,6 +51,8 @@
 
 [R460：审批请求群体、最终决策与待办分母](docs/research/r460-approval-cohorts/selection-faq.zh-CN.md) · [群体与 TCO 工作台](docs/research/r460-approval-cohorts/workbench.zh-CN.html) · [七卡报告](docs/research/r460-approval-cohorts/cards.zh-CN.html) · [高清 SVG](docs/research/r460-approval-cohorts/architecture.svg)。已决请求 100% 及时可以与 60% 完成率并存；待决不自动等于迟到或拒绝，流超时不是最终决策。
 
+[R461：BI 刷新层与有效数据新鲜度](docs/research/r461-data-freshness/selection-faq.zh-CN.md) · [水位与 TCO 工作台](docs/research/r461-data-freshness/workbench.zh-CN.html) · [七卡报告](docs/research/r461-data-freshness/cards.zh-CN.html) · [高清 SVG](docs/research/r461-data-freshness/architecture.svg)。零流水线延迟可以与来源数据旧 30 分钟并存；刷新成功、视觉/文件同步不能认证来源完整性或业务新鲜度。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：
