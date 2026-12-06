@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Same-period normalized USD recurring starting-cohort attribution; not native Finance accounting, customer churn prediction, cancellation or marketing activation",
+  "cases":[
+    {
+      "id":"expansion-masks-base-loss",
+      "input":{"starting":"10000.00","expansion":"3000.00","contraction":"500.00","churn":"1500.00","newCustomer":"2000.00","cohortEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected":{"grossRetainedCents":800000,"endCohortCents":1100000,"newRevenueExcludedCents":200000,"grrPct":80,"nrrPct":110,"state":"revenue-owner-cohort-review"}
+    },
+    {
+      "id":"without-expansion",
+      "input":{"starting":"10000.00","expansion":"0","contraction":"500.00","churn":"1500.00","newCustomer":"2000.00","cohortEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected":{"grossRetainedCents":800000,"endCohortCents":800000,"newRevenueExcludedCents":200000,"grrPct":80,"nrrPct":80,"state":"revenue-owner-cohort-review"}
+    },
+    {
+      "id":"new-customer-growth-excluded",
+      "input":{"starting":"10000.00","expansion":"3000.00","contraction":"500.00","churn":"1500.00","newCustomer":"20000.00","cohortEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected":{"grossRetainedCents":800000,"endCohortCents":1100000,"newRevenueExcludedCents":2000000,"grrPct":80,"nrrPct":110,"state":"revenue-owner-cohort-review"}
+    },
+    {
+      "id":"zero-recurring-base",
+      "input":{"starting":"0","expansion":"1000.00","contraction":"0","churn":"0","newCustomer":"2000.00","cohortEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected":{"grossRetainedCents":0,"endCohortCents":100000,"newRevenueExcludedCents":200000,"grrPct":null,"nrrPct":null,"state":"no-recurring-revenue-baseline"}
+    },
+    {
+      "id":"full-cohort-revenue-churn",
+      "input":{"starting":"10000.00","expansion":"0","contraction":"0","churn":"10000.00","newCustomer":"0","cohortEvidence":"pass","currencyPeriodEvidence":"pass"},
+      "expected":{"grossRetainedCents":0,"endCohortCents":0,"newRevenueExcludedCents":0,"grrPct":0,"nrrPct":0,"state":"revenue-owner-cohort-review"}
+    },
+    {
+      "id":"unverified-currency-period",
+      "input":{"starting":"10000.00","expansion":"3000.00","contraction":"500.00","churn":"1500.00","newCustomer":"2000.00","cohortEvidence":"pass","currencyPeriodEvidence":"unknown"},
+      "expected":{"grossRetainedCents":800000,"endCohortCents":1100000,"newRevenueExcludedCents":200000,"grrPct":80,"nrrPct":110,"state":"evidence-incomplete"}
+    }
+  ]
+}

@@ -231,6 +231,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R451"
+    },
+    {
+      "round": "R451",
+      "topic": "Subscription retention: exact recurring-cohort GRR/NRR, new-customer exclusion, accounting/prediction boundaries and five-platform TCO",
+      "path": "r451-subscription-retention",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "7b6559f46797e0ad964061278fcb7936ea9889d106a407d727544f8895bb793a",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 48,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown/failed evidence despite zero cost, 80% GRR/110% NRR, new-customer exclusion, zero base with positive ending amount, exact cents and precision/missing-input rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R452"
     }
   ]
 }

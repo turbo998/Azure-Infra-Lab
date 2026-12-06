@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "round": "R451",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Same-period normalized USD starting-cohort recurring attribution; not native Finance accounting, customer churn prediction or activation",
+  "cases": [
+    {
+      "id": "expansion-masks-base-loss",
+      "input": {
+        "starting": "10000.00",
+        "expansion": "3000.00",
+        "contraction": "500.00",
+        "churn": "1500.00",
+        "newCustomer": "2000.00",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "revenue-owner-cohort-review"
+      },
+      "actual": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "revenue-owner-cohort-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "without-expansion",
+      "input": {
+        "starting": "10000.00",
+        "expansion": "0",
+        "contraction": "500.00",
+        "churn": "1500.00",
+        "newCustomer": "2000.00",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 800000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 80,
+        "state": "revenue-owner-cohort-review"
+      },
+      "actual": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 800000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 80,
+        "state": "revenue-owner-cohort-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "new-customer-growth-excluded",
+      "input": {
+        "starting": "10000.00",
+        "expansion": "3000.00",
+        "contraction": "500.00",
+        "churn": "1500.00",
+        "newCustomer": "20000.00",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 2000000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "revenue-owner-cohort-review"
+      },
+      "actual": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 2000000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "revenue-owner-cohort-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-recurring-base",
+      "input": {
+        "starting": "0",
+        "expansion": "1000.00",
+        "contraction": "0",
+        "churn": "0",
+        "newCustomer": "2000.00",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "grossRetainedCents": 0,
+        "endCohortCents": 100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": null,
+        "nrrPct": null,
+        "state": "no-recurring-revenue-baseline"
+      },
+      "actual": {
+        "grossRetainedCents": 0,
+        "endCohortCents": 100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": null,
+        "nrrPct": null,
+        "state": "no-recurring-revenue-baseline"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "full-cohort-revenue-churn",
+      "input": {
+        "starting": "10000.00",
+        "expansion": "0",
+        "contraction": "0",
+        "churn": "10000.00",
+        "newCustomer": "0",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "pass"
+      },
+      "expected": {
+        "grossRetainedCents": 0,
+        "endCohortCents": 0,
+        "newRevenueExcludedCents": 0,
+        "grrPct": 0,
+        "nrrPct": 0,
+        "state": "revenue-owner-cohort-review"
+      },
+      "actual": {
+        "grossRetainedCents": 0,
+        "endCohortCents": 0,
+        "newRevenueExcludedCents": 0,
+        "grrPct": 0,
+        "nrrPct": 0,
+        "state": "revenue-owner-cohort-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unverified-currency-period",
+      "input": {
+        "starting": "10000.00",
+        "expansion": "3000.00",
+        "contraction": "500.00",
+        "churn": "1500.00",
+        "newCustomer": "2000.00",
+        "cohortEvidence": "pass",
+        "currencyPeriodEvidence": "unknown"
+      },
+      "expected": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "grossRetainedCents": 800000,
+        "endCohortCents": 1100000,
+        "newRevenueExcludedCents": 200000,
+        "grrPct": 80,
+        "nrrPct": 110,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_finance_revenue": null,
+  "customer_churn_probability": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://stripe.com/en-cn/resources/more/gross-revenue-retention-what-it-is-how-to-calculate-it-and-what-it-can-tell-businesses",
+      "coverage": "First-party fetched GRR/NRR definitions and explicit starting-MRR formulas; no industry benchmarks adopted"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/finance/accounts-receivable/subscription-billing-summary",
+      "coverage": "Full fetch; recurring billing, deferrals, allocation and line-level billing/recognition; named feature compatibility"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/customer-insights/data/predict-subscription-churn",
+      "coverage": "Fetched model prerequisites, semantic/time definitions and separate customer churn output; no model run"
+    }
+  ]
+}

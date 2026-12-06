@@ -31,6 +31,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R450: supplier delivery, OT/IF intersection and eligible order lines](docs/research/r450-supplier-delivery/selection-faq.en.md) · [Cohort evidence and TCO workbench](docs/research/r450-supplier-delivery/workbench.en.html) · [Seven cards](docs/research/r450-supplier-delivery/cards.en.html) · [HD SVG](docs/research/r450-supplier-delivery/architecture.svg). Identical 80% OT/IF marginals can yield 60% or 80% joint OTIF; feasibility bounds are not confidence or future risk.
 
+[R451: subscription retention, GRR/NRR and new-customer exclusion](docs/research/r451-subscription-retention/selection-faq.en.md) · [Exact-cents cohort and TCO workbench](docs/research/r451-subscription-retention/workbench.en.html) · [Seven cards](docs/research/r451-subscription-retention/cards.en.html) · [HD SVG](docs/research/r451-subscription-retention/architecture.svg). 110% NRR can coexist with 80% GRR; recurring cohorts are not accounting revenue or individual churn predictions.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:
