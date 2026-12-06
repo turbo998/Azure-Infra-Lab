@@ -1,0 +1,35 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {
+      "id": "reported-budget-headroom",
+      "input": {"gapSeconds":600,"recoverySeconds":1800,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"pass","servingEvidence":"pass"},
+      "expected": {"rpoHeadroomSeconds":300,"rtoHeadroomSeconds":1800,"withinReportedTargets":true,"state":"within-targets-owner-review"}
+    },
+    {
+      "id": "exact-two-budget-boundary",
+      "input": {"gapSeconds":900,"recoverySeconds":3600,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"pass","servingEvidence":"pass"},
+      "expected": {"rpoHeadroomSeconds":0,"rtoHeadroomSeconds":0,"withinReportedTargets":true,"state":"within-targets-owner-review"}
+    },
+    {
+      "id": "one-second-rpo-miss",
+      "input": {"gapSeconds":901,"recoverySeconds":1800,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"pass","servingEvidence":"pass"},
+      "expected": {"rpoHeadroomSeconds":-1,"rtoHeadroomSeconds":1800,"withinReportedTargets":false,"state":"target-miss-owner-review"}
+    },
+    {
+      "id": "one-second-rto-miss",
+      "input": {"gapSeconds":600,"recoverySeconds":3601,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"pass","servingEvidence":"pass"},
+      "expected": {"rpoHeadroomSeconds":300,"rtoHeadroomSeconds":-1,"withinReportedTargets":false,"state":"target-miss-owner-review"}
+    },
+    {
+      "id": "unknown-business-recovery-point",
+      "input": {"gapSeconds":600,"recoverySeconds":1800,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"unknown","servingEvidence":"pass"},
+      "expected": {"rpoHeadroomSeconds":300,"rtoHeadroomSeconds":1800,"withinReportedTargets":true,"state":"evidence-incomplete"}
+    },
+    {
+      "id": "failed-authorized-report-serving",
+      "input": {"gapSeconds":600,"recoverySeconds":1800,"rpoSeconds":900,"rtoSeconds":3600,"dataEvidence":"pass","servingEvidence":"fail"},
+      "expected": {"rpoHeadroomSeconds":300,"rtoHeadroomSeconds":1800,"withinReportedTargets":true,"state":"evidence-review-blocked"}
+    }
+  ]
+}

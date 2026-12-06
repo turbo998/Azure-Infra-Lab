@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "round": "R453",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Reported business recovery gap/duration and independent data/serving evidence; not native RPO/RTO, failover permission, measured cloud recovery or production readiness",
+  "cases": [
+    {
+      "id": "reported-budget-headroom",
+      "input": {
+        "gapSeconds": 600,
+        "recoverySeconds": 1800,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "pass",
+        "servingEvidence": "pass"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "within-targets-owner-review"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "within-targets-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "exact-two-budget-boundary",
+      "input": {
+        "gapSeconds": 900,
+        "recoverySeconds": 3600,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "pass",
+        "servingEvidence": "pass"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": 0,
+        "rtoHeadroomSeconds": 0,
+        "withinReportedTargets": true,
+        "state": "within-targets-owner-review"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": 0,
+        "rtoHeadroomSeconds": 0,
+        "withinReportedTargets": true,
+        "state": "within-targets-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-second-rpo-miss",
+      "input": {
+        "gapSeconds": 901,
+        "recoverySeconds": 1800,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "pass",
+        "servingEvidence": "pass"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": -1,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": false,
+        "state": "target-miss-owner-review"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": -1,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": false,
+        "state": "target-miss-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-second-rto-miss",
+      "input": {
+        "gapSeconds": 600,
+        "recoverySeconds": 3601,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "pass",
+        "servingEvidence": "pass"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": -1,
+        "withinReportedTargets": false,
+        "state": "target-miss-owner-review"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": -1,
+        "withinReportedTargets": false,
+        "state": "target-miss-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-business-recovery-point",
+      "input": {
+        "gapSeconds": 600,
+        "recoverySeconds": 1800,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "unknown",
+        "servingEvidence": "pass"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-authorized-report-serving",
+      "input": {
+        "gapSeconds": 600,
+        "recoverySeconds": 1800,
+        "rpoSeconds": 900,
+        "rtoSeconds": 3600,
+        "dataEvidence": "pass",
+        "servingEvidence": "fail"
+      },
+      "expected": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "rpoHeadroomSeconds": 300,
+        "rtoHeadroomSeconds": 1800,
+        "withinReportedTargets": true,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "native_rpo_seconds": null,
+  "native_rto_seconds": null,
+  "live_latency_ms": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/fabric/security/reliability-fabric",
+      "coverage": "Full fetch; OneLake/Power BI scope, home-region dependency, degraded read and manual recovery"
+    },
+    {
+      "url": "https://learn.microsoft.com/azure/databricks/admin/disaster-recovery",
+      "coverage": "Full fetch; RPO/RTO, managed DR recommendation and corruption boundary"
+    },
+    {
+      "url": "https://learn.microsoft.com/azure/databricks/admin/managed-disaster-recovery",
+      "coverage": "Full fetch; gated access, selected categories, external metadata-only, paused/stopped assets and exclusions"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/en/user-guide/account-replication-intro",
+      "coverage": "Fetched edition matrix, selected-object consistency and secondary promotion"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-snapshots.html",
+      "coverage": "Fetched point-in-time backups and new-cluster restore with background loading"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/big-data/amazon-redshift-multi-region-disaster-recovery/",
+      "coverage": "Official search excerpts; cross-region snapshot/restore"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/managed-disaster-recovery",
+      "coverage": "Official search excerpts only; Enterprise Plus, backfill, paired reservations and slot prerequisites; full fetch transport failure"
+    }
+  ]
+}

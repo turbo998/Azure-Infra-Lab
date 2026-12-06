@@ -35,6 +35,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R452: Customer 360 identity, field/key provenance and CRM merge boundaries](docs/research/r452-customer-identity/selection-faq.en.md) · [Stewardship and TCO workbench](docs/research/r452-customer-identity/workbench.en.html) · [Seven cards](docs/research/r452-customer-identity/cards.en.html) · [HD SVG](docs/research/r452-customer-identity/architecture.svg). One candidate is not identity or merge approval; profiles, dependency refresh and native child/access consequences are distinct.
 
+[R453: business reporting continuity, RPO/RTO and native DR scope](docs/research/r453-reporting-continuity/selection-faq.en.md) · [Exercise-budget and TCO workbench](docs/research/r453-reporting-continuity/workbench.en.html) · [Seven cards](docs/research/r453-reporting-continuity/cards.en.html) · [HD SVG](docs/research/r453-reporting-continuity/architecture.svg). Data recovery is not fresh authorized reporting; managed DR eligibility, editions and external-data coverage require separate acceptance.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

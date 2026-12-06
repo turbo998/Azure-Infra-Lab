@@ -269,6 +269,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R453"
+    },
+    {
+      "round": "R453",
+      "topic": "Business reporting continuity: durable recovery points versus authorized report RTO, managed DR coverage, edition gates and five-platform TCO",
+      "path": "r453-reporting-continuity",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "03eeba3f1a80cc0778c8bbb9d04219b1b9115b772e8f37b52602fae7bef8d185",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 56,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown data/serving, exact and one-second RPO/RTO boundaries, explicit-zero RPO, failed serving despite zero cost and missing/fractional/zero-RTO rejection",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R454"
     }
   ]
 }
