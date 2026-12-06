@@ -29,6 +29,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R449: customer-service SLA, business minutes and native KPI/calendar versions](docs/research/r449-service-sla/selection-faq.en.md) · [Minute evidence and TCO workbench](docs/research/r449-service-sla/workbench.en.html) · [Seven cards](docs/research/r449-service-sla/cards.en.html) · [HD SVG](docs/research/r449-service-sla/architecture.svg). Wall-clock age is not native SLA failure; paused Elapsed Time is not active duration.
 
+[R450: supplier delivery, OT/IF intersection and eligible order lines](docs/research/r450-supplier-delivery/selection-faq.en.md) · [Cohort evidence and TCO workbench](docs/research/r450-supplier-delivery/workbench.en.html) · [Seven cards](docs/research/r450-supplier-delivery/cards.en.html) · [HD SVG](docs/research/r450-supplier-delivery/architecture.svg). Identical 80% OT/IF marginals can yield 60% or 80% joint OTIF; feasibility bounds are not confidence or future risk.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

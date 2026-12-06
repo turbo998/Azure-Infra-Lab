@@ -211,6 +211,26 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R450"
+    },
+    {
+      "round": "R450",
+      "topic": "Supplier delivery performance: OT/IF intersections, eligible line/date contracts, native report refresh boundaries and five-platform TCO",
+      "path": "r450-supplier-delivery",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "dbf71f2b0515f0885c21f44b80c5b700f4617f523732b9d280d0c64cc2640252",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 44,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown evidence, same-marginal joint bounds, impossible intersections, failed population despite zero cost, empty versus explicit-zero rates and missing counts",
+        "sealed_joint_bar_widths": "60% and 80%; synthetic joint line proportions, not confidence or vendor performance",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R451"
     }
   ]
 }

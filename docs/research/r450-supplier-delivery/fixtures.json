@@ -1,0 +1,36 @@
+{
+  "provenance":"synthetic",
+  "scope":"Same reviewed eligible order-line population with reported OT, IF and intersection counts; not native ERP date/receipt classification, forecast risk or procurement approval",
+  "cases":[
+    {
+      "id":"same-marginals-lower-joint",
+      "input":{"eligibleLines":10,"onTimeLines":8,"inFullLines":8,"bothLines":6,"promiseEvidence":"pass","populationEvidence":"pass"},
+      "expected":{"onTimePct":80,"inFullPct":80,"jointOtifPct":60,"jointLowerPct":60,"jointUpperPct":80,"state":"supplier-owner-cohort-review"}
+    },
+    {
+      "id":"same-marginals-upper-joint",
+      "input":{"eligibleLines":10,"onTimeLines":8,"inFullLines":8,"bothLines":8,"promiseEvidence":"pass","populationEvidence":"pass"},
+      "expected":{"onTimePct":80,"inFullPct":80,"jointOtifPct":80,"jointLowerPct":60,"jointUpperPct":80,"state":"supplier-owner-cohort-review"}
+    },
+    {
+      "id":"explicit-zero-on-time",
+      "input":{"eligibleLines":10,"onTimeLines":0,"inFullLines":8,"bothLines":0,"promiseEvidence":"pass","populationEvidence":"pass"},
+      "expected":{"onTimePct":0,"inFullPct":80,"jointOtifPct":0,"jointLowerPct":0,"jointUpperPct":0,"state":"supplier-owner-cohort-review"}
+    },
+    {
+      "id":"empty-reviewed-population",
+      "input":{"eligibleLines":0,"onTimeLines":0,"inFullLines":0,"bothLines":0,"promiseEvidence":"pass","populationEvidence":"pass"},
+      "expected":{"onTimePct":null,"inFullPct":null,"jointOtifPct":null,"jointLowerPct":null,"jointUpperPct":null,"state":"no-eligible-line-population"}
+    },
+    {
+      "id":"unverified-promise-version",
+      "input":{"eligibleLines":10,"onTimeLines":8,"inFullLines":8,"bothLines":6,"promiseEvidence":"unknown","populationEvidence":"pass"},
+      "expected":{"onTimePct":80,"inFullPct":80,"jointOtifPct":60,"jointLowerPct":60,"jointUpperPct":80,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"failed-population-reconciliation",
+      "input":{"eligibleLines":10,"onTimeLines":8,"inFullLines":8,"bothLines":6,"promiseEvidence":"pass","populationEvidence":"fail"},
+      "expected":{"onTimePct":80,"inFullPct":80,"jointOtifPct":60,"jointLowerPct":60,"jointUpperPct":80,"state":"evidence-review-blocked"}
+    }
+  ]
+}
