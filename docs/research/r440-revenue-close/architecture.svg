@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" role="img" aria-labelledby="title desc">
+<title id="title">R440 revenue close: five analytical paths and one posting boundary</title>
+<desc id="desc">ERP, CRM and usage snapshots feed five alternative governed analytical paths. Each implements the same entity, period and currency reconciliation contract. Identity, policy, release and budgets form the control plane. AI only explains exceptions; a finance reviewer approves ERP postings through an idempotent transactional API.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#475569"/></marker></defs>
+<rect width="2400" height="1500" fill="#f8fafc"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#0f172a">
+<text x="70" y="80" font-size="46" font-weight="700">Revenue close: one contract, five alternative data planes</text>
+<text x="70" y="125" font-size="27">R440 · Reference design / 参考架构 · No native-connector, zero-copy or SLA claim</text>
+<rect x="70" y="160" width="2260" height="130" rx="16" fill="#e2e8f0" stroke="#64748b"/>
+<text x="110" y="208" font-size="30" font-weight="700">CONTROL PLANE / 控制平面</text>
+<text x="110" y="253" font-size="27">Identity &amp; deny tests · finance policy version · release approval · audit lineage · service budgets</text>
+
+<rect x="70" y="350" width="430" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="95" y="398" font-size="27" font-weight="700">ERP / CRM / usage</text><text x="95" y="442" font-size="24">Consistent source cut + watermark</text>
+<path d="M500 415 H560" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="350" width="700" height="130" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="610" y="395" font-size="30" font-weight="700">Microsoft Fabric</text><text x="610" y="443" font-size="27">Ingestion → OneLake Delta</text>
+<path d="M1280 415 H1340" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1360" y="350" width="740" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="1390" y="398" font-size="27" font-weight="700">Reconciliation → Power BI model</text>
+<text x="1390" y="442" font-size="25">entity × period × currency · policy version</text>
+<path d="M2100 415 H2220" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="525" width="430" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="95" y="573" font-size="27" font-weight="700">ERP / CRM / usage</text><text x="95" y="617" font-size="24">Consistent source cut + watermark</text>
+<path d="M500 590 H560" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="525" width="700" height="130" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="610" y="570" font-size="30" font-weight="700">Azure Databricks</text><text x="610" y="618" font-size="27">Engineering → governed Delta</text>
+<path d="M1280 590 H1340" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1360" y="525" width="740" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="1390" y="573" font-size="27" font-weight="700">Reconciliation → SQL / BI</text>
+<text x="1390" y="617" font-size="25">entity × period × currency · policy version</text>
+<path d="M2100 590 H2220" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="700" width="430" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="95" y="748" font-size="27" font-weight="700">ERP / CRM / usage</text><text x="95" y="792" font-size="24">Consistent source cut + watermark</text>
+<path d="M500 765 H560" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="700" width="700" height="130" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="610" y="745" font-size="30" font-weight="700">Snowflake</text><text x="610" y="793" font-size="27">Load → warehouse tables</text>
+<path d="M1280 765 H1340" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1360" y="700" width="740" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="1390" y="748" font-size="27" font-weight="700">Reconciliation → SQL / BI</text>
+<text x="1390" y="792" font-size="25">entity × period × currency · policy version</text>
+<path d="M2100 765 H2220" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="875" width="430" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="95" y="923" font-size="27" font-weight="700">ERP / CRM / usage</text><text x="95" y="967" font-size="24">Consistent source cut + watermark</text>
+<path d="M500 940 H560" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="875" width="700" height="130" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="610" y="920" font-size="30" font-weight="700">AWS composition</text><text x="610" y="968" font-size="27">Governed ingestion → Redshift</text>
+<path d="M1280 940 H1340" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1360" y="875" width="740" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="1390" y="923" font-size="27" font-weight="700">Reconciliation → chosen BI</text>
+<text x="1390" y="967" font-size="25">entity × period × currency · policy version</text>
+<path d="M2100 940 H2220" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="1050" width="430" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="95" y="1098" font-size="27" font-weight="700">ERP / CRM / usage</text><text x="95" y="1142" font-size="24">Consistent source cut + watermark</text>
+<path d="M500 1115 H560" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="1050" width="700" height="130" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="610" y="1095" font-size="30" font-weight="700">GCP composition</text><text x="610" y="1143" font-size="27">Governed ingestion → BigQuery</text>
+<path d="M1280 1115 H1340" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1360" y="1050" width="740" height="130" rx="12" fill="#fff" stroke="#64748b"/>
+<text x="1390" y="1098" font-size="27" font-weight="700">Reconciliation → chosen BI</text>
+<text x="1390" y="1142" font-size="25">entity × period × currency · policy version</text>
+<path d="M2100 1115 H2220" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M2240 415 V1250 H1200 V1290" fill="none" stroke="#475569" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrow)"/>
+<rect x="70" y="1300" width="2260" height="130" rx="16" fill="#dcfce7" stroke="#15803d"/>
+<text x="110" y="1348" font-size="30" font-weight="700">HUMAN POSTING BOUNDARY / 人工记账审批边界</text>
+<text x="110" y="1397" font-size="27">AI evidence explanation → finance approval → idempotent transactional API → ERP ledger (system of record)</text>
+<text x="70" y="1470" font-size="24">Text-labeled components only; no substitute vendor icons. Arrows describe proposed integrations. / 箭头仅表示建议流程。</text>
+</g></svg>

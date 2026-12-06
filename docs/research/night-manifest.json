@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "night_date_bjt": "2026-12-06",
+  "publishing_policy": {
+    "before": "2026-12-07T05:15:00+08:00",
+    "mode": "local-commits-only",
+    "publish_window_start": "2026-12-07T05:15:00+08:00",
+    "publish_window_end": "2026-12-07T05:45:00+08:00",
+    "push_per_remote_branch": 1
+  },
+  "rounds": [
+    {
+      "round": "R440",
+      "topic": "Reconciled revenue close: semantic ownership, dual-run TCO and human posting boundary",
+      "path": "r440-revenue-close",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "67770f4a680e1af43172c1ffaac99558a1691ff47bbfafdb105e296c6947d06c",
+      "validation": {
+        "node_tests_passed": 5,
+        "node_tests_failed": 0,
+        "workbench_sample_and_missing_input_browser_checks": "passed",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "cloud_benchmark": false,
+      "assets": [
+        "selection-faq.en.md",
+        "selection-faq.zh-CN.md",
+        "workbench.en.html",
+        "workbench.zh-CN.html",
+        "cards.en.html",
+        "cards.zh-CN.html",
+        "architecture.svg",
+        "report.json"
+      ],
+      "next_round": "R441"
+    }
+  ]
+}

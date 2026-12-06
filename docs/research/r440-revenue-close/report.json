@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "round": "R440",
+  "title": "Reconciled revenue close: architecture and TCO arithmetic",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "validation_scope": "Local arithmetic assertions only. No model or cloud benchmark.",
+  "currency": "USD",
+  "vendor_prices": null,
+  "cloud_latency_ms": null,
+  "cloud_throughput": null,
+  "model_accuracy": null,
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS / Redshift",
+    "GCP / BigQuery"
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "input": {
+        "compute": 1000,
+        "storage": 200,
+        "ingestion": 100,
+        "networking": 50,
+        "bi": 150,
+        "ai": 100,
+        "operations": 800,
+        "horizon": 12,
+        "dual": 0,
+        "migration": 0
+      },
+      "expected": {
+        "recurringCents": 240000,
+        "horizonCents": 2880000,
+        "effectiveMonthlyCents": 240000
+      },
+      "actual": {
+        "recurringCents": 240000,
+        "horizonCents": 2880000,
+        "effectiveMonthlyCents": 240000
+      },
+      "status": "pass"
+    },
+    {
+      "id": "transition",
+      "input": {
+        "compute": 1000,
+        "storage": 200,
+        "ingestion": 100,
+        "networking": 50,
+        "bi": 150,
+        "ai": 100,
+        "operations": 800,
+        "horizon": 12,
+        "dual": 2,
+        "migration": 12000
+      },
+      "expected": {
+        "recurringCents": 240000,
+        "horizonCents": 4560000,
+        "effectiveMonthlyCents": 380000
+      },
+      "actual": {
+        "recurringCents": 240000,
+        "horizonCents": 4560000,
+        "effectiveMonthlyCents": 380000
+      },
+      "status": "pass"
+    },
+    {
+      "id": "operations-plus-100",
+      "input": {
+        "compute": 1000,
+        "storage": 200,
+        "ingestion": 100,
+        "networking": 50,
+        "bi": 150,
+        "ai": 100,
+        "operations": 900,
+        "horizon": 12,
+        "dual": 2,
+        "migration": 12000
+      },
+      "expected": {
+        "recurringCents": 250000,
+        "horizonCents": 4700000,
+        "effectiveMonthlyCents": 391666.6666666667
+      },
+      "actual": {
+        "recurringCents": 250000,
+        "horizonCents": 4700000,
+        "effectiveMonthlyCents": 391666.6666666667
+      },
+      "status": "pass"
+    }
+  ],
+  "robustness": {
+    "original_horizon_cents": 4560000,
+    "reversed_horizon_cents": 4560000,
+    "order_delta_cents": 0,
+    "labor_delta_cents": 140000
+  }
+}

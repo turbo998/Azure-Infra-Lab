@@ -7,6 +7,10 @@
 
 ---
 
+## 本地夜班研究：企业业务应用与架构选型
+
+[R440：收入关账对账、五平台架构与双轨 TCO](docs/research/r440-revenue-close/selection-faq.zh-CN.md) · [交互工作台](docs/research/r440-revenue-close/workbench.zh-CN.html) · [七卡架构报告](docs/research/r440-revenue-close/cards.zh-CN.html) · [高清 SVG](docs/research/r440-revenue-close/architecture.svg) · [夜班 manifest](docs/research/night-manifest.json)。仅使用合成算术示例，不宣称厂商性能、报价或节省。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

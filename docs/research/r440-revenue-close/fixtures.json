@@ -1,0 +1,24 @@
+{
+  "provenance": "synthetic",
+  "currency": "USD",
+  "cases": [
+    {
+      "id": "baseline",
+      "input": {"compute":1000,"storage":200,"ingestion":100,"networking":50,"bi":150,"ai":100,"operations":800,"horizon":12,"dual":0,"migration":0},
+      "expected": {"recurringCents":240000,"horizonCents":2880000,"effectiveMonthlyCents":240000}
+    },
+    {
+      "id": "transition",
+      "input": {"compute":1000,"storage":200,"ingestion":100,"networking":50,"bi":150,"ai":100,"operations":800,"horizon":12,"dual":2,"migration":12000},
+      "expected": {"recurringCents":240000,"horizonCents":4560000,"effectiveMonthlyCents":380000}
+    },
+    {
+      "id": "operations-plus-100",
+      "input": {"compute":1000,"storage":200,"ingestion":100,"networking":50,"bi":150,"ai":100,"operations":900,"horizon":12,"dual":2,"migration":12000},
+      "expected": {"recurringCents":250000,"horizonCents":4700000,"effectiveMonthlyCents":391666.6666666667}
+    }
+  ],
+  "cloud_latency_ms": null,
+  "cloud_throughput": null,
+  "model_accuracy": null
+}
