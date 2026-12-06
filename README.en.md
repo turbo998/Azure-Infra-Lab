@@ -47,6 +47,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R458: retail discounts, price basis and native concurrency/eligibility](docs/research/r458-retail-discounts/selection-faq.en.md) · [Price-scenario and TCO workbench](docs/research/r458-retail-discounts/workbench.en.html) · [Seven cards](docs/research/r458-retail-discounts/cards.en.html) · [HD SVG](docs/research/r458-retail-discounts/architecture.svg). The same discounts yield $72 or $70 under different assumptions; staged cent rounding can depend on order, and analytical prices do not authorize checkout offers.
 
+[R459: analytics cost attribution, native billing scope and explicit residuals](docs/research/r459-cost-attribution/selection-faq.en.md) · [Allocation and TCO workbench](docs/research/r459-cost-attribution/workbench.en.html) · [Seven cards](docs/research/r459-cost-attribution/cards.en.html) · [HD SVG](docs/research/r459-cost-attribution/architecture.svg). Query attribution is not a complete net bill; exact floor allocations conserve cents, retain residuals and do not authorize chargeback.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

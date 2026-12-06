@@ -1,0 +1,12 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {"id":"partial-coverage","input":{"billedAmount":"1000.00","totalUnits":100,"workloadAUnits":60,"workloadBUnits":20,"invoiceEvidence":"pass","coverageEvidence":"pass"},"expected":{"aCents":60000,"bCents":20000,"residualCents":20000,"unassignedUnits":20,"coveragePct":80,"state":"allocation-owner-review"}},
+    {"id":"full-coverage","input":{"billedAmount":"1000.00","totalUnits":100,"workloadAUnits":60,"workloadBUnits":40,"invoiceEvidence":"pass","coverageEvidence":"pass"},"expected":{"aCents":60000,"bCents":40000,"residualCents":0,"unassignedUnits":0,"coveragePct":100,"state":"allocation-owner-review"}},
+    {"id":"one-cent-residual","input":{"billedAmount":"0.01","totalUnits":2,"workloadAUnits":1,"workloadBUnits":1,"invoiceEvidence":"pass","coverageEvidence":"pass"},"expected":{"aCents":0,"bCents":0,"residualCents":1,"unassignedUnits":0,"coveragePct":100,"state":"allocation-owner-review"}},
+    {"id":"zero-usage","input":{"billedAmount":"1000.00","totalUnits":0,"workloadAUnits":0,"workloadBUnits":0,"invoiceEvidence":"pass","coverageEvidence":"pass"},"expected":{"aCents":0,"bCents":0,"residualCents":100000,"unassignedUnits":0,"coveragePct":null,"state":"no-usage-owner-review"}},
+    {"id":"unknown-coverage","input":{"billedAmount":"1000.00","totalUnits":100,"workloadAUnits":60,"workloadBUnits":20,"invoiceEvidence":"pass","coverageEvidence":"unknown"},"expected":{"aCents":60000,"bCents":20000,"residualCents":20000,"unassignedUnits":20,"coveragePct":80,"state":"evidence-incomplete"}},
+    {"id":"failed-invoice","input":{"billedAmount":"1000.00","totalUnits":100,"workloadAUnits":60,"workloadBUnits":20,"invoiceEvidence":"fail","coverageEvidence":"pass"},"expected":{"aCents":60000,"bCents":20000,"residualCents":20000,"unassignedUnits":20,"coveragePct":80,"state":"evidence-review-blocked"}},
+    {"id":"zero-bill","input":{"billedAmount":"0","totalUnits":100,"workloadAUnits":60,"workloadBUnits":20,"invoiceEvidence":"pass","coverageEvidence":"pass"},"expected":{"aCents":0,"bCents":0,"residualCents":0,"unassignedUnits":20,"coveragePct":80,"state":"allocation-owner-review"}}
+  ]
+}

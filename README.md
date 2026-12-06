@@ -47,6 +47,8 @@
 
 [R458：零售折扣、价格基准与原生并发/资格](docs/research/r458-retail-discounts/selection-faq.zh-CN.md) · [价格情景与 TCO 工作台](docs/research/r458-retail-discounts/workbench.zh-CN.html) · [七卡报告](docs/research/r458-retail-discounts/cards.zh-CN.html) · [高清 SVG](docs/research/r458-retail-discounts/architecture.svg)。相同折扣在不同假设下得到 $72 或 $70，阶段分币舍入可依赖顺序；分析价格不批准结账报价。
 
+[R459：分析成本归因、原生账单范围与明确剩余](docs/research/r459-cost-attribution/selection-faq.zh-CN.md) · [分摊与 TCO 工作台](docs/research/r459-cost-attribution/workbench.zh-CN.html) · [七卡报告](docs/research/r459-cost-attribution/cards.zh-CN.html) · [高清 SVG](docs/research/r459-cost-attribution/architecture.svg)。查询归因不是完整净账单；精确向下分摊守恒分币、保留剩余，不授权内部收费。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

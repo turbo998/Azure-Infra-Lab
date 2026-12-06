@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "round": "R459",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "One nonnegative approved billed bucket; floor allocations over declared normalized whole usage quanta; all residual retained; not native billing attribution, fairness certification or chargeback posting",
+  "native_billing_reproduced": false,
+  "live_query_latency_ms": null,
+  "cloud_throughput": null,
+  "savings": null,
+  "cases": [
+    {
+      "id": "partial-coverage",
+      "input": {
+        "billedAmount": "1000.00",
+        "totalUnits": 100,
+        "workloadAUnits": 60,
+        "workloadBUnits": 20,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "allocation-owner-review"
+      },
+      "actual": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "allocation-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "full-coverage",
+      "input": {
+        "billedAmount": "1000.00",
+        "totalUnits": 100,
+        "workloadAUnits": 60,
+        "workloadBUnits": 40,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 60000,
+        "bCents": 40000,
+        "residualCents": 0,
+        "unassignedUnits": 0,
+        "coveragePct": 100,
+        "state": "allocation-owner-review"
+      },
+      "actual": {
+        "aCents": 60000,
+        "bCents": 40000,
+        "residualCents": 0,
+        "unassignedUnits": 0,
+        "coveragePct": 100,
+        "state": "allocation-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-cent-residual",
+      "input": {
+        "billedAmount": "0.01",
+        "totalUnits": 2,
+        "workloadAUnits": 1,
+        "workloadBUnits": 1,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 1,
+        "unassignedUnits": 0,
+        "coveragePct": 100,
+        "state": "allocation-owner-review"
+      },
+      "actual": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 1,
+        "unassignedUnits": 0,
+        "coveragePct": 100,
+        "state": "allocation-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-usage",
+      "input": {
+        "billedAmount": "1000.00",
+        "totalUnits": 0,
+        "workloadAUnits": 0,
+        "workloadBUnits": 0,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 100000,
+        "unassignedUnits": 0,
+        "coveragePct": null,
+        "state": "no-usage-owner-review"
+      },
+      "actual": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 100000,
+        "unassignedUnits": 0,
+        "coveragePct": null,
+        "state": "no-usage-owner-review"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "unknown-coverage",
+      "input": {
+        "billedAmount": "1000.00",
+        "totalUnits": 100,
+        "workloadAUnits": 60,
+        "workloadBUnits": 20,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "unknown"
+      },
+      "expected": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "failed-invoice",
+      "input": {
+        "billedAmount": "1000.00",
+        "totalUnits": 100,
+        "workloadAUnits": 60,
+        "workloadBUnits": 20,
+        "invoiceEvidence": "fail",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "evidence-review-blocked"
+      },
+      "actual": {
+        "aCents": 60000,
+        "bCents": 20000,
+        "residualCents": 20000,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "evidence-review-blocked"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-bill",
+      "input": {
+        "billedAmount": "0",
+        "totalUnits": 100,
+        "workloadAUnits": 60,
+        "workloadBUnits": 20,
+        "invoiceEvidence": "pass",
+        "coverageEvidence": "pass"
+      },
+      "expected": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 0,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "allocation-owner-review"
+      },
+      "actual": {
+        "aCents": 0,
+        "bCents": 0,
+        "residualCents": 0,
+        "unassignedUnits": 20,
+        "coveragePct": 80,
+        "state": "allocation-owner-review"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "robustness": {
+    "original": {
+      "aCents": 60000,
+      "bCents": 20000,
+      "residualCents": 20000,
+      "unassignedUnits": 20,
+      "coveragePct": 80,
+      "state": "allocation-owner-review"
+    },
+    "scaled_input": {
+      "billedAmount": "1000.00",
+      "totalUnits": 2000,
+      "workloadAUnits": 1200,
+      "workloadBUnits": 400,
+      "invoiceEvidence": "pass",
+      "coverageEvidence": "pass"
+    },
+    "scaled": {
+      "aCents": 60000,
+      "bCents": 20000,
+      "residualCents": 20000,
+      "unassignedUnits": 400,
+      "coveragePct": 80,
+      "state": "allocation-owner-review"
+    },
+    "allocation_delta_cents": 0
+  },
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/fabric/enterprise/azure-billing",
+      "coverage": "Fetched compute/storage/reservation meter and period matching"
+    },
+    {
+      "url": "https://learn.microsoft.com/fabric/enterprise/metrics-app-compute-page",
+      "coverage": "Fetched billable/nonbillable, CU(s)/duration and carryforward"
+    },
+    {
+      "url": "https://learn.microsoft.com/azure/databricks/admin/system-tables/billing",
+      "coverage": "Fetched billing schema/scope; official search confirmed correction semantics"
+    },
+    {
+      "url": "https://learn.microsoft.com/azure/databricks/admin/system-tables/attributed-cost",
+      "coverage": "Fetched Beta, SQL-only, regional and estimated active/unattributed cost"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/sql-reference/account-usage/query_attribution_history",
+      "coverage": "Full fetch; compute exclusions, short-query/Adaptive Warehouse coverage and latency"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-billing.html",
+      "coverage": "Fetched compute/transaction timing, storage/transfer and connection-health usage"
+    },
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/information-schema-jobs",
+      "coverage": "Official search-only field references; full fetch transport failed"
+    }
+  ]
+}

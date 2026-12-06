@@ -384,6 +384,26 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R459"
+    },
+    {
+      "round": "R459",
+      "topic": "Analytics FinOps: native billing versus activity attribution, correction/region/Beta scope, exact cost conservation, explicit residuals and five-platform TCO",
+      "path": "r459-cost-attribution",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "a3bf85ac96e9f89e009f95ed42d9ff4dd300f0aa85a43faf87f89c3faef074a6",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 80,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; partial/full coverage, one-cent conservation, zero usage retains positive bill and null coverage, failed invoice despite zero bill/TCO, unknown evidence, missing/fractional/overlapping units, scaled money invariance and large exact BigInt products",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow; sealed declared-coverage bar 80%, not confidence",
+        "source_limitations": "Google JOBS field evidence is official search-only; full fetch transport failed",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R460"
     }
   ]
 }
