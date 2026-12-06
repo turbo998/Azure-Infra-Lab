@@ -13,6 +13,8 @@
 
 [R441：客服知识 RAG、权限与删除证据选型](docs/research/r441-support-rag/selection-faq.zh-CN.md) · [证据与 TCO 工作台](docs/research/r441-support-rag/workbench.zh-CN.html) · [七卡架构报告](docs/research/r441-support-rag/cards.zh-CN.html) · [高清 SVG](docs/research/r441-support-rag/architecture.svg)。仅规划填报证据，不执行真实授权或批准生产。
 
+[R442：零售库存承诺、预测与预留事务边界](docs/research/r442-retail-inventory/selection-faq.zh-CN.md) · [库存与 TCO 工作台](docs/research/r442-retail-inventory/workbench.zh-CN.html) · [七卡架构报告](docs/research/r442-retail-inventory/cards.zh-CN.html) · [高清 SVG](docs/research/r442-retail-inventory/architecture.svg)。单快照指示量不是完整 ATP，也不批准订单。
+
 ## 💎 快捷直达：Diamond 企业级数据与 AI 实战演示套件（Diamond Enterprise Demo Suite）
 
 专为客户高管汇报、架构工作坊与售前验证打造的 **100% 租户脱敏交互式演示环境**（支持中英双语切换、离线/在线即开即演）：

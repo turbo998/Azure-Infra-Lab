@@ -62,6 +62,24 @@
         "report.json"
       ],
       "next_round": "R442"
+    },
+    {
+      "round": "R442",
+      "topic": "Retail inventory promises: snapshot/ATP distinction, authoritative reservations, forecasting and five-platform TCO",
+      "path": "r442-retail-inventory",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "8b328d6ccfa4c9fae61a612fec362311d588538212e5b4e6abe5541d662c4918",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 12,
+        "combined_node_tests_failed": 0,
+        "workbench_browser_checks": "passed; freshness, quantity, missing input and explicit-zero TCO",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R443"
     }
   ]
 }

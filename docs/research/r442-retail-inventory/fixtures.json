@@ -1,0 +1,12 @@
+{
+  "provenance": "synthetic",
+  "cases": [
+    {"id":"fresh-sufficient","input":{"onHand":100,"committed":50,"safety":10,"order":40,"ageSeconds":20,"maxAgeSeconds":60},"expected":{"net":40,"indicative":40,"deficit":0,"state":"reservation-api-check-required"}},
+    {"id":"fresh-insufficient","input":{"onHand":100,"committed":50,"safety":10,"order":41,"ageSeconds":20,"maxAgeSeconds":60},"expected":{"net":40,"indicative":40,"deficit":0,"state":"insufficient-review-required"}},
+    {"id":"stale","input":{"onHand":100,"committed":50,"safety":10,"order":40,"ageSeconds":61,"maxAgeSeconds":60},"expected":{"net":40,"indicative":40,"deficit":0,"state":"stale-refresh-required"}},
+    {"id":"negative-net","input":{"onHand":10,"committed":20,"safety":5,"order":1,"ageSeconds":60,"maxAgeSeconds":60},"expected":{"net":-15,"indicative":0,"deficit":15,"state":"insufficient-review-required"}}
+  ],
+  "cloud_latency_ms": null,
+  "forecast_accuracy": null,
+  "oversell_rate": null
+}
