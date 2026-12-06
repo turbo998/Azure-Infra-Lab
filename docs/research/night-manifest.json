@@ -134,6 +134,25 @@
       },
       "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
       "next_round": "R446"
+    },
+    {
+      "round": "R446",
+      "topic": "Project portfolio economics: approved baseline/cutoff semantics, exact forecast margin gates, source authority and five-platform TCO",
+      "path": "r446-project-economics",
+      "provenance": "synthetic",
+      "status": "validated-local",
+      "report_sha256": "bcf870f5edbfd03f4718b0ccad7b962b77916ed5e044f3d65d1c95a5afa35f53",
+      "cloud_benchmark": false,
+      "validation": {
+        "combined_node_tests_passed": 28,
+        "combined_node_tests_failed": 0,
+        "generated_bilingual_interactive_script_parse": "passed",
+        "workbench_browser_checks": "passed; unknown evidence, exact/one-cent margin boundary, zero revenue, failed scope, missing input and shared TCO",
+        "bilingual_card_dimensions": "900x1125; seven cards per language; no overflow",
+        "git_diff_check": "passed"
+      },
+      "assets": ["selection-faq.en.md", "selection-faq.zh-CN.md", "workbench.en.html", "workbench.zh-CN.html", "cards.en.html", "cards.zh-CN.html", "architecture.svg", "report.json"],
+      "next_round": "R447"
     }
   ]
 }

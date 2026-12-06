@@ -21,6 +21,8 @@ Practical reference architectures, executive live sandboxes, capacity/TCO calcul
 
 [R445: enterprise BI distribution, F64 viewer eligibility and PPU capacity](docs/research/r445-bi-distribution/selection-faq.en.md) · [Audience and TCO workbench](docs/research/r445-bi-distribution/workbench.en.html) · [Seven cards](docs/research/r445-bi-distribution/cards.en.html) · [HD SVG](docs/research/r445-bi-distribution/architecture.svg). License eligibility is not capacity sizing or data authorization; no quote or savings claims.
 
+[R446: project portfolio economics, baseline versions and forecast review](docs/research/r446-project-economics/selection-faq.en.md) · [Forecast and TCO workbench](docs/research/r446-project-economics/workbench.en.html) · [Seven cards](docs/research/r446-project-economics/cards.en.html) · [HD SVG](docs/research/r446-project-economics/architecture.svg). One cent can change the exact policy gate; a forecast does not revise a budget or recognize accounting revenue.
+
 ## 💎 Featured: Diamond Enterprise Data & AI Live Demo Suite
 
 Two **100% tenant-sanitized, browser-ready executive sandboxes** complete with dual-screen speaker scripts and competitive battlecards:

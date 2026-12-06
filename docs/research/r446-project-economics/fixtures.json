@@ -1,0 +1,36 @@
+{
+  "provenance": "synthetic",
+  "scope": "Single-project included-cost and revenue forecast, same currency/cutoff/baseline; no accounting revenue recognition or budget approval",
+  "cases": [
+    {
+      "id":"within-baseline",
+      "input":{"budget":100000,"actual":40000,"remaining":50000,"revenue":120000,"minMarginBps":2000,"baselineEvidence":"pass","scopeEvidence":"pass"},
+      "expected":{"eacCents":9000000,"budgetVarianceCents":-1000000,"projectedMarginCents":3000000,"projectedMarginBps":2500,"state":"project-manager-review-required"}
+    },
+    {
+      "id":"overrun-and-margin",
+      "input":{"budget":100000,"actual":40000,"remaining":70000,"revenue":120000,"minMarginBps":2000,"baselineEvidence":"pass","scopeEvidence":"pass"},
+      "expected":{"eacCents":11000000,"budgetVarianceCents":1000000,"projectedMarginCents":1000000,"projectedMarginBps":833,"state":"sponsor-review-required"}
+    },
+    {
+      "id":"exact-margin-policy",
+      "input":{"budget":100000,"actual":40000,"remaining":56000,"revenue":120000,"minMarginBps":2000,"baselineEvidence":"pass","scopeEvidence":"pass"},
+      "expected":{"eacCents":9600000,"budgetVarianceCents":-400000,"projectedMarginCents":2400000,"projectedMarginBps":2000,"state":"project-manager-review-required"}
+    },
+    {
+      "id":"one-cent-below-policy",
+      "input":{"budget":100000,"actual":40000,"remaining":56000.01,"revenue":120000,"minMarginBps":2000,"baselineEvidence":"pass","scopeEvidence":"pass"},
+      "expected":{"eacCents":9600001,"budgetVarianceCents":-399999,"projectedMarginCents":2399999,"projectedMarginBps":2000,"state":"sponsor-review-required"}
+    },
+    {
+      "id":"baseline-unknown",
+      "input":{"budget":100000,"actual":40000,"remaining":50000,"revenue":120000,"minMarginBps":2000,"baselineEvidence":"unknown","scopeEvidence":"pass"},
+      "expected":{"eacCents":9000000,"budgetVarianceCents":-1000000,"projectedMarginCents":3000000,"projectedMarginBps":2500,"state":"evidence-incomplete"}
+    },
+    {
+      "id":"zero-revenue-denominator",
+      "input":{"budget":100000,"actual":0,"remaining":0,"revenue":0,"minMarginBps":2000,"baselineEvidence":"pass","scopeEvidence":"pass"},
+      "expected":{"eacCents":0,"budgetVarianceCents":-10000000,"projectedMarginCents":0,"projectedMarginBps":null,"state":"revenue-review-required"}
+    }
+  ]
+}

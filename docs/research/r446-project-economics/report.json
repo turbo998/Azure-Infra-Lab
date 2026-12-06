@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "round": "R446",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Single-project included-cost economics, not native Dynamics forecasting, accounting recognition, budget approval or staffing decisions",
+  "cases": [
+    {
+      "id": "within-baseline",
+      "input": {
+        "budget": 100000,
+        "actual": 40000,
+        "remaining": 50000,
+        "revenue": 120000,
+        "minMarginBps": 2000,
+        "baselineEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 9000000,
+        "budgetVarianceCents": -1000000,
+        "projectedMarginCents": 3000000,
+        "projectedMarginBps": 2500,
+        "state": "project-manager-review-required"
+      },
+      "actual": {
+        "eacCents": 9000000,
+        "budgetVarianceCents": -1000000,
+        "projectedMarginCents": 3000000,
+        "projectedMarginBps": 2500,
+        "state": "project-manager-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "overrun-and-margin",
+      "input": {
+        "budget": 100000,
+        "actual": 40000,
+        "remaining": 70000,
+        "revenue": 120000,
+        "minMarginBps": 2000,
+        "baselineEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 11000000,
+        "budgetVarianceCents": 1000000,
+        "projectedMarginCents": 1000000,
+        "projectedMarginBps": 833,
+        "state": "sponsor-review-required"
+      },
+      "actual": {
+        "eacCents": 11000000,
+        "budgetVarianceCents": 1000000,
+        "projectedMarginCents": 1000000,
+        "projectedMarginBps": 833,
+        "state": "sponsor-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "exact-margin-policy",
+      "input": {
+        "budget": 100000,
+        "actual": 40000,
+        "remaining": 56000,
+        "revenue": 120000,
+        "minMarginBps": 2000,
+        "baselineEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 9600000,
+        "budgetVarianceCents": -400000,
+        "projectedMarginCents": 2400000,
+        "projectedMarginBps": 2000,
+        "state": "project-manager-review-required"
+      },
+      "actual": {
+        "eacCents": 9600000,
+        "budgetVarianceCents": -400000,
+        "projectedMarginCents": 2400000,
+        "projectedMarginBps": 2000,
+        "state": "project-manager-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "one-cent-below-policy",
+      "input": {
+        "budget": 100000,
+        "actual": 40000,
+        "remaining": 56000.01,
+        "revenue": 120000,
+        "minMarginBps": 2000,
+        "baselineEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 9600001,
+        "budgetVarianceCents": -399999,
+        "projectedMarginCents": 2399999,
+        "projectedMarginBps": 2000,
+        "state": "sponsor-review-required"
+      },
+      "actual": {
+        "eacCents": 9600001,
+        "budgetVarianceCents": -399999,
+        "projectedMarginCents": 2399999,
+        "projectedMarginBps": 2000,
+        "state": "sponsor-review-required"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "baseline-unknown",
+      "input": {
+        "budget": 100000,
+        "actual": 40000,
+        "remaining": 50000,
+        "revenue": 120000,
+        "minMarginBps": 2000,
+        "baselineEvidence": "unknown",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 9000000,
+        "budgetVarianceCents": -1000000,
+        "projectedMarginCents": 3000000,
+        "projectedMarginBps": 2500,
+        "state": "evidence-incomplete"
+      },
+      "actual": {
+        "eacCents": 9000000,
+        "budgetVarianceCents": -1000000,
+        "projectedMarginCents": 3000000,
+        "projectedMarginBps": 2500,
+        "state": "evidence-incomplete"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "zero-revenue-denominator",
+      "input": {
+        "budget": 100000,
+        "actual": 0,
+        "remaining": 0,
+        "revenue": 0,
+        "minMarginBps": 2000,
+        "baselineEvidence": "pass",
+        "scopeEvidence": "pass"
+      },
+      "expected": {
+        "eacCents": 0,
+        "budgetVarianceCents": -10000000,
+        "projectedMarginCents": 0,
+        "projectedMarginBps": null,
+        "state": "revenue-review-required"
+      },
+      "actual": {
+        "eacCents": 0,
+        "budgetVarianceCents": -10000000,
+        "projectedMarginCents": 0,
+        "projectedMarginBps": null,
+        "state": "revenue-review-required"
+      },
+      "status": "pass"
+    }
+  ],
+  "platforms": [
+    "Microsoft Fabric",
+    "Azure Databricks",
+    "Snowflake",
+    "AWS composition",
+    "GCP composition"
+  ],
+  "cloud_latency_ms": null,
+  "sync_freshness_p95_ms": null,
+  "vendor_price_usd": null,
+  "source_access_date": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dynamics365/project-operations/budget/project-budget-management-overview-res-non-stocked",
+      "coverage": "Full fetch; ERP-integrated resource-nonstocked budget/actual/forecast workflow"
+    },
+    {
+      "url": "https://learn.microsoft.com/dynamics365/project-operations/budget/cost-and-sales-budget-management",
+      "coverage": "Full fetch; approved source budgets and finance forecast transfer"
+    },
+    {
+      "url": "https://learn.microsoft.com/power-apps/maker/data-platform/fabric-link-to-data-platform",
+      "coverage": "Full fetch; current prerequisites, cross-region support, sync modes, permissions and recovery"
+    },
+    {
+      "url": "../r445-bi-distribution/selection-faq.en.md",
+      "coverage": "Cross-platform serving/BI cost sources; Azure connector availability and cloud measurements remain unverified"
+    }
+  ]
+}
