@@ -84,7 +84,7 @@ function rawCommit(payload,utc,message) {
   };
   return Buffer.from(`tree ${payload.tree}\n${payload.parents.map(p=>'parent '+p+'\n').join('')}author ${person(payload.author)}\ncommitter ${person(payload.committer)}\n\n${message}`);
 }
-function materializeCommit(actual,payload) {
+function materializeCommit(actual,payload,persist=false,artifactDirectory) {
   assert.equal(actual.tree.sha,payload.tree);assert.deepEqual(actual.parents.map(p=>p.sha),payload.parents);
   for(const kind of ['author','committer'])for(const field of ['name','email'])assert.equal(actual[kind][field],payload[kind][field]);
   for(const kind of ['author','committer'])assert.equal(Date.parse(actual[kind].date),Date.parse(payload[kind].date));
@@ -93,7 +93,15 @@ function materializeCommit(actual,payload) {
   const messages=new Set([payload.message,actual.message,actual.message.replace(/\n+$/,'')+'\n',payload.message+'\n']);
   for(const utc of [false,true])for(const message of messages) {
     const raw=rawCommit(payload,utc,message);
-    if(hash('commit',raw)===actual.sha){assert.equal(git(['hash-object','-t','commit','-w','--stdin'],raw).toString().trim(),actual.sha);return actual.sha;}
+    if(hash('commit',raw)===actual.sha) {
+      assert.equal(git(['hash-object','-t','commit','--stdin'],raw).toString().trim(),actual.sha);
+      if(persist) {
+        for(const object of [payload.tree,...payload.parents])git(['cat-file','-e',object]);
+        assert.equal(git(['hash-object','-t','commit','-w','--stdin'],raw).toString().trim(),actual.sha);
+      }
+      if(artifactDirectory){fs.mkdirSync(artifactDirectory,{recursive:true});fs.writeFileSync(path.join(artifactDirectory,actual.sha+'.git-commit'),raw);}
+      return actual.sha;
+    }
   }
   throw new Error('Cannot reconstruct the returned commit; no reference will be changed');
 }
@@ -103,6 +111,7 @@ function publish(directory) {
   assert.equal(git(['rev-parse','HEAD']).toString().trim(),plan.source.head,'Source changed after preparation');
   assert.equal(git(['status','--porcelain']).toString().trim(),'','Source worktree must remain clean');
   const journalPath=path.join(directoryPath,'night-publication-journal.json');
+  const commitArtifacts=path.join(directoryPath,'published-commit-artifacts');
   const journal=fs.existsSync(journalPath)?JSON.parse(fs.readFileSync(journalPath,'utf8')):{operations:[],results:[]};
   const save=()=>fs.writeFileSync(journalPath,JSON.stringify(journal,null,2)+'\n');
   function api(repo,endpoint,method='GET',payload) {
@@ -139,7 +148,7 @@ function publish(directory) {
       if(group[0].path===''){assert.equal(group.length,1);const u=group[0];if(u.content===null){if(index>=0)entries.splice(index,1);}else {const entry={path:name,mode:u.mode,type:'blob',sha:blob(Buffer.from(u.content))};if(index>=0)entries[index]=entry;else entries.push(entry);}}
       else {assert.ok(!old||old.type==='tree');const entry={path:name,mode:'040000',type:'tree',sha:expectedTree(repo,old?.sha||null,group)};if(index>=0)entries[index]=entry;else entries.push(entry);}
     }
-    const bytes=treeBytes(entries),sha=hash('tree',bytes);assert.equal(git(['hash-object','-t','tree','-w','--stdin'],bytes).toString().trim(),sha);return sha;
+    const bytes=treeBytes(entries),sha=hash('tree',bytes);assert.equal(git(['hash-object','-t','tree','--stdin'],bytes).toString().trim(),sha);return sha;
   }
   function snapshot(repo,baseTree,updates,parents,message,actor) {
     const expected=expectedTree(repo,baseTree,updates);
@@ -147,7 +156,7 @@ function publish(directory) {
     assert.equal(response.sha,expected,'Created tree differs from the independently composed baseline overlay');
     const date=new Date(Math.floor(Date.now()/1000)*1000).toISOString().replace('.000Z','Z'),identity={name:actor.name,email:actor.email,date};
     const payload={tree:expected,parents,message,author:identity,committer:identity};
-    const result=api(repo,'git/commits','POST',payload);materializeCommit(result,payload);return {head:result.sha,tree:expected};
+    const result=api(repo,'git/commits','POST',payload);materializeCommit(result,payload,false,commitArtifacts);return {head:result.sha,tree:expected};
   }
   function updateRef(repo,base,head) {
     assert.equal(api(repo,'git/ref/heads/main').object.sha,base,'Concurrent main changed before publication; no overwrite');
@@ -174,7 +183,7 @@ function publish(directory) {
       const created=api(p.repo,'git/trees','POST',{base_tree:parentTree,tree:c.changes});
       assert.equal(created.sha,c.payload.tree,'Source-version tree mismatch');
       const payload={...c.payload,parents:[parent]},actual=api(p.repo,'git/commits','POST',payload);
-      materializeCommit(actual,payload);
+      materializeCommit(actual,payload,true,commitArtifacts);
       if(actual.sha!==c.original_sha)mapped++;
       mappings.push({local:c.original_sha,remote:actual.sha});parent=actual.sha;parentTree=created.sha;
     }
@@ -205,7 +214,9 @@ function publish(directory) {
     const confirmed=api(p.repo,'git/commits/'+result.head);assert.equal(confirmed.tree.sha,result.tree);
     record.status='published';save();
     const tracking=git(['rev-parse','refs/remotes/origin/main']).toString().trim();
-    if(tracking===p.base_sha)git(['update-ref','refs/remotes/origin/main',result.head,tracking]);
+    const localCommit=cp.spawnSync('git',['cat-file','-e',result.head+'^{commit}'],{cwd:root,stdio:'ignore'}).status===0;
+    if(tracking===p.base_sha&&localCommit)git(['update-ref','refs/remotes/origin/main',result.head,tracking]);
+    else if(!localCommit){record.tracking_warning='Verified remote merge graph is not locally complete; tracking ref left untouched';save();}
     else if(tracking!==result.head){record.tracking_warning='Local tracking ref changed concurrently; left untouched';save();}
     return record;
   }
@@ -259,4 +270,4 @@ if(require.main===module) {
   if(!['prepare','publish'].includes(operation)||!directory)throw new Error('Usage: node publish-night.cjs prepare|publish <session files directory>');
   console.log(JSON.stringify(operation==='prepare'?prepare(directory):publish(directory)));
 }
-module.exports={assertWindow,treeBytes,mergeNavigation,rawCommit,prepare,publish};
+module.exports={assertWindow,treeBytes,mergeNavigation,rawCommit,materializeCommit,prepare,publish};
