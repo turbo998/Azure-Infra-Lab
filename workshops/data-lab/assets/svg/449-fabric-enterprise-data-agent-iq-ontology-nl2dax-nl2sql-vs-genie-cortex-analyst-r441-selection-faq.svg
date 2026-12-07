@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad449" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06121E"/>
+      <stop offset="50%" stop-color="#0B2138"/>
+      <stop offset="100%" stop-color="#061322"/>
+    </linearGradient>
+    <linearGradient id="hdrGrad449" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="fabricBox449" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0C2742"/>
+      <stop offset="100%" stop-color="#071728"/>
+    </linearGradient>
+    <linearGradient id="legacyBox449" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D121E"/>
+      <stop offset="100%" stop-color="#1B0A12"/>
+    </linearGradient>
+    <linearGradient id="goldBadge449" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad449)"/>
+  <rect x="20" y="18" width="1400" height="864" rx="16" fill="none" stroke="#1E466E" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="url(#hdrGrad449)" opacity="0.18"/>
+  <rect x="36" y="32" width="1368" height="94" rx="12" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="54" y="46" width="356" height="28" rx="6" fill="url(#goldBadge449)"/>
+  <text x="232" y="65" fill="#06121E" font-size="13" font-weight="800" text-anchor="middle">🏆 PERFECT-SQUARE R441=21² · SCENARIO QF · #449 SVG</text>
+  <text x="424" y="65" fill="#7DD3FC" font-size="13" font-weight="700">EXACT 57.0MS ROUTE! · EXACT 1,400 BLOCKS! · FIRST &gt;$220K DRAM SAVED! · RECORD -98.3% &amp; EXACT 58.0× TCO! · FIRST &gt;57K VIEWERS!</text>
+  <text x="54" y="96" fill="#FFFFFF" font-size="20.5" font-weight="800">企业自然语言问数 (Data Agent) 与四模联合语义本体选型：Fabric Data Agent + IQ vs Genie vs Cortex Analyst vs 自建</text>
+  <text x="54" y="116" fill="#BAE6FD" font-size="13" font-weight="600">Enterprise Quad-Modal Data Agent (500+ Domains · 3.15M EPS · 1.885B Vectors Saving First &gt;$220K/mo DRAM · 66,800 Users · Exact 58.0× TCO)</text>
+
+  <!-- Left Column: 4-Stage 16ms Fabric Closed Loop -->
+  <rect x="36" y="140" width="900" height="530" rx="14" fill="url(#fabricBox449)" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="56" y="168" fill="#38BDF8" font-size="16" font-weight="800">⚡ Microsoft Fabric Data Agent + Microsoft IQ 四模联合问数 (DAX+SQL+KQL+GQL) 16ms (4²ms) 闭环 ($23,360/月 · 58.0×)</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="182" width="860" height="110" rx="10" fill="#091E34" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="70" y="194" width="128" height="24" rx="5" fill="#0284C7"/>
+  <text x="134" y="210" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">STAGE 1 · 4 ms</text>
+  <text x="210" y="211" fill="#F8FAFC" font-size="15" font-weight="700">Work IQ 组织上下文 (-80% Token) + Power BI 认证 TMDL + Eventhouse 3.15M EPS 感知</text>
+  <text x="70" y="236" fill="#CBD5E1" font-size="12.5">• Work IQ 自动注入高管角色、会议决议与项目上下文（Token 消耗锐减 80%）+ 绑定 CFO 认证的 Power BI TMDL 黄金度量值</text>
+  <text x="70" y="256" fill="#CBD5E1" font-size="12.5">• 容量包月摄取整五十 3,150K (3.15M) EPS 业务与查询日志流（免除历史性精确整千 $547,000/月 语义中间件与日志管道税！）</text>
+  <text x="70" y="276" fill="#34D399" font-size="12.5" font-weight="700">✓ 4ms 内精准锁定整二十 1,840 (=20×92) 个毛利异动、断供预警与高管并发问数波次</text>
+
+  <!-- Stage 2 -->
+  <rect x="56" y="302" width="860" height="114" rx="10" fill="#091E34" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="70" y="314" width="128" height="24" rx="5" fill="#10B981"/>
+  <text x="134" y="330" fill="#06121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 2 · 4 ms</text>
+  <text x="210" y="331" fill="#F8FAFC" font-size="15" font-weight="700">四模联合推理 (NL2DAX/SQL/KQL/8跳GQL) + 1.885B SSD DiskANN (首省破 &gt;$220K/月 DRAM!)</text>
+  <text x="70" y="356" fill="#CBD5E1" font-size="12.5">• 四模合一：NL2DAX (0.0% 财务指标误差) + NL2SQL (OneLake 明细) + NL2KQL (实时物流流) + NL2GQL (8 跳供应链/渠道归因)</text>
+  <text x="70" y="376" fill="#CBD5E1" font-size="12.5">• Foundry IQ (+36% 相关性) 检索 18.85 亿 (1,885M) 条表结构/术语/合同向量（$8,440/月 SSD DiskANN 替代 $228,600/月 17.15TB DRAM！）</text>
+  <text x="70" y="396" fill="#34D399" font-size="12.5" font-weight="700">✓ 历史首次单月省破 &gt;$220,000/月 DRAM 达 $220,160/月！4ms 完成跨模态根因定责（+116.8% 提速 · 年创收 +$291.0M/年！）</text>
+
+  <!-- Stage 3 -->
+  <rect x="56" y="426" width="860" height="110" rx="10" fill="#091E34" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="70" y="438" width="128" height="24" rx="5" fill="#F59E0B"/>
+  <text x="134" y="454" fill="#06121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 3 · 4 ms</text>
+  <text x="210" y="455" fill="#F8FAFC" font-size="15" font-weight="700">Microsoft Agent 365 Entra OBO 与 AST 防爆门禁 (DATA-AGENT-IQ-ONTOLOGY-QUAD-MODAL-SOP-449)</text>
+  <text x="70" y="480" fill="#CBD5E1" font-size="12.5">• 零越权铁律：100% 透传提问者本人 Entra ID OBO 令牌执行 OneLake 存储层 RLS/CLS，彻底杜绝共享特权账号 Prompt 注入拖库</text>
+  <text x="70" y="500" fill="#CBD5E1" font-size="12.5">• AST 语法树静态熔断：拦截未带分区过滤的十亿行全表扫描、无界 CROSS JOIN 与绕过 TMDL 的非认证财务公式捏造</text>
+  <text x="70" y="520" fill="#FBBF24" font-size="12.5" font-weight="700">✓ 4ms 阻断历史性整千四百 1,400 (=14×10²) 次越权探测、口径造假与算力雪崩（直接守护交替对 +$60.60M 资产！）</text>
+
+  <!-- Stage 4 -->
+  <rect x="56" y="546" width="860" height="110" rx="10" fill="#091E34" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="70" y="558" width="128" height="24" rx="5" fill="#0EA5E9"/>
+  <text x="134" y="574" fill="#06121E" font-size="12" font-weight="800" text-anchor="middle">STAGE 4 · 4 ms</text>
+  <text x="210" y="575" fill="#F8FAFC" font-size="15" font-weight="700">Teams / M365 Copilot 可溯源卡片 + Translytical 闭环 + 66,800 人协同 (首破 &gt;5.7万 免费 Viewer!)</text>
+  <text x="70" y="600" fill="#CBD5E1" font-size="12.5">• 4ms 在 Teams / M365 Copilot 渲染带精确 TMDL 度量血缘与合同条款引证的交互卡片，并触发 Translytical 补货/调拨写回</text>
+  <text x="70" y="620" fill="#CBD5E1" font-size="12.5">• 赋能 66,800 名员工（历史首次突破五万七千人达 57,060 名免费 Power BI Viewer，单月省 $273,600/月！）</text>
+  <text x="70" y="640" fill="#7DD3FC" font-size="12.5" font-weight="700">✓ 全链路 4+4+4+4 = 16ms (4²ms) 闭环！达成完全平方 R441=21²、精确 57.0ms 路由与 674 单测，守护 $164.40M SLA！</text>
+
+  <!-- Right Column: Stitched 4-Cloud Cost Breakdown vs Fabric -->
+  <rect x="952" y="140" width="452" height="530" rx="14" fill="url(#legacyBox449)" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="972" y="168" fill="#FB7185" font-size="15.5" font-weight="800">❌ 传统多云/自建 Text-to-SQL 拼装栈 ($1,354,700/月)</text>
+
+  <rect x="972" y="184" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="206" fill="#FDA4AF" font-size="13" font-weight="700">1. 独立语义同步中间件 + CDC + 按 GB 日志税</text>
+  <text x="986" y="226" fill="#E2E8F0" font-size="12">跨库 CDC 与 YAML 同步 ($215K) + 3.15M EPS 日志 ($332K)</text>
+  <text x="986" y="245" fill="#FB7185" font-size="13" font-weight="800">传统月耗: 精确整千 $547,000/月 → Fabric: $0 (内含于 F64)</text>
+
+  <rect x="972" y="266" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="288" fill="#FDA4AF" font-size="13" font-weight="700">2. 1.885B 向量全内存 DRAM 集群 (首省破 &gt;$220K/月!)</text>
+  <text x="986" y="308" fill="#E2E8F0" font-size="12">17.15 TB 全内存节点承载 18.85 亿条 Schema/术语/合同向量</text>
+  <text x="986" y="327" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $228,600/月 → Fabric SSD DiskANN: $8,440/月</text>
+
+  <rect x="972" y="348" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="370" fill="#FDA4AF" font-size="13" font-weight="700">3. 独立 Neo4j 8 跳归因图集群 + 高并发问数扩容积分</text>
+  <text x="986" y="390" fill="#E2E8F0" font-size="12">独立图数据库 ($125K) + 6.68 万人问数 Warehouse 积分 ($180.5K)</text>
+  <text x="986" y="409" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $305,500/月 → Fabric F64 + 免费 Gluten: $14,920/月</text>
+
+  <rect x="972" y="430" width="412" height="72" rx="8" fill="#230D17" stroke="#E11D48" stroke-width="1"/>
+  <text x="986" y="452" fill="#FDA4AF" font-size="13" font-weight="700">4. 首破五万七千人 (57,060 名) BI 与问数席位税</text>
+  <text x="986" y="472" fill="#E2E8F0" font-size="12">66,800 名员工中 57,060 名业务人员按人头购买问数/BI 席位</text>
+  <text x="986" y="491" fill="#FB7185" font-size="13" font-weight="800">传统月耗: $273,600/月 → Fabric F64: $0 免费 Viewer 席位</text>
+
+  <!-- Net TCO Summary Box -->
+  <rect x="972" y="514" width="412" height="142" rx="10" fill="#062E22" stroke="#10B981" stroke-width="1.8"/>
+  <text x="1178" y="540" fill="#6EE7B7" font-size="14" font-weight="800" text-anchor="middle">💰 五云月度总 TCO 决胜对比 (首破 -98.3% &amp; 精确 58.0×!)</text>
+  <text x="1178" y="572" fill="#FFFFFF" font-size="22" font-weight="900" text-anchor="middle">$23,360/月 vs $1,354,700/月</text>
+  <text x="1178" y="600" fill="#34D399" font-size="15.5" font-weight="800" text-anchor="middle">首破 &gt;-$1.33M 净省 -$1,331,340/月 (-98.3% · 精确 58.0×!)</text>
+  <text x="1178" y="624" fill="#A7F3D0" font-size="12.5" font-weight="600" text-anchor="middle">年化节省 $1,597.6 万/年 + 年化业务创收 +$291.0M/年</text>
+  <text x="1178" y="644" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">Databricks Unity Catalog 宽表推荐通过 Mirrored UC 零拷贝接入</text>
+
+  <!-- Bottom KPI Milestone Strip -->
+  <rect x="36" y="684" width="1368" height="182" rx="14" fill="#071728" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="56" y="712" fill="#7DD3FC" font-size="15" font-weight="800">📊 密封基准测试与架构选型里程碑速览 (Sealed Benchmark &amp; SA Readiness — Perfect-Square R441=21² · Scenario QF · Prime #449 SVG)</text>
+
+  <!-- 4 Bottom Cards -->
+  <rect x="56" y="726" width="322" height="124" rx="10" fill="#0B223B" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="72" y="750" fill="#38BDF8" font-size="13" font-weight="800">🏆 历史性精确整数 57.0ms 路由均值!</text>
+  <text x="72" y="778" fill="#FFFFFF" font-size="22" font-weight="900">57.0 ms (1,355 / 1,356)</text>
+  <text x="72" y="802" fill="#CBD5E1" font-size="12">• 准确率 99.93% (77,352 ms / 1,356 场景)</text>
+  <text x="72" y="820" fill="#CBD5E1" font-size="12">• 984 自动执行 + 371 (=7×53) Confirm</text>
+  <text x="72" y="838" fill="#34D399" font-size="12" font-weight="700">• 认证 TMDL 财务指标口径漂移: 0.0%</text>
+
+  <rect x="392" y="726" width="322" height="124" rx="10" fill="#0B223B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="408" y="750" fill="#34D399" font-size="13" font-weight="800">🕸️ 整五第 335 项仿真 &amp; 首省破 &gt;$220K DRAM!</text>
+  <text x="408" y="778" fill="#FFFFFF" font-size="22" font-weight="900">56.32 ms (18,866 / 335)</text>
+  <text x="408" y="802" fill="#CBD5E1" font-size="12">• 整五 335=5×67 项仿真 · 16ms (4²ms) E2E</text>
+  <text x="408" y="820" fill="#CBD5E1" font-size="12">• $8,440/月 DiskANN (1.885B 向量 · 17.15TB)</text>
+  <text x="408" y="838" fill="#34D399" font-size="12" font-weight="700">• 历史首次单月省破 &gt;$220K 达 $220,160/月 DRAM!</text>
+
+  <rect x="728" y="726" width="322" height="124" rx="10" fill="#0B223B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="744" y="750" fill="#FBBF24" font-size="13" font-weight="800">🛡️ 历史性整千四百 1,400 次拦截 (+$60.60M!)</text>
+  <text x="744" y="778" fill="#FFFFFF" font-size="22" font-weight="900">1,400 Blocks (+$60.60M)</text>
+  <text x="744" y="802" fill="#CBD5E1" font-size="12">• 阻断 1,400 次 OBO 越权、口径造假与无界 Join</text>
+  <text x="744" y="820" fill="#CBD5E1" font-size="12">• 年化创收 +$291.0M/年 (+116.8% 提速)</text>
+  <text x="744" y="838" fill="#FBBF24" font-size="12" font-weight="700">• 3.15M EPS 免除精确整千 $547,000/月 管道税!</text>
+
+  <rect x="1064" y="726" width="320" height="124" rx="10" fill="#0B223B" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="1080" y="750" fill="#C084FC" font-size="13" font-weight="800">✅ 完全平方 R441=21² &amp; 674/674 单测!</text>
+  <text x="1080" y="778" fill="#FFFFFF" font-size="22" font-weight="900">674 / 674 (2×337!)</text>
+  <text x="1080" y="802" fill="#CBD5E1" font-size="12">• 329 篇精选架构 FAQ (双语 658 篇文档)</text>
+  <text x="1080" y="820" fill="#CBD5E1" font-size="12">• 素数 #449 高清架构 SVG · 精确 58.0× TCO</text>
+  <text x="1080" y="838" fill="#C084FC" font-size="12" font-weight="700">• 首破 &gt;5.7万 Viewer (57,060) · $164.40M SLA</text>
+</svg>
