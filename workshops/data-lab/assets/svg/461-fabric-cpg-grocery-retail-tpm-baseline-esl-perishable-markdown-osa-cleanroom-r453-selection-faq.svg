@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg461" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F292A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent461" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardFabric461" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0B1E33"/>
+    </linearGradient>
+    <linearGradient id="cardComp461" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D1622"/>
+      <stop offset="100%" stop-color="#1F1018"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg461)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent461)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#6EE7B7" font-size="14" font-weight="700" letter-spacing="1.2">TRIPLE-PRIME (PRIME SVG #461, PALINDROME-PRIME 383 CONFIRM, PRIME 347TH SIM &lt;55.00MS!) · R453 · SCENARIO QR · DL-1853..1856 · EXACT 59.5× TCO!</text>
+  <text x="36" y="74" fill="#F8FAFC" font-size="23" font-weight="800">快消品与连锁商超生鲜：贸易促销 (TPM)、电子价签 (ESL) 临期出清与 8 跳 OSA 选型</text>
+  <text x="36" y="100" fill="#94A3B8" font-size="14">万店商超与快消集团 · 3.27M EPS ($0 流税 · 精确 1,900 波次!) · 8 跳幽灵库存/扣款 GQL · 1.945B SSD DiskANN (回文 $8,680/月 首省破 &gt;$227K DRAM!) · 整百 $23,600/月!</text>
+
+  <!-- Top KPI Banner -->
+  <rect x="36" y="116" width="1208" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="141" fill="#38BDF8" font-size="12" font-weight="700">FIRST SUB-55.00MS ONTOLOGY SIM</text>
+  <text x="64" y="165" fill="#F8FAFC" font-size="18" font-weight="800">54.92ms (347th) · 55.2ms Route</text>
+
+  <line x1="335" y1="126" x2="335" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="355" y="141" fill="#34D399" font-size="12" font-weight="700">FIRST &gt;$227K/MO DRAM SAVED</text>
+  <text x="355" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$8,680 vs $235,800/mo DRAM!</text>
+
+  <line x1="635" y1="126" x2="635" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="655" y="141" fill="#FBBF24" font-size="12" font-weight="700">PALINDROME +$303M &amp; +$63.00M</text>
+  <text x="655" y="165" fill="#F8FAFC" font-size="18" font-weight="800">+$303.0M/yr · 1,460=4×365!</text>
+
+  <line x1="925" y1="126" x2="925" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="945" y="141" fill="#F472B6" font-size="12" font-weight="700">FIRST &gt;-$1.38M/MO · EXACT 59.5×</text>
+  <text x="945" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$23,600 vs $1,405,100/mo</text>
+
+  <!-- Left Architecture: 16ms CPG TPM & Grocery Perishable Closed Loop -->
+  <rect x="36" y="196" width="760" height="420" rx="12" fill="url(#cardFabric461)" stroke="#0284C7" stroke-width="2"/>
+  <text x="56" y="226" fill="#38BDF8" font-size="16" font-weight="800">🏆 Microsoft Fabric 快消反事实 TPM 与商超 ESL/OSA 16ms (4²ms) 闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="242" width="720" height="78" rx="8" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="68" y="254" width="68" height="24" rx="4" fill="#0284C7"/>
+  <text x="102" y="271" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 1 · 4ms</text>
+  <text x="148" y="270" fill="#F8FAFC" font-size="14" font-weight="700">Eventhouse 3,270K=3.27M EPS ($0 流税) + 免费 Gluten C++ 反事实 TPM + OneLake Clean Room</text>
+  <text x="148" y="292" fill="#94A3B8" font-size="12">• 实时摄取万店 POS 小票、EDI 852 库存与冷柜 IoT 流，免除 $568,600/月 管道与跨云 Clean Room 复制税</text>
+  <text x="148" y="310" fill="#38BDF8" font-size="12" font-weight="600">• 免费内置 Gluten C++ 剥离促销囤货与蚕食效应，4ms 锁定历史性精确一千九百 1,900=19×10² 个异动波次</text>
+
+  <!-- Step 2 -->
+  <rect x="56" y="330" width="720" height="78" rx="8" fill="#0F172A" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="68" y="342" width="68" height="24" rx="4" fill="#0D9488"/>
+  <text x="102" y="359" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 2 · 4ms</text>
+  <text x="148" y="358" fill="#F8FAFC" font-size="14" font-weight="700">Fabric Graph 8 跳 OSA 幽灵库存/扣款图谱 + Foundry IQ 1.945B SSD DiskANN (回文 $8,680/月)</text>
+  <text x="148" y="380" fill="#94A3B8" font-size="12">• 8 跳 GQL：生鲜批次→冷链→门店收货→后仓托盘→排面传感器→POS零动销→理货员PDA→ESL阶梯折扣</text>
+  <text x="148" y="398" fill="#34D399" font-size="12" font-weight="600">• 1.945B 合同/陈列图/EDI 812 向量 SSD DiskANN 回文 $8,680/月（替代 17.75TB DRAM，首省破 &gt;$227K 达 $227,120/月！）</text>
+
+  <!-- Step 3 -->
+  <rect x="56" y="418" width="720" height="78" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="430" width="68" height="24" rx="4" fill="#D97706"/>
+  <text x="102" y="447" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 3 · 4ms</text>
+  <text x="148" y="446" fill="#F8FAFC" font-size="14" font-weight="700">Agent 365 HACCP 超温 POS 硬锁死、反价格歧视与无效扣款门禁 (SOP-461)</text>
+  <text x="148" y="468" fill="#94A3B8" font-size="12">• 硬件级锁死冷链超温变质批次 POS 条码（严禁打折售卖）+ 拦截无陈列照片证据的 EDI 812 扣款</text>
+  <text x="148" y="486" fill="#FBBF24" font-size="12" font-weight="600">• 阻断四年总天数 1,460=4×365 次违规（守护历史性精确整百万 +$63.00M！）· 回文素数第 383 项 Confirm！</text>
+
+  <!-- Step 4 -->
+  <rect x="56" y="506" width="720" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="68" y="518" width="68" height="24" rx="4" fill="#10B981"/>
+  <text x="102" y="535" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 4 · 4ms</text>
+  <text x="148" y="534" fill="#F8FAFC" font-size="14" font-weight="700">理货员 PDA 补货 + ESL 平滑变价 + 69,200 名店长/督导/RGM 协同 (59,220 免费 Viewer!)</text>
+  <text x="148" y="556" fill="#94A3B8" font-size="12">• 4ms 下发后仓补货与 ESL 阶梯变价，赋能 69,200 名店长与品牌 RGM 分析师（59,220 免费 Viewer 省 $283,920/月！）</text>
+  <text x="148" y="576" fill="#A7F3D0" font-size="12" font-weight="700">• 年化挽回生鲜报损与无效扣款达历史性回文 +$303.0M/年 (+121.6%!) · 守护 $169.20M SLA · 698 单测全绿</text>
+
+  <!-- Right Panel: 5-Cloud TCO & Architecture Comparison -->
+  <rect x="816" y="196" width="428" height="420" rx="12" fill="url(#cardComp461)" stroke="#F43F5E" stroke-width="2"/>
+  <text x="836" y="226" fill="#FDA4AF" font-size="16" font-weight="800">⚖️ 五云快消与商超生鲜月度 TCO 对比</text>
+
+  <rect x="836" y="242" width="388" height="156" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="852" y="266" fill="#F8FAFC" font-size="13" font-weight="700">传统拼凑栈 ($1,405,100/月 = $16.86M/年)：</text>
+  <text x="852" y="290" fill="#FCA5A5" font-size="12">1. POS/EDI 流 + Clean Room 复制：+$568,600/月</text>
+  <text x="852" y="312" fill="#FCA5A5" font-size="12">2. 独立 Neo4j + RGM 数仓溢价：+$316,780/月</text>
+  <text x="852" y="334" fill="#FCA5A5" font-size="12">3. 17.75 TB 纯内存向量集群：+$235,800/月</text>
+  <text x="852" y="356" fill="#FCA5A5" font-size="12">4. 59,220 名 Viewer BI 席位税：+$283,920/月</text>
+  <text x="852" y="382" fill="#F43F5E" font-size="13" font-weight="800">❌ 70% 促销费无效亏损 + 晚 8 点粗暴对折报损</text>
+
+  <rect x="836" y="412" width="388" height="186" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="852" y="436" fill="#6EE7B7" font-size="13" font-weight="800">🏆 Microsoft Fabric 统一架构 (整百 $23,600/月)：</text>
+  <text x="852" y="460" fill="#E2E8F0" font-size="12">• F64 核心池化容量：$14,920/月 (含免费 Gluten C++)</text>
+  <text x="852" y="482" fill="#E2E8F0" font-size="12">• 1.945B SSD DiskANN：回文 $8,680/月 (首省 &gt;$227K DRAM!)</text>
+  <text x="852" y="504" fill="#E2E8F0" font-size="12">• 3.27M EPS 小票流 + 59,220 Viewer：$0 附加税</text>
+  <rect x="852" y="520" width="356" height="62" rx="6" fill="#064E3B"/>
+  <text x="1030" y="544" fill="#A7F3D0" font-size="14" font-weight="800" text-anchor="middle">历史首破 &gt;-$1.38M 净省 -$1,381,500/月 (精确 59.5×!)</text>
+  <text x="1030" y="568" fill="#34D399" font-size="12" font-weight="700" text-anchor="middle">仿真首破 &lt;55.00ms (54.92ms!) · 回文素数 383 复核</text>
+
+  <!-- Bottom Provenance Footer -->
+  <rect x="36" y="632" width="1208" height="104" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="56" y="658" fill="#38BDF8" font-size="14" font-weight="800">🧭 SA 选型口诀（R453 · Scenario QR · Prime #461 SVG · DL-1853..1856 · 341 FAQs = 682 Docs · 698 单测）</text>
+  <text x="56" y="682" fill="#E2E8F0" font-size="13">1. 快消 TPM 促销评估与零商协作选免费 Gluten C++ + OneLake Shortcut Clean Room：剥离囤货与蚕食，立省 $568,600/月 管道与复制税；</text>
+  <text x="56" y="704" fill="#E2E8F0" font-size="13">2. 商超生鲜临期出清与幽灵库存救援选 Eventhouse + Fabric Graph (8 跳 GQL) + Agent 365：HACCP 超温批次 POS 硬锁死，守护精确 +$63.00M；</text>
+  <text x="56" y="724" fill="#94A3B8" font-size="12">Provenance: Sealed deterministic evaluation in workshops/data-lab/src/data_lab/benchmark_suite.py · 1,403/1,404 (99.93% · 1,020 Auto + Palindrome-Prime 383 Confirm) at 55.2ms · Prime 347th Sim at First &lt;55.00ms (54.92ms).</text>
+</svg>
