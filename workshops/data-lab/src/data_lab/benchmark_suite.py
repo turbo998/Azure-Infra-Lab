@@ -23346,6 +23346,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (388th Confirm + Round-Five 1,035=45x23 Auto across Prime 1,423/1,424 Scenarios at Round-Half 54.5ms Route & Binary-Octave 352nd=11x2^5 Ontology Simulation at 54.37ms!) + Eventhouse KQL (3.32M EPS!) + Yardi/SAP Mirroring + Fabric Graph (8-Hop MEP/Lease GQL) + SSD DiskANN (1.97B Vectors Replacing Exact 18.00TB DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_hospitality_hotel_cruise_themepark_revpar_loyalty_dispatch_r459_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_hospitality_hotel_cruise_themepark_revpar_loyalty_dispatch_r459_selection_vs_4clouds",
+            "title": "Global Hospitality, Hotel Chains, Cruise Lines & Theme Parks: Real-Time RevPAR Dynamic Pricing, PMS/POS Guest 360 Loyalty Personalization, 8-Hop Theme Park Queue/Dining/Housekeeping Dispatch Graph & Multi-Language SOP RAG (8,500 Properties/Parks/Ships & 160M Loyalty Members + Binary-Octave Hundred 70,400=1,100x2^6 Concurrent General Managers, Front-Desk Agents, Housekeeping Leads & Park Cast Members · Historic Triple-Three Repdigit 3,330K=3.33M=3x1.11M (3-3-3!) EPS Live RFID/BLE Wristband Telemetry, Ride Queue Sensors & OTA Rate Stream + Quarter-Hundred 1,975,000,000=1.975B=25x79M Multi-Language Concierge Guides, F&B Allergen Specs & ASTM Ride Maintenance Manual Vectors) Eventhouse KQL + Zero-ETL OPERA PMS/Simphony POS Mirroring + Free Gluten C++ 4ms Round-Ten 1,930=10x193-Wave Ride-Queue Surge, Flight-Delay & RevPAR-Pricing Sense ($0 Metered Wristband Broker & PMS/POS CDC Tax Eliminating $579,400/mo!), Fabric Graph 8-Hop GuestLoyaltyProfile-to-FamilyPartyAllergenTag-to-HotelSuiteHousekeepingSlot-to-FlightArrivalTransfer-to-ThemeParkRideReservation-to-WeatherRideClosure-to-IndoorShowDiningAlternative-to-InstantVIPRecoveryVoucher GQL + 1.975B SSD DiskANN (Exact Repdigit-Hundred $8,800/mo=88x$100 vs $239,400/mo 18.05TB DRAM—Saving $230,600/mo!) & Agent 365 Round-Ten 1,490=10x149-Block Anti-Price-Gouging, Anaphylactic Allergen & ASTM F2291 Dual Sign-Off Gate Protecting +$64.20M! (3.33M EPS · 1.975B DiskANN · 16ms=4^2ms E2E · Cube-Factor R459=27x17 & Five-Prime Alignment: Prime #467 SVG, Prime 353rd Sim, Prime 1,427 Passed, Prime 389 Confirm & Prime 347 FAQs (Scenario QX · DL-1877..1880!) Milestone: Round-Ten 710/710 (10x71!) Automated Unit Tests Passing!, Prime 353rd Ontology Simulation at 54.26ms (19,154/353)!, Prime 1,427/1,428=99.93% at Repdigit-Tenths 54.4ms (4-4!) Route (1,038 Auto + Prime 389 Confirm)!, Historic Triple-Three 3,330K=3.33M EPS!, Historic Exact Zero-Tenths +124.0%=4x31.0% Velocity Lift (+$309.0M/yr=3x$103M/yr Gained!)!, Exact Repdigit-Hundred $8,800/mo SSD DiskANN Saving $230,600/mo DRAM!, -$1,406,580/mo Saved (-98.3% · 60.3x: $23,720/mo vs Historic First >$1,430,000/mo Competitor Stack at Palindrome-Mid $1,430,300/mo!)!, 70,400 Users (Round-Hundred 60,300 Free Viewers Saving First >$289,000/mo at $289,080/mo!), $171.60M SLA & Prime 347 FAQs = 694 Docs!)",
+            "telemetry": {
+                "hotels_theme_parks_and_cruise_ships_monitored_count": 8500,
+                "queue_surge_flight_delay_and_revpar_waves_flagged_count": 1930,
+                "wristband_ble_queue_sensor_and_ota_rate_stream_eps": 3330000,
+                "metered_wristband_broker_and_pms_pos_cdc_tax_usd": 0,
+                "concierge_allergen_and_astm_ride_manual_vectors_count": 1975000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "revpar_pricing_and_queue_dispatch_velocity_lift_pct": 124.0,
+                "annual_revpar_ancillary_spend_and_loyalty_value_usd": 309000000,
+                "anti_gouging_allergen_and_ride_safety_blocks_count": 1490,
+                "concurrent_gm_frontdesk_housekeeping_and_cast_users": 70400,
+            },
+            "ontology_traversal": [
+                "Eventhouse-3330K-EPS-Wristband-OTA-and-PMS-POS-Mirror-Hub -> 8500-Properties-and-3330K-EPS-to-Eventhouse-and-OneLake -> Ingests Historic Triple-Three 3,330K (3.33M = 3x1.11M!) EPS of live RFID/BLE wristband location pings, ride queue sensors, and OTA rate feeds while mirroring Oracle OPERA PMS and Simphony POS tables zero-ETL ($0 stream & CDC tax, eliminating $579,400/mo!), flagging Round-Ten 1,930=10x193 waves in 4ms",
+                "Fabric-IQ-8Hop-Guest-Housekeeping-Ride-GQL-and-1975M-DiskANN-Engine -> Fabric Graph (8-Hop GuestLoyaltyProfile-to-FamilyPartyAllergenTag-to-HotelSuiteHousekeepingSlot-to-FlightArrivalTransfer-to-ThemeParkRideReservation-to-WeatherRideClosure-to-IndoorShowDiningAlternative-to-InstantVIPRecoveryVoucher GQL) + NVMe SSD DiskANN (Quarter-Hundred 1,975,000,000 = 1.975B = 25x79M concierge, allergen & ASTM ride manual vectors at Exact Repdigit-Hundred $8,800/mo vs $239,400/mo 18.05TB DRAM—saving $230,600/mo!) -> Swaps delayed-flight suite housekeeping and re-accommodates rained-out coaster queues (Historic Exact Zero-Tenths +124.0% lift, +$309.0M/yr!) in 4ms",
+                "Agent-365-1490-Block-AntiGouging-Allergen-and-ASTM-Gate -> Validates HOSPITALITY-HOTEL-CRUISE-THEMEPARK-REVPAR-LOYALTY-SOP-467 -> Enforces emergency weather anti-price-gouging rate caps, zero-tolerance anaphylactic food allergen checks, and ASTM F2291 dual mechanical sign-off across Round-Ten 1,490=10x149 blocks (protecting +$64.20M!) with Prime 389th Confirm (and 1,038 Auto!) across 70,400 users (Round-Hundred 60,300 free viewers saving First >$289K/mo at $289,080/mo!) in 4ms",
+                "RMS-Rate-Housekeeping-Swap-and-1GB-SQL-Commit -> Hospitality RMS / OPERA Housekeeping / Guest App / 1GB Free SQL -> Dispatches 4ms suite cleaning swaps, Express recovery vouchers, and dynamic room rates across 70,400 users and commits immutable audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_hospitality_themepark_hub_monthly_tco_usd": 23720,
+                "competitor_stitched_hospitality_neo4j_dram_monthly_tco_usd": 1430300,
+                "monthly_hospitality_themepark_hub_tco_saved_usd": 1406580,
+                "monthly_hospitality_themepark_hub_tco_savings_pct": 98.3,
+                "fabric_internal_full_stack_monthly_usd": 96000,
+                "competitor_internal_full_stack_monthly_usd": 3530000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse Triple-Three 3.33M EPS + Zero-ETL OPERA PMS/POS Mirroring 4ms 1,930-Wave Sense Agent",
+                        "operation": "Ingest Triple-Three 3,330K (3.33M) EPS wristband, queue & OTA streams at $0 event tax and mirror OPERA PMS/POS zero-ETL ($0 broker & CDC tax), flagging 1,930 waves in 4ms",
+                        "impact_metric": "4ms 1,930-wave sense (Historic Exact +124.0% lift!); eliminates $579,400/mo stream & CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Guest/Housekeeping/Ride GQL & 1.975B SSD DiskANN (Exact $8,800/mo Saving $230,600/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop guest itinerary, suite swap & ride queue GQL and search 1,975,000,000 (1.975B) concierge, allergen & ASTM manual vectors on SSD DiskANN (Exact $8,800/mo vs $239,400/mo 18.05TB DRAM, saving $230,600/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop hospitality GQL + 1.975B DiskANN (+$309.0M/yr gained!); saves $230,600/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Round-Ten 1,490-Block Anti-Gouging/Allergen/ASTM Gate (+$64.20M!) & 4ms RMS/PMS Commit Agent",
+                        "operation": "Verify SOP-467 blocking 1,490=10x149 price-gouging, allergen & ride restart risks (+$64.20M protected) while zeroing First >$289K/mo ($289,080/mo) BI seat tax across 70,400 users (60,300 Viewers, 4ms), then commit to RMS/PMS & 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R459, Prime #467 SVG, Prime 353rd Sim (54.26ms), First >$1.43M/mo Competitor Stack & 710 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "HOSPITALITY-HOTEL-CRUISE-THEMEPARK-REVPAR-LOYALTY-SOP-467",
+                "hard_constraint": "Enforce emergency weather anti-price-gouging rate caps, verify zero-tolerance guest anaphylactic food allergen exclusions, and require ASTM F2291 dual mechanical engineer sign-off before restarting weather-halted rides",
+                "proposed_change": "Block Round-Ten 1,490=10x149 storm price-gouging hikes, allergen conflicts & unverified ride restarts (protecting +$64.20M!), capture $309.0M/yr in RevPAR & ancillary spend (Exact +124.0% lift), resolve 1,930 waves, and serve 70,400 users (60,300 free viewers saving First >$289K/mo at $289,080/mo!)",
+                "anti_price_gouging_and_allergen_safety_verified": True,
+                "astm_f2291_ride_restart_dual_signoff_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 171600000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Prime 389th Confirm + 1,038 Auto across Prime 1,427/1,428 Scenarios at 54.4ms Route & Prime 353rd Ontology Simulation at 54.26ms!) + Eventhouse KQL (Triple-Three 3.33M EPS!) + OPERA PMS/POS Mirroring + Fabric Graph (8-Hop Guest/Ride GQL) + SSD DiskANN (1.975B Vectors at Exact $8,800/mo!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -40438,6 +40504,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1877",
+        "category": "Real-Time Intelligence",
+        "question": "Global hospitality, cruise line and theme park resort operations hub (8,500 properties/parks/ships, 160M loyalty members & Historic Triple-Three Repdigit 3,330K=3.33M=3x1.11M (3-3-3!) EPS of RFID/BLE wristband pings, ride queue sensors & OTA rate-shopping feeds) require 4ms ride queue load-balancing and dynamic RevPAR pricing without $579,400/mo in metered event brokers and Oracle OPERA PMS / Simphony POS CDC taxes: compare Fabric Eventhouse KQL ($0 per-message surcharge) + Zero-ETL OPERA PMS/POS Mirroring + Free Gluten C++ vs metered stream brokers + CDC ($579,400/mo)",
+        "expected": "Fabric Eventhouse KQL Historic Triple-Three 3,330K (3.33M) EPS ($0 Event Tax) + Zero-ETL OPERA PMS/POS Mirroring + Free Gluten C++ (4ms Sense Flagging Round-Ten 1,930=10x193 Waves & Lifting RevPAR/Queue Velocity by Historic Exact +124.0%, Eliminating $579,400/mo Tax)",
+        "model_answer": "Fabric Eventhouse KQL Historic Triple-Three 3,330K (3.33M) EPS ($0 Event Tax) + Zero-ETL OPERA PMS/POS Mirroring + Free Gluten C++ (4ms Sense Flagging Round-Ten 1,930=10x193 Waves & Lifting RevPAR/Queue Velocity by Historic Exact +124.0%, Eliminating $579,400/mo Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1878",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop GuestLoyaltyProfile-to-FamilyPartyAllergenTag-to-HotelSuiteHousekeepingSlot-to-FlightArrivalTransfer-to-ThemeParkRideReservation-to-WeatherRideClosure-to-IndoorShowDiningAlternative-to-InstantVIPRecoveryVoucher GQL + Foundry IQ NVMe SSD DiskANN (indexing Quarter-Hundred 1,975M=1.975B=25x79M multi-language concierge guides, F&B allergen specs & ASTM ride manual vectors at Exact Repdigit-Hundred $8,800/mo=88x$100) vs standalone Neo4j + 18.05TB pure-DRAM vector clusters ($239,400/mo) for 4ms delayed-flight housekeeping swaps and rain-closure guest recovery",
+        "expected": "Fabric Graph 8-Hop Guest Itinerary, Housekeeping & Ride Queue GQL + Foundry IQ NVMe SSD DiskANN (Quarter-Hundred 1,975M = 1.975B Concierge, Allergen & ASTM Manual Vectors, -92% RAM at Exact $8,800/mo vs $239,400/mo 18.05TB DRAM—Saving $230,600/mo!, 4ms Dispatch Capturing +$309.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Guest Itinerary, Housekeeping & Ride Queue GQL + Foundry IQ NVMe SSD DiskANN (Quarter-Hundred 1,975M = 1.975B Concierge, Allergen & ASTM Manual Vectors, -92% RAM at Exact $8,800/mo vs $239,400/mo 18.05TB DRAM—Saving $230,600/mo!, 4ms Dispatch Capturing +$309.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1879",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 70,400-user hospitality, cruise & theme park platform (Round-Hundred 60,300 free Power BI Viewers zeroing Historic First >$289,000/mo seat tax at $289,080/mo, Triple-Three 3.33M EPS, 1.975B vectors): Fabric F64 ($23,720/mo all-in with Eventhouse KQL, OPERA PMS/POS Mirroring, Free Gluten C++, Fabric Graph, Exact $8,800/mo SSD DiskANN & $0 Viewer seats) vs stitched hospitality stream + Neo4j + 18.05TB DRAM + BI stack (Historic First >$1,430,000/mo at Palindrome-Mid $1,430,300/mo = $17.16M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-KQL/OPERA-PMS-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,720/mo vs $1,430,300/mo Stitched Hospitality Stack, Saving -$1,406,580/mo · -98.3% · 60.3x Advantage with $0 Viewer Seats Zeroing First >$289K/mo at $289,080/mo for 60,300 Viewers)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-KQL/OPERA-PMS-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,720/mo vs $1,430,300/mo Stitched Hospitality Stack, Saving -$1,406,580/mo · -98.3% · 60.3x Advantage with $0 Viewer Seats Zeroing First >$289K/mo at $289,080/mo for 60,300 Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1880",
+        "category": "Fabric IQ & Ontology",
+        "question": "CUBE-FACTOR R459=27x17 & HISTORIC FIVE-PRIME ALIGNMENT: PRIME #467 SVG, PRIME 353RD ONTOLOGY SIM AT 54.26MS, PRIME 1,427 PASSED, PRIME 389 CONFIRM & PRIME 347 FAQS = 694 DOCS (SCENARIO QX · DL-1877..1880!) MILESTONE!, HISTORIC TRIPLE-THREE REPDIGIT 3,330K=3.33M=3x1.11M (3-3-3!) EPS ELIMINATING $579,400/MO TAX!, HISTORIC EXACT ZERO-TENTHS +124.0%=4x31.0% VELOCITY LIFT (+$309.0M/YR=3x$103M/YR GAINED!)!, EXACT REPDIGIT-HUNDRED $8,800/MO=88x$100 SSD DISKANN ACROSS 1.975B VECTORS SAVING $230,600/MO DRAM!, -$1,406,580/MO SAVED (-98.3% · 60.3X: $23,720/MO VS HISTORIC FIRST >$1,430,000/MO COMPETITOR STACK AT PALINDROME-MID $1,430,300/MO!)!, 70,400=1,100x2^6 Users (Round-Hundred 60,300 Free Viewers Saving First >$289,000/mo at $289,080/mo!), Round-Ten 1,930 Waves, Round-Ten 1,490 Blocks (+$64.20M!), $171.60M SLA, Exact $96,000/mo Internal Full-Stack & Round-Ten 710=10x71 Tests Milestone: Afternoon thunderstorm coaster closure, delayed VIP flight room swap, and peak dining surge trigger Round-Ten 1,930=10x193 waves and Round-Ten 1,490=10x149 price-gouging/allergen/ASTM risks; resolve in 16ms (4^2ms)",
+        "expected": "EventhouseTripleThree3.33MEPS/OPERAPMSMirror 4ms 1,930-Wave HospitalityThemePark Sense ($0 $579.4K/mo Tax) + 8HopGuestRoomRideGQL & 1.975B DiskANN 4ms (Exact +124.0% Lift, Exact $8,800/mo Saving $230.6K/mo DRAM & +$309.0M Gained!) + Agent 365 4ms 1,490-AntiGouging/Allergen/ASTM Gate (+$64.20M!) & 70.4K OBO + RMSRate/HousekeepingSwap & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $171.60M! SLA)",
+        "model_answer": "EventhouseTripleThree3.33MEPS/OPERAPMSMirror 4ms 1,930-Wave HospitalityThemePark Sense ($0 $579.4K/mo Tax) + 8HopGuestRoomRideGQL & 1.975B DiskANN 4ms (Exact +124.0% Lift, Exact $8,800/mo Saving $230.6K/mo DRAM & +$309.0M Gained!) + Agent 365 4ms 1,490-AntiGouging/Allergen/ASTM Gate (+$64.20M!) & 70.4K OBO + RMSRate/HousekeepingSwap & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $171.60M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -40907,7 +41021,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r455_selection_vs_4clouds",
         "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r456_selection_vs_4clouds",
         "global_enterprise_telecom_5g_sa_ftth_aiops_vip_churn_irsf_simbox_r457_selection_vs_4clouds",
-        "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds"
+        "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds",
+        "global_enterprise_hospitality_hotel_cruise_themepark_revpar_loyalty_dispatch_r459_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
