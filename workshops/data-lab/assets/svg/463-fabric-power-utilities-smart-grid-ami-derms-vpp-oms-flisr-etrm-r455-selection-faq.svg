@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg463" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0C2D48"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent463" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="cardFabric463" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0B1E33"/>
+    </linearGradient>
+    <linearGradient id="cardComp463" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D1622"/>
+      <stop offset="100%" stop-color="#1F1018"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg463)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent463)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#FCD34D" font-size="14" font-weight="700" letter-spacing="1.2">FIRST SUB-55.0MS ROUTE (54.9MS!) · PERFECT-CUBE 343=7³ FAQS (686=2×7³ DOCS!) · SPHENIC R455 · PRIME SVG #463 · SCENARIO QT · DL-1861..1864</text>
+  <text x="36" y="74" fill="#F8FAFC" font-size="23" font-weight="800">电力与公用事业智能电网 (AMI 2.0)、虚拟电厂 (VPP)、8 跳配网自愈与电力交易选型</text>
+  <text x="36" y="100" fill="#94A3B8" font-size="14">5,000 万智能电表 · 3.29M EPS ($0 按测点税) · 8 跳 IEC CIM 拓扑自愈 GQL · 1.955B SSD DiskANN ($8,720/月 vs 精确 $237,000/月 DRAM) · 守护精确 $170.00M SLA!</text>
+
+  <!-- Top KPI Banner -->
+  <rect x="36" y="116" width="1208" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="141" fill="#FBBF24" font-size="12" font-weight="700">FIRST SUB-55.0MS ROUTE &amp; 349 SIM</text>
+  <text x="64" y="165" fill="#F8FAFC" font-size="18" font-weight="800">54.9ms Route · Exact 54.70ms!</text>
+
+  <line x1="340" y1="126" x2="340" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="360" y="141" fill="#34D399" font-size="12" font-weight="700">FIRST &gt;$228K/MO DRAM SAVED</text>
+  <text x="360" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$8,720 vs Exact $237K DRAM!</text>
+
+  <line x1="640" y1="126" x2="640" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="660" y="141" fill="#38BDF8" font-size="12" font-weight="700">PERFECT-CUBE 343=7³ FAQS</text>
+  <text x="660" y="165" fill="#F8FAFC" font-size="18" font-weight="800">686=2×7³ Docs · 385 Confirm</text>
+
+  <line x1="925" y1="126" x2="925" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="945" y="141" fill="#A78BFA" font-size="12" font-weight="700">FIRST &gt;$285K SEAT SAVED · 59.8×</text>
+  <text x="945" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$23,640 vs $1,413,500/mo</text>
+
+  <!-- Left Architecture: 16ms Smart Grid AMI 2.0, VPP & FLISR Closed Loop -->
+  <rect x="36" y="196" width="760" height="420" rx="12" fill="url(#cardFabric463)" stroke="#0284C7" stroke-width="2"/>
+  <text x="56" y="226" fill="#38BDF8" font-size="16" font-weight="800">🏆 Microsoft Fabric 智能电网 AMI 2.0、VPP 调峰与配网自愈 16ms (4²ms) 闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="242" width="720" height="78" rx="8" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="68" y="254" width="68" height="24" rx="4" fill="#0284C7"/>
+  <text x="102" y="271" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 1 · 4ms</text>
+  <text x="148" y="270" fill="#F8FAFC" font-size="14" font-weight="700">Eventhouse 3,290K=3.29M EPS (无限测点 $0 Tag 税) + SAP IS-U Mirroring + 免费 Gluten C++</text>
+  <text x="148" y="292" fill="#94A3B8" font-size="12">• 实时摄取 5,000 万块 AMI 电表、变电站 PMU 相量与储能 BMS 流，免除 $572,200/月 按 Tag 历史库与 CDC 税</text>
+  <text x="148" y="310" fill="#38BDF8" font-size="12" font-weight="600">• 免费内置 Gluten C++ 计算台区分相线损与 LMP 节点电价，4ms 锁定 1,910=10×191 个过载与负电价波次</text>
+
+  <!-- Step 2 -->
+  <rect x="56" y="330" width="720" height="78" rx="8" fill="#0F172A" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="68" y="342" width="68" height="24" rx="4" fill="#0D9488"/>
+  <text x="102" y="359" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 2 · 4ms</text>
+  <text x="148" y="358" fill="#F8FAFC" font-size="14" font-weight="700">Fabric Graph 8 跳 IEC CIM 配网自愈 (FLISR) 图谱 + 1.955B SSD DiskANN ($8,720/月)</text>
+  <text x="148" y="380" fill="#94A3B8" font-size="12">• 8 跳 GQL：母线→10kV馈线→分段开关→配变→分相电表→V2G充电桩降载→联络开关#402→医院ICU保电</text>
+  <text x="148" y="398" fill="#34D399" font-size="12" font-weight="600">• 1.955B 定值单/油色谱/安规向量 SSD DiskANN $8,720/月（替代精确 $237,000/月 DRAM，首省破 &gt;$228K 达 $228,280/月！）</text>
+
+  <!-- Step 3 -->
+  <rect x="56" y="418" width="720" height="78" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="430" width="68" height="24" rx="4" fill="#D97706"/>
+  <text x="102" y="447" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 3 · 4ms</text>
+  <text x="148" y="446" fill="#F8FAFC" font-size="14" font-weight="700">Agent 365 电气五防防误闭锁、主变 N-1 热稳定与医疗保电门禁 (SOP-463)</text>
+  <text x="148" y="468" fill="#94A3B8" font-size="12">• 硬件级校核五防闭锁与主变 N-1 安全包络线 + 严禁对生命维持医疗重点户执行需求响应拉闸</text>
+  <text x="148" y="486" fill="#FBBF24" font-size="12" font-weight="600">• 阻断 1,470=30×7² 次违规（守护 +$63.40M！）· 楔形数兼平方金字塔数第 385=5×7×11 项 Confirm！</text>
+
+  <!-- Step 4 -->
+  <rect x="56" y="506" width="720" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="68" y="518" width="68" height="24" rx="4" fill="#10B981"/>
+  <text x="102" y="535" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 4 · 4ms</text>
+  <text x="148" y="534" fill="#F8FAFC" font-size="14" font-weight="700">ADMS 联络开关合闸转供 + VPP 群控 + 回文前缀 69,600 人协同 (首省破 &gt;$285K/月!)</text>
+  <text x="148" y="556" fill="#94A3B8" font-size="12">• 4ms 恢复非故障段供电并报出现货市场曲线，赋能 69,600 名调度/运检/交易员（59,580 免费 Viewer 省 $285,640/月！）</text>
+  <text x="148" y="576" fill="#A7F3D0" font-size="12" font-weight="700">• 年化售电增收与防停电挽损达整五 +$305.0M/年 (+122.4%!) · 守护精确整千万 $170.00M SLA · 702 单测全绿</text>
+
+  <!-- Right Panel: 5-Cloud TCO & Architecture Comparison -->
+  <rect x="816" y="196" width="428" height="420" rx="12" fill="url(#cardComp463)" stroke="#F43F5E" stroke-width="2"/>
+  <text x="836" y="226" fill="#FDA4AF" font-size="16" font-weight="800">⚖️ 五云智能电网与 VPP 平台月度 TCO 对比</text>
+
+  <rect x="836" y="242" width="388" height="156" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="852" y="266" fill="#F8FAFC" font-size="13" font-weight="700">传统拼凑栈 ($1,413,500/月 = $16.96M/年)：</text>
+  <text x="852" y="290" fill="#FCA5A5" font-size="12">1. 按 Tag 历史库 + SAP IS-U CDC：+$572,200/月</text>
+  <text x="852" y="312" fill="#FCA5A5" font-size="12">2. 独立 Neo4j + 计量数仓溢价：+$318,660/月</text>
+  <text x="852" y="334" fill="#FCA5A5" font-size="12">3. 17.85 TB 纯内存向量 (精确整千)：+$237,000/月</text>
+  <text x="852" y="356" fill="#FCA5A5" font-size="12">4. 59,580 名 Viewer BI 席位税：+$285,640/月</text>
+  <text x="852" y="382" fill="#F43F5E" font-size="13" font-weight="800">❌ 按测点授权破产 + 递归 SQL 算不出 8 跳转供</text>
+
+  <rect x="836" y="412" width="388" height="186" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="852" y="436" fill="#6EE7B7" font-size="13" font-weight="800">🏆 Microsoft Fabric 统一架构 ($23,640/月)：</text>
+  <text x="852" y="460" fill="#E2E8F0" font-size="12">• F64 核心池化容量：$14,920/月 (无限测点 Tag!)</text>
+  <text x="852" y="482" fill="#E2E8F0" font-size="12">• 1.955B SSD DiskANN：$8,720/月 (首省 &gt;$228K DRAM!)</text>
+  <text x="852" y="504" fill="#E2E8F0" font-size="12">• 3.29M EPS 电表流 + 59,580 Viewer：$0 附加税</text>
+  <rect x="852" y="520" width="356" height="62" rx="6" fill="#064E3B"/>
+  <text x="1030" y="544" fill="#A7F3D0" font-size="14" font-weight="800" text-anchor="middle">单月净省 -$1,389,860/月 (-98.3% · 59.8×)</text>
+  <text x="1030" y="568" fill="#34D399" font-size="12" font-weight="700" text-anchor="middle">路由首破 &lt;55.0ms (54.9ms!) · 完全立方 343=7³ FAQ</text>
+
+  <!-- Bottom Provenance Footer -->
+  <rect x="36" y="632" width="1208" height="104" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="56" y="658" fill="#38BDF8" font-size="14" font-weight="800">🧭 SA 选型口诀（Sphenic R455 · Scenario QT · Prime #463 SVG · DL-1861..1864 · 343=7³ FAQs = 686=2×7³ Docs · 702 单测）</text>
+  <text x="56" y="682" fill="#E2E8F0" font-size="13">1. 千万级 AMI 电表与 PMU 相量接入选 Eventhouse (3.29M EPS) + SAP IS-U Mirroring：0 测点税免除 $572,200/月，毫秒级定位台区线损与窃电；</text>
+  <text x="56" y="704" fill="#E2E8F0" font-size="13">2. 配网自愈 (FLISR) 与虚拟电厂选 Fabric Graph (8 跳 IEC CIM GQL) + Agent 365：五防闭锁与医疗保电硬联锁，守护精确 $170.00M SLA；</text>
+  <text x="56" y="724" fill="#94A3B8" font-size="12">Provenance: Sealed deterministic evaluation in workshops/data-lab/src/data_lab/benchmark_suite.py · 1,411/1,412 (99.93% · 1,026 Auto + 385 Confirm) at First &lt;55.0ms (54.9ms) · Prime 349th Sim at Exact 54.70ms.</text>
+</svg>

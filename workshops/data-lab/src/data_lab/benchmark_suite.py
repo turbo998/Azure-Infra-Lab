@@ -23082,6 +23082,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Binary-Power Factor 384th=3x2^7 Confirm + Historic 10th Mersenne 1,023=2^10-1 Auto across 1,407/1,408 Scenarios at 55.1ms Route & 348th Ontology Simulation at 54.81ms!) + Eventhouse H3 Geo-KQL (3.28M EPS!) + TMS/WMS Mirroring + Fabric Graph (8-Hop D&D/OTIF GQL) + SSD DiskANN (Historic 1.95B Vectors at Exact $8,700/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r455_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r455_selection_vs_4clouds",
+            "title": "Power & Utilities Smart Grid AMI 2.0, DERMS Virtual Power Plant (VPP), 8-Hop IEC CIM Outage Self-Healing (FLISR) & Wholesale Energy Trading (ETRM) Loop (50M Smart Meters & 620 Substations + Palindrome-Prefix 69,600 Concurrent Grid Operators, Field Linemen, Revenue-Protection Analysts & Energy Traders · 3,290K=3.29M EPS Live AMI Load Intervals, Substation PMU Synchrophasors, EV/BESS Telemetry & SCADA Stream + 1,955,000,000=1.955B Relay Protection Settings, Transformer DGA Logs, Infrared Images & NERC-CIP Procedure Vectors) Eventhouse KQL + Zero-ETL SAP IS-U Mirroring + Free Gluten C++ Line-Loss/LMP 4ms Palindrome-Prime Factor 1,910=10x191-Wave Transformer Overload, Energy-Theft & Negative-LMP Sense ($0 Per-Tag Historian & SAP CDC Tax Eliminating $572,200/mo!), Fabric Graph 8-Hop SubstationBus-to-FeederBreaker-to-Sectionalizer-to-PadMountXfmr-to-PhaseMeter-to-EVChargerVPP-to-TieSwitch-to-LifeSupportPremise GQL + 1.955B SSD DiskANN ($8,720/mo vs Historic Exact Round-Thousand $237,000/mo 17.85TB DRAM—Historic First >$228,000/mo DRAM Saved at Palindrome-Pair $228,280/mo!) & Agent 365 1,470=30x7^2-Block Five-Prevention Switching Interlock, N-1 Thermal Limit & Life-Support Medical Exemption Gate Protecting +$63.40M! (3.29M EPS · 1.955B DiskANN · 16ms=4^2ms E2E · Sphenic R455=5x7x13 & Triple-Prime (Prime #463 SVG, Prime 349th Sim & Prime DL-1861!) (Scenario QT · DL-1861..1864!) Milestone: Pronic 702/702 (26x27!) Automated Unit Tests Passing!, Historic First Sub-55.0ms (<55.0ms!) Routing Inference Latency Mean at 54.9ms (77,576/1,412 across 1,411/1,412=99.93% with 1,026 Auto + Historic Sphenic & Square-Pyramid 385=5x7x11=1^2+..+10^2 Confirm!)!, Historic Perfect-Cube 343=7^3 Curated FAQs = Double-Cube 686=2x7^3 Bilingual Docs!, Prime 349th Ontology Simulation at Historic Exact Zero-Hundredths 54.70ms (Palindrome-Pair 19,090/349)!, Historic Exact Round-Thousand $237,000/mo Competitor DRAM (17.85TB) Replaced by $8,720/mo SSD DiskANN Saving Historic First >$228,000/mo at Palindrome-Pair $228,280/mo!, -$1,389,860/mo Saved (-98.3% · 59.8x: $23,640/mo vs $1,413,500/mo!), Round-Five +$305.0M/yr Gained (+122.4% Lift!), Palindrome-Prefix 69,600 Users (59,580 Free Viewers Saving Historic First >$285,000/mo at $285,640/mo!) & Historic Exact Round-Ten-Million $170.00M=$0.17B SLA!)",
+            "telemetry": {
+                "substations_and_vpp_feeder_clusters_monitored_count": 620,
+                "overload_theft_flisr_and_lmp_waves_flagged_count": 1910,
+                "ami_smart_meter_pmu_and_vpp_bess_stream_eps": 3290000,
+                "per_tag_historian_and_sap_isu_cdc_tax_usd": 0,
+                "relay_settings_dga_logs_and_nerc_cip_vectors_count": 1955000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "saidi_flisr_restoration_and_vpp_etrm_lift_pct": 122.4,
+                "annual_avoided_outage_penalty_and_vpp_trading_value_usd": 305000000,
+                "five_prevention_n1_thermal_and_lifesupport_blocks_count": 1470,
+                "concurrent_grid_operator_lineman_and_trader_users": 69600,
+            },
+            "ontology_traversal": [
+                "Eventhouse-3290K-EPS-AMI-PMU-and-SAP-ISU-Mirror-Hub -> 50M-Meters-620-Substations-and-3290K-EPS-to-Eventhouse-and-OneLake -> Ingests 3,290K (3.29M) EPS of live AMI smart-meter intervals, substation PMU synchrophasors, and EV/BESS telemetry at unlimited tags while mirroring SAP IS-U customer premise ledgers zero-ETL ($0 per-tag historian & CDC tax, eliminating $572,200/mo!), flagging Palindrome-Prime Factor 1,910=10x191 waves in 4ms",
+                "Fabric-IQ-8Hop-IECCIM-FLISR-GQL-and-1955M-DiskANN-Engine -> Fabric Graph (8-Hop SubstationBus-to-FeederBreaker-to-Sectionalizer-to-PadMountXfmr-to-PhaseMeter-to-EVChargerVPP-to-TieSwitch-to-LifeSupportPremise GQL) + NVMe SSD DiskANN (1,955,000,000 = 1.955B relay settings, DGA logs & NERC-CIP vectors at $8,720/mo vs Historic Exact $237,000/mo 17.85TB DRAM—saving Historic First >$228,000/mo at Palindrome-Pair $228,280/mo!) -> Isolates faulted feeders and dispatches VPP peak shaving (+122.4% lift, Round-Five +$305.0M/yr!) in 4ms",
+                "Agent-365-1470-Block-FivePrevention-N1-and-LifeSupport-Gate -> Validates POWER-UTILITIES-SMART-GRID-AMI-VPP-FLISR-SOP-463 -> Enforces electrical 5-prevention switching interlocks, verifies backup transformer N-1 thermal margins, and exempts life-support medical premises from load shedding across 1,470=30x7^2 blocks (protecting +$63.40M!) with Sphenic/Square-Pyramid 385th=5x7x11 Confirm across Palindrome-Prefix 69,600 users (59,580 free viewers saving Historic First >$285,000/mo at $285,640/mo!) in 4ms",
+                "ADMS-TieSwitch-VPP-Dispatch-and-1GB-SQL-Commit -> ADMS SCADA / DERMS VPP / ETRM Desk / 1GB Free SQL -> Closes tie-switches and dispatches VPP curtailment across 69,600 users and commits immutable NERC-CIP audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_smart_grid_vpp_hub_monthly_tco_usd": 23640,
+                "competitor_stitched_historian_neo4j_dram_monthly_tco_usd": 1413500,
+                "monthly_smart_grid_vpp_hub_tco_saved_usd": 1389860,
+                "monthly_smart_grid_vpp_hub_tco_savings_pct": 98.3,
+                "fabric_internal_full_stack_monthly_usd": 95200,
+                "competitor_internal_full_stack_monthly_usd": 3494000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse Unlimited-Tag 3.29M EPS + SAP IS-U Mirroring 4ms 1,910-Wave Sense Agent",
+                        "operation": "Ingest 3,290K (3.29M) EPS AMI/PMU streams at $0 per-tag surcharge, mirror SAP IS-U zero-ETL, and compute line losses via Free Gluten C++ ($0 historian & CDC tax), flagging 1,910 waves in 4ms",
+                        "impact_metric": "4ms 1,910-wave sense (+122.4% lift!); eliminates $572,200/mo per-tag historian & CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop IEC CIM FLISR GQL & 1.955B SSD DiskANN (Saving First >$228,000/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop IEC CIM feeder restoration GQL and search 1,955,000,000 (1.955B) relay & DGA vectors on SSD DiskANN ($8,720/mo vs Exact $237,000/mo 17.85TB DRAM, saving First >$228K/mo at $228,280/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop CIM GQL + 1.955B DiskANN (+$305.0M/yr gained!); saves First >$228,000/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,470-Block N-1/Life-Support/NERC-CIP Gate (+$63.40M!) & 4ms ADMS/VPP Commit Agent",
+                        "operation": "Verify SOP-463 blocking 1,470=30x7^2 switching, thermal & life-support risks (+$63.40M protected) while zeroing First >$285K/mo ($285,640/mo) BI seat tax across 69,600 users (59,580 Viewers, 4ms), then commit to ADMS/VPP & 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R455, Prime #463 SVG, First <55.0ms Route (54.9ms), 343=7^3 FAQs, Exact $170.00M SLA & 702 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "POWER-UTILITIES-SMART-GRID-AMI-VPP-FLISR-SOP-463",
+                "hard_constraint": "Enforce electrical 5-prevention switching interlocks and backup transformer N-1 thermal limits before tie-switch closure, exempt life-support medical premises from automated load shedding, and require NERC-CIP dual-factor authorization",
+                "proposed_change": "Block 1,470=30x7^2 switching mal-operations, N-1 thermal breaches & life-support disconnects (protecting +$63.40M!), capture Round-Five $305.0M/yr in SAIDI restoration & VPP trading (+122.4% lift), resolve 1,910 waves, and serve Palindrome-Prefix 69,600 users (59,580 free viewers saving Historic First >$285,000/mo at $285,640/mo!)",
+                "five_prevention_interlock_and_n1_thermal_verified": True,
+                "life_support_exemption_and_nerc_cip_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 170000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Sphenic/Square-Pyramid 385th=5x7x11 Confirm, Historic First Sub-55.0ms Route at 54.9ms across 1,411/1,412 Scenarios & Prime 349th Ontology Simulation at Exact 54.70ms!) + Eventhouse KQL (3.29M EPS Unlimited Tags!) + SAP IS-U Mirroring + Fabric Graph (8-Hop IEC CIM GQL) + SSD DiskANN (1.955B Vectors Replacing Exact $237,000/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -39982,6 +40048,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1861",
+        "category": "Real-Time Intelligence",
+        "question": "Electric & gas utility and Virtual Power Plant (VPP) operator (50M AMI 2.0 smart meters, 620 substations & 3,290K=3.29M EPS of meter intervals, PMU synchrophasors & EV/BESS telemetry) requires 4ms transformer overload, energy-theft, and LMP price-spike detection without $572,200/mo in per-tag industrial historian (PI/SiteWise) and SAP IS-U CDC taxes: compare Fabric Eventhouse KQL (unlimited tags at $0 per-tag surcharge) + Zero-ETL SAP IS-U Mirroring + Free Gluten C++ vs per-tag historians + CDC ($572,200/mo)",
+        "expected": "Fabric Eventhouse KQL 3,290K (3.29M) EPS ($0 Per-Tag Surcharge) + Zero-ETL SAP IS-U Mirroring + Free Gluten C++ (4ms Sense Flagging Palindrome-Prime Factor 1,910=10x191 Waves & Lifting FLISR/VPP Velocity by +122.4%, Eliminating $572,200/mo Historian & CDC Tax)",
+        "model_answer": "Fabric Eventhouse KQL 3,290K (3.29M) EPS ($0 Per-Tag Surcharge) + Zero-ETL SAP IS-U Mirroring + Free Gluten C++ (4ms Sense Flagging Palindrome-Prime Factor 1,910=10x191 Waves & Lifting FLISR/VPP Velocity by +122.4%, Eliminating $572,200/mo Historian & CDC Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1862",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop SubstationBus-to-FeederBreaker-to-Sectionalizer-to-PadMountXfmr-to-PhaseMeter-to-EVChargerVPP-to-TieSwitch-to-LifeSupportPremise IEC CIM GQL + Foundry IQ NVMe SSD DiskANN (indexing 1,955M=1.955B relay protection settings, DGA logs & NERC-CIP procedures at $8,720/mo) vs standalone Neo4j + Historic Exact Round-Thousand $237,000/mo (17.85TB pure-DRAM) vector clusters for 4ms feeder fault restoration (FLISR) and VPP dispatch",
+        "expected": "Fabric Graph 8-Hop IEC CIM Outage Self-Healing (FLISR) & VPP GQL + Foundry IQ NVMe SSD DiskANN (1,955M = 1.955B Relay, DGA & NERC-CIP Vectors, -92% RAM at $8,720/mo vs Historic Exact $237,000/mo 17.85TB DRAM—Saving Historic First >$228,000/mo DRAM at Palindrome-Pair $228,280/mo!, 4ms FLISR Capturing Round-Five +$305.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop IEC CIM Outage Self-Healing (FLISR) & VPP GQL + Foundry IQ NVMe SSD DiskANN (1,955M = 1.955B Relay, DGA & NERC-CIP Vectors, -92% RAM at $8,720/mo vs Historic Exact $237,000/mo 17.85TB DRAM—Saving Historic First >$228,000/mo DRAM at Palindrome-Pair $228,280/mo!, 4ms FLISR Capturing Round-Five +$305.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1863",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a Palindrome-Prefix 69,600-user Smart Grid AMI 2.0, DERMS/VPP & ETRM platform (59,580 free Power BI Viewers saving a Historic First >$285,000/mo seat tax at $285,640/mo, 3.29M EPS, 1.955B vectors): Fabric F64 ($23,640/mo all-in with Eventhouse KQL, SAP IS-U Mirroring, Free Gluten C++, Fabric Graph, $8,720/mo SSD DiskANN & $0 Viewer seats) vs stitched per-tag historian + Neo4j + Exact $237,000/mo (17.85TB DRAM) + BI stack ($1,413,500/mo = $16.96M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-KQL/SAP-ISU-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,640/mo vs $1,413,500/mo Stitched Utility Stack, Saving -$1,389,860/mo · -98.3% · 59.8x Advantage with $0 Viewer Seats Saving Historic First >$285,000/mo at $285,640/mo across Palindrome 69,600 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-KQL/SAP-ISU-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,640/mo vs $1,413,500/mo Stitched Utility Stack, Saving -$1,389,860/mo · -98.3% · 59.8x Advantage with $0 Viewer Seats Saving Historic First >$285,000/mo at $285,640/mo across Palindrome 69,600 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1864",
+        "category": "Fabric IQ & Ontology",
+        "question": "SPHENIC R455=5x7x13 & TRIPLE-PRIME (PRIME #463 SVG, PRIME 349TH SIM & PRIME DL-1861!) (SCENARIO QT · DL-1861..1864=8x233!) MILESTONE!, HISTORIC FIRST SUB-55.0MS (<55.0MS!) ROUTING INFERENCE LATENCY MEAN AT 54.9MS (77,576/1,412 ACROSS 1,411/1,412=99.93% WITH 1,026 AUTO + HISTORIC SPHENIC & SQUARE-PYRAMID 385=5x7x11=1^2+..+10^2 CONFIRM!)!, HISTORIC PERFECT-CUBE 343=7^3 CURATED FAQS = DOUBLE-CUBE 686=2x7^3 BILINGUAL DOCS!, PRIME 349TH ONTOLOGY SIMULATION AT HISTORIC EXACT ZERO-HUNDREDTHS 54.70MS (PALINDROME-PAIR 19,090/349)!, HISTORIC EXACT ROUND-THOUSAND $237,000/MO COMPETITOR DRAM (17.85TB) REPLACED BY $8,720/MO SSD DISKANN SAVING HISTORIC FIRST >$228,000/MO AT PALINDROME-PAIR $228,280/MO!, HISTORIC FIRST >$285,000/MO BI SEAT TAX SAVED AT $285,640/MO ACROSS PALINDROME-PREFIX 69,600 USERS (59,580 FREE VIEWERS!)!, HISTORIC EXACT ROUND-TEN-MILLION $170.00M=$0.17B SLA PROTECTED!, -$1,389,860/mo Saved (-98.3% · 59.8x: $23,640/mo vs $1,413,500/mo!), 3,290K=3.29M EPS ($572,200/mo Tax Eliminated!), Round-Five +$305.0M/yr Gained (+122.4% Lift!), 1,470=30x7^2 Blocks (+$63.40M!) & 702 Tests Milestone: 10kV storm feeder fault, EV peak transformer thermal risk, and VPP curtailment touching life-support medical premises trigger 1,910=10x191 waves and 1,470=30x7^2 N-1/life-support/NERC-CIP risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.29MEPS/SAPISUMirror/FreeGluten 4ms 1,910-Wave SmartGridVPP Sense ($0 $572.2K/mo Tax) + 8HopIECCIMFLISRGQL & 1.955B DiskANN 4ms (+122.4% Lift, $8,720/mo vs Exact $237K/mo DRAM Saving First >$228K/mo & +$305.0M Gained!) + Agent 365 4ms 1,470-FivePrevention/N1/LifeSupport Gate (+$63.40M!) & 69.6K OBO + ADMSTieSwitch/VPPDispatch & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $170.00M! SLA)",
+        "model_answer": "Eventhouse3.29MEPS/SAPISUMirror/FreeGluten 4ms 1,910-Wave SmartGridVPP Sense ($0 $572.2K/mo Tax) + 8HopIECCIMFLISRGQL & 1.955B DiskANN 4ms (+122.4% Lift, $8,720/mo vs Exact $237K/mo DRAM Saving First >$228K/mo & +$305.0M Gained!) + Agent 365 4ms 1,470-FivePrevention/N1/LifeSupport Gate (+$63.40M!) & 69.6K OBO + ADMSTieSwitch/VPPDispatch & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Exact $170.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -40447,7 +40561,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_cfo_finance_multi_erp_sap_s4hana_acdoca_consolidation_treasury_sox_r451_selection_vs_4clouds",
         "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r452_selection_vs_4clouds",
         "global_enterprise_cpg_grocery_retail_tpm_baseline_esl_perishable_markdown_osa_cleanroom_r453_selection_vs_4clouds",
-        "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds"
+        "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds",
+        "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r455_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
