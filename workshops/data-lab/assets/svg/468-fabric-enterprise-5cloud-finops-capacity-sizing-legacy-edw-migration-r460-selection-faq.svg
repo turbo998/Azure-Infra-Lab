@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg468" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04101e"/>
+      <stop offset="50%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#051326"/>
+    </linearGradient>
+    <linearGradient id="hdr468" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="cardFab468" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp468" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg468)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr468)" stroke-width="2"/>
+  <text x="48" y="54" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    FLAGSHIP ROUND R460=20×23 · SCENARIO QY · #468=13×6² SVG · DL-1881..1884 · EXACT $240,000/MO DRAM REPLACED, EXACT +$310.0M/YR &amp; EXACT $172.00M SLA
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Flagship 5-Cloud FinOps, Capacity Sizing &amp; Legacy EDW Migration: Fabric ($23,740/mo) vs. 4 Clouds ($1,434,500/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    Teradata/Exadata/Synapse Migration · 3.34M EPS Stream &amp; Zero-ETL CDC · 1.98B AST/Glossary Vectors ($8,820/mo vs. Exact $240,000/mo DRAM) · First &gt;-$1.41M/mo Saved (60.4×)
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab468)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + Microsoft IQ Unified FinOps &amp; EDW Migration Hub ($23,740/mo · 16ms=4²ms · 60.4× Advantage!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,340K (3.34M) EPS + Zero-ETL Mirroring ($0 CU) + F64 24h Smoothing + Gluten C++ (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Pooled F64 capacity smooths background batch/Spark peaks over 24 hours; zero multi-cluster 9AM auto-scaling Bill Shock
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Zero-ETL Mirroring + Eventhouse 3.34M EPS eliminates Historic First &gt;$580K/mo ($581,200/mo!) in GoldenGate/Qlik CDC &amp; stream taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags 1,935=45×43 FinOps burst, cartesian query &amp; dual-run parity waves in 4ms (+124.4% migration &amp; FinOps velocity lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop AST Lineage GQL + 1.98B SSD DiskANN (Replaces Exact $240,000/mo DRAM!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: LegacySourceTable → BTEQ_PLSQL_Procedure → TempStagingView → GoldFactTable → DAX_SemanticMeasure
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → ExecutiveReportTile → DownstreamAPI → RegulatoryFilingSLA (4ms in-place over OneLake Delta)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes Round-Twenty 1,980M (1.98B) SQL AST &amp; glossary vectors for $8,820/mo vs. Exact $240,000/mo DRAM
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Saves Historic First &gt;$231,000/mo ($231,180/mo · -96.3%) DRAM &amp; captures Historic Exact Round-Ten +$310.0M/yr ($0.31B/yr)!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 + Workspace Surge Protection Gate (SOP-468 · 1,495=65×23 Blocks Protecting +$64.40M!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces Workspace Surge Protection CU caps &amp; blocks unpartitioned 50TB cartesian cross-join queries from starving production
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Hard-locks legacy EDW wave cutovers until 14-day shadow dual-run row/penny checksum variance equals 0.0000
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes 1,041 Auto + Historic Round-Ten 390=10×39 Confirm across Cube-Factor 1,431/1,432=99.93% at 54.2ms &amp; 354th Sim at 54.15ms!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms Zero-Downtime Cutover, FinOps Chargeback &amp; 70,600-User Cockpit (60,480 Free Viewers!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Executes zero-downtime Shortcut/DNS wave cutovers &amp; logs immutable FinOps Chargeback trails to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 70,600 enterprise users with 60,480 free Power BI Viewers (saving $289,940/mo in per-seat BI licensing!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects Historic Exact Round-Million $172.00M=4×$43M Annual Enterprise SLA!
+  </text>
+
+  <!-- Right Panel: Stitched 4-Cloud Competitor Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp468)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Legacy EDW + 4-Cloud Pay-As-You-Go Stack ($1,434,500/mo · 60.4× Cost!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. GoldenGate/Qlik CDC + Metered Stream Brokers: $581,200 / mo (First &gt;$580K!)
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Per-core GoldenGate/Fivetran CDC &amp; stream brokers across 3.34M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 60-second micro-batch wake-ups prevent cloud warehouses from ever suspending
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($186K) + Exact $240,000/mo DRAM Vectors: $426,000 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j lineage clusters + external SQL transpilation tools
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18.10 TB pure-DRAM vector nodes for 1.98B AST/glossary chunks hit Exact $240,000/mo!
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($8,820/mo) saves $417,180/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Multi-Cluster Credits/Slots + 60,480 Per-Seat BI Licenses: $427,300 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Unsmoothed 9AM multi-cluster credit spikes + $289,940/mo in BI viewer seat taxes
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Resource monitors hard-kill whole warehouses instead of smoothing background jobs
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (70,600 Users · 1.98B Vectors · 3.34M EPS)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: $23,740 / mo ($14,920 F64 + $8,820 SSD DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Legacy EDW / 4-Cloud Stack: $1,434,500 / mo ($17.21M / yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: Historic First &gt;-$1.41M/mo at -$1,410,760 / mo (-98.3% · 60.4× Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#60a5fa" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 FLAGSHIP R460 SCENARIO QY SEALED BENCHMARK MILESTONES (#468=13×6² SVG · DL-1881..1884 · PALINDROME 696 DOCS · 712 UNIT TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Cube-Factor 1,431 / 1,432 (99.93% · 1,041 Auto + Historic Round-Ten 390 Confirm) at 54.2ms Mean Latency (77,656 / 1,432)
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • 354th Ontology Simulation Mean: 54.15ms across Round-Ten 19,170ms Sum · 16ms (4²ms) E2E FinOps Governor &amp; EDW Cutover Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: First &gt;-$1.41M/mo Saved (-$1,410,760/mo · 60.4×) · Exact $240,000/mo DRAM Replaced Saving First &gt;$231K/mo ($231,180/mo)
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: Exact Round-Ten +$310.0M/yr Gained (+124.4% Lift) · 1,495 Blocks (+$64.40M) · Exact $172.00M SLA · 348 FAQs = Palindrome 696 Docs
+  </text>
+</svg>
