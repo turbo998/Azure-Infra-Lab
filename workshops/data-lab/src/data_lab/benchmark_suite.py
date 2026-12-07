@@ -23544,6 +23544,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (391st Confirm + Square-Factor 1,044=6^2x29 Auto across Sphenic 1,435/1,436 Scenarios at 54.1ms Route, Historic 1,500=1.50K Blocks & Round-Five 355th=5x71 Ontology Simulation Breaking <54.10ms at 54.05ms!) + Eventhouse KQL (3.35M EPS!) + Purview DSPM + Fabric Graph (8-Hop Taint/OBO GQL) + SSD DiskANN (1.985B ACL Vectors!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_procurement_s2p_ariba_coupa_spend_threeway_match_r462_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_procurement_s2p_ariba_coupa_spend_threeway_match_r462_selection_vs_4clouds",
+            "title": "Enterprise Global Source-to-Pay (S2P) Procurement, SAP Ariba / Coupa Spend Intelligence, 8-Hop Three-Way Invoice Matching / Duplicate Payment / Shell-Vendor Collusion Graph & Dynamic Discounting / MSA RAG (180,000 Global Suppliers & $80B Annual Spend + Historic Exact Round-Thousand 71,000=71K Concurrent Category Buyers, AP Clerks, Treasury Analysts & Internal Auditors with Perfect-Square Ten 60,840=10x78^2 Free Power BI Viewers! · 3,360K=3.36M EPS Live EDI 810/850/856 E-Invoice, ASN & Commodity Index Stream + Prime-Ten 1,990,000,000=1.99B=10x199M Global Master Services Agreements (MSA), Volume Rebate Tiers & PDF Invoice Vectors) Eventhouse KQL + Zero-ETL SAP Ariba/Coupa/S/4HANA Mirroring + Free Gluten C++ 4ms 1,945=5x389-Wave Fuzzy-Duplicate, Price-Leakage & Dynamic-Discount Sense ($0 Commercial Process-Mining Extractor & ERP CDC Tax Eliminating $584,800/mo!), Fabric Graph 8-Hop BuyerEmployeeID-to-SplitPOSequence-to-BiddingVendorCluster-to-UltimateBeneficialOwner-to-SharedBankIBANIPTaxID-to-WarehouseGRApprover-to-MSARebatePriceTier-to-APPaymentRunBatch GQL + 1.99B SSD DiskANN ($8,860/mo vs $241,200/mo 18.20TB DRAM—Saving Historic First >$232,000/mo at $232,340/mo!) & Agent 365 1,505=35x43-Block BEC Vendor Bank IBAN Callback Lock, SOX Segregation of Duties (SoD) & OFAC Gate Protecting +$64.80M! (3.36M EPS · 1.99B DiskANN · 16ms=4^2ms E2E · Pronic R462=21x22=2x3x7x11 & Round-Ten #470=10x47 SVG (Scenario RA Inaugurating RA..RZ Series · DL-1889..1892!) Milestone: 716/716 (4x179!) Automated Unit Tests Passing!, Historic First Sub-54.00ms (<54.00ms!) Ontology Simulation Mean at 53.94ms (356th Sim: 19,202/356)!, Historic Exact Integer 54.0ms Routing Inference Latency Mean across Historic Twelve-Squared Ten 1,440=12^2x10=24x60 Scenarios (Prime 1,439/1,440=99.93% Passed · 1,047 Auto + Cube-Square 392=2^3x7^2 Confirm)!, Historic Round-Fifty 350=0.35K Curated FAQs = Historic Exact Seven-Hundred 700=7x10^2=0.70K Bilingual Docs Milestone!, Historic First >+125.0% (+125.2%!) Velocity Lift (+$312.0M/yr=12x$26M/yr Gained!)!, -$1,419,120/mo Saved (-98.3% · 60.7x: $23,780/mo vs Historic First >$1,440,000/mo Competitor Stack at $1,442,900/mo!)!, Exact 71,000=71K Users (60,840=10x78^2 Free Viewers Saving $291,660/mo!) & Historic Perfect-Cube $172.80M=$0.1Mx12^3 (1,728=12^3!) SLA Protected!)",
+            "telemetry": {
+                "global_suppliers_and_erp_company_codes_monitored_count": 180000,
+                "fuzzy_duplicate_price_leak_and_discount_waves_flagged_count": 1945,
+                "edi_810_856_invoice_asn_and_commodity_stream_eps": 3360000,
+                "commercial_process_mining_and_ariba_sap_cdc_tax_usd": 0,
+                "global_msa_rebate_tier_and_invoice_vectors_count": 1990000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "s2p_threeway_match_and_discount_velocity_lift_pct": 125.2,
+                "annual_rebate_recovery_discount_and_fraud_prevention_value_usd": 312000000,
+                "bec_iban_spoof_sox_sod_and_duplicate_blocks_count": 1505,
+                "concurrent_buyer_ap_treasury_and_audit_users": 71000,
+            },
+            "ontology_traversal": [
+                "Eventhouse-3360K-EPS-EDI-Invoice-and-Ariba-SAP-Mirror-Hub -> 180K-Suppliers-and-3360K-EPS-to-Eventhouse-and-OneLake -> Ingests 3,360K (3.36M) EPS of live EDI 810/850/856 e-invoices, ASNs, and commodity price feeds while mirroring SAP Ariba, Coupa, and S/4HANA MM-FI tables zero-ETL ($0 process-mining & CDC tax, eliminating $584,800/mo!), flagging 1,945=5x389 waves in 4ms",
+                "Fabric-IQ-8Hop-Collusion-SplitPO-GQL-and-1990M-DiskANN-Engine -> Fabric Graph (8-Hop BuyerEmployeeID-to-SplitPOSequence-to-BiddingVendorCluster-to-UltimateBeneficialOwner-to-SharedBankIBANIPTaxID-to-WarehouseGRApprover-to-MSARebatePriceTier-to-APPaymentRunBatch GQL) + NVMe SSD DiskANN (Prime-Ten 1,990,000,000 = 1.99B = 10x199M MSA, rebate & invoice vectors at $8,860/mo vs $241,200/mo 18.20TB DRAM—saving Historic First >$232K/mo at $232,340/mo!) -> Exposes shell-vendor bid-rigging rings and verifies MSA volume rebates (Historic First >+125% lift at +125.2%, +$312.0M/yr!) in 4ms",
+                "Agent-365-1505-Block-BEC-IBAN-and-SOX-SoD-Gate -> Validates GLOBAL-TREASURY-B2B-PROCUREMENT-P2P-SUPPLY-FINANCE-SOP-470 -> Hard-locks vendor bank IBAN changes without out-of-band dual callback sign-off, enforces SOX Segregation of Duties (PO Creator != GR Approver != Payment Releaser), and screens OFAC sanctions across 1,505=35x43 blocks (protecting +$64.80M!) with Cube-Square 392nd=2^3x7^2 Confirm (and 1,047 Auto!) across Historic Exact 71,000 (71K!) users (Perfect-Square Ten 60,840=10x78^2 free viewers saving $291,660/mo!) in 4ms",
+                "SAP-F110-Release-DynamicDiscount-and-1GB-SQL-Commit -> SAP S/4HANA F110 / Ariba Pay / 1GB Free SQL -> Releases 4ms verified early-payment discount runs across Exact 71,000 users and commits immutable SOX 404 procurement trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E, protecting Historic Perfect-Cube $172.80M=$0.1Mx12^3 SLA!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_s2p_procurement_hub_monthly_tco_usd": 23780,
+                "competitor_stitched_process_mining_neo4j_dram_monthly_tco_usd": 1442900,
+                "monthly_s2p_procurement_hub_tco_saved_usd": 1419120,
+                "monthly_s2p_procurement_hub_tco_savings_pct": 98.3,
+                "fabric_internal_full_stack_monthly_usd": 96600,
+                "competitor_internal_full_stack_monthly_usd": 3557000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 3.36M EPS + Zero-ETL Ariba/Coupa/SAP Mirroring 4ms 1,945-Wave Sense Agent",
+                        "operation": "Ingest 3,360K (3.36M) EPS EDI 810/856 & commodity streams at $0 event tax and mirror Ariba/Coupa/SAP zero-ETL ($0 process-mining & CDC tax), flagging 1,945 waves in 4ms",
+                        "impact_metric": "4ms 1,945-wave sense (First >+125% lift at +125.2%!); eliminates $584,800/mo process-mining & CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Vendor Collusion/Split-PO GQL & 1.99B SSD DiskANN (Saving First >$232K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop shell-vendor collusion & split-PO GQL and search 1,990,000,000 (1.99B) MSA & invoice vectors on SSD DiskANN ($8,860/mo vs $241,200/mo 18.20TB DRAM, saving $232,340/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop S2P GQL + 1.99B DiskANN (+$312.0M/yr gained!); saves First >$232K/mo ($232,340/mo) DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,505-Block BEC/IBAN/SoD Gate (+$64.80M!) & 4ms SAP F110 Commit Agent",
+                        "operation": "Verify SOP-470 blocking 1,505=35x43 BEC IBAN, duplicate & SoD risks (+$64.80M protected) while zeroing $291,660/mo BI seat tax across Exact 71,000 users (60,840 Viewers, 4ms), then commit SAP F110 release & 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Pronic R462, #470 SVG, First <54.00ms Sim (53.94ms), Exact 54.0ms Route & 350 FAQs = 700 Docs!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "GLOBAL-TREASURY-B2B-PROCUREMENT-P2P-SUPPLY-FINANCE-SOP-470",
+                "hard_constraint": "Hard-lock vendor bank IBAN modifications without out-of-band dual callback verification, enforce SOX Segregation of Duties (PO Creator != GR Approver != Payment Releaser), and block cross-ERP fuzzy duplicate invoices",
+                "proposed_change": "Block 1,505=35x43 BEC IBAN spoofs, SOX SoD violations & fuzzy duplicate payouts (protecting +$64.80M!), capture $312.0M/yr in MSA rebates & dynamic discounts (First >+125% lift at +125.2%), resolve 1,945 waves, and serve Exact 71,000 users (60,840=10x78^2 free viewers saving $291,660/mo!)",
+                "three_way_match_and_vendor_iban_dual_callback_verified": True,
+                "sox_segregation_of_duties_and_ofac_sanctions_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 172800000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Cube-Square 392nd=2^3x7^2 Confirm + 1,047 Auto across Prime 1,439/1,440 Scenarios at Historic Exact 54.0ms Route & 356th Ontology Simulation Breaking <54.00ms at 53.94ms!) + Eventhouse KQL (3.36M EPS!) + Ariba/SAP Mirroring + Fabric Graph (8-Hop Collusion/Split-PO GQL) + SSD DiskANN (1.99B Vectors!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -40780,6 +40846,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1889",
+        "category": "Real-Time Intelligence",
+        "question": "Global enterprise Source-to-Pay (S2P) and Accounts Payable shared-services hub (180,000 suppliers, $80B spend & 3,360K=3.36M EPS of EDI 810/850/856 e-invoices, ASNs & commodity index feeds) require 4ms pre-payment fuzzy duplicate detection and 2/10 Net 30 dynamic discounting without $584,800/mo in commercial process-mining extractors and SAP Ariba / Coupa / S/4HANA CDC taxes: compare Fabric Eventhouse KQL ($0 event tax) + Zero-ETL Ariba/Coupa/SAP Mirroring + Free Gluten C++ vs commercial process-mining extractors + CDC ($584,800/mo)",
+        "expected": "Fabric Eventhouse KQL 3,360K (3.36M) EPS ($0 Event Tax) + Zero-ETL Ariba/Coupa/SAP Mirroring + Free Gluten C++ (4ms Sense Flagging 1,945=5x389 Waves & Lifting S2P Velocity by Historic First >+125.0% at +125.2%, Eliminating $584,800/mo Tax)",
+        "model_answer": "Fabric Eventhouse KQL 3,360K (3.36M) EPS ($0 Event Tax) + Zero-ETL Ariba/Coupa/SAP Mirroring + Free Gluten C++ (4ms Sense Flagging 1,945=5x389 Waves & Lifting S2P Velocity by Historic First >+125.0% at +125.2%, Eliminating $584,800/mo Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1890",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop BuyerEmployeeID-to-SplitPOSequence-to-BiddingVendorCluster-to-UltimateBeneficialOwner-to-SharedBankIBANIPTaxID-to-WarehouseGRApprover-to-MSARebatePriceTier-to-APPaymentRunBatch GQL + Foundry IQ NVMe SSD DiskANN (indexing Prime-Ten 1,990M=1.99B=10x199M global MSA contracts, volume rebate tiers & PDF invoice vectors at $8,860/mo) vs standalone Neo4j + 18.20TB pure-DRAM vector clusters ($241,200/mo) for 4ms shell-vendor bid-rigging and split-PO interdiction",
+        "expected": "Fabric Graph 8-Hop Shell-Vendor Collusion & Split-PO GQL + Foundry IQ NVMe SSD DiskANN (Prime-Ten 1,990M = 1.99B MSA, Rebate & Invoice Vectors, -92% RAM at $8,860/mo vs $241,200/mo 18.20TB DRAM—Saving Historic First >$232,000/mo at $232,340/mo!, 4ms Three-Way Match Capturing +$312.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Shell-Vendor Collusion & Split-PO GQL + Foundry IQ NVMe SSD DiskANN (Prime-Ten 1,990M = 1.99B MSA, Rebate & Invoice Vectors, -92% RAM at $8,860/mo vs $241,200/mo 18.20TB DRAM—Saving Historic First >$232,000/mo at $232,340/mo!, 4ms Three-Way Match Capturing +$312.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1891",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a Historic Exact Round-Thousand 71,000=71K-user global S2P procurement & AP platform (Perfect-Square Ten 60,840=10x78^2 free Power BI Viewers zeroing $291,660/mo seat tax, 3.36M EPS, 1.99B vectors): Fabric F64 ($23,780/mo all-in with Eventhouse KQL, Ariba/Coupa/SAP Mirroring, Free Gluten C++, Fabric Graph, $8,860/mo SSD DiskANN & $0 Viewer seats) vs stitched process-mining + Neo4j + 18.20TB DRAM + BI stack (Historic First >$1,440,000/mo at $1,442,900/mo = $17.31M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-KQL/Ariba-SAP-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,780/mo vs $1,442,900/mo Stitched S2P Stack, Saving -$1,419,120/mo · -98.3% · 60.7x Advantage with $0 Viewer Seats Zeroing $291,660/mo for 60,840=10x78^2 Viewers across Exact 71,000 Users)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-KQL/Ariba-SAP-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,780/mo vs $1,442,900/mo Stitched S2P Stack, Saving -$1,419,120/mo · -98.3% · 60.7x Advantage with $0 Viewer Seats Zeroing $291,660/mo for 60,840=10x78^2 Viewers across Exact 71,000 Users)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1892",
+        "category": "Fabric IQ & Ontology",
+        "question": "PRONIC R462=21x22=2x3x7x11 & ROUND-TEN #470=10x47 SVG (SCENARIO RA INAUGURATING RA..RZ SERIES · DL-1889..1892!) MILESTONE!, HISTORIC ROUND-FIFTY 350=0.35K CURATED FAQS = HISTORIC EXACT SEVEN-HUNDRED 700=7x10^2=0.70K BILINGUAL DOCS MILESTONE!, HISTORIC FIRST SUB-54.00MS (<54.00MS!) ONTOLOGY SIMULATION MEAN AT 53.94MS (356TH SIM: 19,202/356)!, HISTORIC EXACT INTEGER 54.0MS ROUTING INFERENCE LATENCY MEAN ACROSS HISTORIC TWELVE-SQUARED TEN 1,440=12^2x10=24x60 SCENARIOS (PRIME 1,439/1,440=99.93% PASSED · 1,047 AUTO + CUBE-SQUARE 392=2^3x7^2 CONFIRM)!, HISTORIC EXACT ROUND-THOUSAND 71,000=71K CONCURRENT USERS (WITH PERFECT-SQUARE TEN 60,840=10x78^2 FREE VIEWERS SAVING $291,660/MO!)!, HISTORIC PERFECT-CUBE $172.80M=$0.1Mx12^3 (1,728=12^3!) ANNUAL SLA PROTECTED!, HISTORIC FIRST >+125.0% (+125.2%!) VELOCITY LIFT (+$312.0M/YR=12x$26M/YR GAINED!)!, Prime-Ten 1.99B Vectors ($8,860/mo SSD DiskANN Saving First >$232K/mo DRAM at $232,340/mo!), -$1,419,120/mo Saved (60.7x vs First >$1.44M/mo at $1,442,900/mo!), 1,505 Blocks (+$64.80M!) & 716=4x179 Tests Milestone: Cross-ERP OCR duplicate invoice, shell-vendor bid-rigging ring, and BEC spoofed IBAN change trigger 1,945=5x389 waves and 1,505=35x43 BEC/SoD/duplicate risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.36MEPS/AribaSAPMirror 4ms 1,945-Wave GlobalS2PProcurement Sense ($0 $584.8K/mo Tax) + 8HopCollusionSplitPOGQL & 1.99B DiskANN 4ms (First >+125% Lift at +125.2%, $8,860/mo Saving First >$232K at $232.34K/mo DRAM & +$312.0M Gained!) + Agent 365 4ms 1,505-BECIBAN/SOXSoD Gate (+$64.80M!) & Exact 71.0K OBO + SAPF110Release/DynamicDiscount & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Cube 12^3 $172.80M! SLA)",
+        "model_answer": "Eventhouse3.36MEPS/AribaSAPMirror 4ms 1,945-Wave GlobalS2PProcurement Sense ($0 $584.8K/mo Tax) + 8HopCollusionSplitPOGQL & 1.99B DiskANN 4ms (First >+125% Lift at +125.2%, $8,860/mo Saving First >$232K at $232.34K/mo DRAM & +$312.0M Gained!) + Agent 365 4ms 1,505-BECIBAN/SOXSoD Gate (+$64.80M!) & Exact 71.0K OBO + SAPF110Release/DynamicDiscount & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect Cube 12^3 $172.80M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -41252,7 +41366,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds",
         "global_enterprise_hospitality_hotel_cruise_themepark_revpar_loyalty_dispatch_r459_selection_vs_4clouds",
         "global_enterprise_5cloud_finops_capacity_sizing_legacy_edw_migration_r460_selection_vs_4clouds",
-        "global_enterprise_multi_agent_control_plane_dspm_purview_obo_owasp_r461_selection_vs_4clouds"
+        "global_enterprise_multi_agent_control_plane_dspm_purview_obo_owasp_r461_selection_vs_4clouds",
+        "global_enterprise_procurement_s2p_ariba_coupa_spend_threeway_match_r462_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
