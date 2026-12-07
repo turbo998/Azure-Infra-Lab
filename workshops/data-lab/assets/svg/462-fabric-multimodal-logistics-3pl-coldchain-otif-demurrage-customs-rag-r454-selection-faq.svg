@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg462" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F243C"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent462" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cardFabric462" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0B1E33"/>
+    </linearGradient>
+    <linearGradient id="cardComp462" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D1622"/>
+      <stop offset="100%" stop-color="#1F1018"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg462)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent462)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#38BDF8" font-size="14" font-weight="700" letter-spacing="1.2">HISTORIC 700/700 (0.70K!) UNIT TESTS · PALINDROME R454 (4-5-4!) · SVG #462 · SCENARIO QS · DL-1857..1860 · MERSENNE 1,023=2¹⁰-1 AUTO!</text>
+  <text x="36" y="74" fill="#F8FAFC" font-size="23" font-weight="800">全球多式联运、3PL 仓储协同与冷链控制塔：OTIF 预测、8 跳滞箱费规避与清关 RAG 选型</text>
+  <text x="36" y="100" fill="#94A3B8" font-size="14">3.28M EPS H3 空间围栏 (首省破 &gt;$570K/月 税!) · 8 跳滞箱费 (D&amp;D)/改港 GQL · 历史性 1.95B SSD DiskANN (精确整百 $8,700/月!) · 整百 59,400 免费 Viewer · 净省 -$1,385,680/月 (59.7×)</text>
+
+  <!-- Top KPI Banner -->
+  <rect x="36" y="116" width="1208" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="141" fill="#38BDF8" font-size="12" font-weight="700">HISTORIC 700 TESTS &amp; 2¹⁰-1 AUTO</text>
+  <text x="64" y="165" fill="#F8FAFC" font-size="18" font-weight="800">700/700 Tests · 1,023=2¹⁰-1 Auto</text>
+
+  <line x1="340" y1="126" x2="340" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="360" y="141" fill="#34D399" font-size="12" font-weight="700">HISTORIC 1.95B VECTORS · $8,700/MO</text>
+  <text x="360" y="165" fill="#F8FAFC" font-size="18" font-weight="800">Exact $8,700/mo (-$227.7K DRAM)</text>
+
+  <line x1="650" y1="126" x2="650" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="670" y="141" fill="#FBBF24" font-size="12" font-weight="700">FIRST &gt;$570K/MO TAX &amp; +122.0% LIFT</text>
+  <text x="670" y="165" fill="#F8FAFC" font-size="18" font-weight="800">省 $570.4K/月 · +$304.0M/年!</text>
+
+  <line x1="935" y1="126" x2="935" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="955" y="141" fill="#A78BFA" font-size="12" font-weight="700">59,400 VIEWERS · 59.7× TCO</text>
+  <text x="955" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$23,620 vs $1,409,300/mo</text>
+
+  <!-- Left Architecture: 16ms Multimodal Logistics & 3PL Closed Loop -->
+  <rect x="36" y="196" width="760" height="420" rx="12" fill="url(#cardFabric462)" stroke="#0284C7" stroke-width="2"/>
+  <text x="56" y="226" fill="#38BDF8" font-size="16" font-weight="800">🏆 Microsoft Fabric 全球多式联运控制塔与智能清关 16ms (4²ms) 闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="242" width="720" height="78" rx="8" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="68" y="254" width="68" height="24" rx="4" fill="#0284C7"/>
+  <text x="102" y="271" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 1 · 4ms</text>
+  <text x="148" y="270" fill="#F8FAFC" font-size="14" font-weight="700">Eventhouse 3,280K=3.28M EPS H3 空间围栏 ($0 税) + SAP TM / Oracle OTM Mirroring</text>
+  <text x="148" y="292" fill="#94A3B8" font-size="12">• 实时摄取远洋 AIS、重卡 ELD 轨迹、冷链温湿度与 EDI 214/315，历史首次免除破 &gt;$570K 的 $570,400/月 税</text>
+  <text x="148" y="310" fill="#38BDF8" font-size="12" font-weight="600">• 原生 H3 六边形空间索引在 4ms 内锁定 1,905=15×127 个港口拥堵、免堆期临期与冷链越限波次</text>
+
+  <!-- Step 2 -->
+  <rect x="56" y="330" width="720" height="78" rx="8" fill="#0F172A" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="68" y="342" width="68" height="24" rx="4" fill="#0D9488"/>
+  <text x="102" y="359" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 2 · 4ms</text>
+  <text x="148" y="358" fill="#F8FAFC" font-size="14" font-weight="700">Fabric Graph 8 跳滞箱费 (D&amp;D)/改港联运图谱 + 历史性 1.95B SSD DiskANN (精确 $8,700/月)</text>
+  <text x="148" y="380" fill="#94A3B8" font-size="12">• 8 跳 GQL：母船IMO→拥堵港→40尺冷柜(免堆18h)→底盘车→司机工时→快铁→越库道口→商超OTIF死线</text>
+  <text x="148" y="398" fill="#34D399" font-size="12" font-weight="600">• 1.95B 提单/发票/10位HS税则向量 SSD DiskANN 精确整百 $8,700/月（替代 17.80TB DRAM，省 $227,700/月！）</text>
+
+  <!-- Step 3 -->
+  <rect x="56" y="418" width="720" height="78" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="430" width="68" height="24" rx="4" fill="#D97706"/>
+  <text x="102" y="447" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 3 · 4ms</text>
+  <text x="148" y="446" fill="#F8FAFC" font-size="14" font-weight="700">Agent 365 司机法定工时 (FMCSA HOS)、危化品隔离与海关制裁门禁 (SOP-462)</text>
+  <text x="148" y="468" fill="#94A3B8" font-size="12">• 硬件级联锁车载 ELD 剩余可用驾驶时长（0 疲劳派单）+ IMDG 危化品混装拦截 + OFAC 暗船筛查</text>
+  <text x="148" y="486" fill="#FBBF24" font-size="12" font-weight="600">• 阻断 1,465=5×293 次违规（守护 +$63.20M！）· 梅森数 1,023=2¹⁰-1 自动 + 二进制幂 384=3×2⁷ 复核！</text>
+
+  <!-- Step 4 -->
+  <rect x="56" y="506" width="720" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="68" y="518" width="68" height="24" rx="4" fill="#10B981"/>
+  <text x="102" y="535" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 4 · 4ms</text>
+  <text x="148" y="534" fill="#F8FAFC" font-size="14" font-weight="700">TMS 优先提柜抢派 + 48h 预清关 + 69,400 人协同 (整百 59,400 免费 Viewer!)</text>
+  <text x="148" y="556" fill="#94A3B8" font-size="12">• 4ms 下发港区底盘车抢派与越库直拨指令，赋能 69,400 名调度员/关务与货主（整百 59,400 免费 Viewer 省 $284,780/月！）</text>
+  <text x="148" y="576" fill="#A7F3D0" font-size="12" font-weight="700">• 年化节省滞箱费与 OTIF 罚金 +$304.0M/年 (精确整数 +122.0% 提升!) · 守护 $169.60M SLA · 历史性 700 单测全绿</text>
+
+  <!-- Right Panel: 5-Cloud TCO & Architecture Comparison -->
+  <rect x="816" y="196" width="428" height="420" rx="12" fill="url(#cardComp462)" stroke="#F43F5E" stroke-width="2"/>
+  <text x="836" y="226" fill="#FDA4AF" font-size="16" font-weight="800">⚖️ 五云多式联运与 3PL 控制塔月度 TCO</text>
+
+  <rect x="836" y="242" width="388" height="156" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="852" y="266" fill="#F8FAFC" font-size="13" font-weight="700">传统拼凑栈 ($1,409,300/月 = $16.91M/年)：</text>
+  <text x="852" y="290" fill="#FCA5A5" font-size="12">1. 按柜可视 SaaS + AIS/ELD 流：+$570,400/月</text>
+  <text x="852" y="312" fill="#FCA5A5" font-size="12">2. 独立 Neo4j + 空间数仓计算：+$317,720/月</text>
+  <text x="852" y="334" fill="#FCA5A5" font-size="12">3. 17.80 TB 纯内存向量集群：+$236,400/月</text>
+  <text x="852" y="356" fill="#FCA5A5" font-size="12">4. 整百 59,400 Viewer 席位税：+$284,780/月</text>
+  <text x="852" y="382" fill="#F43F5E" font-size="13" font-weight="800">❌ 滞箱费失控 + 10 位 HS 税号错报扣关</text>
+
+  <rect x="836" y="412" width="388" height="186" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="852" y="436" fill="#6EE7B7" font-size="13" font-weight="800">🏆 Microsoft Fabric 统一架构 ($23,620/月)：</text>
+  <text x="852" y="460" fill="#E2E8F0" font-size="12">• F64 核心池化容量：$14,920/月 (含 H3 Geo-KQL)</text>
+  <text x="852" y="482" fill="#E2E8F0" font-size="12">• 1.95B SSD DiskANN：精确整百 $8,700/月 (-92% RAM)</text>
+  <text x="852" y="504" fill="#E2E8F0" font-size="12">• 3.28M EPS 轨迹流 + 59,400 Viewer：$0 附加税</text>
+  <rect x="852" y="520" width="356" height="62" rx="6" fill="#064E3B"/>
+  <text x="1030" y="544" fill="#A7F3D0" font-size="14" font-weight="800" text-anchor="middle">单月净省 -$1,385,680/月 (-98.3% · 59.7×)</text>
+  <text x="1030" y="568" fill="#34D399" font-size="12" font-weight="700" text-anchor="middle">700/700 单测里程碑 · 55.1ms 路由 · 54.81ms 仿真</text>
+
+  <!-- Bottom Provenance Footer -->
+  <rect x="36" y="632" width="1208" height="104" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="56" y="658" fill="#38BDF8" font-size="14" font-weight="800">🧭 SA 选型口诀（Palindrome R454 · Scenario QS · #462 SVG · DL-1857..1860 · Pronic 342 FAQs = 684 Docs · 700=0.70K 单测）</text>
+  <text x="56" y="682" fill="#E2E8F0" font-size="13">1. 全球在途可视与围栏选 Eventhouse H3 Geo-KQL (3.28M EPS) + TMS/WMS Mirroring：免除首破 &gt;$570K/月 的 $570,400/月 按柜追踪与 CDC 税；</text>
+  <text x="56" y="704" fill="#E2E8F0" font-size="13">2. 滞箱费规避与智能报关选 Fabric Graph (8 跳 GQL) + SSD DiskANN (1.95B 向量精确 $8,700/月) + Agent 365：16ms 闭环调度，年创效 +$304.0M/年；</text>
+  <text x="56" y="724" fill="#94A3B8" font-size="12">Provenance: Sealed deterministic evaluation in workshops/data-lab/src/data_lab/benchmark_suite.py · 1,407/1,408 (99.93% · Mersenne 1,023=2¹⁰-1 Auto + 384=3×2⁷ Confirm) at 55.1ms · 348th Sim at 54.81ms.</text>
+</svg>

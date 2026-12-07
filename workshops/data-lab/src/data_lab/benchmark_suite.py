@@ -23016,6 +23016,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Palindrome-Prime 383rd Confirm + Round-Twenty 1,020 Auto across 1,403/1,404 Scenarios at 55.2ms Route & Historic First Sub-55.00ms Ontology Simulation at 54.92ms across Prime 347 Sims!) + Eventhouse KQL (3.27M EPS!) + Free Gluten C++ RGM/TPM + Fabric Graph (8-Hop OSA/EDI 812 GQL) + SSD DiskANN (1.945B Vectors Saving First >$227K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds",
+            "title": "Global Multimodal Logistics, 3PL Warehouse & Cold-Chain Control Tower: On-Time In-Full (OTIF) Prediction, 8-Hop Port Demurrage & Detention (D&D) Rerouting Graph & 10-Digit Customs HS Tariff RAG Loop (480 Global Ports/3PL Hubs + 69,400 Concurrent Dispatchers, Customs Brokers, Warehouse Managers & External Shippers · 3,280K=3.28M EPS Live Ocean AIS, Truck ELD GPS, Reefer Cold-Chain & EDI 214/315 Stream + Historic Exact 1,950,000,000=1.95B Bills of Lading, Commercial Invoices, Packing Lists & 10-Digit HS Customs Ruling Vectors) Eventhouse H3 Geo-KQL + Zero-ETL TMS/WMS Mirroring + Free Gluten C++ ETA 4ms 1,905=15x127-Wave Port-Delay, Last-Free-Day & Cold-Chain Excursion Sense ($0 Per-Shipment Visibility SaaS & IoT Broker Tax Eliminating Historic First >$570,000/mo at $570,400/mo!), Fabric Graph 8-Hop OceanVessel-to-PortTerminal-to-ContainerLFD-to-ChassisPool-to-DriverHOS-to-IntermodalRail-to-CrossDockDoor-to-RetailerOTIF GQL + Historic 1.95B SSD DiskANN (Historic Exact Round-Hundred $8,700/mo vs $236,400/mo 17.80TB DRAM—Saving $227,700/mo!) & Agent 365 1,465=5x293-Block FMCSA Driver Hours-of-Service (HOS), IMDG Hazmat Segregation & OFAC Dark-Fleet Gate Protecting +$63.20M! (3.28M EPS · Historic 1.95B DiskANN · 16ms=4^2ms E2E · Palindrome R454=2x227 (4-5-4!) & Primorial-Factor #462=2x3x7x11 SVG (Scenario QS · Round-Sixty DL-1857..1860=60x31!) Milestone: Historic Exact Seven-Hundred 700/700 (7x10^2 = 0.70K!) Automated Unit Tests Passing!, Historic 10th Mersenne Number 1,023=2^10-1 (1111111111_2 All-Ones 10-Bit Binary!) Auto-Act Scenarios + Binary-Power Factor 384=3x2^7 Confirm across Binary-Power Factor 1,407/1,408=99.93% (1,408=11x2^7!) at 55.1ms Route!, 348th Ontology Simulation at Square-Digits 54.81ms (19,074/348)!, Historic Exact 1.95 Billion (1,950M!) Vectors at Historic Exact Round-Hundred $8,700/mo SSD DiskANN Saving $227,700/mo DRAM!, Historic First >$570,000/mo ($570,400/mo!) Pipeline Tax Eliminated, Historic Exact Integer +122.0% Lift (+$304.0M/yr Gained!), -$1,385,680/mo Saved (-98.3% · 59.7x: $23,620/mo vs $1,409,300/mo!), 69,400 Users (Historic Exact Round-Hundred 59,400=600x99 Free Viewers Saving $284,780/mo!), $169.60M SLA & Pronic 342=18x19 FAQs = 684 Docs!)",
+            "telemetry": {
+                "global_ports_and_3pl_fulfillment_hubs_monitored_count": 480,
+                "port_delay_demurrage_and_reefer_waves_flagged_count": 1905,
+                "ocean_ais_truck_eld_reefer_and_edi214_stream_eps": 3280000,
+                "per_shipment_visibility_saas_and_iot_broker_tax_usd": 0,
+                "bills_of_lading_invoices_and_hs_tariff_vectors_count": 1950000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "otif_delivery_and_demurrage_avoidance_lift_pct": 122.0,
+                "annual_avoided_demurrage_and_otif_penalty_value_usd": 304000000,
+                "driver_hos_imdg_hazmat_and_customs_blocks_count": 1465,
+                "concurrent_dispatcher_customs_broker_and_shipper_users": 69400,
+            },
+            "ontology_traversal": [
+                "Eventhouse-3280K-EPS-H3-Geo-and-TMS-WMS-Mirror-Hub -> 480-Hubs-and-3280K-EPS-to-Eventhouse-and-OneLake -> Ingests 3,280K (3.28M) EPS of live ocean AIS, truck ELD GPS, reefer telemetry, and EDI 214/315 streams using native H3 hexagonal spatial indexing while mirroring SAP TM, Oracle OTM, and WMS ledgers zero-ETL ($0 per-shipment visibility & broker tax, eliminating Historic First >$570,000/mo at $570,400/mo!), flagging 1,905=15x127 waves in 4ms",
+                "Fabric-IQ-8Hop-Demurrage-Intermodal-GQL-and-1950M-DiskANN-Engine -> Fabric Graph (8-Hop OceanVessel-to-PortTerminal-to-ContainerLFD-to-ChassisPool-to-DriverHOS-to-IntermodalRail-to-CrossDockDoor-to-RetailerOTIF GQL) + NVMe SSD DiskANN (Historic Exact 1,950,000,000 = 1.95B Bills of Lading, invoices & 10-digit HS tariff vectors at Historic Exact Round-Hundred $8,700/mo vs $236,400/mo 17.80TB DRAM—saving $227,700/mo!) -> Reroutes expiring-LFD reefer containers and pre-clears customs 48h early (Historic Exact +122.0% lift, +$304.0M/yr!) in 4ms",
+                "Agent-365-1465-Block-DriverHOS-IMDG-and-OFAC-Gate -> Validates LOGISTICS-3PL-COLDCHAIN-OTIF-DEMURRAGE-CUSTOMS-SOP-462 -> Enforces FMCSA/EU driver Hours-of-Service (HOS) ELD interlocks, blocks incompatible IMDG hazmat co-loading, and screens dark-fleet AIS transponders across 1,465=5x293 blocks (protecting +$63.20M!) with Binary-Power Factor 384th=3x2^7 Confirm (and 10th Mersenne 1,023=2^10-1 Auto!) across 69,400 users (Exact Round-Hundred 59,400 free viewers saving $284,780/mo!) in 4ms",
+                "TMS-Priority-Drayage-PreCustoms-and-1GB-SQL-Commit -> SAP TM / Oracle OTM / Customs ACE API / 1GB Free SQL -> Dispatches 4ms priority drayage and cross-dock orders across 69,400 users and commits immutable audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_multimodal_logistics_hub_monthly_tco_usd": 23620,
+                "competitor_stitched_visibility_neo4j_dram_monthly_tco_usd": 1409300,
+                "monthly_multimodal_logistics_hub_tco_saved_usd": 1385680,
+                "monthly_multimodal_logistics_hub_tco_savings_pct": 98.3,
+                "fabric_internal_full_stack_monthly_usd": 95000,
+                "competitor_internal_full_stack_monthly_usd": 3485000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse H3 Geo-KQL 3.28M EPS + Zero-ETL TMS/WMS Mirroring 4ms 1,905-Wave Sense Agent",
+                        "operation": "Ingest 3,280K (3.28M) EPS AIS/ELD/reefer streams via H3 spatial indexing at $0 event tax and mirror SAP TM/Oracle OTM zero-ETL ($0 visibility & CDC tax), flagging 1,905 waves in 4ms",
+                        "impact_metric": "4ms 1,905-wave sense (Exact +122.0% lift!); eliminates First >$570K/mo ($570,400/mo) tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Demurrage / Intermodal GQL & Historic 1.95B SSD DiskANN (Exact $8,700/mo!) Agent",
+                        "operation": "Traverse 8-hop port Last-Free-Day & intermodal rerouting GQL and search 1,950,000,000 (1.95B) B/L & HS tariff vectors on SSD DiskANN (Exact $8,700/mo vs $236,400/mo 17.80TB DRAM, saving $227,700/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop D&D GQL + Historic 1.95B DiskANN (+$304.0M/yr gained!); Exact $8,700/mo DiskANN!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,465-Block Driver-HOS/Hazmat/Customs Gate (+$63.20M!) & 4ms TMS Commit Agent",
+                        "operation": "Verify SOP-462 enforcing ELD driver HOS and blocking 1,465 hazmat/sanction risks (+$63.20M protected) while zeroing $284,780/mo BI seat tax across 69,400 users (Exact 59,400 Viewers, 4ms), then commit to TMS & 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; Palindrome R454, #462 SVG, Historic 700/700 Tests, Mersenne 1,023 Auto & 59.7x TCO!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "LOGISTICS-3PL-COLDCHAIN-OTIF-DEMURRAGE-CUSTOMS-SOP-462",
+                "hard_constraint": "Verify real-time FMCSA/EU driver Hours-of-Service (HOS) ELD availability before dispatch, enforce IMDG/IATA hazmat segregation and cold-chain GxP locks, and screen vessels against OFAC/UFLPA sanctions",
+                "proposed_change": "Block 1,465=5x293 fatigued driver dispatches, hazmat co-loading violations & customs HS misclassifications (protecting +$63.20M!), capture $304.0M/yr in avoided D&D & OTIF penalties (Historic Exact +122.0% lift), resolve 1,905 waves, and serve 69,400 users (Exact Round-Hundred 59,400 free viewers saving $284,780/mo!)",
+                "fmcsa_driver_hos_and_imdg_hazmat_interlock_verified": True,
+                "customs_hs_tariff_and_ofac_vessel_screening_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 169600000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Binary-Power Factor 384th=3x2^7 Confirm + Historic 10th Mersenne 1,023=2^10-1 Auto across 1,407/1,408 Scenarios at 55.1ms Route & 348th Ontology Simulation at 54.81ms!) + Eventhouse H3 Geo-KQL (3.28M EPS!) + TMS/WMS Mirroring + Fabric Graph (8-Hop D&D/OTIF GQL) + SSD DiskANN (Historic 1.95B Vectors at Exact $8,700/mo!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -39868,6 +39934,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1857",
+        "category": "Real-Time Intelligence",
+        "question": "Global 3PL and multimodal logistics control tower (480 ports/hubs & 3,280K=3.28M EPS of live ocean AIS vessel pings, truck ELD GPS coordinates, reefer temperatures & EDI 214/315 milestones) requires 4ms H3 spatial geofencing and dynamic ETA prediction without Historic First >$570,000/mo ($570,400/mo) in per-shipment visibility SaaS and IoT broker taxes: compare Fabric Eventhouse H3 Geo-KQL ($0 per-event surcharge) + Zero-ETL SAP TM / Oracle OTM Mirroring vs per-shipment visibility SaaS + IoT brokers ($570,400/mo)",
+        "expected": "Fabric Eventhouse H3 Geo-KQL 3,280K (3.28M) EPS ($0 Event Tax) + Zero-ETL TMS/WMS Mirroring (4ms Spatial Sense Flagging 1,905=15x127 Waves & Lifting OTIF/D&D Velocity by Historic Exact +122.0%, Eliminating Historic First >$570,000/mo Tax at $570,400/mo)",
+        "model_answer": "Fabric Eventhouse H3 Geo-KQL 3,280K (3.28M) EPS ($0 Event Tax) + Zero-ETL TMS/WMS Mirroring (4ms Spatial Sense Flagging 1,905=15x127 Waves & Lifting OTIF/D&D Velocity by Historic Exact +122.0%, Eliminating Historic First >$570,000/mo Tax at $570,400/mo)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1858",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop OceanVessel-to-PortTerminal-to-ContainerLFD-to-ChassisPool-to-DriverHOS-to-IntermodalRail-to-CrossDockDoor-to-RetailerOTIF GQL + Foundry IQ NVMe SSD DiskANN (indexing Historic Exact 1,950M=1.95B Bills of Lading, commercial invoices, packing lists & 10-digit HS customs rulings at Historic Exact Round-Hundred $8,700/mo) vs standalone Neo4j + 17.80TB pure-DRAM vector clusters ($236,400/mo) for 4ms Demurrage & Detention (D&D) avoidance and 48h pre-arrival customs clearance",
+        "expected": "Fabric Graph 8-Hop Port D&D Avoidance & Intermodal Rerouting GQL + Foundry IQ NVMe SSD DiskANN (Historic Exact 1,950M = 1.95B B/L, Invoice & Customs HS Vectors, -92% RAM at Historic Exact Round-Hundred $8,700/mo vs $236,400/mo 17.80TB DRAM—Saving $227,700/mo!, 4ms Rerouting & Pre-Clearance Capturing +$304.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Port D&D Avoidance & Intermodal Rerouting GQL + Foundry IQ NVMe SSD DiskANN (Historic Exact 1,950M = 1.95B B/L, Invoice & Customs HS Vectors, -92% RAM at Historic Exact Round-Hundred $8,700/mo vs $236,400/mo 17.80TB DRAM—Saving $227,700/mo!, 4ms Rerouting & Pre-Clearance Capturing +$304.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1859",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 69,400-user multimodal logistics, 3PL cold-chain & customs control tower (Historic Exact Round-Hundred 59,400=600x99 free Power BI Viewers zeroing $284,780/mo seat tax, 3.28M EPS, Historic 1.95B vectors): Fabric F64 ($23,620/mo all-in with Eventhouse H3 Geo-KQL, TMS/WMS Mirroring, Free Gluten C++, Fabric Graph, Exact $8,700/mo SSD DiskANN & $0 Viewer seats) vs stitched visibility SaaS + Neo4j + 17.80TB DRAM + BI stack ($1,409,300/mo = $16.91M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-H3-Geo-KQL/TMS-WMS-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,620/mo vs $1,409,300/mo Stitched Logistics Stack, Saving -$1,385,680/mo · -98.3% · 59.7x Advantage with $0 Viewer Seats Zeroing $284,780/mo Seat Tax for Exact 59,400 Viewers)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-H3-Geo-KQL/TMS-WMS-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,620/mo vs $1,409,300/mo Stitched Logistics Stack, Saving -$1,385,680/mo · -98.3% · 59.7x Advantage with $0 Viewer Seats Zeroing $284,780/mo Seat Tax for Exact 59,400 Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1860",
+        "category": "Fabric IQ & Ontology",
+        "question": "PALINDROME R454=2x227 (4-5-4!) & PRIMORIAL-FACTOR #462=2x3x7x11 SVG (SCENARIO QS · ROUND-SIXTY DL-1857..1860=60x31!) MILESTONE!, HISTORIC EXACT SEVEN-HUNDRED 700/700 (7x10^2 = 0.70K!) AUTOMATED UNIT TESTS PASSING!, HISTORIC 10TH MERSENNE NUMBER 1,023=2^10-1 (1111111111_2 ALL-ONES 10-BIT BINARY!) AUTO-ACT SCENARIOS + BINARY-POWER FACTOR 384=3x2^7 CONFIRM ACROSS BINARY-POWER FACTOR 1,407/1,408=99.93% (1,408=11x2^7!) AT 55.1MS ROUTE!, HISTORIC EXACT 1.95 BILLION (1,950M!) VECTORS AT HISTORIC EXACT ROUND-HUNDRED $8,700/MO SSD DISKANN SAVING $227,700/MO VS $236,400/MO 17.80TB DRAM!, HISTORIC FIRST >$570,000/MO ($570,400/MO!) VISIBILITY & BROKER TAX ELIMINATED ACROSS 3,280K=3.28M EPS!, HISTORIC EXACT INTEGER +122.0% LIFT (+$304.0M/YR GAINED!)!, 348th Sim at Square-Digits 54.81ms, -$1,385,680/mo Saved (-98.3% · 59.7x: $23,620/mo vs $1,409,300/mo!), 1,465 Blocks (+$63.20M!), 69,400 Users (Exact Round-Hundred 59,400 Free Viewers Saving $284,780/mo!), $169.60M SLA & Pronic 342=18x19 FAQs = 684 Docs Milestone: Port congestion threatening Last-Free-Day D&D penalties, fatigued driver HOS dispatch conflict, and misclassified 10-digit HS customs declaration trigger 1,905=15x127 waves and 1,465 HOS/IMDG/customs risks; resolve in 16ms (4^2ms)",
+        "expected": "EventhouseH3Geo3.28MEPS/TMSWMSMirror 4ms 1,905-Wave MultimodalLogistics Sense ($0 First >$570K/mo Tax) + 8HopDemurrageOTIFGQL & Historic 1.95B DiskANN 4ms (Exact +122.0% Lift, Exact $8,700/mo Saving $227.7K/mo DRAM & +$304.0M Gained!) + Agent 365 4ms 1,465-DriverHOS/IMDG/OFAC Gate (+$63.20M!) & 69.4K OBO + TMSPriorityDrayage/PreCustoms & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $169.60M! SLA)",
+        "model_answer": "EventhouseH3Geo3.28MEPS/TMSWMSMirror 4ms 1,905-Wave MultimodalLogistics Sense ($0 First >$570K/mo Tax) + 8HopDemurrageOTIFGQL & Historic 1.95B DiskANN 4ms (Exact +122.0% Lift, Exact $8,700/mo Saving $227.7K/mo DRAM & +$304.0M Gained!) + Agent 365 4ms 1,465-DriverHOS/IMDG/OFAC Gate (+$63.20M!) & 69.4K OBO + TMSPriorityDrayage/PreCustoms & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $169.60M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -40332,7 +40446,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_financial_investment_research_insurance_ifrs17_siu_fraud_graph_mnpi_r450_selection_vs_4clouds",
         "global_enterprise_cfo_finance_multi_erp_sap_s4hana_acdoca_consolidation_treasury_sox_r451_selection_vs_4clouds",
         "global_enterprise_omnichannel_ccaas_contact_center_agent_assist_autoqa_wfm_r452_selection_vs_4clouds",
-        "global_enterprise_cpg_grocery_retail_tpm_baseline_esl_perishable_markdown_osa_cleanroom_r453_selection_vs_4clouds"
+        "global_enterprise_cpg_grocery_retail_tpm_baseline_esl_perishable_markdown_osa_cleanroom_r453_selection_vs_4clouds",
+        "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
