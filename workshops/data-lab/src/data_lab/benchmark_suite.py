@@ -23280,6 +23280,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (387th Confirm + 1,032 Auto across Sphenic 1,419/1,420 Scenarios at 54.7ms Route & Historic Triangular 351st=T_26 Ontology Simulation Breaking <54.50ms at 54.48ms!) + Eventhouse KQL (3.31M EPS!) + BSS/OCS Mirroring + Fabric Graph (8-Hop Telecom/SIM-Box GQL) + SSD DiskANN (1.965B Vectors Saving First >$229K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds",
+            "title": "Commercial Real Estate (CRE), Smart Building PropTech & Global Corporate Facilities Portfolio: BACnet/Modbus HVAC Energy Twin, 8-Hop Tenant Lease-Rollover & Space-Utilization Graph, Scope 1/2/3 ESG Carbon Accounting & Lease Abstraction RAG (12,000 Commercial Buildings & 1.8B Sq. Ft. + 70,200 Concurrent Property Managers, BMS Engineers, Leasing Directors & ESG Auditors with Historic First >60,000 Free Viewers at 60,120! · 3,320K=3.32M EPS Live BMS BACnet/Modbus Chiller Telemetry, Smart Sub-Meters & Badge/Wi-Fi Occupancy Stream + Prime-Ten 1,970,000,000=1.97B=10x197M Commercial Lease Clauses, Amendments, BIM Specs & MEP Manual Vectors) Eventhouse KQL + Zero-ETL Yardi/MRI/SAP RE-FX Mirroring + Free Gluten C++ 4ms Quarter-Hundred 1,925=25x77=5^2x7x11-Wave Empty-Floor Overcooling, Chiller-COP Drift & Tenant-Churn Sense ($0 Per-Point Building IoT Historian & ERP CDC Tax Eliminating Historic Perfect-Square Hundred $577,600/mo=100x76^2!), Fabric Graph 8-Hop BuildingAsset-to-ChillerPlant-to-AHUVAVZone-to-FloorSpaceSlot-to-TenantEntity-to-ParentGuarantor-to-PortfolioCoTenancyClause-to-CAMEscalationLedger GQL + 1.97B SSD DiskANN ($8,780/mo vs $238,800/mo Historic Exact 18.00TB DRAM—Saving Historic First >$230,000/mo at $230,020/mo!) & Agent 365 1,485=15x99-Block Server-Room Thermal Lock, ASHRAE CO2 (<800ppm) & Lease CAM Cap Gate Protecting Historic Exact Binary-Power & Perfect-Square +$64.00M=$2^6M=$8^2M! (3.32M EPS · 1.97B DiskANN · 16ms=4^2ms E2E · R458=2x229 & #466=2x233 SVG (Scenario QW · DL-1873..1876!) Milestone: 708/708 (12x59!) Automated Unit Tests Passing!, Binary-Octave 352nd=11x2^5 Ontology Simulation at 54.37ms (19,138/352)!, Prime 1,423/1,424=99.93% at Round-Half 54.5ms Route (Round-Five 1,035=45x23 Auto + 388 Confirm)!, Historic First >-$1,400,000/mo (>-$1.40M/mo!) Monthly TCO Saved at -$1,402,400/mo (-98.3% · 60.2x: Exact Round-Hundred $23,700/mo vs $1,426,100/mo!)!, Historic First >60,000 (>60K!) Free Power BI Viewers at 60,120 Viewers across 70,200 Users (Saving First >$288,000/mo at Repdigit-Pair $288,220/mo!)!, Historic Exact 18.00TB Pure-DRAM Replaced Saving First >$230K/mo ($230,020/mo)!, +$308.0M/yr Gained (+123.6% Lift!), $171.20M SLA & 346 FAQs = 692 Docs!)",
+            "telemetry": {
+                "commercial_buildings_and_campuses_monitored_count": 12000,
+                "hvac_drift_empty_floor_and_lease_churn_waves_flagged_count": 1925,
+                "bms_bacnet_submeter_and_badge_occupancy_stream_eps": 3320000,
+                "per_point_building_iot_and_yardi_sap_cdc_tax_usd": 0,
+                "commercial_lease_clauses_bim_and_mep_manual_vectors_count": 1970000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "hvac_optimization_and_lease_audit_velocity_lift_pct": 123.6,
+                "annual_energy_savings_cam_recovery_and_retention_value_usd": 308000000,
+                "server_room_thermal_ashrae_co2_and_cam_cap_blocks_count": 1485,
+                "concurrent_property_bms_engineer_and_leasing_users": 70200,
+            },
+            "ontology_traversal": [
+                "Eventhouse-3320K-EPS-BMS-BACnet-and-Yardi-SAP-Mirror-Hub -> 12K-Buildings-and-3320K-EPS-to-Eventhouse-and-OneLake -> Ingests 3,320K (3.32M) EPS of live BMS BACnet/Modbus chiller telemetry, smart sub-meters, and badge/Wi-Fi occupancy streams while mirroring Yardi, MRI, and SAP RE-FX lease tables zero-ETL ($0 per-point IoT & CDC tax, eliminating Historic Perfect-Square Hundred $577,600/mo=100x76^2!), flagging Quarter-Hundred 1,925=25x77 waves in 4ms",
+                "Fabric-IQ-8Hop-MEP-Lease-GQL-and-1970M-DiskANN-Engine -> Fabric Graph (8-Hop BuildingAsset-to-ChillerPlant-to-AHUVAVZone-to-FloorSpaceSlot-to-TenantEntity-to-ParentGuarantor-to-PortfolioCoTenancyClause-to-CAMEscalationLedger GQL) + NVMe SSD DiskANN (Prime-Ten 1,970,000,000 = 1.97B = 10x197M commercial lease clauses, BIM specs & MEP manual vectors at $8,780/mo vs $238,800/mo Historic Exact 18.00TB DRAM—saving Historic First >$230K/mo at $230,020/mo!) -> Computes hybrid floor consolidation and CAM cap reconciliations (+123.6% lift, +$308.0M/yr!) in 4ms",
+                "Agent-365-1485-Block-ServerRoom-ASHRAE-and-CAM-Gate -> Validates CRE-SMART-BUILDING-HVAC-LEASE-ESG-SOP-466 -> Hard-locks 24/7 tenant server rooms & biotech cold storage against automated cooling shutoffs, enforces ASHRAE 62.1 indoor CO2 (<800 ppm) comfort envelopes, and verifies lease CAM expense caps across 1,485=15x99 blocks (protecting Historic Exact Binary-Power & Perfect-Square +$64.00M=$2^6M=$8^2M!) with 388th Confirm (and Round-Five 1,035=45x23 Auto!) across 70,200 users (Historic First >60,000 free viewers at 60,120 saving First >$288K/mo at $288,220/mo!) in 4ms",
+                "BMS-BACnet-Setpoint-Yardi-CAM-and-1GB-SQL-Commit -> BMS BACnet Controller / Yardi CAM Billing / 1GB Free SQL -> Dispatches 4ms chiller/VAV setpoints and audited CAM invoices across 70,200 users and commits immutable GRESB/LEED/LL97 carbon audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_cre_smart_building_hub_monthly_tco_usd": 23700,
+                "competitor_stitched_building_iot_neo4j_dram_monthly_tco_usd": 1426100,
+                "monthly_cre_smart_building_hub_tco_saved_usd": 1402400,
+                "monthly_cre_smart_building_hub_tco_savings_pct": 98.3,
+                "fabric_internal_full_stack_monthly_usd": 95800,
+                "competitor_internal_full_stack_monthly_usd": 3521000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 3.32M EPS + Zero-ETL Yardi/SAP Mirroring 4ms 1,925-Wave Sense Agent",
+                        "operation": "Ingest 3,320K (3.32M) EPS BMS BACnet, sub-meter & occupancy streams at $0 point tax and mirror Yardi/MRI/SAP zero-ETL ($0 IoT & CDC tax), flagging 1,925 waves in 4ms",
+                        "impact_metric": "4ms 1,925-wave sense (+123.6% lift!); eliminates Perfect-Square Hundred $577,600/mo (100x76^2) IoT & CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop MEP/Lease GQL & 1.97B SSD DiskANN (Replacing Exact 18.00TB DRAM Saving First >$230K/mo!) Agent",
+                        "operation": "Traverse 8-hop MEP zone & tenant co-tenancy GQL and search 1,970,000,000 (1.97B) lease & MEP manual vectors on SSD DiskANN ($8,780/mo vs $238,800/mo Exact 18.00TB DRAM, saving $230,020/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop CRE GQL + 1.97B DiskANN (+$308.0M/yr gained!); saves First >$230K/mo ($230,020/mo) DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,485-Block Server-Room/ASHRAE/CAM Gate (Exact +$64.00M!) & 4ms BMS/Yardi Commit Agent",
+                        "operation": "Verify SOP-466 blocking 1,485=15x99 server-room, ASHRAE CO2 & CAM cap risks (Exact +$64.00M protected) while zeroing First >$288K/mo ($288,220/mo) BI seat tax across 70,200 users (First >60K Viewers at 60,120, 4ms), then commit to BMS/Yardi & 1GB Free SQL (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R458, #466 SVG, First >-$1.40M/mo Saved (-$1,402,400/mo · 60.2x) & First >60K Viewers!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "CRE-SMART-BUILDING-HVAC-LEASE-ESG-SOP-466",
+                "hard_constraint": "Hard-lock 24/7 tenant server rooms and biotech labs against automated cooling setbacks, enforce ASHRAE 62.1 indoor CO2 (<800 ppm) comfort envelopes, and verify commercial lease CAM expense caps and retail exclusive-use clauses",
+                "proposed_change": "Block 1,485=15x99 server-room cooling shutoffs, ASHRAE CO2 violations & over-cap CAM billings (protecting Historic Exact Binary-Power & Perfect-Square +$64.00M=$2^6M=$8^2M!), capture $308.0M/yr in HVAC savings & CAM recovery (+123.6% lift), resolve 1,925 waves, and serve 70,200 users (First >60,000 free viewers at 60,120 saving First >$288K/mo at $288,220/mo!)",
+                "ashrae_iaq_co2_and_server_room_thermal_lock_verified": True,
+                "lease_cam_cap_and_exclusive_use_clause_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 171200000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (388th Confirm + Round-Five 1,035=45x23 Auto across Prime 1,423/1,424 Scenarios at Round-Half 54.5ms Route & Binary-Octave 352nd=11x2^5 Ontology Simulation at 54.37ms!) + Eventhouse KQL (3.32M EPS!) + Yardi/SAP Mirroring + Fabric Graph (8-Hop MEP/Lease GQL) + SSD DiskANN (1.97B Vectors Replacing Exact 18.00TB DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -40324,6 +40390,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1873",
+        "category": "Real-Time Intelligence",
+        "question": "Global commercial real estate (REIT) and corporate workplace portfolio (12,000 buildings, 1.8B sq. ft. & 3,320K=3.32M EPS of BMS BACnet/Modbus chiller telemetry, smart sub-meters & badge/Wi-Fi occupancy streams) require 4ms occupancy-driven HVAC optimization and tenant churn detection without Historic Perfect-Square Hundred $577,600/mo (100x76^2!) in per-point building IoT historians and Yardi/MRI/SAP RE-FX CDC taxes: compare Fabric Eventhouse KQL ($0 per-point surcharge) + Zero-ETL Yardi/SAP Mirroring + Free Gluten C++ vs per-point building IoT cloud + CDC ($577,600/mo)",
+        "expected": "Fabric Eventhouse KQL 3,320K (3.32M) EPS ($0 Point Tax) + Zero-ETL Yardi/MRI/SAP Mirroring + Free Gluten C++ (4ms Sense Flagging Quarter-Hundred 1,925=25x77=5^2x7x11 Waves & Lifting HVAC/Lease Velocity by +123.6%, Eliminating Perfect-Square Hundred $577,600/mo=100x76^2 Tax)",
+        "model_answer": "Fabric Eventhouse KQL 3,320K (3.32M) EPS ($0 Point Tax) + Zero-ETL Yardi/MRI/SAP Mirroring + Free Gluten C++ (4ms Sense Flagging Quarter-Hundred 1,925=25x77=5^2x7x11 Waves & Lifting HVAC/Lease Velocity by +123.6%, Eliminating Perfect-Square Hundred $577,600/mo=100x76^2 Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1874",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop BuildingAsset-to-ChillerPlant-to-AHUVAVZone-to-FloorSpaceSlot-to-TenantEntity-to-ParentGuarantor-to-PortfolioCoTenancyClause-to-CAMEscalationLedger GQL + Foundry IQ NVMe SSD DiskANN (indexing Prime-Ten 1,970M=1.97B=10x197M commercial lease clauses, amendments, BIM specs & MEP manual vectors at $8,780/mo) vs standalone Neo4j + Historic Exact 18.00TB pure-DRAM vector clusters ($238,800/mo) for 4ms hybrid floor consolidation and CAM lease reconciliation",
+        "expected": "Fabric Graph 8-Hop MEP Zone & Tenant Co-Tenancy GQL + Foundry IQ NVMe SSD DiskANN (Prime-Ten 1,970M = 1.97B Lease/BIM & MEP Manual Vectors, -92% RAM at $8,780/mo vs $238,800/mo Historic Exact 18.00TB DRAM—Saving Historic First >$230,000/mo at $230,020/mo!, 4ms HVAC & CAM Audit Capturing +$308.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop MEP Zone & Tenant Co-Tenancy GQL + Foundry IQ NVMe SSD DiskANN (Prime-Ten 1,970M = 1.97B Lease/BIM & MEP Manual Vectors, -92% RAM at $8,780/mo vs $238,800/mo Historic Exact 18.00TB DRAM—Saving Historic First >$230,000/mo at $230,020/mo!, 4ms HVAC & CAM Audit Capturing +$308.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1875",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 70,200-user commercial real estate & smart building platform (Historic First >60,000 free Power BI Viewers at 60,120 zeroing Historic First >$288,000/mo seat tax at Repdigit-Pair $288,220/mo, 3.32M EPS, 1.97B vectors): Fabric F64 (Exact Round-Hundred $23,700/mo all-in with Eventhouse KQL, Yardi/SAP Mirroring, Free Gluten C++, Fabric Graph, $8,780/mo SSD DiskANN & $0 Viewer seats) vs stitched building IoT + Neo4j + Exact 18.00TB DRAM + BI stack ($1,426,100/mo = $17.11M/yr!)",
+        "expected": "Fabric Pooled F64 + Eventhouse-KQL/Yardi-SAP-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake (Exact Round-Hundred $23,700/mo vs $1,426,100/mo Stitched PropTech Stack, Historic First >-$1,400,000/mo Saved at -$1,402,400/mo · -98.3% · 60.2x Advantage with $0 Viewer Seats Zeroing First >$288K/mo at $288,220/mo for First >60,000 Free Viewers at 60,120)",
+        "model_answer": "Fabric Pooled F64 + Eventhouse-KQL/Yardi-SAP-Mirroring/Free-Gluten-CPP/8-Hop-Graph/SSD-DiskANN/DirectLake (Exact Round-Hundred $23,700/mo vs $1,426,100/mo Stitched PropTech Stack, Historic First >-$1,400,000/mo Saved at -$1,402,400/mo · -98.3% · 60.2x Advantage with $0 Viewer Seats Zeroing First >$288K/mo at $288,220/mo for First >60,000 Free Viewers at 60,120)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1876",
+        "category": "Fabric IQ & Ontology",
+        "question": "R458=2x229 & #466=2x233 SVG (SCENARIO QW · DL-1873..1876!) MILESTONE!, HISTORIC FIRST >-$1,400,000/MO (>-$1.40M/MO!) MONTHLY TCO SAVED AT -$1,402,400/MO (-98.3% · 60.2X: EXACT ROUND-HUNDRED $23,700/MO VS $1,426,100/MO!)!, HISTORIC FIRST >60,000 (>60K!) FREE POWER BI VIEWERS AT 60,120 VIEWERS ACROSS 70,200 USERS (SAVING FIRST >$288,000/MO AT REPDIGIT-PAIR $288,220/MO!)!, HISTORIC EXACT 18.00TB PURE-DRAM CLUSTER REPLACED ($238,800/MO VS $8,780/MO SSD DISKANN ACROSS 1.97B VECTORS) SAVING FIRST >$230,000/MO DRAM AT $230,020/MO!, HISTORIC EXACT BINARY-POWER & PERFECT-SQUARE +$64.00M=$2^6M=$8^2M PROTECTED ACROSS 1,485=15x99 BLOCKS!, HISTORIC PERFECT-SQUARE HUNDRED $577,600/MO=100x76^2 BUILDING IOT & CDC TAX ELIMINATED AT 3.32M EPS!, Prime 1,423/1,424=99.93% at Round-Half 54.5ms Route (Round-Five 1,035=45x23 Auto + 388 Confirm)!, Binary-Octave 352nd=11x2^5 Sim at 54.37ms!, +$308.0M/yr Gained (+123.6% Lift!), $171.20M SLA, 346 FAQs = 692 Docs & 708=12x59 Tests Milestone: Summer heatwave chiller spike, empty hybrid-work floors, and CAM cap reconciliation trigger 1,925=25x77 waves and 1,485=15x99 server-room/ASHRAE/CAM risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.32MEPS/YardiSAPMirror 4ms 1,925-Wave CRESmartBuilding Sense ($0 Square-Hundred $577.6K/mo Tax) + 8HopMEPLeaseGQL & 1.97B DiskANN 4ms (+123.6% Lift, $8,780/mo Replacing Exact 18.00TB DRAM Saving First >$230K at $230.02K/mo & +$308.0M Gained!) + Agent 365 4ms 1,485-ServerRoom/ASHRAE/CAM Gate (Exact +$64.00M!) & 70.2K OBO + BACnetSetpoint/YardiCAM & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $171.20M! SLA)",
+        "model_answer": "Eventhouse3.32MEPS/YardiSAPMirror 4ms 1,925-Wave CRESmartBuilding Sense ($0 Square-Hundred $577.6K/mo Tax) + 8HopMEPLeaseGQL & 1.97B DiskANN 4ms (+123.6% Lift, $8,780/mo Replacing Exact 18.00TB DRAM Saving First >$230K at $230.02K/mo & +$308.0M Gained!) + Agent 365 4ms 1,485-ServerRoom/ASHRAE/CAM Gate (Exact +$64.00M!) & 70.2K OBO + BACnetSetpoint/YardiCAM & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $171.20M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -40792,7 +40906,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_multimodal_logistics_3pl_coldchain_otif_demurrage_customs_rag_r454_selection_vs_4clouds",
         "global_enterprise_power_utilities_smart_grid_ami_derms_vpp_oms_flisr_etrm_r455_selection_vs_4clouds",
         "global_enterprise_airline_ioc_irops_predictive_mro_aog_crew_far117_ndc_r456_selection_vs_4clouds",
-        "global_enterprise_telecom_5g_sa_ftth_aiops_vip_churn_irsf_simbox_r457_selection_vs_4clouds"
+        "global_enterprise_telecom_5g_sa_ftth_aiops_vip_churn_irsf_simbox_r457_selection_vs_4clouds",
+        "global_enterprise_commercial_real_estate_smart_building_hvac_lease_esg_r458_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()

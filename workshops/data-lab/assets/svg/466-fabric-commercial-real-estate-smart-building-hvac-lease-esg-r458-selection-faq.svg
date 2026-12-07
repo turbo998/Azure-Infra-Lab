@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg466" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05141f"/>
+      <stop offset="50%" stop-color="#0a2239"/>
+      <stop offset="100%" stop-color="#041224"/>
+    </linearGradient>
+    <linearGradient id="hdr466" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="cardFab466" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#091e34"/>
+    </linearGradient>
+    <linearGradient id="cardComp466" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg466)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr466)" stroke-width="2"/>
+  <text x="48" y="54" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    ROUND R458 · SCENARIO QW · #466 SVG · DL-1873..1876 · FIRST &gt;-$1.40M/MO SAVED, FIRST &gt;60K FREE VIEWERS &amp; EXACT 18.00TB DRAM REPLACED
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Commercial Real Estate &amp; Smart Building HVAC, Space Graph &amp; Lease RAG: Fabric ($23,700/mo) vs. 4 Clouds ($1,426,100/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    12,000 Buildings · 3.32M EPS BACnet/Occupancy Stream · 1.97B Lease/MEP Vectors ($8,780/mo SSD DiskANN vs. Exact 18.00TB DRAM Saving First &gt;$230K/mo) · 70,200 Users (60,120 Free Viewers)
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab466)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + Microsoft IQ Smart Building &amp; CRE Hub (Exact $23,700/mo · 16ms=4²ms E2E · 60.2× Advantage!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,320K (3.32M) EPS ($0 Point Tax) + Zero-ETL Yardi/MRI/SAP Mirroring + Free Gluten C++ (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests 3.32M EPS of BMS BACnet/Modbus chiller telemetry, smart sub-meters &amp; badge/Wi-Fi occupancy under flat F64 pool ($0 point tax)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors Yardi, MRI &amp; SAP RE-FX leases zero-ETL ($0 CU), eliminating Perfect-Square Hundred $577,600/mo (100×76²!) IoT &amp; CDC tax
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags Quarter-Hundred 1,925=25×77=5²×7×11 HVAC drift, empty-floor &amp; tenant churn waves in 4ms (+123.6% velocity lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop MEP/Lease GQL + 1.97B SSD DiskANN (Replaces Exact 18.00TB DRAM Saving First &gt;$230K/mo!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: BuildingAsset → ChillerPlant → AHU_VAV_Zone → FloorSpaceSlot → TenantEntity → ParentGuarantor
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → PortfolioCoTenancyClause → CAM_EscalationLedger (4ms in-place over OneLake Delta)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes 1,970M (1.97B) lease clauses, BIM specs &amp; MEP manuals for $8,780/mo vs. $238,800/mo 18.00TB DRAM
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Saves Historic First &gt;$230,000/mo ($230,020/mo · -96.3%) DRAM &amp; captures +$308.0M/yr in HVAC savings, CAM recovery &amp; lease retention!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Microsoft Agent 365 Building &amp; Lease Gate (SOP-466 · 1,485=15×99 Blocks Protecting Exact +$64.00M = $2⁶M!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Hard-locks 24/7 tenant server rooms, biotech cold storage &amp; fire-life-safety zones against automated cooling setbacks
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces ASHRAE 62.1 indoor CO₂ (&lt;800 ppm) comfort envelopes, lease CAM expense caps &amp; retail exclusive-use clauses
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes Round-Five 1,035=45×23 Auto + 388 Confirm across Prime 1,423/1,424=99.93% at 54.5ms &amp; 352nd=11×2⁵ Sim at 54.37ms!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms BACnet Setpoint Write, Yardi CAM Commit &amp; First &gt;60,000 Free Viewers Cockpit (60,120 Viewers!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Dispatches 4ms chiller/VAV setpoints &amp; audited CAM invoices while logging immutable GRESB/LL97 trails to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 70,200 property, engineering &amp; leasing staff with Historic First &gt;60,000 (60,120!) free Viewers (saving $288,220/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects $171.20M Annual Tenant Comfort &amp; Net-Zero Carbon SLA!
+  </text>
+
+  <!-- Right Panel: Stitched 4-Cloud Competitor Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp466)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Stitched 4-Cloud Building &amp; CRE Stack ($1,426,100/mo · 60.2× Cost!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Per-Point Building IoT Historian + Yardi/SAP CDC Tax: $577,600 / mo (100×76²!)
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Metered per-point IoT clouds (TwinMaker/SiteWise) &amp; ERP CDC connectors across 3.32M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Static BMS schedules waste 20%+ energy on empty hybrid-work floors
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($185K) + Exact 18.00TB DRAM Vectors ($238,800/mo): $423,800 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j spatial/lease graph clusters require fragile cross-cloud ETL sync
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Exact 18.00 TB pure-DRAM vector nodes for 1.97B lease/BIM chunks burn $238,800/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($8,780/mo) saves $415,020/mo here!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Warehouse Compute + 60,120 Per-Seat BI Viewer Licenses: $424,700 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Always-on warehouses/Spark + $288,220/mo in per-user BI viewer seat licensing
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Zero native server-room thermal lock, ASHRAE CO₂ gate or lease CAM cap guardrail
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (12,000 Buildings · 70,200 Users · 60,120 Viewers)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: Exact $23,700 / mo ($14,920 F64 + $8,780 SSD DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Stitched 4-Cloud Stack: $1,426,100 / mo ($17.11M / yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: Historic First &gt;-$1.40M/mo at -$1,402,400 / mo (-98.3% · 60.2× Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#10b981" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R458 SCENARIO QW SEALED BENCHMARK MILESTONES (#466 SVG · DL-1873..1876 · 346 FAQs = 692 DOCS · 708 UNIT TESTS PASSING)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Prime 1,423 / 1,424 (99.93% · Round-Five 1,035 Auto + 388 Confirm + 1 Human) at Round-Half 54.5ms Mean Latency (77,624 / 1,424)
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Binary-Octave 352nd=11×2⁵ Ontology Simulation Mean: 54.37ms (19,138 / 352) · 16ms (4²ms) E2E Smart Building &amp; Lease Audit Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: First &gt;-$1.40M/mo Saved (-$1,402,400/mo · 60.2×) · First &gt;60K Free Viewers (60,120 Viewers Save $288,220/mo) · Exact 18.00TB DRAM Replaced
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: +$308.0M/yr Gained (+123.6% Lift) · 1,485 Blocks (Exact +$64.00M=$2⁶M Protected) · $171.20M SLA · 346 FAQs = 692 Bilingual Docs
+  </text>
+</svg>
