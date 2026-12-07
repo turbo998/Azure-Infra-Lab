@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg471" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr471" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab471" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp471" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg471)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr471)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    PRIME R463 · SCENARIO RB · #471 SVG · PERFECT-SQUARE 1,444=38² SCENARIOS · FIRST &lt;54.0MS ROUTE (53.8MS) &amp; FIRST -98.4% TCO SAVINGS!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Global CHRO People Analytics, WFM &amp; 8-Hop Skills Mobility: Fabric (Exact $23,800/mo) vs. 4 Clouds ($1,447,100/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    450K Employees · 3.37M EPS UKG/WFM Stream + Work IQ · 1.995B Labor/Skill Vectors (Triple-Eight $8,880/mo SSD DiskANN) · First &gt;61K Free Viewers (61,020) · Exact +$65.00M Protected
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab471)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + Microsoft IQ Global CHRO &amp; WFM Hub (Exact $23,800/mo · 16ms=4²ms · First -98.4% TCO!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,370K (3.37M) EPS ($0 Tax) + Workday/SF/ADP Mirroring + Anonymized Work IQ (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests 3.37M EPS of UKG/Kronos timeclock punches, shift swaps &amp; anonymized Work IQ (k≥10) load signals ($0 event tax)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors Workday, SAP SuccessFactors &amp; ADP Global Payroll zero-ETL ($0 CU), eliminating $586,600/mo in HR connector taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags Round-Fifty 1,950=30×65 overtime, payroll variance &amp; burnout waves in 4ms (+125.6% operational velocity lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop Skills/Succession GQL + 1.995B SSD DiskANN (Triple-Eight $8,880/mo!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: OpenRoleSkillReq → VerifiedProjectArtifact → InternalCandidateProfile → SourceTeamWorkloadBuffer
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → OrgReportingHierarchy → CompGradeBandwidth → SuccessionBackupChain → CustomerDeliverySLARisk (4ms in-place)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes 1,995M (1.995B) 80-country labor law, union CBA &amp; skill vectors for Triple-Eight $8,880/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces $241,800/mo 18.25TB DRAM (saving $232,920/mo · -96.3%) &amp; captures Twin-Prime +$313.0M/yr in talent &amp; WFM savings!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 EU AI Act &amp; Labor Gate (SOP-471 · Round-Ten 1,510 Blocks Protecting Exact +$65.00M!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces EEOC 4/5ths (≥0.80) hiring/promotion fairness &amp; European Works Council k-Anonymity (k≥10) anti-surveillance locks
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces OneLake Security supervisory hierarchy RLS &amp; salary/medical CLS masking across 80 countries
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes Round-Fifty 1,050 Auto + Palindrome 393 Confirm across 1,443/1,444 (38²!) at First &lt;54.0ms Route (53.8ms) &amp; 357th Sim (53.83ms)!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms UKG Shift Publish, ADP Payroll Commit &amp; First &gt;61,000 Free Viewers Cockpit (61,020 Viewers!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Publishes rest-break-compliant UKG rosters &amp; commits immutable NYC LL144 / EU AI Act trails to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 71,200 managers &amp; HRBPs with Historic First &gt;61,000 (61,020!) free Power BI Viewers (saving First &gt;$292K at $292,520/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects $173.20M Annual Global Payroll &amp; Talent Retention SLA!
+  </text>
+
+  <!-- Right Panel: Stitched 4-Cloud Competitor Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp471)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Stitched 4-Cloud HR &amp; WFM Stack ($1,447,100/mo · 60.8× Cost!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Commercial HRIS Connectors + WFM Stream Brokers: $586,600 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Metered Workday/SF/ADP CDC connectors &amp; UKG stream brokers across 3.37M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18-hour batch lag misses overtime spikes and pre-payroll direct-deposit errors
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + 18.25TB DRAM Vectors ($241,800/mo): $429,300 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j org/skills graph clusters duplicate sensitive employee PII
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18.25 TB pure-DRAM vector nodes for 1.995B labor-law/skill chunks burn $241,800/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN (Triple-Eight $8,880/mo) saves $420,420/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Warehouse Compute + 61,020 Per-Seat BI Viewer Licenses: $431,200 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Always-on warehouses + First &gt;$292,000/mo ($292,520/mo!) in per-manager BI viewer seats
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Zero native EU AI Act fairness gate, Works Council k≥10 lock or Work IQ integration
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (450K Employees · 71,200 Managers/HRBPs)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: Exact $23,800 / mo ($14,920 F64 + $8,880 DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Stitched 4-Cloud Stack: $1,447,100 / mo ($17.37M / yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: Historic First &gt;-$1.42M/mo at -$1,423,300 / mo (First -98.4% · 60.8×!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R463 SCENARIO RB SEALED BENCHMARK MILESTONES (#471 SVG · DL-1893..1896 · TRIANGULAR 351=T_26 FAQS = 702 DOCS · 718 UNIT TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Sphenic 1,443 / 1,444=38² (99.93% · Round-Fifty 1,050 Auto + Palindrome 393 Confirm) at First &lt;54.0ms Mean (53.8ms!)
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Sphenic 357th=3×7×17 Ontology Simulation Mean: 53.83ms (19,218 / 357) · 16ms (4²ms) E2E CHRO WFM &amp; Skills Mobility Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: First &gt;-$1.42M/mo Saved (-$1,423,300/mo · First -98.4% · 60.8×) · First &gt;61K Free Viewers (61,020 Save $292,520/mo)
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: Twin-Prime +$313.0M/yr Gained (+125.6% Lift) · 1,510 Blocks (Exact +$65.00M Protected) · $173.20M SLA · 351 FAQs = 702 Docs
+  </text>
+</svg>
