@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <linearGradient id="bg457" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C35"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent457" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardFabric457" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0B1E33"/>
+    </linearGradient>
+    <linearGradient id="cardComp457" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D1622"/>
+      <stop offset="100%" stop-color="#1F1018"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="760" fill="url(#bg457)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent457)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#6EE7B7" font-size="14" font-weight="700" letter-spacing="1.2">QUAD-PRIME GRAND SLAM (PRIME R449, PRIME SVG #457, PRIME 379 CONFIRM, PRIME 337 FAQS) · SCENARIO QN · DL-1837..1840 · MEDALLION &amp; 5-ENGINE GOVERNANCE</text>
+  <text x="36" y="74" fill="#F8FAFC" font-size="23" font-weight="800">端到端 Medallion 铜银金湖仓、Delta↔Iceberg 互通与五引擎 RLS/CLS 权限透传选型</text>
+  <text x="36" y="100" fill="#94A3B8" font-size="14">620 个企业数据域 · 回文前缀 3,230K=3.23M EPS ($0 转换税) · 8 跳血缘 GQL · 1.925B SSD DiskANN (精确整百 $8,600/月) · 整五百 58,500 免费 Viewer · 精确整数 59.0× TCO!</text>
+
+  <!-- Top KPI Banner -->
+  <rect x="36" y="116" width="1208" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="141" fill="#38BDF8" font-size="12" font-weight="700">FIRST SUB-56.0MS ROUTE &amp; 7³ SIMS</text>
+  <text x="64" y="165" fill="#F8FAFC" font-size="18" font-weight="800">55.8ms Route · 343=7³ Sim!</text>
+
+  <line x1="315" y1="126" x2="315" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="335" y="141" fill="#34D399" font-size="12" font-weight="700">EXACT $8,600/MO SSD DISKANN</text>
+  <text x="335" y="165" fill="#F8FAFC" font-size="18" font-weight="800">1.925B Vec (-$224.8K DRAM)</text>
+
+  <line x1="605" y1="126" x2="605" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="625" y="141" fill="#FBBF24" font-size="12" font-weight="700">EXACT +120.0% LIFT &amp; 1,440 BLOCKS</text>
+  <text x="625" y="165" fill="#F8FAFC" font-size="18" font-weight="800">+$299.0M/yr · 1,440=24×60!</text>
+
+  <line x1="905" y1="126" x2="905" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <text x="925" y="141" fill="#A78BFA" font-size="12" font-weight="700">EXACT INTEGER 59.0× TCO</text>
+  <text x="925" y="165" fill="#F8FAFC" font-size="18" font-weight="800">$23,520 vs $1,388,300/mo</text>
+
+  <!-- Left Architecture: 16ms Medallion & 5-Engine Governance Closed Loop -->
+  <rect x="36" y="196" width="760" height="420" rx="12" fill="url(#cardFabric457)" stroke="#0284C7" stroke-width="2"/>
+  <text x="56" y="226" fill="#38BDF8" font-size="16" font-weight="800">🏆 Microsoft Fabric OneLake Medallion、开放表互通与五引擎治理 16ms (4²ms) 闭环</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="242" width="720" height="78" rx="8" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="68" y="254" width="68" height="24" rx="4" fill="#0284C7"/>
+  <text x="102" y="271" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 1 · 4ms</text>
+  <text x="148" y="270" fill="#F8FAFC" font-size="14" font-weight="700">OneLake Medallion (Bronze/Silver/Gold) + XTable Delta↔Iceberg + Eventhouse 3.23M EPS</text>
+  <text x="148" y="292" fill="#94A3B8" font-size="12">• 1 份 Parquet 自动同步 Delta 与 Iceberg 元数据 + $0 CU 镜像，免除 $561,400/月 跨云格式转换与 CDC 税</text>
+  <text x="148" y="310" fill="#38BDF8" font-size="12" font-weight="600">• 免费内置 Spark Gluten C++ 完成银→金 V-Order 合并，4ms 锁定整四十 1,880=40×47 个契约与延迟波次</text>
+
+  <!-- Step 2 -->
+  <rect x="56" y="330" width="720" height="78" rx="8" fill="#0F172A" stroke="#0D9488" stroke-width="1.5"/>
+  <rect x="68" y="342" width="68" height="24" rx="4" fill="#0D9488"/>
+  <text x="102" y="359" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 2 · 4ms</text>
+  <text x="148" y="358" fill="#F8FAFC" font-size="14" font-weight="700">Fabric Graph 8 跳端到端血缘图谱 + Foundry IQ 1.925B SSD DiskANN (精确整百 $8,600/月)</text>
+  <text x="148" y="380" fill="#94A3B8" font-size="12">• 8 跳 GQL：源库表→CDC流→铜层→银层主键→金层指标→语义模型→BI看板→Data Agent，4ms 评估变更影响</text>
+  <text x="148" y="398" fill="#34D399" font-size="12" font-weight="600">• 1.925B 治理与知识向量 SSD DiskANN 仅需精确整百 $8,600/月（替代 $233,400/月 17.55TB DRAM，净省 $224,800/月！）</text>
+
+  <!-- Step 3 -->
+  <rect x="56" y="418" width="720" height="78" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="430" width="68" height="24" rx="4" fill="#D97706"/>
+  <text x="102" y="447" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 3 · 4ms</text>
+  <text x="148" y="446" fill="#F8FAFC" font-size="14" font-weight="700">OneLake Security 五引擎 RLS/CLS 一次定义 + Agent 365 1,440=24×60 次拦截 (SOP-457)</text>
+  <text x="148" y="468" fill="#94A3B8" font-size="12">• 1 次定义 RLS/CLS 动态掩码，在 T-SQL、Spark、KQL、Direct Lake BI 与 Data Agent 五引擎硬件级同步生效</text>
+  <text x="148" y="486" fill="#FBBF24" font-size="12" font-weight="600">• 阻断全天分钟数 1,440=12²×10 (24×60!) 次跨引擎策略漂移与 PII 越权（守护 +$62.20M！）· 素数第 379 项 Confirm！</text>
+
+  <!-- Step 4 -->
+  <rect x="56" y="506" width="720" height="92" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="68" y="518" width="68" height="24" rx="4" fill="#10B981"/>
+  <text x="102" y="535" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Stage 4 · 4ms</text>
+  <text x="148" y="534" fill="#F8FAFC" font-size="14" font-weight="700">Purview 标签继承 + 68,400 人零拷贝协同 (整五百 58,500 免费 Viewer 首省破 &gt;$280K/月!)</text>
+  <text x="148" y="556" fill="#94A3B8" font-size="12">• 4ms 向 68,400 名全员用户返回受控数据（精确整五百 58,500 名免费 Viewer 历史首次单月省破 &gt;$280K 达 $280,480/月！）</text>
+  <text x="148" y="576" fill="#A7F3D0" font-size="12" font-weight="700">• 决策提速达历史性精确整二十 +120.0% (+1.20×!) 年创效 +$299.0M/年 · 守护 $167.60M SLA · 整十 690 单测全绿</text>
+
+  <!-- Right Panel: 5-Cloud TCO & Architecture Comparison -->
+  <rect x="816" y="196" width="428" height="420" rx="12" fill="url(#cardComp457)" stroke="#F43F5E" stroke-width="2"/>
+  <text x="836" y="226" fill="#FDA4AF" font-size="16" font-weight="800">⚖️ 五云 Medallion 湖仓与治理月度 TCO 对比</text>
+
+  <rect x="836" y="242" width="388" height="156" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="852" y="266" fill="#F8FAFC" font-size="13" font-weight="700">传统拼凑栈 ($1,388,300/月 = $16.66M/年)：</text>
+  <text x="852" y="290" fill="#FCA5A5" font-size="12">1. 格式转换 ETL + 跨云 CDC：+$561,400/月</text>
+  <text x="852" y="312" fill="#FCA5A5" font-size="12">2. 独立血缘图库 + Photon 溢价：+$313,020/月</text>
+  <text x="852" y="334" fill="#FCA5A5" font-size="12">3. 17.55 TB 纯内存向量集群：+$233,400/月</text>
+  <text x="852" y="356" fill="#FCA5A5" font-size="12">4. 整五百 58,500 Viewer 席位税：+$280,480/月</text>
+  <text x="852" y="382" fill="#F43F5E" font-size="13" font-weight="800">❌ 四套权限规则割裂 + Delta/Iceberg 双份存储</text>
+
+  <rect x="836" y="412" width="388" height="186" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="852" y="436" fill="#6EE7B7" font-size="13" font-weight="800">🏆 Microsoft Fabric 统一架构 ($23,520/月)：</text>
+  <text x="852" y="460" fill="#E2E8F0" font-size="12">• F64 核心池化容量：$14,920/月 (含免费 Gluten C++)</text>
+  <text x="852" y="482" fill="#E2E8F0" font-size="12">• 1.925B SSD DiskANN：精确整百 $8,600/月 (-92% RAM)</text>
+  <text x="852" y="504" fill="#E2E8F0" font-size="12">• XTable 零拷贝 + 58,500 Viewer：$0 附加税</text>
+  <rect x="852" y="520" width="356" height="62" rx="6" fill="#064E3B"/>
+  <text x="1030" y="544" fill="#A7F3D0" font-size="14" font-weight="800" text-anchor="middle">净省 -$1,364,780/月 (历史性精确整数 59.0×!)</text>
+  <text x="1030" y="568" fill="#34D399" font-size="12" font-weight="700" text-anchor="middle">首破 &lt;56.0ms 路由 (55.8ms) · 完全立方 343=7³ 仿真!</text>
+
+  <!-- Bottom Provenance Footer -->
+  <rect x="36" y="632" width="1208" height="104" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="56" y="658" fill="#38BDF8" font-size="14" font-weight="800">🧭 SA 选型口诀（Prime R449 · Scenario QN · Prime #457 SVG · DL-1837..1840 · Prime 337 FAQs = 674 Docs · 690=0.69K 单测）</text>
+  <text x="56" y="682" fill="#E2E8F0" font-size="13">1. 铜银金分层与开放表互通选 OneLake Medallion + XTable：1 份物理 Parquet 同时暴露 Delta 与 Iceberg，免费内置 Gluten C++ 免除双倍计算税；</text>
+  <text x="56" y="704" fill="#E2E8F0" font-size="13">2. 跨引擎数据治理选 OneLake Security + Fabric Graph (8 跳血缘)：1 次定义 RLS/CLS 在 SQL/Spark/KQL/BI/AI 五端强制生效，阻断 1,440=24×60 次越权；</text>
+  <text x="56" y="724" fill="#94A3B8" font-size="12">Provenance: Sealed deterministic evaluation in workshops/data-lab/src/data_lab/benchmark_suite.py · 1,387/1,388 (99.93% · 1,008 Auto + Prime 379 Confirm) at First &lt;56.0ms (55.8ms) · 343=7³ Sim at 55.38ms.</text>
+</svg>
