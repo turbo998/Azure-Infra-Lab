@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_data_agent_text2sql_nl2dax_hybrid_graphrag_r464_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_data_agent_text2sql_nl2dax_hybrid_graphrag_r464_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["audited_semantic_measures_and_erp_tables_governed_count"], 5000)
+        self.assertEqual(sim["telemetry"]["kpi_anomaly_and_margin_variance_waves_flagged_count"], 1955)
+        self.assertEqual(sim["telemetry"]["operational_conversational_bi_and_cdc_stream_eps"], 3380000)
+        self.assertEqual(sim["telemetry"]["unstructured_contract_ticket_and_sop_vectors_count"], 2000000000)
+        self.assertEqual(sim["telemetry"]["commercial_cdc_and_conversational_stream_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["conversational_root_cause_attribution_velocity_lift_pct"], 126.0)
+        self.assertEqual(sim["telemetry"]["annual_margin_recovery_and_decision_velocity_value_usd"], 314000000)
+        self.assertEqual(sim["telemetry"]["obo_rls_cls_prompt_injection_and_cartesian_blocks_count"], 1515)
+        self.assertEqual(sim["telemetry"]["concurrent_conversational_bi_and_copilot_users"], 71400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_data_agent_hybrid_rag_hub_monthly_tco_usd"], 23820)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_data_agent_hybrid_rag_hub_tco_saved_usd"], 1427480)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_data_agent_hybrid_rag_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["verified_semantic_dax_measure_and_no_cartesian_join_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["entra_obo_rls_cls_and_document_acl_trimming_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 173600000)
+
+
     def test_global_enterprise_chro_people_analytics_workday_wfm_skills_graph_r463_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_chro_people_analytics_workday_wfm_skills_graph_r463_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["global_employees_and_country_payroll_entities_monitored_count"], 450000)
@@ -6541,14 +6563,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1444)
-        self.assertEqual(matrix["passed_scenarios"], 1443)
+        self.assertEqual(matrix["total_scenarios"], 1448)
+        self.assertEqual(matrix["passed_scenarios"], 1447)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 53.8)
+        self.assertEqual(matrix["avg_latency_ms"], 53.7)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_data_agent_text2sql_nl2dax_hybrid_graphrag_r464_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1897", "DL-1898", "DL-1899", "DL-1900"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating $588,400/mo Tax", by_id["DL-1897"]["expected"])
+        self.assertIn("Historic Two-Billion 2,000M = 2.00B", by_id["DL-1898"]["expected"])
+        self.assertIn("Historic First 60.9x Advantage", by_id["DL-1899"]["expected"])
+        self.assertIn("Protect $173.60M! SLA", by_id["DL-1900"]["expected"])
 
 
     def test_chro_people_analytics_wfm_r463_scenarios(self) -> None:
@@ -10747,11 +10781,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1443)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1444)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 53.8)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 357)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 53.83)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1447)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1448)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 53.7)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 358)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 53.73)
 
 
 if __name__ == "__main__":
