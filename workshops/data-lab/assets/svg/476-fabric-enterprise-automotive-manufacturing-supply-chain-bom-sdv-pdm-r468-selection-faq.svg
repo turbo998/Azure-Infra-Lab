@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg476" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr476" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab476" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp476" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg476)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr476)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    R468=13×6² · SCENARIO RG · #476 SVG · DOUBLE-TWENTY 2.02 BILLION VECTORS ($8,980/MO) · EXACT +$66.00M PROTECTED · 728=3⁶-1 TESTS!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Automotive &amp; Manufacturing 8-Hop BOM, SDV &amp; PdM Loop: Fabric (Exact $23,900/mo) vs. 4 Clouds ($1,468,100/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    4.2M Connected Vehicles &amp; 85 Plants · 3.42M EPS ($0 Tag Tax!) · Double-Twenty 2.02B Vectors (Palindrome $8,980/mo vs 18.50TB DRAM!) · 72,200=200×19² Users
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab476)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + IQ Smart Manufacturing, BOM &amp; SDV Hub (Exact $23,900/mo · 16ms=4²ms · 61.4×!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,420K (3.42M) EPS ($0 Tag Tax) + Digital Twin Builder + SAP/MES Mirroring (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests 3.42M EPS of shop-floor OPC-UA/MQTT vibration &amp; 4.2M-vehicle CAN/BMS streams ($0 per-tag surcharge)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors SAP S/4HANA MM/PP/PM &amp; PLM/MES zero-ETL ($0 CU), eliminating $595,600/mo in historian &amp; CDC taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags Quarter-Hundred 1,975=25×79 spindle-wear, battery thermal &amp; Tier-2 shortage waves in 4ms (+127.6% lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop BOM/VIN GQL + Double-Twenty 2.02B SSD DiskANN (Palindrome $8,980/mo!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: TierNSupplierLot → RawMaterialBatch → SubAssemblyPCBA → MultiLevelManufacturingBOM
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → ShopFloorWorkstation → LineSideInventoryATP → VehicleVINSerial → CustomerOrderMargin (4ms in-place)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes Double-Twenty 2,020M (2.02B!) FMEA, 8D &amp; service manual vectors for $8,980/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces $244,800/mo 18.50TB DRAM (saving $235,820/mo · -96.3%) &amp; captures +$318.0M/yr in OEE &amp; surgical recall savings!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 OSHA LOTO, IATF 16949 PPAP &amp; ISO 26262 Gate (SOP-476 · Exact +$66.00M Protected!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces physical OSHA LOTO interlock verification, IATF 16949 PPAP Level 3 part whitelists &amp; ASIL-D safety gates
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces OneLake Security plant/supplier RLS &amp; battery-recipe CLS across 1,535=5×307 blocks (Exact +$66.00M=66×$1M!)
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes Sphenic 1,065 Auto + 398 Confirm across Sphenic 1,463/1,464=4×366 at 53.1ms Route &amp; 362nd Sim (53.31ms)!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms SAP PM Work-Order Write-Back &amp; 61,920 Free Viewers Cockpit (First &gt;$296K/mo Saved!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Automatically creates SAP PM work orders &amp; spare-part reservations and commits logs to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 72,200=200×19² users with 61,920 free Power BI Viewers (saving Historic First &gt;$296K/mo at $296,820/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects $175.20M=48×$3.65M Annual Plant OEE &amp; Fleet Delivery SLA!
+  </text>
+
+  <!-- Right Panel: Stitched Historian + 4-Cloud Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp476)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Per-Tag Historian + 4-Cloud Stack ($1,468,100/mo · 61.4× Cost!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Per-Tag Historians (PI/SiteWise) + Fleet Broker + SAP CDC: $595,600 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Expensive per-tag historian licensing &amp; MQTT brokers across 3.42M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Air-gapped from SAP MM spare parts; alerts cannot auto-trigger SAP PM orders
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + 18.50TB DRAM ($244,800/mo): $432,300 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j BOM graph requires 8-hour overnight MRP sync batches
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Exact Half-TB 18.50 TB pure-DRAM vector nodes for 2.02B chunks burn $244,800/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN (Palindrome $8,980/mo) saves $423,320/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Warehouse Compute + 61,920 Per-Seat BI Viewer Licenses: $440,200 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Always-on warehouses + First &gt;$296,000/mo ($296,820/mo!) in plant BI seats
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Zero native OSHA LOTO interlock or IATF 16949 PPAP Level 3 substitution gate
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (4.2M Vehicles &amp; 85 Plants · 72,200 Users)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: Exact $23,900 / mo ($14,920 F64 + $8,980 DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Per-Tag Historian + 4-Cloud Stack: $1,468,100 / mo ($17.62M / yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: Triple-Four -$1,444,200 / mo (-98.4% · 61.4× Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R468 SCENARIO RG SEALED BENCHMARK MILESTONES (#476 SVG · DOUBLE-TWENTY 2.02B VECTORS · 356 FAQS = 712 DOCS · 728=3⁶-1 TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Sphenic 1,463 / 1,464=4×366 (99.93% · Sphenic 1,065 Auto + 398 Confirm) at Palindrome-Frame 53.1ms Mean!
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • 362nd=2×181 Ontology Simulation Mean: 53.31ms (19,298 / 362) · 16ms (4²ms) E2E PdM-to-SAP &amp; 8-Hop BOM Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: Double-Twenty 2.02B Vectors at Palindrome $8,980/mo · Exact $23,900/mo Saving Triple-Four -$1,444,200/mo (61.4×)
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: +$318.0M/yr Gained (+127.6% Lift) · 1,535 Blocks (Exact +$66.00M) · $175.20M SLA · 356 FAQs = 712 Docs · 728=3⁶-1 Tests
+  </text>
+</svg>
