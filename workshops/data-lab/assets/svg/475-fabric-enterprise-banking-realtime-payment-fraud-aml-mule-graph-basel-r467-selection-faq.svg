@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg475" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr475" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab475" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp475" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg475)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr475)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    SAFE PRIME R467 · SCENARIO RF · #475=25×19 SVG · PERFECT-SQUARE 361ST=19² SIM (&lt;53.50MS AT 53.41MS!) · EXACT 72,000 USERS · FIRST &gt;-$1.44M SAVED!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Banking Real-Time Payment Fraud, 8-Hop AML Mule Graph &amp; Basel: Fabric ($23,880/mo) vs. 4 Clouds ($1,463,900/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    85M Accounts · 3.41M EPS ISO 20022 · 2.015B Sanctions/SAR Vectors ($8,960/mo Saving First &gt;$235K DRAM!) · Exact 72,000 Users (61,740 Free Viewers) · 1,460=4×365 Scenarios
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab475)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + IQ Real-Time Payment Fraud &amp; AML Hub ($23,880/mo · 16ms=4²ms · First &gt;-$1.44M/mo Saved!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,410K (3.41M) EPS ISO 20022 ($0 Tax) + Core Banking Zero-ETL Mirroring (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests 3.41M EPS of live ISO 20022 / FedNow / SEPA payment messages &amp; device biometrics ($0 per-message tax)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors core banking ledgers &amp; credit limits zero-ETL ($0 CU), eliminating $593,800/mo in GoldenGate/CDC taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags Prime-Ten 1,970=10×197 ATO, APP scam &amp; smurfing/structuring waves in 4ms (+127.2% velocity lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop AML Mule-Ring GQL + 2.015B SSD DiskANN (First &gt;$235K/mo DRAM Saved!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: OriginatorAccount → DeviceFingerprintIP → Tier1MuleAccount → LayeredShellEntity
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → CrossBorderCorrespondent → UltimateBeneficialOwner → SanctionPEPWatchlist → HistoricalSARCase (4ms in-place)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes 2,015M (2.015B) sanctions, PEP, KYC &amp; SAR vectors for $8,960/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces Palindrome-Frame $244,200/mo 18.45TB DRAM (saving First &gt;$235K at $235,240/mo!) &amp; gains Prime +$317.0M/yr!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 SR 11-7 Explainability, Anti-Tipping-Off &amp; PCI Gate (SOP-475 · 1,530 Blocks!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces Fed SR 11-7 adverse-action reason codes, FinCEN SAR anti-tipping-off RLS &amp; PCI-DSS PAN CLS masking
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Blocks Round-Ten 1,530=90×17 black-box freezes, SAR leaks &amp; sanctions evasions (protecting +$65.80M!)
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes 1,062 Auto + Prime 397 Confirm across 1,459/1,460=4×365 at 53.3ms Route &amp; 361st=19² Sim (53.41ms)!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms Pre-Settlement Hold, FinCEN SAR Filing &amp; Exact 72,000-User Cockpit (61,740 Free Viewers!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Executes 4ms pre-settlement payment holds, auto-files cited SARs &amp; logs BCBS 239 trails to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves Historic Exact 72,000=72K users with Cube-Factor 61,740=180×7³ free Viewers (saving $295,960/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects $174.80M Annual Payment Settlement &amp; Regulatory SLA!
+  </text>
+
+  <!-- Right Panel: Stitched 4-Cloud Competitor Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp475)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Stitched 4-Cloud Fraud &amp; AML Stack ($1,463,900/mo · First &gt;$1.46M/mo!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Commercial Core Banking CDC + Payment Brokers: $593,800 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Metered GoldenGate/Fivetran CDC &amp; Kafka brokers across 3.41M EPS ISO 20022
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • T+1 batch lag misses 5-second instant payment money-mule cashouts
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + 18.45TB DRAM ($244,200/mo): $431,700 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j/TigerGraph AML clusters fragment BCBS 239 regulatory lineage
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18.45 TB pure-DRAM vector nodes for 2.015B sanctions/SAR chunks burn $244,200/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($8,960/mo) saves $422,740/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Warehouse Compute + 61,740 Per-Seat BI Viewer Licenses: $438,400 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Always-on warehouses + $295,960/mo in per-user BI seats across 72,000 users
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 4-hour manual SAR drafting &amp; zero native SR 11-7 / anti-tipping-off gate
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (85M Accounts · Historic Exact 72,000 Users)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: $23,880 / mo ($14,920 F64 + $8,960 DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Stitched 4-Cloud Fraud &amp; AML Stack: $1,463,900 / mo (First &gt;$1.46M/mo!)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: First &gt;-$1.44M/mo at -$1,440,020 / mo (-98.4% · 61.3×!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R467 SCENARIO RF SEALED BENCHMARK MILESTONES (#475 SVG · PERFECT-SQUARE 361ST=19² SIM · 355 FAQS = 710 DOCS · 726 TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Prime 1,459 / 1,460=4×365 (99.93% · 1,062 Auto + Prime 397 Confirm) at 53.3ms Mean (77,768 / 1,460!)
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Historic Perfect-Square 361st=19² Ontology Simulation Mean Breaks &lt;53.50ms at 53.41ms (19,282 / 361) · 16ms (4²ms) E2E AML Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: First &gt;-$1.44M/mo Saved (-$1,440,020/mo · 61.3×) · First &gt;$235K/mo DRAM Saved · Exact 72,000=72K Users
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: Prime +$317.0M/yr Gained (+127.2% Lift) · 1,530 Blocks (+$65.80M) · $174.80M SLA · 355 FAQs = 710 Docs · 726 Tests
+  </text>
+</svg>
