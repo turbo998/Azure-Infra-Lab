@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg474" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr474" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab474" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp474" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg474)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr474)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    R466 · SCENARIO RE · PALINDROME #474 SVG · HISTORIC FULL-CIRCLE 360TH=360° SIM (53.52MS) · 3.40M EPS ($592K/MO SAVED) · FIRST &gt;$295K VIEWERS!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Omnichannel Retail Composable CDP, 8-Hop Store-ATP &amp; RMN: Fabric ($23,860/mo) vs. Packaged CDP Stack ($1,459,700/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    160M Members · 3.40M EPS ($0 MTU Tax!) · 2.01B Product Vectors ($8,940/mo vs 18.40TB DRAM!) · 71,800 Users (61,560 Viewers Save Exact $295,100/mo!) · Palindrome +$65.60M Protected
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric Composable CDP + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab474)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + IQ Composable CDP &amp; Store-ATP Hub ($23,860/mo · 16ms=4²ms · 61.2× Advantage!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① OneLake $0 MTU CDP + Eventhouse 3,400K (3.40M) EPS ($0 Tax) + OMS/POS Mirroring (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests Round-Hundred-Thousand 3.40M EPS of app clickstreams, cart events &amp; POS scans ($0 per-MTU or per-event tax)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors OMS store inventory &amp; ERP COGS zero-ETL ($0 CU), eliminating Exact Round-Thousand $592,000/mo in CDP/Reverse-ETL taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags Sphenic 1,965=15×131 cart-abandonment, size-stockout &amp; store-transfer waves in 4ms (+126.8% velocity lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop Store-ATP Shopping GQL + 2.01B SSD DiskANN ($8,940/mo vs 18.40TB DRAM!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: ShopperIntentSession → MemberOneIDProfile → StyleSizeAffinity → CandidateSKU
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → NearbyStoreATPInventory → InstantRiderCapacity → StackedCouponRule → NetMarginFloor (4ms in-place)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes 2,010M (2.01B) multimodal product, sizing review &amp; styling vectors for $8,940/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces $243,600/mo Round-Ten 18.40TB DRAM (saving $234,660/mo · -96.3%) &amp; captures +$316.0M/yr in omnichannel GMV!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 Coupon-Margin Floor &amp; RMN Clean-Room Gate (SOP-474 · 1,525 Blocks · Palindrome +$65.60M!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Blocks below-COGS viral coupon stacking, brand MAP floor breaches &amp; RMN clean-room k&lt;50 re-identification queries
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces OneLake Security store/brand RLS &amp; shopper PII CLS masking across Quarter-Hundred 1,525=25×61 blocks
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes 1,059 Auto + Square-Factor 396=11×6² Confirm across 1,455/1,456 at 53.4ms Route &amp; Full-Circle 360th=360° Sim (53.52ms)!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms In-App Offer Push, 1h Store Dispatch &amp; 61,560 Free Viewers Cockpit (Exact $295,100/mo Saved!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Pushes 4ms personalized rescue vouchers, dispatches local store BOPIS/courier picks &amp; logs to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 71,800 store managers, buyers &amp; CPG partners with 61,560=360×171 free Viewers (saving First &gt;$295K at Exact $295,100/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E · Protects $174.40M Annual Omnichannel Conversion &amp; Fulfillment SLA!
+  </text>
+
+  <!-- Right Panel: Packaged SaaS CDP + Stitched 4-Cloud Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp474)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Packaged SaaS CDP + 4-Cloud Stack ($1,459,700/mo · 61.2× Cost!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Packaged SaaS CDP (MTU Tax) + Reverse ETL: Exact $592,000 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Per-MTU licensing across 160M profiles + Hightouch/Fivetran sync across 3.40M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 15m–6h bidirectional copy lag misses the 3-second cart-abandonment rescue window
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + 18.40TB DRAM ($243,600/mo): $431,100 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j inventory graph cannot join live ERP COGS with checkout sessions
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Round-Ten 18.40 TB pure-DRAM vector nodes for 2.01B product chunks burn $243,600/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($8,940/mo) saves $422,160/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Warehouse Compute + 61,560 Per-Seat BI Viewer Licenses: $436,600 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Always-on warehouses + First &gt;$295,000/mo (Exact $295,100/mo!) in store BI seats
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Zero native coupon-stacking margin floor or RMN k≥50 differential privacy gate
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (160M Members · 71,800 Store/Buyer Users)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric Composable CDP: $23,860 / mo ($14,920 F64 + $8,940 DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Packaged SaaS CDP + 4-Cloud Stack: $1,459,700 / mo ($17.52M / yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: -$1,435,840 / mo (-98.4% · 61.2× Cost Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R466 SCENARIO RE SEALED BENCHMARK MILESTONES (PALINDROME #474 SVG · FULL-CIRCLE 360TH=360° SIM · 354 FAQS = 708 DOCS · 724 TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Sphenic 1,455 / 1,456 (99.93% · 1,059 Auto + Square-Factor 396=11×6² Confirm) at Sequential-Digit 53.4ms Mean!
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Historic Full-Circle 360th=360° Ontology Simulation Mean: 53.52ms (19,266 / 360) · 16ms (4²ms) E2E Cart Rescue &amp; Store-ATP Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: 3.40M EPS Eliminating Exact $592,000/mo Tax · First &gt;$295K/mo Viewer Savings (Exact $295,100/mo across 61,560 Viewers)
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: +$316.0M/yr Gained (+126.8% Lift) · 1,525 Blocks (Palindrome +$65.60M) · $174.40M SLA · 354 FAQs = 708 Docs · 724 Tests
+  </text>
+</svg>

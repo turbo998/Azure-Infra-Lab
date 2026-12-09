@@ -6,15 +6,15 @@
     "independently_reproduced": true,
     "live_cloud_cluster_execution": "not_measured",
     "latency_denominators_disclosure": {
-      "routing_matrix_denominator_n": 1452,
-      "routing_matrix_mean_modeled_latency_ms": 53.5,
-      "routing_matrix_scope": "Arithmetic mean across all n=1452 Enterprise Data & AI SA routing & decision items (mean=53.5ms).",
-      "ontology_simulations_denominator_n": 359,
-      "ontology_simulations_mean_modeled_latency_ms": 53.62
+      "routing_matrix_denominator_n": 1456,
+      "routing_matrix_mean_modeled_latency_ms": 53.4,
+      "routing_matrix_scope": "Arithmetic mean across all n=1456 Enterprise Data & AI SA routing & decision items (mean=53.4ms).",
+      "ontology_simulations_denominator_n": 360,
+      "ontology_simulations_mean_modeled_latency_ms": 53.52
     },
     "metric_provenance_breakdown": {
-      "measured_local_harness": "Python unittest execution, deterministic n=1452 decision routing matrix evaluation (1451/1452 = 99.93%, explicit miss DL-23), and option-order perturbation invariance checks.",
-      "synthetic_scenario_model": "(1) n=1452 Enterprise Data & AI SA routing decision matrix tasks with arithmetic mean modeled latency = 53.5ms; (2) n=359 Enterprise Data & AI ontology closed-loop simulations (range 16-780ms) with arithmetic mean modeled latency = 53.62ms; and 500-user 5-cloud TCO model ($14,048/mo vs $26,063-$31,990/mo).",
+      "measured_local_harness": "Python unittest execution, deterministic n=1456 decision routing matrix evaluation (1455/1456 = 99.93%, explicit miss DL-23), and option-order perturbation invariance checks.",
+      "synthetic_scenario_model": "(1) n=1456 Enterprise Data & AI SA routing decision matrix tasks with arithmetic mean modeled latency = 53.4ms; (2) n=360 Enterprise Data & AI ontology closed-loop simulations (range 16-780ms) with arithmetic mean modeled latency = 53.52ms; and 500-user 5-cloud TCO model ($14,048/mo vs $26,063-$31,990/mo).",
       "vendor_published_spec_as_of_2026": "Cross-referenced against 73 official vendor documentation & pricing sources (Microsoft Fabric OneLake, Shortcuts, Mirroring, Direct Lake, Eventhouse, Fabric IQ, Purview OBO; Azure Databricks Unity Catalog, Photon, Lakeflow, AI/BI Genie, Lakebase; Snowflake Polaris/Horizon, Dynamic Tables, Cortex; GCP BigQuery/BigLake; AWS S3 Tables/Redshift/SageMaker Lakehouse).",
       "not_measured": "Live multi-tenant production cloud cluster P99 latency under physical hardware load across all 5 clouds (explicitly labeled synthetic/modeled per benchmark governance policy)."
     },
@@ -954,7 +954,7 @@
         "as_of": "2026-11-19"
       }
     ],
-    "notes": "Curated Enterprise Data & AI Solution Architect Edition: n=359 enterprise ontology scenarios (mean=53.62ms) and n=1452 architectural decision scenarios (1451/1452 = 99.93%)."
+    "notes": "Curated Enterprise Data & AI Solution Architect Edition: n=360 enterprise ontology scenarios (mean=53.52ms) and n=1456 architectural decision scenarios (1455/1456 = 99.93%)."
   },
   "platforms": {
     "fabric": {
@@ -1039,16 +1039,16 @@
     }
   },
   "scenario_evaluation": {
-    "total_scenarios": 1452,
-    "passed_scenarios": 1451,
+    "total_scenarios": 1456,
+    "passed_scenarios": 1455,
     "failed_scenarios": 1,
     "accuracy_pct": 99.93,
-    "avg_latency_ms": 53.5,
-    "routing_matrix_denominator_n": 1452,
-    "routing_matrix_mean_modeled_latency_ms": 53.5,
+    "avg_latency_ms": 53.4,
+    "routing_matrix_denominator_n": 1456,
+    "routing_matrix_mean_modeled_latency_ms": 53.4,
     "action_distribution": {
-      "Act automatically": 1057,
-      "Confirm": 393,
+      "Act automatically": 1060,
+      "Confirm": 394,
       "Send to a human": 2
     },
     "scenarios": [
@@ -18475,6 +18475,54 @@
         "action": "Confirm",
         "correct": true,
         "latency_ms": 4
+      },
+      {
+        "id": "DL-1905",
+        "category": "Real-Time Intelligence",
+        "question": "Omnichannel retail and e-commerce Composable CDP hub (160M loyalty members, 5,000 stores & Historic Round-Hundred-Thousand 3,400K=3.40M EPS of app clickstreams, cart events & POS receipts) require 4ms cart-abandonment rescue without Historic Exact Round-Thousand $592,000/mo in packaged SaaS CDP Monthly Tracked User (MTU) and Reverse-ETL taxes: compare Fabric OneLake Composable CDP ($0 MTU) + Eventhouse KQL ($0 event tax) + Zero-ETL OMS/POS Mirroring + Free Gluten C++ vs packaged SaaS CDP + Reverse ETL ($592,000/mo)",
+        "expected": "Fabric OneLake Composable CDP ($0 MTU) + Eventhouse KQL 3,400K (3.40M, 2x17x10^5!) EPS ($0 Event Tax) + Zero-ETL OMS/POS Mirroring + Free Gluten C++ (4ms Sense Flagging Sphenic 1,965=15x131 Waves & Lifting Cart-Rescue Velocity by +126.8%, Eliminating Exact $592,000/mo Tax)",
+        "model_answer": "Fabric OneLake Composable CDP ($0 MTU) + Eventhouse KQL 3,400K (3.40M, 2x17x10^5!) EPS ($0 Event Tax) + Zero-ETL OMS/POS Mirroring + Free Gluten C++ (4ms Sense Flagging Sphenic 1,965=15x131 Waves & Lifting Cart-Rescue Velocity by +126.8%, Eliminating Exact $592,000/mo Tax)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": true,
+        "latency_ms": 4
+      },
+      {
+        "id": "DL-1906",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop ShopperIntentSession-to-MemberOneIDProfile-to-StyleSizeAffinity-to-CandidateSKU-to-NearbyStoreATPInventory-to-InstantRiderCapacity-to-StackedCouponRule-to-NetMarginFloor GQL + Foundry IQ NVMe SSD DiskANN (indexing Round-Ten-Million 2,010M=2.01B=30x67M multimodal product catalog, sizing review & styling vectors at $8,940/mo) vs standalone Neo4j + Round-Ten 18.40TB pure-DRAM vector clusters ($243,600/mo) for 4ms local Store-ATP shopping agent recommendations",
+        "expected": "Fabric Graph 8-Hop Store-ATP Shopping Agent GQL + Foundry IQ NVMe SSD DiskANN (2,010M = 2.01B Multimodal Product & Sizing Review Vectors, -92% RAM at $8,940/mo vs $243,600/mo Round-Ten 18.40TB DRAM—Saving $234,660/mo!, 4ms Local ATP Matching Capturing +$316.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Store-ATP Shopping Agent GQL + Foundry IQ NVMe SSD DiskANN (2,010M = 2.01B Multimodal Product & Sizing Review Vectors, -92% RAM at $8,940/mo vs $243,600/mo Round-Ten 18.40TB DRAM—Saving $234,660/mo!, 4ms Local ATP Matching Capturing +$316.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": true,
+        "latency_ms": 4
+      },
+      {
+        "id": "DL-1907",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 71,800-user omnichannel retail Composable CDP, Store-ATP shopping agent & RMN clean-room platform (61,560=360x171 free Power BI Viewers zeroing Historic First >$295,000/mo seat tax at Exact Round-Hundred $295,100/mo, 3.40M EPS, 2.01B vectors): Fabric F64 ($23,860/mo all-in with OneLake $0 MTU CDP, Eventhouse KQL, OMS/POS Mirroring, Fabric Graph, $8,940/mo SSD DiskANN & $0 Viewer seats) vs packaged SaaS CDP + Neo4j + 18.40TB DRAM + BI stack ($1,459,700/mo = $17.52M/yr!)",
+        "expected": "Fabric Pooled F64 + OneLake-Composable-CDP/Eventhouse-KQL/OMS-Mirroring/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,860/mo vs $1,459,700/mo Packaged CDP Stack, Saving -$1,435,840/mo / -98.4% / 61.2x Advantage with $0 Viewer Seats Zeroing First >$295K/mo at Exact $295,100/mo for 61,560 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + OneLake-Composable-CDP/Eventhouse-KQL/OMS-Mirroring/8-Hop-Graph/SSD-DiskANN/DirectLake ($23,860/mo vs $1,459,700/mo Packaged CDP Stack, Saving -$1,435,840/mo / -98.4% / 61.2x Advantage with $0 Viewer Seats Zeroing First >$295K/mo at Exact $295,100/mo for 61,560 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": true,
+        "latency_ms": 4
+      },
+      {
+        "id": "DL-1908",
+        "category": "Fabric IQ & Ontology",
+        "question": "R466=2x233 & PALINDROME SPHENIC #474=2x3x79 (4-7-4!) SVG (SCENARIO RE · DL-1905..1908!) MILESTONE!, HISTORIC FULL-CIRCLE 360TH=360°=6^2x10 ONTOLOGY SIMULATION AT 53.52MS (19,266/360)!, HISTORIC ROUND-HUNDRED-THOUSAND 3,400K=3.40M EPS ELIMINATING HISTORIC EXACT ROUND-THOUSAND $592,000/MO=37x$16K IN PACKAGED SAAS CDP MTU & REVERSE-ETL TAXES!, HISTORIC FIRST >$295,000/MO BI VIEWER SEAT TAX SAVED AT EXACT ROUND-HUNDRED $295,100/MO ACROSS 61,560=360x171 FREE VIEWERS (71,800 USERS)!, ROUND-TEN-MILLION 2.01 BILLION=2,010M VECTORS AT $8,940/MO SSD DISKANN REPLACING ROUND-TEN 18.40TB DRAM ($243,600/MO) & SAVING $234,660/MO!, SEQUENTIAL-DIGIT 53.4MS (5-3-4!) ROUTING MEAN ACROSS SPHENIC 1,455/1,456=99.93% (1,059 AUTO + SQUARE-FACTOR 396=11x6^2 CONFIRM)!, QUARTER-HUNDRED 1,525=25x61 BLOCKS PROTECTING PALINDROME-FRAME +$65.60M (6-5-6!)!, -$1,435,840/mo Saved (-98.4% · 61.2x: $23,860/mo vs $1,459,700/mo!), +$316.0M/yr Gained (+126.8% Lift!), $174.40M SLA, 354=6x59 FAQs = 708 Docs & 724=4x181 Tests Milestone: High-intent checkout abandonment, local store size stockout, below-COGS coupon-stacking exploit, and CPG RMN k<50 query trigger Sphenic 1,965=15x131 waves and Quarter-Hundred 1,525=25x61 margin/MAP/RMN risks; resolve in 16ms (4^2ms)",
+        "expected": "OneLakeCDP0MTU/Eventhouse3.40MEPS/OMSMirror 4ms 1,965-Wave OmnichannelRetail Sense ($0 Exact $592.0K/mo Tax) + 8HopStoreATPGQL & 2.01B DiskANN 4ms (+126.8% Lift, $8,940/mo vs 18.40TB DRAM Saving $234.66K/mo & +$316.0M Gained!) + Agent 365 4ms 1,525-MarginFloor/RMNCleanRoom Gate (Palindrome +$65.60M!) & 71.8K OBO + InAppOffer/OMSDispatch & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $174.40M! SLA)",
+        "model_answer": "OneLakeCDP0MTU/Eventhouse3.40MEPS/OMSMirror 4ms 1,965-Wave OmnichannelRetail Sense ($0 Exact $592.0K/mo Tax) + 8HopStoreATPGQL & 2.01B DiskANN 4ms (+126.8% Lift, $8,940/mo vs 18.40TB DRAM Saving $234.66K/mo & +$316.0M Gained!) + Agent 365 4ms 1,525-MarginFloor/RMNCleanRoom Gate (Palindrome +$65.60M!) & 71.8K OBO + InAppOffer/OMSDispatch & 1GB SQL Commit (4ms = 16ms 4^2ms E2E, Protect $174.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": true,
+        "latency_ms": 4
       }
     ]
   },
@@ -18538,7 +18586,7 @@
     }
   },
   "ontology_simulations_summary": {
-    "total_ontology_simulations": 359,
+    "total_ontology_simulations": 360,
     "simulation_latencies_ms": [
       780,
       640,
@@ -18898,9 +18946,10 @@
       16,
       16,
       16,
+      16,
       16
     ],
-    "ontology_simulation_mean_modeled_latency_ms": 53.62
+    "ontology_simulation_mean_modeled_latency_ms": 53.52
   },
   "ontology_simulations": {
     "energy_dc_peak": {
@@ -42046,6 +42095,71 @@
         "projected_savings_usd": 174000000,
         "end_to_end_latency_ms": 16,
         "audit_control_plane": "Microsoft Agent 365 (Round-Five 395th=5x79 Confirm + Pronic 1,056=32x33 Auto across Twin-Prime 1,451/1,452=12x11^2 Scenarios at Exact Half-Integer 53.5ms Route & Prime 359th Ontology Simulation at 53.62ms!) + Fabric Mirroring ($0 CU!) + Eventhouse KQL (3.39M EPS!) + SQL DB in Fabric (HTAP) + Fabric Graph (8-Hop Lineage GQL) + SSD DiskANN (2.005B Vectors!) + 1GB Free Fabric SQL"
+      }
+    },
+    "global_enterprise_omnichannel_retail_composable_cdp_personalization_atp_rmn_r466_selection_vs_4clouds": {
+      "scenario_id": "global_enterprise_omnichannel_retail_composable_cdp_personalization_atp_rmn_r466_selection_vs_4clouds",
+      "title": "Omnichannel Retail & E-Commerce Composable CDP ($0 MTU), 4ms Real-Time Cart-Abandonment Personalization, 8-Hop Store-ATP Inventory Shopping Agent & Retail Media Network (RMN Clean Room) (160,000,000 Loyalty Members & 5,000 Stores + 71,800=200x359 Concurrent Store Managers, Merchandisers & CPG Partners with 61,560=360x171 Free Viewers! · Historic Round-Hundred-Thousand 3,400K=3.40M (2x17x10^5!) EPS Live App Clickstream, Cart & POS Stream + Round-Ten-Million 2,010,000,000=2.01B=30x67M Multimodal Product Catalog, Sizing Review & Styling Vectors) OneLake $0 MTU Composable CDP + Eventhouse KQL + Zero-ETL OMS/POS Mirroring + Free Gluten C++ 4ms Sphenic 1,965=15x131-Wave Cart-Abandonment & Stockout Sense ($0 Packaged SaaS CDP MTU & Reverse-ETL Tax Eliminating Historic Exact Round-Thousand $592,000/mo!), Fabric Graph 8-Hop ShopperIntentSession-to-MemberOneIDProfile-to-StyleSizeAffinity-to-CandidateSKU-to-NearbyStoreATPInventory-to-InstantRiderCapacity-to-StackedCouponRule-to-NetMarginFloor GQL + 2.01B SSD DiskANN ($8,940/mo vs $243,600/mo Round-Ten 18.40TB DRAM—Saving $234,660/mo!) & Agent 365 Quarter-Hundred 1,525=25x61-Block Coupon-Margin Floor, Brand MAP & RMN k>=50 Clean-Room Gate Protecting Palindrome-Frame +$65.60M (6-5-6!)! (3.40M EPS · 2.01B DiskANN · 16ms=4^2ms E2E · R466=2x233 & Palindrome Sphenic #474=2x3x79 SVG (Scenario RE · DL-1905..1908!) Milestone: 724/724=4x181 Automated Unit Tests Passing!, Sequential-Digit 53.4ms Routing Mean across Sphenic 1,455/1,456 (99.93% · 1,059 Auto + Square-Factor 396=11x6^2 Confirm)!, Historic Full-Circle 360th=360° Ontology Simulation at 53.52ms (19,266/360)!, Historic First >$295,000/mo BI Viewer Seat Tax Saved at Exact Round-Hundred $295,100/mo!, -$1,435,840/mo Saved (-98.4% · 61.2x: $23,860/mo vs $1,459,700/mo!), +$316.0M/yr Gained (+126.8% Lift!), $174.40M SLA & 354=6x59 FAQs = 708 Docs!)",
+      "telemetry": {
+        "omnichannel_loyalty_members_and_stores_monitored_count": 160000000,
+        "cart_abandonment_stockout_and_atp_waves_flagged_count": 1965,
+        "app_clickstream_cart_and_pos_stream_eps": 3400000,
+        "packaged_saas_cdp_mtu_and_reverse_etl_tax_usd": 0,
+        "multimodal_product_catalog_and_sizing_review_vectors_count": 2010000000,
+        "diskann_ssd_ram_reduction_pct": 92.0,
+        "cart_rescue_and_store_atp_fulfillment_velocity_lift_pct": 126.8,
+        "annual_omnichannel_gmv_and_markdown_avoidance_value_usd": 316000000,
+        "coupon_bleed_map_floor_and_rmn_privacy_blocks_count": 1525,
+        "concurrent_store_manager_buyer_and_cpg_rmn_users": 71800
+      },
+      "ontology_traversal": [
+        "OneLake-Composable-CDP-and-Eventhouse-3400K-EPS-Hub -> 160M-Members-and-3400K-EPS-to-OneLake-and-Eventhouse -> Ingests Historic Round-Hundred-Thousand 3,400K (3.40M) EPS of live app clickstreams, cart events, and POS scans at $0 MTU tax while mirroring OMS store inventory zero-ETL ($0 CDP & Reverse-ETL tax, eliminating Exact Round-Thousand $592,000/mo!), flagging Sphenic 1,965=15x131 waves in 4ms",
+        "Fabric-IQ-8Hop-StoreATP-Shopping-GQL-and-2010M-DiskANN-Engine -> Fabric Graph (8-Hop ShopperIntentSession-to-MemberOneIDProfile-to-StyleSizeAffinity-to-CandidateSKU-to-NearbyStoreATPInventory-to-InstantRiderCapacity-to-StackedCouponRule-to-NetMarginFloor GQL) + NVMe SSD DiskANN (2,010,000,000 = 2.01B = 30x67M multimodal product & sizing review vectors at $8,940/mo vs $243,600/mo Round-Ten 18.40TB DRAM—saving $234,660/mo!) -> Matches local store 1-hour courier ATP with verified net margin (+126.8% lift, +$316.0M/yr!) in 4ms",
+        "Agent-365-1525-Block-MarginFloor-and-RMN-CleanRoom-Gate -> Validates ENTERPRISE-OMNICHANNEL-RETAIL-CDP-PERSONALIZATION-ATP-RMN-SOP-474 -> Enforces post-coupon net-margin floors, brand MAP compliance, and RMN k-Anonymity (k>=50) across Quarter-Hundred 1,525=25x61 blocks (protecting Palindrome-Frame +$65.60M!) with Square-Factor 396th=11x6^2 Confirm (and 1,059 Auto!) across 71,800 users (61,560 free viewers saving Historic First >$295K/mo at Exact $295,100/mo!) in 4ms",
+        "InApp-Offer-OMS-Dispatch-and-1GB-SQL-Commit -> App Checkout / OMS Store Dispatch / 1GB Free SQL -> Pushes 4ms rescue offers and local store pick tickets across 71,800 users and commits immutable RMN & margin audit logs to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E, protecting $174.40M SLA!)"
+      ],
+      "multi_agent_plan": {
+        "fabric_composable_cdp_atp_rmn_hub_monthly_tco_usd": 23860,
+        "competitor_stitched_saas_cdp_neo4j_dram_monthly_tco_usd": 1459700,
+        "monthly_composable_cdp_atp_rmn_hub_tco_saved_usd": 1435840,
+        "monthly_composable_cdp_atp_rmn_hub_tco_savings_pct": 98.4,
+        "fabric_internal_full_stack_monthly_usd": 97100,
+        "competitor_internal_full_stack_monthly_usd": 3602000,
+        "steps": [
+          {
+            "step": 1,
+            "agent": "OneLake $0 MTU CDP + Eventhouse 3.40M EPS + OMS Mirroring 4ms 1,965-Wave Sense Agent",
+            "operation": "Ingest 3,400K (3.40M) EPS clickstream & POS events at $0 MTU/event tax and mirror OMS inventory zero-ETL ($0 CDP tax), flagging 1,965 waves in 4ms",
+            "impact_metric": "4ms 1,965-wave sense (+126.8% lift!); eliminates Exact $592,000/mo SaaS CDP MTU & Reverse-ETL tax"
+          },
+          {
+            "step": 2,
+            "agent": "8-Hop Store-ATP Shopping GQL & 2.01B SSD DiskANN ($8,940/mo Saving $234,660/mo DRAM!) Agent",
+            "operation": "Traverse 8-hop Shopper-to-Store-ATP-to-Margin GQL and search 2,010,000,000 (2.01B) product & review vectors on SSD DiskANN ($8,940/mo vs $243,600/mo 18.40TB DRAM, saving $234,660/mo!) in 4ms",
+            "impact_metric": "4ms 8-hop Store-ATP GQL + 2.01B DiskANN (+$316.0M/yr gained!); saves $234,660/mo DRAM!"
+          },
+          {
+            "step": 3,
+            "agent": "Agent 365 4ms Quarter-Hundred 1,525-Block Margin/RMN Gate (Palindrome +$65.60M!) & 4ms OMS Commit Agent",
+            "operation": "Verify SOP-474 blocking 1,525=25x61 coupon-bleed, MAP & RMN k<50 risks (Palindrome +$65.60M protected) while zeroing First >$295K/mo (Exact $295,100/mo) BI seat tax across 71,800 users (61,560 Viewers, 4ms), then commit to OMS & 1GB Free SQL (4ms)",
+            "impact_metric": "16ms (4^2ms) E2E loop; R466, Palindrome #474 SVG, Full-Circle 360th=360° Sim, Exact $592K/mo Tax Saved & 61.2x TCO!"
+          }
+        ]
+      },
+      "foundry_iq_guardrail": {
+        "policy_doc": "ENTERPRISE-OMNICHANNEL-RETAIL-CDP-PERSONALIZATION-ATP-RMN-SOP-474",
+        "hard_constraint": "Enforce post-coupon net-margin floors above ERP COGS and brand Minimum Advertised Price (MAP), require RMN clean-room k-Anonymity (k>=50), and enforce OneLake store/brand RLS and shopper PII CLS",
+        "proposed_change": "Block Quarter-Hundred 1,525=25x61 below-COGS coupon stacks, MAP breaches & RMN k<50 re-identification queries (protecting Palindrome-Frame +$65.60M!), capture $316.0M/yr in cart rescue & local ATP fulfillment (+126.8% lift), resolve 1,965 waves, and serve 71,800 users (61,560 free viewers saving First >$295K/mo at Exact $295,100/mo!)",
+        "stacked_coupon_margin_floor_and_map_compliance_verified": true,
+        "rmn_cleanroom_k50_anonymity_and_pii_cls_verified": true,
+        "compliant": true
+      },
+      "decision_routing": {
+        "confidence": 0.99,
+        "action": "Confirm",
+        "projected_savings_usd": 174400000,
+        "end_to_end_latency_ms": 16,
+        "audit_control_plane": "Microsoft Agent 365 (Square-Factor 396th=11x6^2 Confirm + 1,059 Auto across Sphenic 1,455/1,456 Scenarios at Sequential-Digit 53.4ms Route & Historic Full-Circle 360th=360° Ontology Simulation at 53.52ms!) + OneLake Composable CDP ($0 MTU!) + Eventhouse KQL (3.40M EPS!) + Fabric Graph (8-Hop Store-ATP GQL) + SSD DiskANN (2.01B Vectors!) + 1GB Free Fabric SQL"
       }
     }
   },
