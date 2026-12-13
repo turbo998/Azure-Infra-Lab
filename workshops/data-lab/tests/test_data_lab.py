@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_vector_hybrid_search_graphrag_2100m_diskann_vs_pgvector_mosaic_milvus_r484_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_vector_hybrid_search_graphrag_2100m_diskann_vs_pgvector_mosaic_milvus_r484_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["enterprise_documents_and_multimodal_assets_indexed_count"], 480000000)
+        self.assertEqual(sim["telemetry"]["hnsw_oom_acl_drift_and_empty_recall_waves_flagged_count"], 2055)
+        self.assertEqual(sim["telemetry"]["realtime_chunk_delta_acl_sync_and_query_eps"], 3580000)
+        self.assertEqual(sim["telemetry"]["multimodal_hybrid_and_graphrag_embedding_vectors_count"], 2100000000)
+        self.assertEqual(sim["telemetry"]["stitched_chunking_reranker_api_and_dual_sync_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["hybrid_graphrag_recall_and_productivity_velocity_lift_pct"], 134.0)
+        self.assertEqual(sim["telemetry"]["annual_knowledge_productivity_and_dram_savings_value_usd"], 334000000)
+        self.assertEqual(sim["telemetry"]["post_filter_acl_leak_injection_and_hallucination_blocks_count"], 1615)
+        self.assertEqual(sim["telemetry"]["concurrent_rag_developers_and_enterprise_users"], 75400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_vector_hybrid_graphrag_hub_monthly_tco_usd"], 24220)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_vector_hybrid_graphrag_hub_tco_saved_usd"], 1511080)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_vector_hybrid_graphrag_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["entra_obo_bitmask_prefilter_and_diskann_recall_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["four_way_hybrid_l2_reranker_and_8hop_graphrag_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 181600000)
+
+
     def test_global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["enterprise_autonomous_and_copilot_agents_governed_count"], 380000)
@@ -6981,14 +7003,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1524)
-        self.assertEqual(matrix["passed_scenarios"], 1523)
+        self.assertEqual(matrix["total_scenarios"], 1528)
+        self.assertEqual(matrix["passed_scenarios"], 1527)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 51.2)
+        self.assertEqual(matrix["avg_latency_ms"], 51.1)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_vector_hybrid_graphrag_2100m_r484_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1977", "DL-1978", "DL-1979", "DL-1980"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Lifting GraphRAG Velocity Exact +134.0%", by_id["DL-1977"]["expected"])
+        self.assertIn("Historic Round-Hundred-Million 2,100M = 2.10B Vectors", by_id["DL-1978"]["expected"])
+        self.assertIn("Saving Historic First >-$1,510,000/mo (>-$1.51M/mo!) at -$1,511,080/mo", by_id["DL-1979"]["expected"])
+        self.assertIn("Protect $181.60M! SLA", by_id["DL-1980"]["expected"])
 
 
     def test_microsoft_iq_agent_365_owasp_r483_scenarios(self) -> None:
@@ -11427,11 +11461,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1523)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1524)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.2)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 377)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.82)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1527)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1528)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.1)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 378)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.73)
 
 
 if __name__ == "__main__":

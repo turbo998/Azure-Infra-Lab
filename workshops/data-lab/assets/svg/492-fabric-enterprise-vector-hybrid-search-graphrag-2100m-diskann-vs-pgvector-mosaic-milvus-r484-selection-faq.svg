@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad492" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad492" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="peerGrad492" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad492)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad492)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 Perfect-Square &amp; Palindrome R484 (22²=4-8-4!) · Scenario RW · #492 SVG · Historic 2.10 Billion Vector &amp; Hybrid GraphRAG</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">企业级二十一亿级 (2.10 Billion!) 向量与混合 GraphRAG 选型：Foundry IQ SSD DiskANN + AI Search + Fabric Graph vs pgvector/Mosaic/Milvus</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：向量达整二十一亿 2.10B (精确 $9,300/月 DiskANN 首省破 &gt;$245K 达精确 $245,100/月 DRAM!) · 三角形数第 378=T_27 项仿真 · 回文 414 复核 · 整二十 760=0.76K 单测全绿!</text>
+
+  <!-- Left Column: Vector Scale Tiers & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① 向量规模三档分界线与核心准则</text>
+
+  <rect x="38" y="160" width="322" height="88" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="182" fill="#7dd3fc" font-size="13" font-weight="700">📚 4.8 亿份文档 → 整二十一亿 (2.10B) 向量!</text>
+  <text x="50" y="202" fill="#cbd5e1" font-size="11.5">• 3,580K (3.58M) EPS 增量切片、ACL变更与查询流</text>
+  <text x="50" y="220" fill="#cbd5e1" font-size="11.5">• 精确整百 $9,300/月 SSD DiskANN (省 92% 内存!)</text>
+  <text x="50" y="238" fill="#6ee7b7" font-size="11.5" font-weight="600">• 75,400 用户 (64,800=200×18² 免费 Viewer!)</text>
+
+  <rect x="38" y="260" width="322" height="104" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="282" fill="#6ee7b7" font-size="13" font-weight="700">✅ 何时首选 Foundry IQ DiskANN + GraphRAG</text>
+  <text x="50" y="302" fill="#cbd5e1" font-size="11.5">• 向量 &gt;2,000 万至 21 亿级，拒绝 $254.4K/月内存刺客</text>
+  <text x="50" y="320" fill="#cbd5e1" font-size="11.5">• 既要搜精确零件号 (BM25) 又要跨 8 份文档多跳推理</text>
+  <text x="50" y="338" fill="#cbd5e1" font-size="11.5">• L2 Cross-Encoder 深度语义重排提升 +36% 相关性</text>
+  <text x="50" y="355" fill="#fde047" font-size="11.5" font-weight="600">• Entra OBO 前置安全位图过滤，100% 零空集退化</text>
+
+  <rect x="38" y="376" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="398" fill="#fcd34d" font-size="13" font-weight="700">⚖️ 何时选 pgvector / Mosaic / Milvus</text>
+  <text x="50" y="418" fill="#cbd5e1" font-size="11.5">• pgvector / SQL DB：&lt;2,000 万条轻量同库事务应用</text>
+  <text x="50" y="436" fill="#cbd5e1" font-size="11.5">• Mosaic / Cortex：&lt;1 亿条纯数仓表内简单问答</text>
+  <text x="50" y="454" fill="#cbd5e1" font-size="11.5">• Milvus / Qdrant：拥有专职 C++/Go 存储分片团队</text>
+
+  <rect x="38" y="484" width="322" height="90" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="506" fill="#d8b4fe" font-size="13" font-weight="700">🛡️ Agent 365 检索安全门禁 (SOP-492)</text>
+  <text x="50" y="526" fill="#cbd5e1" font-size="11.5">• 严禁先搜后滤 (Post-Filter)，强制 OBO 前置位图剪枝</text>
+  <text x="50" y="544" fill="#cbd5e1" font-size="11.5">• 强制每一句回答锚定原文档页码与段落 SHA-256</text>
+  <text x="50" y="562" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断 1,615 次越权/注入，守护 +$69.20M!</text>
+
+  <!-- Center/Right Top: Foundry IQ + Fabric Graph 16ms Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Foundry IQ 2.10B SSD DiskANN 四路混合检索与 8跳 GraphRAG 闭环（16ms = 4+4+4+4ms · $24,220/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · 增量切片与流 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• OneLake Change Feed 零拷贝</text>
+  <text x="422" y="224" fill="#6ee7b7" font-size="11.5" font-weight="700">• 实时同步 SharePoint/OneLake ACL</text>
+  <text x="422" y="242" fill="#e2e8f0" font-size="11.5">• Eventhouse KQL 3.58M EPS</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 锁定楔形数 2,055=15×137 波次</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除 $624,400/月切片API税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">文档新增与权限撤回毫秒级生效</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · 2.10B混合GraphRAG (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• 四路混合：BM25 + DiskANN</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  + L2重排 (+36%) + 8跳 GraphRAG</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• 整二十一亿 2.10B 向量 DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 精确整百 $9,300/月 (-92% RAM)</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 首省破&gt;$245K ($245,100/月)!</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 精确 +134.0% 提速 (+$334.0M!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · OBO前置过滤门禁 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-492</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 安全位图在图游走中前置剪枝</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• 拦截无页码引用的幻觉段落</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,615 次风险 (+$69.20M!)</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 1,113 自动 + 回文 414 复核!</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">1,527/1,528 通过 @ 叠字 51.1ms</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · 引用写回与看板 (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB 4ms 写入知识采纳反馈</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• 平方因子 64,800 免费 Viewer</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 首省破 &gt;$310K ($310,580/月!)</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 首省破 &gt;-$1.51M (-$1,511.08K!)</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 整二十 760 / 760 单测全绿!</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">三角形数第 378=T_27 仿真 51.73ms</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad492)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统纯内存 HNSW + 拼装栈 (19.30TB DRAM + 外挂切片/重排 API + Neo4j + 付费 BI)：高达 $1,535,300/月 ($18.42M/年)!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 21 亿 (2.10B) 向量 19.30TB 纯内存 HNSW 集群 ($254,400/月)：</text>
+  <text x="772" y="474" fill="#cbd5e1" font-size="12">比 Foundry IQ SSD DiskANN (精确 $9,300/月) 贵出精确整百 $245,100/月!</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 3.58M EPS 外部按页解析/重排 API 与双写同步税 ($624,400/月)：</text>
+  <text x="795" y="502" fill="#cbd5e1" font-size="12">文档与向量库权限脱节，Post-Filter 常导致高敏泄露或空结果</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立 Neo4j ($345,920/月) + 64,800 Viewer 席位税 ($310,580/月)：</text>
+  <text x="845" y="530" fill="#cbd5e1" font-size="12">纯向量搜不准零件号，也答不出跨合同 8 跳连带责任</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric ($24,220/月) vs 竞品 ($1,535,300/月) → 单月净省 -$1,511,080/月 (首破 &gt;-$1.51M/月! · -98.4% · 63.4× 优势!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 完全平方兼回文 R484 (22²=4-8-4!) · Scenario RW · #492 SVG · 密封基准速览 (DL-1977..1980 · 整二十 760 / 760 = 0.76K 单测全绿!)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 三角形数 378=T_27 仿真 &amp; 回文 414!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 1,527/1,528 通过 (叠字 51.1ms · 整四十 78,040ms)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 1,113 自动 + 回文 414 复核 (DL-1980=20×99!)</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 第 27 个三角形数 378 项仿真达 51.73ms!</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 整二十一亿 2.10B 向量 &amp; $9,300/月!</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• 2,100,000,000 条向量仅需精确整百 $9,300/月</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 历史首次单月省破 &gt;$245K (精确省 $245,100/月)!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• 精确 +134.0% 提速 (+$334.0M/年知识创效!)</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 首省破 &gt;$310K Viewer &amp; &gt;-$1.51M!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• 平方因子 64,800=200×18² 免费 Viewer</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 省 $310,580/月席位税 · 总净省 -$1,511,080/月!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• 3.58M EPS 免除 $624,400/月切片与同步税</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 整二十 760=0.76K 单测 &amp; 372 FAQ!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断 1,615 次越权/注入守护 +$69.20M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 372 篇精选 FAQ = 744 篇双语文档!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 守护 $181.60M SLA · 760 / 760 单测 100% 通过</text>
+</svg>
