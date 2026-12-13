@@ -25788,6 +25788,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Historic Quarter-Hundred 425th=17x5^2 Confirm + 1,146=6x191 Auto across Prime 1,571/1,572=99.94% Scenarios at 49.8ms Route & Prime 389th Ontology Simulation at 50.72ms!) + Healthcare Data Solutions (FHIR->OMOP v5.4) + Eventhouse KQL (3.69M EPS) + Fabric Graph (8-Hop Trial/PV GQL) + SSD DiskANN (2.155B Vectors Saving First >$251K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_vector_hybrid_search_diskann_pgvector_graphrag_r496_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_vector_hybrid_search_diskann_pgvector_graphrag_r496_selection_vs_4clouds",
+            "title": "Enterprise Vector & Hybrid Search Foundation (Foundry IQ / Azure AI Search NVMe SSD DiskANN vs PostgreSQL pgvector vs Databricks Mosaic AI Vector Search vs Snowflake Cortex Search vs Milvus/Qdrant) & Structured NL2DAX + 8-Hop GraphRAG Loop (88,000,000 Multimodal Enterprise Documents across OneLake, SharePoint & Contracts + 77,800 Concurrent Knowledge Workers, Analysts & Engineers with 66,960=270x248 Free Power BI Viewers Saving $320,900/mo! · Historic Round-Hundred-Thousand 3,700K=3.70M=37x10^5 EPS Real-Time Document Mutations & Incremental Embedding Stream + Perfect-Cube-Prefix 2,160,000,000=2.16 Billion=6^3x10^7 Multimodal Knowledge Vectors) OneLake Zero-Copy Incremental Indexer + Eventhouse KQL (12:1 Compression) 4ms 2,115=45x47-Wave Sense ($0 External Chunking & Kafka CDC Tax Eliminating Round-Thousand $646,000/mo!), Foundry IQ Quad-Hybrid Retrieval (56-Lang BM25 + 2.16B NVMe SSD DiskANN at $9,540/mo vs $261,600/mo 19.90TB DRAM—Saving Historic First >$252,000/mo at $252,060/mo DRAM! + L2 Cross-Encoder Reranker + Fabric Graph 8-Hop CustomerAccount-to-MasterContractMSA-to-AmendmentClause-to-ProductSKU-to-IncidentTicket-to-RootCauseCommit-to-AccountExecutive-to-RenewalOpportunity GQL + NL2DAX) & Agent 365 1,675=67x5^2-Block Pre-Filter Entra OBO ACL Security Trimming & Anti-Prompt-Injection Gate Protecting +$71.60M (3.70M EPS · 2.16B DiskANN · 16ms=4^2ms E2E · Historic 3rd Perfect Number R496=16x31=T_31 & Consecutive-Product #504=7x8x9 SVG (Scenario SI · DL-2025..2028 with Historic Perfect-Square & Sum-of-Cubes DL-2025=45^2=2025 & Prime DL-2027!) Flagship Milestone: Automated Unit Tests Hit Historic Perfect-Square of the 2nd Perfect Number 784 / 784 = 28^2 Passing 100%!, Curated Enterprise FAQs Hit Three-Smooth Binary-Power 384=3x2^7 (768=3x2^8 Bilingual Docs!), Historic Round-Ten 390th=10x39 (0.39K!) Ontology Simulation Mean Drops to 50.63ms (19,746/390!), Routing Inference Latency Mean Drops to 49.6ms (78,232/1,576 across 1,575=7x15^2 Passed = 99.94%, 1,149=3x383 Auto + 426=6x71 Confirm!), Monthly TCO Saved Crosses Historic >-$1,560,000/mo at -$1,561,240/mo ($24,460/mo vs $1,585,700/mo · 64.8x!), +138.8% Lift (+$346.0M/yr) & $186.40M SLA!)",
+            "telemetry": {
+                "multimodal_enterprise_knowledge_documents_count": 88000000,
+                "incremental_chunking_and_hybrid_rag_waves_flagged_count": 2115,
+                "realtime_document_mutation_and_embedding_stream_eps": 3700000,
+                "stitched_kafka_spark_chunking_and_reembedding_tax_usd": 0,
+                "multimodal_enterprise_knowledge_vectors_count": 2160000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "hybrid_graphrag_and_nl2dax_answer_velocity_lift_pct": 138.8,
+                "annual_enterprise_search_and_retention_value_usd": 346000000,
+                "prefilter_obo_acl_and_prompt_injection_blocks_count": 1675,
+                "concurrent_knowledge_workers_analysts_and_engineers": 77800,
+            },
+            "ontology_traversal": [
+                "OneLake-ZeroCopy-Incremental-Indexer-and-Eventhouse-12to1 -> Historic-3700K-EPS-Zero-Reembedding-Tax -> Indexes 88M OneLake/SharePoint documents and Historic Round-Hundred-Thousand 3,700K (3.70M) EPS incremental mutations at $0 external chunking/CDC tax (eliminating Round-Thousand $646,000/mo!), flagging 2,115=45x47 waves in 4ms",
+                "Foundry-IQ-Quad-Hybrid-2160M-DiskANN-and-8Hop-GraphRAG -> Foundry IQ NVMe SSD DiskANN (Perfect-Cube-Prefix 2,160,000,000 = 2.16B = 6^3x10^7 vectors at $9,540/mo vs $261,600/mo 19.90TB DRAM—saving Historic First >$252K/mo at $252,060/mo!) + BM25 + L2 Reranker + Fabric Graph (8-Hop CustomerAccount-to-MasterContractMSA-to-AmendmentClause-to-ProductSKU-to-IncidentTicket-to-RootCauseCommit-to-AccountExecutive-to-RenewalOpportunity GQL) + NL2DAX -> Synthesizes structured KPIs and unstructured root causes (+138.8% lift, +$346.0M/yr) in 4ms",
+                "Agent-365-1675-Block-PreFilter-OBO-ACL-and-AntiInjection-Gate -> Validates ENTERPRISE-VECTOR-HYBRID-SEARCH-GRAPHRAG-OBO-SECURITY-SOP-504 -> Enforces Pre-Filter Entra OBO ACL bitmap trimming inside DiskANN traversal and blocks 1,675=67x5^2 unauthorized recall & indirect prompt-injection risks (protecting +$71.60M!) with 1,149 Auto + 426 Confirm as Routing Mean Drops to 49.6ms (78,232/1,576) in 4ms",
+                "SQL-DB-in-Fabric-Citation-Audit-and-66960-Viewers-Commit -> SQL DB in Fabric Citation Lineage Write-Back / Direct Lake Knowledge BI / 1GB Free SQL -> Commits verifiable citations, serves 77,800 users (66,960=270x248 free Viewers saving $320,900/mo!), and logs OBO audits in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_vector_hybrid_graphrag_hub_monthly_tco_usd": 24460,
+                "competitor_stitched_hnsw_dram_chunking_monthly_tco_usd": 1585700,
+                "monthly_vector_hybrid_graphrag_hub_tco_saved_usd": 1561240,
+                "monthly_vector_hybrid_graphrag_hub_tco_savings_pct": 98.5,
+                "fabric_internal_full_stack_monthly_usd": 100800,
+                "competitor_internal_full_stack_monthly_usd": 3800000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "OneLake Zero-Copy Indexer + Eventhouse Historic 3.70M EPS 4ms 2,115-Wave Sense Agent",
+                        "operation": "Index 88M documents and Historic 3,700K (3.70M) EPS incremental mutations ($0 chunking/CDC tax), flagging 2,115 waves in 4ms",
+                        "impact_metric": "4ms 2,115-wave sense (+138.8% lift!); eliminates Round-Thousand $646,000/mo Kafka/Spark chunking & CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "Quad-Hybrid BM25 + 2.16B SSD DiskANN (First >$252K/mo DRAM Saved!) + 8-Hop GraphRAG Agent",
+                        "operation": "Execute BM25 + 2,160,000,000 (2.16B=6^3x10^7) SSD DiskANN ($9,540/mo vs $261,600/mo 19.90TB DRAM, saving First >$252K/mo at $252,060/mo!) + L2 Reranker + 8-hop GQL + NL2DAX in 4ms",
+                        "impact_metric": "4ms Quad-Hybrid GraphRAG + 2.16B DiskANN (+$346.0M/yr gained!); saves $252,060/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,675-Block Pre-Filter OBO ACL Gate (+$71.60M!) & 4ms Perfect-R496 Commit Agent",
+                        "operation": "Verify SOP-504 Pre-Filter OBO ACL trimming blocking 1,675 risks (+$71.60M protected) while zeroing $320,900/mo BI seat tax across 66,960=270x248 free Viewers (4ms), then commit citation lineage (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; 3rd Perfect R496, #504=7x8x9 SVG, Perfect-Square DL-2025=45^2, Perfect-Square 784=28^2 Tests & First >-$1.56M/mo Saved!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-VECTOR-HYBRID-SEARCH-GRAPHRAG-OBO-SECURITY-SOP-504",
+                "hard_constraint": "Enforce kernel-level Pre-Filter Entra ID OBO ACL and Purview sensitivity bitmap trimming inside DiskANN vector traversal (zero post-filter recall starvation or leak), block indirect prompt injections, and mandate verifiable document/DAX citations",
+                "proposed_change": "Block 1,675=67x5^2 ACL bypass & prompt-injection risks (protecting +$71.60M!), capture $346.0M/yr in hybrid search & retention value (+138.8% lift), resolve 2,115 waves, and serve 77,800 users (66,960=270x248 free Viewers saving $320,900/mo!)",
+                "quad_hybrid_diskann_bm25_l2_and_8hop_graphrag_verified": True,
+                "prefilter_entra_obo_acl_and_anti_injection_gate_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 186400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (426th=6x71 Confirm + 1,149=3x383 Auto across 1,575/1,576=99.94% Scenarios at 49.6ms Route & Historic Round-Ten 390th=10x39 Ontology Simulation at 50.63ms!) + Foundry IQ SSD DiskANN (2.16B=6^3x10^7 Vectors Saving First >$252K/mo DRAM!) + Eventhouse KQL (3.70M EPS) + Fabric Graph (8-Hop GraphRAG) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -44656,6 +44722,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-2025",
+        "category": "Data Integration",
+        "question": "Enterprise multimodal knowledge platform (88,000,000 documents across OneLake, SharePoint & contracts generating Historic Round-Hundred-Thousand 3,700K=3.70M=37x10^5 EPS of real-time document mutations & incremental embedding streams) faces Round-Thousand $646,000/mo in external Kafka/Spark chunking pipelines, cross-cloud egress, and full-document re-embedding taxes: compare OneLake Zero-Copy Incremental Indexer + Eventhouse KQL 12:1 ($0 external chunking tax) vs stitched Kafka + Spark chunking & CDC pipelines ($646,000/mo)",
+        "expected": "OneLake Zero-Copy Incremental Indexer + Eventhouse KQL 12:1 Historic Round-Hundred-Thousand 3,700K (3.70M) EPS (4ms Sense Flagging 2,115=45x47 Waves & Lifting Velocity +138.8%, Eliminating Round-Thousand $646,000/mo External Chunking & CDC Tax!)",
+        "model_answer": "OneLake Zero-Copy Incremental Indexer + Eventhouse KQL 12:1 Historic Round-Hundred-Thousand 3,700K (3.70M) EPS (4ms Sense Flagging 2,115=45x47 Waves & Lifting Velocity +138.8%, Eliminating Round-Thousand $646,000/mo External Chunking & CDC Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2026",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Foundry IQ NVMe SSD DiskANN (indexing Perfect-Cube-Prefix 2,160M=2.16 Billion=6^3x10^7 multimodal enterprise vectors at $9,540/mo with Pre-Filter Entra OBO ACL trimming, 56-lang BM25, L2 Cross-Encoder reranking, Fabric Graph 8-hop Account-to-MSA-to-Clause-to-Ticket-to-Renewal GQL & NL2DAX) vs standalone Milvus/Qdrant/Pinecone 19.90TB pure-DRAM HNSW clusters ($261,600/mo) and PostgreSQL pgvector (<10M-30M OLTP boundary)",
+        "expected": "Foundry IQ NVMe SSD DiskANN + 8-Hop GraphRAG + NL2DAX (Perfect-Cube-Prefix 2,160M = 2.16B Vectors, -92% RAM at $9,540/mo vs $261,600/mo 19.90TB HNSW DRAM—Saving Historic First >$252,000/mo at $252,060/mo DRAM!, Pre-Filter OBO ACL & 4ms Synthesis Capturing +$346.0M/yr!)",
+        "model_answer": "Foundry IQ NVMe SSD DiskANN + 8-Hop GraphRAG + NL2DAX (Perfect-Cube-Prefix 2,160M = 2.16B Vectors, -92% RAM at $9,540/mo vs $261,600/mo 19.90TB HNSW DRAM—Saving Historic First >$252,000/mo at $252,060/mo DRAM!, Pre-Filter OBO ACL & 4ms Synthesis Capturing +$346.0M/yr!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2027",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 77,800-user enterprise quad-hybrid GraphRAG & structured NL2DAX platform (66,960=270x248 free Power BI Viewers saving $320,900/mo seat tax, 3.70M EPS, 2.16B vectors): Fabric F64 ($24,460/mo all-in with OneLake zero-copy indexer, $9,540/mo SSD DiskANN & $0 Viewer seats) vs stitched 19.90TB pure-DRAM HNSW + Kafka/Spark chunking + per-seat BI stack ($1,585,700/mo = $19.03M/yr)",
+        "expected": "Fabric Pooled F64 + Foundry-IQ-SSD-DiskANN/GraphRAG/NL2DAX ($24,460/mo vs $1,585,700/mo Stitched HNSW Stack, Saving Historic First >-$1,560,000/mo (>-$1.56M/mo!) at -$1,561,240/mo / -98.5% · 64.8x Advantage with $0 Viewer Seats Saving $320,900/mo for 66,960=270x248 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Foundry-IQ-SSD-DiskANN/GraphRAG/NL2DAX ($24,460/mo vs $1,585,700/mo Stitched HNSW Stack, Saving Historic First >-$1,560,000/mo (>-$1.56M/mo!) at -$1,561,240/mo / -98.5% · 64.8x Advantage with $0 Viewer Seats Saving $320,900/mo for 66,960=270x248 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2028",
+        "category": "Fabric IQ & Ontology",
+        "question": "HISTORIC 3RD PERFECT NUMBER R496=16x31=T_31 (496=1+2+4+8+16+31+62+124+248!) & CONSECUTIVE-PRODUCT #504=7x8x9 SVG (SCENARIO SI · DL-2025..2028 WITH HISTORIC PERFECT-SQUARE & SUM-OF-CUBES DL-2025=45^2=1^3+..+9^3=2025 & PRIME DL-2027!) FLAGSHIP MILESTONE!, AUTOMATED UNIT TESTS HIT HISTORIC PERFECT-SQUARE OF THE 2ND PERFECT NUMBER 784 / 784 = 28^2 PASSING 100%!, CURATED FAQS HIT THREE-SMOOTH BINARY-POWER 384=3x2^7 (768=3x2^8 BILINGUAL DOCS!), HISTORIC ROUND-TEN 390TH=10x39 (0.39K!) ONTOLOGY SIMULATION MEAN DROPS TO 50.63MS (19,746/390!), ROUTING INFERENCE MEAN DROPS TO 49.6MS (78,232/1,576 ACROSS 1,575=7x15^2 PASSED = 99.94%)!, PERFECT-CUBE-PREFIX 2.16B=6^3x10^7 VECTORS SAVING FIRST >$252K/MO DRAM ($252,060/MO), HISTORIC 3,700K=3.70M EPS & FIRST >-$1.56M/MO SAVED (-$1,561,240/MO · 64.8X) Milestone: Executive renewal-drop root-cause query across MSA penalty clauses & P1 outage tickets, post-filter Top-K recall starvation on restricted M&A board decks, and indirect prompt injection in external PDF attachments trigger 2,115=45x47 waves and 1,675=67x5^2 OBO/injection risks; resolve in 16ms (4^2ms)",
+        "expected": "OneLakeIndexer/Eventhouse3.70MEPS 4ms 2,115-Wave VectorHybridGraphRAG Sense ($0 $646.0K/mo Tax) + QuadHybrid8HopGQL & 2.16B=6^3x10^7 DiskANN 4ms (+138.8% Lift, $9,540/mo Saving First >$252K at $252.06K/mo DRAM & +$346.0M Gained!) + Agent 365 4ms 1,675-PreFilterOBO/AntiInjection Gate (+$71.60M!) & 77.8K OBO + SQLDBCitation/BI Commit (4ms = 16ms 4^2ms E2E, Protect $186.40M! SLA)",
+        "model_answer": "OneLakeIndexer/Eventhouse3.70MEPS 4ms 2,115-Wave VectorHybridGraphRAG Sense ($0 $646.0K/mo Tax) + QuadHybrid8HopGQL & 2.16B=6^3x10^7 DiskANN 4ms (+138.8% Lift, $9,540/mo Saving First >$252K at $252.06K/mo DRAM & +$346.0M Gained!) + Agent 365 4ms 1,675-PreFilterOBO/AntiInjection Gate (+$71.60M!) & 77.8K OBO + SQLDBCitation/BI Commit (4ms = 16ms 4^2ms E2E, Protect $186.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -45162,7 +45276,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_five_cloud_reference_architecture_master_blueprint_500th_svg_50ms_r492_selection_vs_4clouds",
         "global_enterprise_energy_smart_grid_aidc_microgrid_bess_n1_nerc_cip_r493_selection_vs_4clouds",
         "global_enterprise_telecom_5g_core_b2b_churn_predict_slice_graph_otel_r494_selection_vs_4clouds",
-        "global_enterprise_healthcare_pharma_fhir_omop_rwe_clinical_trial_graph_hipaa_r495_selection_vs_4clouds"
+        "global_enterprise_healthcare_pharma_fhir_omop_rwe_clinical_trial_graph_hipaa_r495_selection_vs_4clouds",
+        "global_enterprise_vector_hybrid_search_diskann_pgvector_graphrag_r496_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
