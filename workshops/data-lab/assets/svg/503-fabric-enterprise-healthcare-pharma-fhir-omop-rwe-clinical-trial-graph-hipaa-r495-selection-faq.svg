@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad503" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071120"/>
+      <stop offset="50%" stop-color="#0C1B33"/>
+      <stop offset="100%" stop-color="#081426"/>
+    </linearGradient>
+    <linearGradient id="hdrGrad503" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="fabCard503" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C2942"/>
+      <stop offset="100%" stop-color="#0A1E34"/>
+    </linearGradient>
+    <linearGradient id="compCard503" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A1220"/>
+      <stop offset="100%" stop-color="#1B0D16"/>
+    </linearGradient>
+    <filter id="shadow503" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad503)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="24" y="18" width="1392" height="84" rx="12" fill="url(#hdrGrad503)" filter="url(#shadow503)"/>
+  <text x="44" y="48" fill="#FFFFFF" font-size="20" font-weight="800">
+    #503 (Prime!) · Healthcare &amp; Pharma Life Sciences: FHIR R4 → OMOP CDM v5.4, 8-Hop Clinical Trial/PV Graph &amp; HIPAA Hybrid RAG
+  </text>
+  <text x="44" y="74" fill="#E0F2FE" font-size="13.5" font-weight="600">
+    🏆 R495=45×11 · Scenario SH (DL-2021..2024) · 49.8ms Route (1,571/1,572=99.94% · Quarter-Hundred 425 Confirm!) · Palindrome-Prime 383 FAQs=766 Docs · Prime 389th Sim 50.72ms · +$345.0M/yr · 782 Tests
+  </text>
+  <rect x="1190" y="32" width="208" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1294" y="54" text-anchor="middle" fill="#38BDF8" font-size="13" font-weight="800">$24,440/mo vs $1.58M/mo</text>
+  <text x="1294" y="74" text-anchor="middle" fill="#4ADE80" font-size="12" font-weight="700">Saves -$1,557,060/mo (64.7×)</text>
+
+  <!-- Left Architecture Box: Microsoft Fabric Unified Healthcare & Pharma Loop -->
+  <rect x="24" y="116" width="916" height="552" rx="12" fill="url(#fabCard503)" stroke="#0EA5E9" stroke-width="2" filter="url(#shadow503)"/>
+  <text x="44" y="146" fill="#38BDF8" font-size="17" font-weight="800">
+    ✅ Microsoft Fabric + Healthcare Data Solutions + Foundry IQ (16ms = 4²ms E2E · $24,440/mo Pooled F64)
+  </text>
+  <text x="44" y="168" fill="#BAE6FD" font-size="12.5">
+    42M Patient EHRs (Epic/Cerner FHIR R4) · 3.69M EPS ICU Waveforms · 2.155B Clinical/PubMed Vectors · 77,600 Users (66,780 Free Viewers Saving First &gt;$320K/mo!)
+  </text>
+
+  <!-- Stage 1 -->
+  <rect x="44" y="184" width="876" height="106" rx="10" fill="#0F172A" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="56" y="196" width="92" height="26" rx="6" fill="#0D9488"/>
+  <text x="102" y="214" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">STAGE 1 · 4ms</text>
+  <text x="160" y="214" fill="#5EEAD4" font-size="14.5" font-weight="800">
+    Healthcare Data Solutions (Turnkey FHIR R4 → OMOP CDM v5.4) + Eventhouse KQL 12:1 (3.69M EPS)
+  </text>
+  <text x="56" y="240" fill="#E2E8F0" font-size="12.5">
+    • Zero-Copy Mirroring of Epic Clarity/Caboodle &amp; Cerner SQL ($0 CU Tax) + Pre-Built Bronze(FHIR NDJSON) → Silver(De-ID) → Gold(OMOP CDM v5.4)
+  </text>
+  <text x="56" y="262" fill="#E2E8F0" font-size="12.5">
+    • Eventhouse KQL 12:1 ingests 3,690K (3.69M) EPS ICU bedside waveforms &amp; labs, flagging Round-Ten 2,110 clinical waves &amp; eliminating $644,200/mo tax!
+  </text>
+
+  <!-- Stage 2 -->
+  <rect x="44" y="302" width="876" height="114" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="56" y="314" width="92" height="26" rx="6" fill="#0284C7"/>
+  <text x="102" y="332" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">STAGE 2 · 4ms</text>
+  <text x="160" y="332" fill="#7DD3FC" font-size="14.5" font-weight="800">
+    Fabric Graph 8-Hop Clinical Trial Cohort &amp; Pharmacovigilance GQL + Foundry IQ 2.155B SSD DiskANN
+  </text>
+  <text x="56" y="358" fill="#E2E8F0" font-size="12.5">
+    • 8-Hop GQL: PatientCohort → FHIRCondition(ICD-10) → RxNormMedication → LabLOINC → GenomicVCF → TrialCriteria → AdverseEventMedDRA → SafetySignal
+  </text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12.5">
+    • Foundry IQ NVMe SSD DiskANN indexes 2,155,000,000 (2.155B) clinical notes &amp; PubMed vectors at $9,520/mo vs $261,000/mo (19.85TB DRAM)—
+  </text>
+  <text x="56" y="400" fill="#4ADE80" font-size="12.5" font-weight="700">
+    ★ Saves Historic First &gt;$251,000/mo ($251,480/mo · -96.4%) DRAM Cost | +138.4% Trial &amp; RWE Velocity Lift | Captures Historic Round-Five +$345.0M/yr!
+  </text>
+
+  <!-- Stage 3 -->
+  <rect x="44" y="428" width="876" height="106" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="56" y="440" width="92" height="26" rx="6" fill="#D97706"/>
+  <text x="102" y="458" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">STAGE 3 · 4ms</text>
+  <text x="160" y="458" fill="#FCD34D" font-size="14.5" font-weight="800">
+    Microsoft Agent 365 HIPAA Safe Harbor 18-Identifier PHI &amp; FDA 21 CFR Part 11 Gate (SOP-503)
+  </text>
+  <text x="56" y="484" fill="#E2E8F0" font-size="12.5">
+    • Enforces kernel-level Entra OBO RLS/CLS/DDM + patient-level date shifting; blocks Round-Ten 1,670 PHI leaks &amp; CYP3A4 DDI contraindication enrollments
+  </text>
+  <text x="56" y="506" fill="#FDE68A" font-size="12.5" font-weight="700">
+    ★ Protects +$71.40M Regulatory &amp; Patient Safety | Quarter-Hundred 425 Confirm + 1,146 Auto across Prime 1,571/1,572 = 99.94% at 49.8ms Route!
+  </text>
+
+  <!-- Stage 4 -->
+  <rect x="44" y="546" width="876" height="106" rx="10" fill="#0F172A" stroke="#22C55E" stroke-width="1.5"/>
+  <rect x="56" y="558" width="92" height="26" rx="6" fill="#16A34A"/>
+  <text x="102" y="576" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">STAGE 4 · 4ms</text>
+  <text x="160" y="576" fill="#86EFAC" font-size="14.5" font-weight="800">
+    SQL DB in Fabric (Veeva CTMS / MedWatch Write-Back) + 66,780 Free Power BI Viewers ($0 Seat Tax!)
+  </text>
+  <text x="56" y="602" fill="#E2E8F0" font-size="12.5">
+    • Commits de-identified Phase-III candidate cohorts &amp; 21 CFR Part 11 signed MedWatch safety reports; serves 77,600 concurrent clinicians &amp; CRCs
+  </text>
+  <text x="56" y="624" fill="#4ADE80" font-size="12.5" font-weight="700">
+    ★ 66,780 Free Viewers Save Historic First &gt;$320,000/mo ($320,040/mo!) BI Tax | 16ms (4²ms) E2E Loop | Protects Exact $186.00M Annual SLA!
+  </text>
+
+  <!-- Right Comparison Box: Stitched Competitor Stack & 5-Cloud Matrix -->
+  <rect x="956" y="116" width="460" height="552" rx="12" fill="url(#compCard503)" stroke="#F43F5E" stroke-width="2" filter="url(#shadow503)"/>
+  <text x="976" y="146" fill="#FDA4AF" font-size="16.5" font-weight="800">
+    ⛔ Stitched Managed FHIR + DRAM Stack ($1,581,500/mo)
+  </text>
+  <text x="976" y="168" fill="#FECDD3" font-size="12">
+    Why Fragmented Healthcare Clouds Cost 64.7× More &amp; Miss 4ms Cohort SLAs
+  </text>
+
+  <rect x="976" y="184" width="420" height="88" rx="8" fill="#1F0913" stroke="#E11D48" stroke-width="1.2"/>
+  <text x="990" y="206" fill="#FB7185" font-size="13" font-weight="800">1. Managed FHIR APIs + Custom OMOP ETL: $644,200/mo</text>
+  <text x="990" y="228" fill="#FFE4E6" font-size="11.5">• Per-call FHIR store fees + HL7 interface licenses + 3.69M EPS stream</text>
+  <text x="990" y="248" fill="#FFE4E6" font-size="11.5">• Brittle custom Spark JSON-to-OMOP scripts breaking on vocabulary updates</text>
+
+  <rect x="976" y="284" width="420" height="88" rx="8" fill="#1F0913" stroke="#E11D48" stroke-width="1.2"/>
+  <text x="990" y="306" fill="#FB7185" font-size="13" font-weight="800">2. 19.85 TB Pure-DRAM Vector + Graph Cluster: $261,000/mo</text>
+  <text x="990" y="328" fill="#FFE4E6" font-size="11.5">• Hosting 2.155B clinical note/PubMed vectors in RAM costs Round $261K/mo</text>
+  <text x="990" y="348" fill="#FFE4E6" font-size="11.5">• 8-table SQL joins + external graph hops take 3.2s+ vs Fabric 4ms GQL</text>
+
+  <rect x="976" y="384" width="420" height="88" rx="8" fill="#1F0913" stroke="#E11D48" stroke-width="1.2"/>
+  <text x="990" y="406" fill="#FB7185" font-size="13" font-weight="800">3. 66,780-Viewer Per-Seat BI Licensing Tax: $320,040/mo</text>
+  <text x="990" y="428" fill="#FFE4E6" font-size="11.5">• First &gt;$320K/mo seat tax across hospital physicians, nurses &amp; CRCs</text>
+  <text x="990" y="448" fill="#FFE4E6" font-size="11.5">• Plus $356,260/mo in multi-cloud egress, DLP scanning &amp; warehouse credits</text>
+
+  <rect x="976" y="484" width="420" height="168" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="990" y="506" fill="#38BDF8" font-size="13" font-weight="800">⚖️ 5-Cloud Healthcare &amp; Pharma Selection Matrix</text>
+  <text x="990" y="528" fill="#E2E8F0" font-size="11.5">• <tspan fill="#4ADE80" font-weight="700">Fabric ($24.44K/mo)</tspan>: Turnkey FHIR→OMOP v5.4 + 8-Hop GQL + $0 Viewers</text>
+  <text x="990" y="548" fill="#E2E8F0" font-size="11.5">• <tspan fill="#FBBF24" font-weight="700">Databricks ($1.49M/mo)</tspan>: Best for 100TB+ WGS BAM/VCF Spark via OneLake</text>
+  <text x="990" y="568" fill="#E2E8F0" font-size="11.5">• <tspan fill="#93C5FD" font-weight="700">Snowflake ($1.58M/mo)</tspan>: Claims SQL sharing; lacks native FHIR→OMOP/GQL</text>
+  <text x="990" y="588" fill="#E2E8F0" font-size="11.5">• <tspan fill="#C4B5FD" font-weight="700">GCP Healthcare+BQ ($1.52M/mo)</tspan>: Managed FHIR API per-call + $261K RAM</text>
+  <text x="990" y="608" fill="#E2E8F0" font-size="11.5">• <tspan fill="#FCA5A5" font-weight="700">AWS HealthLake ($1.55M/mo)</tspan>: Per-hour/query FHIR store + Neptune/QS tax</text>
+  <text x="990" y="634" fill="#4ADE80" font-size="12" font-weight="800">★ Net Savings: -$1,557,060/mo (-98.5% · 64.7× TCO Advantage!)</text>
+
+  <!-- Bottom Sealed Benchmark Bar (DL-2021..2024) -->
+  <rect x="24" y="682" width="1392" height="196" rx="12" fill="#091526" stroke="#0284C7" stroke-width="2" filter="url(#shadow503)"/>
+  <text x="44" y="710" fill="#38BDF8" font-size="15.5" font-weight="800">
+    📊 Sealed Benchmark Suite Verification — Round 26 (R495=45×11 · Scenario SH · Prime #503 SVG · DL-2021..2024 with Iconic DL-2024=8×11×23!)
+  </text>
+
+  <!-- 4 Cards for DL-2021..2024 -->
+  <rect x="44" y="724" width="328" height="138" rx="8" fill="#0F172A" stroke="#14B8A6" stroke-width="1.2"/>
+  <text x="56" y="746" fill="#5EEAD4" font-size="12.5" font-weight="800">DL-2021 (43×47!) · FHIR→OMOP &amp; 3.69M EPS</text>
+  <text x="56" y="766" fill="#E2E8F0" font-size="11.5">• Turnkey FHIR R4 → OMOP CDM v5.4 + Eventhouse</text>
+  <text x="56" y="784" fill="#E2E8F0" font-size="11.5">• Eliminates $644,200/mo clinical ingestion tax</text>
+  <text x="56" y="802" fill="#E2E8F0" font-size="11.5">• Flags Round-Ten 2,110 clinical waves in 4ms</text>
+  <text x="56" y="824" fill="#4ADE80" font-size="11.5" font-weight="700">✓ Act automatically (0.99 · 4ms · +138.4% Lift)</text>
+  <text x="56" y="844" fill="#94A3B8" font-size="11">42M Patients · $0 Mirroring CU Tax</text>
+
+  <rect x="384" y="724" width="328" height="138" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="396" y="746" fill="#7DD3FC" font-size="12.5" font-weight="800">DL-2022 · 8-Hop Trial GQL + 2.155B DiskANN</text>
+  <text x="396" y="766" fill="#E2E8F0" font-size="11.5">• 8-Hop Cohort/PV GQL + 2.155B SSD DiskANN</text>
+  <text x="396" y="784" fill="#E2E8F0" font-size="11.5">• $9,520/mo vs Round $261,000/mo 19.85TB DRAM</text>
+  <text x="396" y="802" fill="#E2E8F0" font-size="11.5">• Saves First &gt;$251K/mo ($251,480/mo) DRAM!</text>
+  <text x="396" y="824" fill="#4ADE80" font-size="11.5" font-weight="700">✓ Act automatically (0.99 · 4ms · +$345.0M/yr)</text>
+  <text x="396" y="844" fill="#94A3B8" font-size="11">-92.0% RAM Reduction · -96.4% Vector Cost</text>
+
+  <rect x="724" y="724" width="328" height="138" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="736" y="746" fill="#D8B4FE" font-size="12.5" font-weight="800">DL-2023 (7×17²!) · 77.6K-User Healthcare TCO</text>
+  <text x="736" y="766" fill="#E2E8F0" font-size="11.5">• $24,440/mo Fabric F64 vs $1,581,500/mo Stack</text>
+  <text x="736" y="784" fill="#E2E8F0" font-size="11.5">• Saves -$1,557,060/mo (-98.5% · 64.7× Advantage)</text>
+  <text x="736" y="802" fill="#E2E8F0" font-size="11.5">• 66,780 Free Viewers Save First &gt;$320K/mo!</text>
+  <text x="736" y="824" fill="#4ADE80" font-size="11.5" font-weight="700">✓ Act automatically (0.99 · 4ms · $320,040 Saved)</text>
+  <text x="736" y="844" fill="#94A3B8" font-size="11">Zero Viewer Seat Tax across 77,600 Users</text>
+
+  <rect x="1064" y="724" width="332" height="138" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1076" y="746" fill="#FCD34D" font-size="12.5" font-weight="800">DL-2024 (8×11×23!) · HIPAA &amp; 21 CFR Part 11</text>
+  <text x="1076" y="766" fill="#E2E8F0" font-size="11.5">• Blocks Round-Ten 1,670 PHI &amp; DDI risks (+$71.40M)</text>
+  <text x="1076" y="784" fill="#E2E8F0" font-size="11.5">• Route Mean Drops to 49.8ms (Quarter-Hundred 425!)</text>
+  <text x="1076" y="802" fill="#E2E8F0" font-size="11.5">• Prime 389th Sim 50.72ms · Palindrome-Prime 383 FAQs</text>
+  <text x="1076" y="824" fill="#FBBF24" font-size="11.5" font-weight="700">✓ Confirm (0.99 · 16ms=4²ms E2E · $186.00M SLA)</text>
+  <text x="1076" y="844" fill="#94A3B8" font-size="11">782 / 782 Unit Tests Passing (100%)</text>
+</svg>

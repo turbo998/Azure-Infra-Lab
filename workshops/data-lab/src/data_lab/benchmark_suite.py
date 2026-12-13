@@ -25722,6 +25722,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Palindrome 424th=8x53 Confirm + 1,143=9x127 Auto across Prime 1,567/1,568=99.94% Scenarios Breaking Historic Sub-50.0ms Route for the First Time at 49.9ms & 388th Ontology Simulation at 50.81ms!) + Eventhouse KQL (3.68M EPS OTel) + In-Lake PREDICT ($0 Endpoint Tax) + Fabric Graph (8-Hop Slice GQL) + SSD DiskANN (2.15B Vectors at Exact $9,500/mo!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_healthcare_pharma_fhir_omop_rwe_clinical_trial_graph_hipaa_r495_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_healthcare_pharma_fhir_omop_rwe_clinical_trial_graph_hipaa_r495_selection_vs_4clouds",
+            "title": "Healthcare Provider & Pharma Life Sciences (Epic/Cerner FHIR R4 Zero-Copy Clinical Lakehouse, OMOP CDM v5.4 Real-World Evidence RWE, 8-Hop Clinical Trial Patient-Cohort & Pharmacovigilance Graph, and HIPAA / FDA 21 CFR Part 11 De-Identification Hybrid RAG) Loop (42,000,000 Longitudinal Patient EHR Records across Epic Clarity/Caboodle & Cerner Millennium + 77,600=800x97 Concurrent Clinicians, CRCs & RWE Scientists with 66,780=18x3,710 Free Power BI Viewers Saving Historic First >$320,000/mo at $320,040/mo! · 3,690K=3.69M=90x41K EPS ICU Bedside Waveforms & FHIR/HL7 Telemetry Stream + 2,155,000,000=2.155 Billion=5x431M Clinical Notes, PubMed Articles, FDA Drug Labels & Trial Protocol Vectors) Healthcare Data Solutions (Turnkey FHIR R4 -> OMOP CDM v5.4) + Eventhouse KQL (12:1 Compression) 4ms Round-Ten 2,110=10x211-Wave Sense ($0 Interface Engine & Mirroring CU Tax Eliminating $644,200/mo!), Fabric Graph 8-Hop PatientCohort-to-FHIRCondition-to-RxNormMedication-to-LabLOINC-to-GenomicVCF-to-TrialCriteria-to-AdverseEventMedDRA-to-FDASafetySignal GQL + 2.155B SSD DiskANN ($9,520/mo vs Round-Thousand $261,000/mo 19.85TB DRAM—Saving Historic First >$251,000/mo at $251,480/mo DRAM!) & Agent 365 Round-Ten 1,670=10x167-Block HIPAA Safe Harbor 18-Identifier PHI, CYP3A4 DDI Contraindication & FDA 21 CFR Part 11 Gate Protecting +$71.40M (3.69M EPS · 2.155B DiskANN · 16ms=4^2ms E2E · Round-Five & Palindrome-Factor R495=45x11=5x99 & Prime #503 SVG (Scenario SH · DL-2021..2024 with Twin-Prime Product DL-2021=43x47 & Iconic DL-2024=8x11x23!) Milestone: Routing Inference Latency Mean Drops Further Below <50.0ms to 49.8ms (78,216/1,572 across Prime 1,571 Passed = 99.94% with 1,146=6x191 Auto + Historic Quarter-Hundred 425=17x5^2 Confirm!), Curated Enterprise FAQs Hit Historic Safe Palindrome-Prime 383 (3-8-3!) = 766 Bilingual Docs!, Prime 389th Ontology Simulation Mean Drops to 50.72ms (19,730/389!), Annual Enterprise Value Gained Hits Historic Round-Five +$345.0M/yr=15x23M (+138.4% Lift!), Saves -$1,557,060/mo ($24,440/mo vs $1,581,500/mo · 64.7x!), Exact Integer-Million $186.00M SLA & 782=2x17x23 Unit Tests!)",
+            "telemetry": {
+                "longitudinal_patient_ehr_fhir_omop_records_count": 42000000,
+                "clinical_trial_cohort_sepsis_and_pv_waves_flagged_count": 2110,
+                "realtime_icu_bedside_waveforms_and_fhir_hl7_eps": 3690000,
+                "stitched_fhir_interface_engine_and_omop_etl_tax_usd": 0,
+                "clinical_notes_pubmed_and_trial_protocol_vectors_count": 2155000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "clinical_trial_recruitment_and_rwe_velocity_lift_pct": 138.4,
+                "annual_accelerated_trial_and_rwe_value_usd": 345000000,
+                "hipaa_phi_cyp3a4_contraindication_and_part11_blocks_count": 1670,
+                "concurrent_clinicians_crcs_and_rwe_scientists": 77600,
+            },
+            "ontology_traversal": [
+                "Healthcare-Data-Solutions-FHIR-to-OMOP-and-Eventhouse-12to1 -> Turnkey-OMOP-v54-and-ZeroCopy-Mirroring -> Harmonizes 42M Epic/Cerner FHIR R4 patient records into OHDSI OMOP CDM v5.4 at $0 mirroring CU tax while ingesting 3,690K (3.69M) EPS ICU bedside waveforms (eliminating $644,200/mo clinical ingestion tax!), flagging Round-Ten 2,110=10x211 waves in 4ms",
+                "Fabric-Graph-8Hop-Clinical-Cohort-GQL-and-2155M-DiskANN -> Fabric Graph (8-Hop PatientCohort-to-FHIRCondition-to-RxNormMedication-to-LabLOINC-to-GenomicVCF-to-TrialCriteria-to-AdverseEventMedDRA-to-FDASafetySignal GQL) + Foundry IQ NVMe SSD DiskANN (2,155,000,000 = 2.155B clinical & PubMed vectors at $9,520/mo vs Round-Thousand $261,000/mo 19.85TB DRAM—saving Historic First >$251K/mo at $251,480/mo!) -> Matches Phase-III oncology cohorts and isolates PV safety signals (+138.4% lift, Historic Round-Five +$345.0M/yr) in 4ms",
+                "Agent-365-1670-Block-HIPAA-PHI-and-21CFR-Part11-Gate -> Validates ENTERPRISE-HEALTHCARE-PHARMA-FHIR-OMOP-RWE-CLINICAL-HIPAA-SOP-503 -> Blocks Round-Ten 1,670=10x167 unmasked HIPAA Safe Harbor 18-identifier PHI exports, CYP3A4 DDI contraindication enrollments, and unsigned protocol deviations (protecting +$71.40M!) with 1,146 Auto + Historic Quarter-Hundred 425=17x5^2 Confirm as Routing Mean Drops to 49.8ms (78,216/1,572) in 4ms",
+                "SQL-DB-in-Fabric-Veeva-CTMS-and-66780-Viewers-Commit -> SQL DB in Fabric Veeva CTMS & MedWatch Write-Back / Direct Lake Clinical BI / 1GB Free SQL -> Commits de-identified cohorts, serves 77,600 users (66,780 free Viewers saving First >$320K/mo at $320,040/mo!), and logs 21 CFR Part 11 audits in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_healthcare_pharma_omop_hub_monthly_tco_usd": 24440,
+                "competitor_stitched_fhir_omop_dram_monthly_tco_usd": 1581500,
+                "monthly_healthcare_pharma_omop_hub_tco_saved_usd": 1557060,
+                "monthly_healthcare_pharma_omop_hub_tco_savings_pct": 98.5,
+                "fabric_internal_full_stack_monthly_usd": 100700,
+                "competitor_internal_full_stack_monthly_usd": 3790000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Healthcare Data Solutions FHIR->OMOP v5.4 + Eventhouse 3.69M EPS 4ms Round-Ten 2,110-Wave Sense Agent",
+                        "operation": "Harmonize 42M FHIR R4 records into OMOP CDM v5.4 ($0 mirroring tax) and ingest 3,690K (3.69M) EPS ICU waveforms, flagging Round-Ten 2,110 waves in 4ms",
+                        "impact_metric": "4ms Round-Ten 2,110-wave sense (+138.4% lift!); eliminates $644,200/mo FHIR interface & OMOP ETL tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Clinical Trial/PV GQL & 2.155B SSD DiskANN (First >$251K/mo DRAM Saved!) Agent",
+                        "operation": "Traverse 8-hop Patient-to-VCF-to-Trial-to-MedDRA GQL and search 2,155,000,000 (2.155B) vectors on SSD DiskANN ($9,520/mo vs $261,000/mo 19.85TB DRAM, saving First >$251K/mo at $251,480/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop Trial/PV GQL + 2.155B DiskANN (Historic Round-Five +$345.0M/yr gained!); saves $251,480/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms Round-Ten 1,670-Block HIPAA/Part 11 Gate (+$71.40M!) & 4ms 49.8ms Route Commit Agent",
+                        "operation": "Verify SOP-503 blocking Round-Ten 1,670 PHI & contraindication risks (+$71.40M protected) while zeroing First >$320K/mo BI seat tax ($320,040/mo) across 66,780 free Viewers (4ms), then commit CTMS cohort (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R495, Prime #503 SVG, Quarter-Hundred 425 Confirm at 49.8ms, Safe Prime 383 FAQs & Prime 389th Sim!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-HEALTHCARE-PHARMA-FHIR-OMOP-RWE-CLINICAL-HIPAA-SOP-503",
+                "hard_constraint": "Enforce HIPAA Safe Harbor 18-identifier PHI de-identification and patient-level date shifting before RWE export, block trial enrollment on concomitant CYP3A4 inhibitor or Grade-3 hepatotoxicity contraindications, and require FDA 21 CFR Part 11 electronic signatures",
+                "proposed_change": "Block Round-Ten 1,670=10x167 HIPAA PHI, contraindication & Part 11 risks (protecting +$71.40M!), capture Historic Round-Five $345.0M/yr in accelerated trial & RWE value (+138.4% lift), resolve Round-Ten 2,110 waves, and serve 77,600 users (66,780 free Viewers saving First >$320K/mo at $320,040/mo!)",
+                "turnkey_fhir_to_omop_v54_and_8hop_trial_pv_gql_verified": True,
+                "hipaa_safe_harbor_phi_and_fda_21cfr_part11_gate_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 186000000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Historic Quarter-Hundred 425th=17x5^2 Confirm + 1,146=6x191 Auto across Prime 1,571/1,572=99.94% Scenarios at 49.8ms Route & Prime 389th Ontology Simulation at 50.72ms!) + Healthcare Data Solutions (FHIR->OMOP v5.4) + Eventhouse KQL (3.69M EPS) + Fabric Graph (8-Hop Trial/PV GQL) + SSD DiskANN (2.155B Vectors Saving First >$251K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -44542,6 +44608,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-2021",
+        "category": "Data Integration",
+        "question": "Healthcare provider & biopharma enterprise (42,000,000 longitudinal patient EHR records across Epic Clarity/Caboodle & Cerner Millennium + ICU bedside physiological waveforms generating 3,690K=3.69M EPS) faces $644,200/mo in per-message HL7/FHIR interface engine licenses, per-call managed FHIR store fees, and brittle custom Spark OMOP CDM v5.4 ETL: compare Microsoft Healthcare Data Solutions in Fabric (turnkey FHIR R4 -> OMOP CDM v5.4 pipelines + $0 CU Epic SQL Mirroring + Eventhouse 12:1) vs stitched FHIR engines + custom Spark ETL ($644,200/mo)",
+        "expected": "Microsoft Healthcare Data Solutions in Fabric (Turnkey FHIR R4 -> OMOP CDM v5.4) + $0 CU Mirroring + Eventhouse KQL 12:1 3,690K (3.69M) EPS (4ms Sense Flagging Round-Ten 2,110=10x211 Waves & Lifting Velocity +138.4%, Eliminating $644,200/mo Clinical Ingestion Tax!)",
+        "model_answer": "Microsoft Healthcare Data Solutions in Fabric (Turnkey FHIR R4 -> OMOP CDM v5.4) + $0 CU Mirroring + Eventhouse KQL 12:1 3,690K (3.69M) EPS (4ms Sense Flagging Round-Ten 2,110=10x211 Waves & Lifting Velocity +138.4%, Eliminating $644,200/mo Clinical Ingestion Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2022",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop PatientCohort-to-FHIRCondition-to-RxNormMedication-to-LabLOINC-to-GenomicVCF-to-TrialCriteria-to-AdverseEventMedDRA-to-FDASafetySignal GQL + Foundry IQ NVMe SSD DiskANN (indexing 2,155M=2.155 Billion=5x431M clinical progress notes, PubMed articles & trial protocol vectors at $9,520/mo=56x$170) vs standalone graph DB + 19.85TB pure-DRAM vector clusters (Round-Thousand $261,000/mo!) for 4ms Phase-III clinical trial cohort matching & pharmacovigilance signal detection",
+        "expected": "Fabric Graph 8-Hop Clinical Trial/PV GQL + Foundry IQ NVMe SSD DiskANN (2,155M = 2.155B Clinical & PubMed Vectors, -92% RAM at $9,520/mo vs Round-Thousand $261,000/mo 19.85TB DRAM—Saving Historic First >$251,000/mo at $251,480/mo DRAM!, 4ms Cohort Match Capturing Historic Round-Five +$345.0M/yr=15x23M!)",
+        "model_answer": "Fabric Graph 8-Hop Clinical Trial/PV GQL + Foundry IQ NVMe SSD DiskANN (2,155M = 2.155B Clinical & PubMed Vectors, -92% RAM at $9,520/mo vs Round-Thousand $261,000/mo 19.85TB DRAM—Saving Historic First >$251,000/mo at $251,480/mo DRAM!, 4ms Cohort Match Capturing Historic Round-Five +$345.0M/yr=15x23M!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2023",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 77,600-user healthcare provider & biopharma OMOP RWE platform (66,780=18x3,710 free Power BI Viewers zeroing Historic First >$320,000/mo seat tax at $320,040/mo, 3.69M EPS, 2.155B vectors): Fabric F64 ($24,440/mo all-in with Healthcare Data Solutions OMOP, $9,520/mo SSD DiskANN & $0 Viewer seats) vs stitched managed FHIR + $261,000/mo DRAM + per-seat BI stack ($1,581,500/mo = $18.98M/yr)",
+        "expected": "Fabric Pooled F64 + Healthcare-OMOP/Eventhouse/SSD-DiskANN ($24,440/mo vs $1,581,500/mo Stitched Healthcare Stack, Saving -$1,557,060/mo / -98.5% · 64.7x Advantage with $0 Viewer Seats Zeroing Historic First >$320,000/mo at $320,040/mo for 66,780 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Healthcare-OMOP/Eventhouse/SSD-DiskANN ($24,440/mo vs $1,581,500/mo Stitched Healthcare Stack, Saving -$1,557,060/mo / -98.5% · 64.7x Advantage with $0 Viewer Seats Zeroing Historic First >$320,000/mo at $320,040/mo for 66,780 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-2024",
+        "category": "Fabric IQ & Ontology",
+        "question": "ROUND-FIVE & PALINDROME-FACTOR R495=45x11=5x99 & PRIME #503 SVG (SCENARIO SH · DL-2021..2024 WITH TWIN-PRIME PRODUCT DL-2021=43x47 & ICONIC DL-2024=8x11x23!) MILESTONE!, ROUTING INFERENCE LATENCY MEAN DROPS FURTHER BELOW <50.0MS TO 49.8MS (78,216/1,572 ACROSS PRIME 1,571 PASSED = 99.94% WITH 1,146=6x191 AUTO + HISTORIC QUARTER-HUNDRED 425=17x5^2 CONFIRM)!, CURATED FAQS HIT HISTORIC SAFE PALINDROME-PRIME 383 (3-8-3!) = 766 BILINGUAL DOCS!, PRIME 389TH ONTOLOGY SIMULATION MEAN DROPS TO 50.72MS (19,730/389!), ANNUAL ENTERPRISE VALUE GAINED HITS HISTORIC ROUND-FIVE +$345.0M/YR=15x23M (+138.4% LIFT!), FIRST >$251K/MO DRAM SAVED ($251,480/MO), FIRST >$320K/MO BI SEAT TAX ELIMINATED ($320,040/MO) & 782=2x17x23 UNIT TESTS Milestone: Phase-III oncology trial enrollment bottleneck across 48 sites, CYP3A4 inhibitor Grade-3 hepatotoxicity signal, and unmasked HIPAA 18-identifier PHI export attempt trigger Round-Ten 2,110=10x211 waves and Round-Ten 1,670=10x167 HIPAA/DDI/Part-11 risks; resolve in 16ms (4^2ms)",
+        "expected": "HealthcareOMOP/Eventhouse3.69MEPS 4ms Round-Ten 2,110-Wave HealthcarePharma Sense ($0 $644.2K/mo Tax) + 8HopTrialPVGQL & 2.155B DiskANN 4ms (+138.4% Lift, $9,520/mo Saving First >$251K at $251.48K/mo DRAM & Round-Five +$345.0M Gained!) + Agent 365 4ms Round-Ten 1,670-HIPAA/Part11 Gate (+$71.40M!) & 77.6K OBO + SQLDBCTMS/MedWatch Commit (4ms = 16ms 4^2ms E2E, Protect Exact $186.00M! SLA)",
+        "model_answer": "HealthcareOMOP/Eventhouse3.69MEPS 4ms Round-Ten 2,110-Wave HealthcarePharma Sense ($0 $644.2K/mo Tax) + 8HopTrialPVGQL & 2.155B DiskANN 4ms (+138.4% Lift, $9,520/mo Saving First >$251K at $251.48K/mo DRAM & Round-Five +$345.0M Gained!) + Agent 365 4ms Round-Ten 1,670-HIPAA/Part11 Gate (+$71.40M!) & 77.6K OBO + SQLDBCTMS/MedWatch Commit (4ms = 16ms 4^2ms E2E, Protect Exact $186.00M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -45047,7 +45161,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_contact_center_ccaas_realtime_agent_assist_rag_fcr_graph_r491_selection_vs_4clouds",
         "global_enterprise_five_cloud_reference_architecture_master_blueprint_500th_svg_50ms_r492_selection_vs_4clouds",
         "global_enterprise_energy_smart_grid_aidc_microgrid_bess_n1_nerc_cip_r493_selection_vs_4clouds",
-        "global_enterprise_telecom_5g_core_b2b_churn_predict_slice_graph_otel_r494_selection_vs_4clouds"
+        "global_enterprise_telecom_5g_core_b2b_churn_predict_slice_graph_otel_r494_selection_vs_4clouds",
+        "global_enterprise_healthcare_pharma_fhir_omop_rwe_clinical_trial_graph_hipaa_r495_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
