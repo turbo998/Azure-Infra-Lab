@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg484" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr484" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab484" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp484" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg484)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr484)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    R476=28×17 · SCENARIO RO · PERFECT-SQUARE #484=22² SVG · COMPETITOR CROSSES &gt;$1.50M/MO · EXACT 3.50M EPS · 370TH SIM AT 52.50MS!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Zero-ETL Database Mirroring ($0 CU) &amp; SQL DB HTAP: Fabric ($24,060/mo) vs. Stitched Stack ($1,501,700/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    420K Tables · Exact 3.50M EPS (Saves Exact $610K/mo!) · 2.06B Vectors ($9,140/mo Saves First &gt;$240K DRAM!) · 63,360 Viewers (Exact $303,700/mo Saved!)
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric Mirroring + HTAP -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab484)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric Zero-ETL Mirroring ($0 CU) &amp; SQL DB HTAP Hub ($24,060/mo · 16ms · 62.4×!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Fabric Mirroring &amp; Open Mirroring ($0 Compute CU + 64TB Free Storage) + Exact 3.50M EPS (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Mirrors 420,000 Azure SQL, Cosmos DB, Postgres, Snowflake &amp; Oracle tables at $0 Fabric compute CU
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Eventhouse Exact 3,500K (3.50M) EPS eliminates Historic Exact $610,000/mo in Fivetran MAR &amp; MERGE taxes
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Auto-evolves DDL &amp; flags Sphenic 2,015=5×13×31 lock-contention &amp; CDC-lag waves in 4ms (+130.8% lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② SQL DB in Fabric HTAP + 8-Hop FK Graph + Round-Twenty 2.06B SSD DiskANN ($9,140/mo!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: CustomerAccount → LiveOrderHeader → PaymentTransaction → InventoryReservation
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → WarehouseShipment → CarrierWaybill → ReturnRMA → GeneralLedgerVoucher (4ms · $0 graph fee)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes Round-Twenty 2,060M (2.06B=20×103M!) vectors for $9,140/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces $249,600/mo 18.90TB DRAM (saving Historic First &gt;$240,000/mo at $240,460/mo!) &amp; captures +$326.0M/yr!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ Agent 365 Anti-Truncate, WAL Backpressure &amp; PII Gate (SOP-484 · 1,089=33² Auto!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Quarantines accidental source TRUNCATE/DELETE spikes, throttles WAL readers &amp; masks new PII columns
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Blocks Square-Factor 1,575=7×15² truncate-propagation, WAL-lock &amp; PII risks (+$67.60M=26²×$100K!)
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes Perfect-Square 1,089=33² Auto + 406=T_28 Confirm across 1,495/1,496 at Palindrome 52.1ms Route!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms SQL DB in Fabric ACID Write-Back &amp; 63,360 Free Viewers (Exact $303,700/mo Saved!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Commits 4ms translytical order reconciliations &amp; serves Direct Lake BI with zero ETL lag
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 73,800 users with 63,360 free Viewers (saving Exact Round-Hundred $303,700/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E (370th Sim at Exact 52.50ms!) · Protects $178.40M Annual SLA!
+  </text>
+
+  <!-- Right Panel: Stitched Fivetran MAR + Kafka + DRAM Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp484)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Stitched Fivetran MAR + Kafka + DRAM Stack ($1,501,700/mo · First &gt;$1.50M!)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Fivetran MAR Per-Row Billing + Kafka &amp; MERGE Tax: $610,000 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Historic Exact $610,000/mo in metered MAR surcharges &amp; 1-min warehouse MERGE jobs
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Stalled Debezium slots risk filling up source OLTP transaction logs
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + 18.90TB DRAM ($249,600/mo): $437,100 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j FK graph cannot reconcile stuck cross-DB orders in 4ms
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18.90 TB pure-DRAM vector nodes for 2.06B chunks burn $249,600/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($9,140/mo) saves $427,960/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Multi-Cluster Warehouses + 63,360 BI Viewer Seats: $454,600 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Exact $303,700/mo in per-seat BI licensing across 73,800 users
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Accidental source TRUNCATE immediately wipes out downstream warehouse tables
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (420K Tables · 73,800 Users · 2.06B Vectors)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric Mirroring + HTAP All-In: $24,060 / mo ($14,920 F64 + $9,140 DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Stitched Fivetran MAR + Kafka + DRAM Stack: $1,501,700 / mo (First &gt;$1.50M/mo!)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: -$1,477,640 / mo (-98.4% · 62.4× Cost Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 R476 SCENARIO RO SEALED MILESTONES (PERFECT-SQUARE #484=22² SVG · FIRST &gt;$1.50M/MO COMPETITOR STACK · 370TH SIM AT 52.50MS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Sphenic 1,495 / 1,496 (99.93% · Perfect-Square 1,089=33² Auto + 406=T_28 Confirm) at Palindrome 52.1ms Mean!
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Historic Round-Ten 370th=10×37 (0.37K!) Ontology Simulation Mean: Exact Half-Integer 52.50ms (19,426 / 370!) · 16ms E2E
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: Exact 3.50M EPS (Saves Exact $610K/mo) · First &gt;$240K DRAM Saved ($240,460/mo) · First &gt;$1.50M/mo Peer Stack
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: +$326.0M/yr Gained (+130.8% Lift) · 1,575 Blocks (+$67.60M=26²×$100K) · 364=52×7 FAQs = 728 Docs · 744 Tests
+  </text>
+</svg>

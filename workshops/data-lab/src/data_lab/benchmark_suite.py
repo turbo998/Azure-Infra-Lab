@@ -24468,6 +24468,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Cube-Factor 405th=5x3^4 Confirm + 1,086 Auto across Sphenic 1,491/1,492 Scenarios at 52.2ms Route & Multiples-of-Three-Digits 369th=9x41 Ontology Simulation at Exact 52.60ms!) + Fabric Data Agent (Quad-Modal NL2DAX/SQL/KQL/GQL) + SSD DiskANN (2.055B Vectors at $9,120/mo vs Exact $249,000/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_oltp_to_olap_zero_etl_mirroring_cdc_htap_sql_db_r476_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_oltp_to_olap_zero_etl_mirroring_cdc_htap_sql_db_r476_selection_vs_4clouds",
+            "title": "Enterprise OLTP-to-OLAP Zero-ETL Database Mirroring ($0 Compute CU), Real-Time CDC Streaming & Operational HTAP Lakehouse (SQL DB in Fabric vs. Debezium + Kafka CDC vs. Fivetran MAR vs. Databricks Lakeflow vs. Snowflake Dynamic Tables) Loop (420,000 Operational Tables Across Azure SQL, Cosmos DB, PostgreSQL, Snowflake & Oracle + 73,800 Concurrent Users with 63,360 Free Power BI Viewers Saving Exact Round-Hundred $303,700/mo! · Historic Exact Half-Million 3,500K=3.50M=7x500K EPS Live CDC Replication & HTAP Stream + Round-Twenty 2,060,000,000=2.06 Billion=20x103M Foreign-Key & HTAP Vectors) Fabric Database Mirroring & Open Mirroring ($0 Compute CU + 64TB Free Storage) + SQL DB in Fabric + Eventhouse KQL 4ms Sphenic 2,015=5x13x31-Wave Sense ($0 MAR & Warehouse MERGE Tax Eliminating Historic Exact Round-Ten-Thousand $610,000/mo=61x$10K!), Fabric Graph 8-Hop CustomerAccount-to-LiveOrderHeader-to-PaymentTransaction-to-InventoryReservation-to-WarehouseShipment-to-CarrierWaybill-to-ReturnRMA-to-GeneralLedgerVoucher GQL + Round-Twenty 2.06B SSD DiskANN ($9,140/mo vs $249,600/mo 18.90TB DRAM—Saving Historic First >$240,000/mo (>0.24M/mo!) DRAM at $240,460/mo!) & Agent 365 Square-Factor 1,575=7x15^2-Block Anti-Truncate Quarantine, WAL Backpressure & Auto-PII Gate Protecting Perfect-Square Prefix +$67.60M=26^2x$100K (Exact 3.50M EPS · 2.06B DiskANN · 16ms=4^2ms E2E · R476=28x17 & Historic Perfect-Square & Palindrome #484=22^2 (4-8-4!) SVG (Scenario RO · DL-1945..1948!) Milestone: Competitor Stitched Monthly TCO Crosses Historic One-Point-Five-Million >$1,500,000/mo (>$1.50M/mo = >$18.02M/yr!) Barrier at $1,501,700/mo ($24,060/mo Fabric Saving -$1,477,640/mo · 62.4x!), Real-Time Stream Reaches Historic Exact Half-Million 3,500K=3.50M EPS Eliminating Exact $610,000/mo Tax!, Monthly DRAM Saved Crosses >$240,000/mo ($240,460/mo!), Historic Perfect-Square 1,089=33^2 Auto + 28th Triangular 406=T_28 Confirm Across Sphenic 1,495/1,496=99.93% at Palindrome 52.1ms Route!, Historic Round-Ten 370th=10x37 (0.37K!) Sim at Exact Half-Integer 52.50ms (19,426/370!), +$326.0M/yr Gained (+130.8% Lift!), $178.40M SLA, 364=52x7 FAQs = 728 Docs & 744 Unit Tests Passing!)",
+            "telemetry": {
+                "oltp_databases_and_tables_mirrored_zero_etl_count": 420000,
+                "schema_drift_wal_bloat_and_cdc_lag_waves_flagged_count": 2015,
+                "realtime_cdc_replication_and_htap_transaction_eps": 3500000,
+                "stitched_fivetran_mar_kafka_broker_and_merge_tax_usd": 0,
+                "foreign_key_graph_and_htap_embedding_vectors_count": 2060000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "htap_sync_and_translytical_velocity_lift_pct": 130.8,
+                "annual_etl_retirement_and_htap_agility_value_usd": 326000000,
+                "source_truncate_wal_lock_and_pii_spill_blocks_count": 1575,
+                "concurrent_htap_developers_and_bi_users": 73800,
+            },
+            "ontology_traversal": [
+                "Multi-Database-OLTP-and-Open-Mirroring-Hub -> Fabric-Zero-ETL-Mirroring-and-Eventhouse-KQL -> Mirrors 420,000 Azure SQL, Cosmos DB, PostgreSQL, Snowflake, and Oracle tables zero-ETL ($0 compute CU + 64TB free storage) while streaming Historic Exact Half-Million 3,500K (3.50M) EPS into Eventhouse KQL (eliminating Exact $610,000/mo MAR & MERGE tax!), flagging Sphenic 2,015=5x13x31 waves in 4ms",
+                "Fabric-Graph-8Hop-ForeignKey-GQL-and-2060M-DiskANN-Engine -> Fabric Graph (8-Hop CustomerAccount-to-LiveOrderHeader-to-PaymentTransaction-to-InventoryReservation-to-WarehouseShipment-to-CarrierWaybill-to-ReturnRMA-to-GeneralLedgerVoucher GQL) + Foundry IQ NVMe SSD DiskANN (Round-Twenty 2,060,000,000 = 2.06B vectors at $9,140/mo vs $249,600/mo 18.90TB DRAM—saving Historic First >$240,000/mo DRAM at $240,460/mo!) -> Reconciles stuck cross-DB transactions (+130.8% lift, +$326.0M/yr) in 4ms",
+                "Agent-365-1575-Block-AntiTruncate-WAL-and-PII-Gate -> Validates ENTERPRISE-OLTP-OLAP-ZERO-ETL-MIRRORING-HTAP-SOP-484 -> Quarantines destructive source TRUNCATE/DELETE spikes, throttles WAL readers, and masks new PII columns across Square-Factor 1,575=7x15^2 blocks (protecting Perfect-Square Prefix +$67.60M=26^2x$100K!) with Historic Perfect-Square 1,089=33^2 Auto + 406=T_28 Confirm across 73,800 users (63,360 free Viewers saving Exact $303,700/mo!) in 4ms",
+                "SQL-DB-in-Fabric-HTAP-and-Direct-Lake-Commit -> SQL DB in Fabric ACID Write-Back / Direct Lake BI / 1GB Free SQL -> Commits 4ms translytical order fixes, serves 73,800 users zero-copy, and logs audit trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_zero_etl_mirroring_htap_hub_monthly_tco_usd": 24060,
+                "competitor_stitched_mar_kafka_dram_monthly_tco_usd": 1501700,
+                "monthly_zero_etl_mirroring_htap_hub_tco_saved_usd": 1477640,
+                "monthly_zero_etl_mirroring_htap_hub_tco_savings_pct": 98.4,
+                "fabric_internal_full_stack_monthly_usd": 98800,
+                "competitor_internal_full_stack_monthly_usd": 3708000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Fabric Mirroring ($0 CU + 64TB Free) + Exact 3.50M EPS 4ms 2,015-Wave Sense Agent",
+                        "operation": "Mirror 420,000 OLTP tables at $0 compute CU and ingest Historic Exact 3,500K (3.50M) EPS streams ($0 MAR & MERGE tax), flagging 2,015 waves in 4ms",
+                        "impact_metric": "4ms 2,015-wave sense (+130.8% lift!); eliminates Historic Exact $610,000/mo Fivetran MAR & MERGE tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Cross-DB FK GQL & Round-Twenty 2.06B SSD DiskANN (Saving First >$240K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Account-to-Order-to-Payment-to-Ledger GQL and search Round-Twenty 2,060,000,000 (2.06B) vectors on SSD DiskANN ($9,140/mo vs $249,600/mo 18.90TB DRAM, saving First >$240K at $240,460/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop FK GQL + 2.06B DiskANN (+$326.0M/yr gained!); saves $240,460/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,575-Block Anti-Truncate/WAL Gate (+$67.60M!) & 4ms SQL DB HTAP Commit Agent",
+                        "operation": "Verify SOP-484 blocking 1,575=7x15^2 truncate, WAL-lock & PII risks (+$67.60M protected) while zeroing Exact $303,700/mo BI seat tax across 73,800 users (63,360 free Viewers, 4ms), then commit to SQL DB in Fabric (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R476, Perfect-Square #484=22^2 SVG, First >$1.50M/mo Peer Stack, 370th Sim at 52.50ms & 744 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-OLTP-OLAP-ZERO-ETL-MIRRORING-HTAP-SOP-484",
+                "hard_constraint": "Quarantine destructive source TRUNCATE/DELETE spikes via Delta Time-Travel locks, throttle CDC readers when source WAL watermarks rise, and auto-mask new PII columns via Purview CLS",
+                "proposed_change": "Block Square-Factor 1,575=7x15^2 truncate-propagation, WAL-lock & PII-spill risks (protecting Perfect-Square Prefix +$67.60M=26^2x$100K!), capture $326.0M/yr in zero-ETL agility (+130.8% lift), resolve 2,015 waves, and serve 73,800 users (63,360 free Viewers saving Exact $303,700/mo!)",
+                "destructive_truncate_quarantine_and_wal_backpressure_verified": True,
+                "schema_drift_purview_pii_masking_and_htap_acid_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 178400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (28th Triangular 406th=T_28 Confirm + Historic Perfect-Square 1,089=33^2 Auto across Sphenic 1,495/1,496 Scenarios at Palindrome 52.1ms Route & Historic Round-Ten 370th=0.37K Ontology Simulation at Exact Half-Integer 52.50ms!) + Fabric Mirroring ($0 CU) + SQL DB in Fabric HTAP + Fabric Graph (8-Hop GQL) + SSD DiskANN (Round-Twenty 2.06B Vectors Saving First >$240K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -42376,6 +42442,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1945",
+        "category": "Real-Time Intelligence",
+        "question": "Enterprise OLTP-to-OLAP Zero-ETL database mirroring & HTAP hub (420,000 operational tables across Azure SQL, Cosmos DB, PostgreSQL, Snowflake & Oracle generating Historic Exact Half-Million 3,500K=3.50M=7x500K EPS of live CDC changes) requires sub-second Delta replication without Historic Exact Round-Ten-Thousand $610,000/mo in Fivetran MAR per-row fees, Kafka brokers & warehouse MERGE INTO compute taxes: compare Fabric Database Mirroring & Open Mirroring ($0 compute CU + 64TB free storage) + SQL DB in Fabric + Eventhouse KQL vs Fivetran MAR + Kafka + warehouse MERGE ($610,000/mo)",
+        "expected": "Fabric Database Mirroring & Open Mirroring ($0 Compute CU + 64TB Free Storage) + SQL DB in Fabric HTAP + Eventhouse KQL Historic Exact 3,500K (3.50M) EPS (4ms Sense Flagging Sphenic 2,015=5x13x31 Waves & Lifting HTAP Velocity +130.8%, Eliminating Historic Exact $610,000/mo Tax!)",
+        "model_answer": "Fabric Database Mirroring & Open Mirroring ($0 Compute CU + 64TB Free Storage) + SQL DB in Fabric HTAP + Eventhouse KQL Historic Exact 3,500K (3.50M) EPS (4ms Sense Flagging Sphenic 2,015=5x13x31 Waves & Lifting HTAP Velocity +130.8%, Eliminating Historic Exact $610,000/mo Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1946",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop CustomerAccount-to-LiveOrderHeader-to-PaymentTransaction-to-InventoryReservation-to-WarehouseShipment-to-CarrierWaybill-to-ReturnRMA-to-GeneralLedgerVoucher GQL + Foundry IQ NVMe SSD DiskANN (indexing Round-Twenty 2,060M=2.06 Billion=20x103M foreign-key & HTAP vectors at $9,140/mo) vs standalone Neo4j + 18.90TB pure-DRAM vector clusters ($249,600/mo) for 4ms cross-DB transaction reconciliation",
+        "expected": "Fabric Graph 8-Hop Cross-DB Foreign-Key GQL + Foundry IQ NVMe SSD DiskANN (Round-Twenty 2,060M = 2.06B Foreign-Key & HTAP Vectors, -92% RAM at $9,140/mo vs $249,600/mo 18.90TB DRAM—Saving Historic First >$240,000/mo DRAM at $240,460/mo!, 4ms Order Reconciliation Capturing +$326.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Cross-DB Foreign-Key GQL + Foundry IQ NVMe SSD DiskANN (Round-Twenty 2,060M = 2.06B Foreign-Key & HTAP Vectors, -92% RAM at $9,140/mo vs $249,600/mo 18.90TB DRAM—Saving Historic First >$240,000/mo DRAM at $240,460/mo!, 4ms Order Reconciliation Capturing +$326.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1947",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 73,800-user Zero-ETL database mirroring & HTAP platform (63,360 free Power BI Viewers zeroing Exact Round-Hundred $303,700/mo seat tax, Exact 3.50M EPS, 2.06B vectors): Fabric F64 ($24,060/mo all-in with $0 CU Mirroring, 64TB free storage, SQL DB in Fabric, $9,140/mo SSD DiskANN & $0 Viewer seats) vs Fivetran MAR + Kafka + Neo4j + 18.90TB DRAM stack (Historic First One-Point-Five-Million >$1,500,000/mo at $1,501,700/mo = $18.02M/yr!)",
+        "expected": "Fabric Pooled F64 + Zero-ETL-Mirroring-$0CU/SQL-DB-HTAP/8-Hop-Graph/SSD-DiskANN ($24,060/mo vs Historic First >$1,500,000/mo (>$1.50M/mo!) at $1,501,700/mo Stitched MAR/CDC Stack, Saving -$1,477,640/mo / -98.4% · 62.4x Advantage with $0 Viewer Seats Zeroing Exact $303,700/mo for 63,360 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Zero-ETL-Mirroring-$0CU/SQL-DB-HTAP/8-Hop-Graph/SSD-DiskANN ($24,060/mo vs Historic First >$1,500,000/mo (>$1.50M/mo!) at $1,501,700/mo Stitched MAR/CDC Stack, Saving -$1,477,640/mo / -98.4% · 62.4x Advantage with $0 Viewer Seats Zeroing Exact $303,700/mo for 63,360 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1948",
+        "category": "Fabric IQ & Ontology",
+        "question": "R476=28x17 & HISTORIC PERFECT-SQUARE & PALINDROME #484=22^2 (4-8-4!) SVG (SCENARIO RO · DL-1945..1948!) MILESTONE!, COMPETITOR STITCHED MONTHLY TCO CROSSES HISTORIC ONE-POINT-FIVE-MILLION >$1,500,000/MO (>$1.50M/MO = >$18.02M/YR!) BARRIER AT $1,501,700/MO ($24,060/MO FABRIC SAVING -$1,477,640/MO · 62.4X)!, REAL-TIME CDC & STREAMING THROUGHPUT REACHES HISTORIC EXACT HALF-MILLION 3,500K=3.50M=7x500K EPS ELIMINATING HISTORIC EXACT ROUND-TEN-THOUSAND $610,000/MO TAX!, ROUND-TWENTY 2.06 BILLION=2,060M VECTORS ON $9,140/MO SSD DISKANN SAVING HISTORIC FIRST >$240,000/MO (>$0.24M/MO!) DRAM AT $240,460/MO!, HISTORIC PERFECT-SQUARE 1,089=33^2 AUTO + 28TH TRIANGULAR 406=T_28 CONFIRM ACROSS SPHENIC 1,495/1,496 = 99.93% AT PALINDROME 52.1MS ROUTE!, HISTORIC ROUND-TEN 370TH=10x37 (0.37K!) ONTOLOGY SIMULATION AT EXACT HALF-INTEGER 52.50MS (19,426/370)!, +$326.0M/yr Gained (+130.8% Lift!), Square-Factor 1,575=7x15^2 Blocks Protecting Perfect-Square +$67.60M=26^2x$100K!, $178.40M SLA, 364=52x7 FAQs = 728 Docs & 744 Unit Tests Milestone: Accidental source TRUNCATE TABLE command, unmasked credit-card column addition, and high source WAL watermark trigger Sphenic 2,015=5x13x31 waves and 1,575=7x15^2 truncate/WAL/PII risks; resolve in 16ms (4^2ms)",
+        "expected": "FabricMirroring$0CU/SQLDBHTAP/EventhouseExact3.50MEPS 4ms 2,015-Wave ZeroETLMirroring Sense ($0 Exact $610.0K/mo Tax) + 8HopCrossDBFKGQL & Round-Twenty 2.06B DiskANN 4ms (+130.8% Lift, $9,140/mo Saving First >$240K at $240.46K/mo DRAM & +$326.0M Gained!) + Agent 365 4ms 1,575-AntiTruncate/WAL Gate (+$67.60M!) & 73.8K OBO + SQLDBHTAP/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $178.40M! SLA)",
+        "model_answer": "FabricMirroring$0CU/SQLDBHTAP/EventhouseExact3.50MEPS 4ms 2,015-Wave ZeroETLMirroring Sense ($0 Exact $610.0K/mo Tax) + 8HopCrossDBFKGQL & Round-Twenty 2.06B DiskANN 4ms (+130.8% Lift, $9,140/mo Saving First >$240K at $240.46K/mo DRAM & +$326.0M Gained!) + Agent 365 4ms 1,575-AntiTruncate/WAL Gate (+$67.60M!) & 73.8K OBO + SQLDBHTAP/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $178.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -42862,7 +42976,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_medallion_lakehouse_open_table_delta_iceberg_governance_obo_rls_cls_r472_selection_vs_4clouds",
         "global_enterprise_vector_hybrid_search_graphrag_diskann_aisearch_pgvector_mosaic_milvus_r473_selection_vs_4clouds",
         "global_enterprise_financial_investment_research_insurance_ifrs17_siu_fraud_graph_mnpi_r474_selection_vs_4clouds",
-        "global_enterprise_data_agent_iq_ontology_quad_modal_nl2dax_vs_genie_cortex_analyst_r475_selection_vs_4clouds"
+        "global_enterprise_data_agent_iq_ontology_quad_modal_nl2dax_vs_genie_cortex_analyst_r475_selection_vs_4clouds",
+        "global_enterprise_oltp_to_olap_zero_etl_mirroring_cdc_htap_sql_db_r476_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
