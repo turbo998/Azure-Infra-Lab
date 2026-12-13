@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg478" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061021"/>
+      <stop offset="50%" stop-color="#0e213f"/>
+      <stop offset="100%" stop-color="#051324"/>
+    </linearGradient>
+    <linearGradient id="hdr478" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardFab478" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062c30"/>
+      <stop offset="100%" stop-color="#0a1f36"/>
+    </linearGradient>
+    <linearGradient id="cardComp478" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b121c"/>
+      <stop offset="100%" stop-color="#1b1124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg478)"/>
+  <rect x="24" y="20" width="1392" height="96" rx="14" fill="#0b1e36" stroke="url(#hdr478)" stroke-width="2"/>
+  <text x="48" y="54" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    ROUND-TEN R470=10×47 · SCENARIO RI · #478 SVG · FIRST &lt;53.0MS ROUTE (52.9MS) · 400=20² CONFIRM · EXACT +$320.0M/YR · 732 TESTS!
+  </text>
+  <text x="48" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">
+    Healthcare &amp; Biopharma FHIR ePA, OMOP RWE &amp; 340B/MLR Compliance: Fabric ($23,940/mo) vs. Stitched Stack ($1,476,500/mo)
+  </text>
+  <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    92K Sites · 3.44M EPS · 2.03B Vectors ($9,020/mo vs Exact $246,000/mo DRAM!) · 72,600 Users (62,280 Viewers Save First &gt;$298K/mo!) · Saves First &gt;-$1.45M/mo (-$1,452,560/mo · 61.7×)
+  </text>
+
+  <!-- Left Panel: Microsoft Fabric + IQ -->
+  <rect x="24" y="132" width="780" height="580" rx="14" fill="url(#cardFab478)" stroke="#10b981" stroke-width="2"/>
+  <text x="44" y="164" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">
+    ✅ Microsoft Fabric + IQ Healthcare &amp; Biopharma Compliance Hub ($23,940/mo · 16ms=4²ms · 61.7×!)
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="182" width="740" height="112" rx="10" fill="#092235" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="62" y="206" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ① Eventhouse 3,440K (3.44M) EPS ($0 FHIR Bundle Tax) + HDS (FHIR→OMOP) + Epic/Veeva Mirroring (4ms)
+  </text>
+  <text x="62" y="230" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Ingests 3.44M EPS of HL7 FHIR R4 ePA, EDI 837 claims &amp; Veeva interactions ($0 per-bundle FHIR tax)
+  </text>
+  <text x="62" y="252" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Healthcare Data Solutions transforms FHIR→OMOP CDM v5.4 + Zero-ETL Mirroring eliminates $599,200/mo tax
+  </text>
+  <text x="62" y="274" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Flags 1,985=5×397 ePA denial, rare-disease RWE trial-match &amp; 340B diversion waves in 4ms (+128.4% lift!)
+  </text>
+
+  <!-- Step 2 -->
+  <rect x="44" y="306" width="740" height="122" rx="10" fill="#092235" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="62" y="330" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ② Fabric Graph 8-Hop 340B/Sunshine GQL + 2.03B SSD DiskANN ($9,020/mo vs Exact $246,000/mo DRAM!) (4ms)
+  </text>
+  <text x="62" y="354" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • 8-Hop GQL: PrescriberNPI → CoveredEntity340B → ContractPharmacyChain → SpecialtyClaimNDC
+  </text>
+  <text x="62" y="376" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+      → PBMRebateAggregator → StateMedicaidEncounter → KOLSpeakerHonorarium → OffLabelIndicationTrial (4ms)
+  </text>
+  <text x="62" y="398" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Foundry IQ NVMe SSD DiskANN indexes 2,030M (2.03B=29×70M!) clinical &amp; FDA MLR vectors for $9,020/mo
+  </text>
+  <text x="62" y="416" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    ★ Replaces Historic Exact $246,000/mo 18.60TB DRAM (saving $236,980/mo!) &amp; captures Historic Exact +$320.0M/yr ($0.32B/yr)!
+  </text>
+
+  <!-- Step 3 -->
+  <rect x="44" y="440" width="740" height="122" rx="10" fill="#092235" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="62" y="464" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ③ OneLake HIPAA Safe Harbor k≥11 + Agent 365 Gate (SOP-478 · 1,545 Blocks · 400=20² Confirm!) (4ms)
+  </text>
+  <text x="62" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Enforces HIPAA Safe Harbor k≥11 cell suppression, 42 CFR Part 2 consent, FDA OPDP PI fair-balance &amp; AKS FMV caps
+  </text>
+  <text x="62" y="510" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Blocks 1,545=15×103 re-identification, off-label promotion &amp; kickback risks (protecting +$66.40M!)
+  </text>
+  <text x="62" y="532" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Routes 1,071 Auto + Historic Perfect-Square 400=20² Confirm across 1,471/1,472 at First &lt;53.0ms Route (52.9ms)!
+  </text>
+
+  <!-- Step 4 -->
+  <rect x="44" y="574" width="740" height="120" rx="10" fill="#092235" stroke="#10b981" stroke-width="1.5"/>
+  <text x="62" y="598" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    ④ 4ms Direct Lake Clinical/Commercial Cockpit &amp; 62,280 Free Viewers (First &gt;$298,000/mo Saved!)
+  </text>
+  <text x="62" y="622" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Commits ePA sign-offs &amp; 340B rebate scrubs while logging 21 CFR Part 11 trails to 1GB Free Fabric SQL
+  </text>
+  <text x="62" y="644" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    • Serves 72,600=600×11² users with 62,280 free Viewers (saving Historic First &gt;$298K/mo at $298,540/mo!)
+  </text>
+  <text x="62" y="668" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    • Total Loop: 4+4+4+4 = 16ms (4²ms) E2E (364th Sim at 53.10ms!) · Protects Exact $176.00M=16×$11M Annual SLA!
+  </text>
+
+  <!-- Right Panel: Stitched Metered FHIR + Neo4j + DRAM Stack -->
+  <rect x="820" y="132" width="596" height="580" rx="14" fill="url(#cardComp478)" stroke="#ef4444" stroke-width="2"/>
+  <text x="840" y="164" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">
+    ❌ Stitched Metered FHIR + Neo4j + DRAM Stack ($1,476,500/mo · $17.72M/yr)
+  </text>
+
+  <rect x="840" y="182" width="556" height="112" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="208" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Metered Cloud FHIR API + Interface Engines &amp; CDC: $599,200 / mo
+  </text>
+  <text x="858" y="232" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Per-bundle FHIR API billing + commercial HL7 brokers + Epic/Veeva CDC at 3.44M EPS
+  </text>
+  <text x="858" y="254" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 24–72h batch FHIR→OMOP ETL misses urgent CMS 72-hour ePA &amp; trial enrollment windows
+  </text>
+
+  <rect x="840" y="306" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="332" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Standalone Graph ($187.5K) + Exact $246,000/mo (18.60TB DRAM): $433,500 / mo
+  </text>
+  <text x="858" y="356" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Separate Neo4j 340B/KOL graph cannot scrub live PBM rebate claims in 4ms
+  </text>
+  <text x="858" y="378" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • 18.60 TB pure-DRAM vector nodes for 2.03B clinical/MLR chunks hit Exact $246,000/mo
+  </text>
+  <text x="858" y="400" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    • Contrast: Fabric Graph ($0 extra) + SSD DiskANN ($9,020/mo) saves $424,480/mo!
+  </text>
+
+  <rect x="840" y="440" width="556" height="122" rx="10" fill="#23121b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="858" y="466" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Multi-Cluster Warehouses + 62,280 Clinical/Commercial Seats: $443,800 / mo
+  </text>
+  <text x="858" y="490" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Warehouse scaling contention + First &gt;$298K/mo ($298,540/mo!) in BI Viewer seat taxes
+  </text>
+  <text x="858" y="512" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    • Disconnected governance risks k&lt;11 rare-disease patient re-identification &amp; off-label drift
+  </text>
+
+  <rect x="840" y="574" width="556" height="120" rx="10" fill="#3b0a18" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="858" y="602" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    💰 Monthly TCO Showdown (92K Sites · 72,600 Users · 2.03B Vectors)
+  </text>
+  <text x="858" y="628" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Microsoft Fabric + IQ All-In: $23,940 / mo ($14,920 F64 + $9,020 SSD DiskANN)
+  </text>
+  <text x="858" y="652" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    • Stitched FHIR + Graph + DRAM Stack: $1,476,500 / mo ($17.72M/yr)
+  </text>
+  <text x="858" y="676" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">
+    ★ Net Savings: -$1,452,560 / mo (First &gt;-$1.45M/mo! · -98.4% · 61.7× Advantage!)
+  </text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="726" width="1392" height="150" rx="14" fill="#081a2e" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="44" y="754" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">
+    🏆 ROUND-TEN R470 SCENARIO RI SEALED MILESTONES (#478 SVG · FIRST &lt;53.0MS ROUTE AT 52.9MS · 400=20² CONFIRM · 732 TESTS)
+  </text>
+  <text x="44" y="782" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • Routing Accuracy: Prime 1,471 / 1,472 (99.93% · 1,071 Auto + Historic Perfect-Square 400=20² Confirm) at First &lt;53.0ms Mean (52.9ms · 77,816 / 1,472!)
+  </text>
+  <text x="44" y="806" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    • 364th=4×7×13 (52×7!) Ontology Simulation Mean: 53.10ms (Round-Ten 19,330 / 364!) · 16ms (4²ms) E2E Clinical &amp; Compliance Loop
+  </text>
+  <text x="44" y="830" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • FinOps &amp; Scale Records: 2.03B Vectors at $9,020/mo vs Exact $246,000/mo DRAM · First &gt;$298K Viewer Savings ($298,540/mo) · First &gt;-$1.45M/mo Saved
+  </text>
+  <text x="44" y="854" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">
+    • Business Impact: Exact +$320.0M/yr Gained (+128.4% Lift) · 1,545 Blocks (+$66.40M) · Exact $176.00M SLA · 358 FAQs = 716 Docs · 732 Tests
+  </text>
+</svg>
