@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_smart_manufacturing_automotive_supply_chain_bom_sdv_pdm_r479_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_smart_manufacturing_automotive_supply_chain_bom_sdv_pdm_r479_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["connected_vehicles_and_factory_spindle_sensors_count"], 14500000)
+        self.assertEqual(sim["telemetry"]["spindle_harmonic_bms_thermal_and_bom_shortage_waves_flagged_count"], 2030)
+        self.assertEqual(sim["telemetry"]["realtime_opcua_canfd_and_sap_matdoc_eps"], 3530000)
+        self.assertEqual(sim["telemetry"]["cad_drawing_fmea_and_acoustic_spectrogram_vectors_count"], 2075000000)
+        self.assertEqual(sim["telemetry"]["stitched_per_tag_historian_mqtt_and_sap_cdc_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["supply_chain_atp_and_pdm_workorder_velocity_lift_pct"], 132.0)
+        self.assertEqual(sim["telemetry"]["annual_downtime_prevention_and_surgical_recall_value_usd"], 329000000)
+        self.assertEqual(sim["telemetry"]["osha_loto_iatf16949_ppap_and_asild_ota_blocks_count"], 1590)
+        self.assertEqual(sim["telemetry"]["concurrent_plant_directors_planners_and_dealer_users"], 74400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_smart_mfg_automotive_bom_pdm_hub_monthly_tco_usd"], 24120)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_smart_mfg_automotive_bom_pdm_hub_tco_saved_usd"], 1490180)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_smart_mfg_automotive_bom_pdm_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["osha_loto_interlock_and_iatf16949_ppap_level3_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["iso26262_asild_ota_safety_and_sap_pm_writeback_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 179600000)
+
+
     def test_global_enterprise_banking_iso20022_realtime_payment_fraud_aml_mule_graph_sar_basel_r478_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_banking_iso20022_realtime_payment_fraud_aml_mule_graph_sar_basel_r478_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["commercial_and_retail_banking_dda_accounts_count"], 68000000)
@@ -6871,14 +6893,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1504)
-        self.assertEqual(matrix["passed_scenarios"], 1503)
+        self.assertEqual(matrix["total_scenarios"], 1508)
+        self.assertEqual(matrix["passed_scenarios"], 1507)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 51.8)
+        self.assertEqual(matrix["avg_latency_ms"], 51.7)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_smart_manufacturing_automotive_bom_sdv_pdm_r479_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1957", "DL-1958", "DL-1959", "DL-1960"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Lifting ATP/PdM Velocity Exact +132.0%", by_id["DL-1957"]["expected"])
+        self.assertIn("Saving Historic First >$242,000/mo at Exact Round-Hundred $242,200/mo!", by_id["DL-1958"]["expected"])
+        self.assertIn("Saving Historic First >-$1,490,000/mo (>-$1.49M/mo!) at -$1,490,180/mo", by_id["DL-1959"]["expected"])
+        self.assertIn("Protect $179.60M! SLA", by_id["DL-1960"]["expected"])
 
 
     def test_banking_iso20022_aml_sar_r478_scenarios(self) -> None:
@@ -11257,11 +11291,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1503)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1504)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.8)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 372)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.31)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1507)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1508)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.7)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 373)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.21)
 
 
 if __name__ == "__main__":

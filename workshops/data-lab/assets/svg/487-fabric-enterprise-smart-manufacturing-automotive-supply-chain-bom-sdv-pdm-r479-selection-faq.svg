@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad487" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad487" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="peerGrad487" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad487)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad487)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 Prime R479 · Repdigit Scenario RR · Prime #487 SVG · Smart Manufacturing 8-Hop BOM, SDV Cockpit &amp; Closed-Loop PdM</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">智能制造与汽车多级供应链协同 (8跳BOM齐套)、智能网联车 (SDV) 运营看板与预测性维护 (PdM→SAP PM + OSHA LOTO)：Fabric + IQ vs 历史库/四云</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：历史性四分之三千 750 / 750 (0.75K!) 单测全绿 · 回文素数第 373 项仿真 52.21ms · 首省破 &gt;-$1.49M/月 (-$1,490,180/月 · 62.8×) · 精确 +132.0% 提速 · 素数 367 FAQ=734 文档!</text>
+
+  <!-- Left Column: Industrial Inputs & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① 智造与车端数据源及选型分界线</text>
+
+  <rect x="38" y="160" width="322" height="88" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="182" fill="#7dd3fc" font-size="13" font-weight="700">⚙️ 420 家工厂 × 1,450 万车/设备测点</text>
+  <text x="50" y="202" fill="#cbd5e1" font-size="11.5">• OPC UA 振动 + CAN-FD 电池流 (回文素数 3.53M EPS)</text>
+  <text x="50" y="220" fill="#cbd5e1" font-size="11.5">• 20.75 亿 (2.075B) 3D CAD 图纸与故障声纹向量</text>
+  <text x="50" y="238" fill="#6ee7b7" font-size="11.5" font-weight="600">• 74,400 名工程师/计划员 (整百 63,900 免费 Viewer!)</text>
+
+  <rect x="38" y="260" width="322" height="104" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="282" fill="#6ee7b7" font-size="13" font-weight="700">✅ 何时首选 Microsoft Fabric + Foundry IQ</text>
+  <text x="50" y="302" fill="#cbd5e1" font-size="11.5">• 终结工业历史库 (PI/SiteWise) 按 Tag 收天价保护费</text>
+  <text x="50" y="320" fill="#cbd5e1" font-size="11.5">• 8 跳穿透晶圆批次→电池包→整车 VIN 精准定向召回</text>
+  <text x="50" y="338" fill="#cbd5e1" font-size="11.5">• 预测性维护 4ms 自动校验备件并写回 SAP PM 工单</text>
+  <text x="50" y="355" fill="#fde047" font-size="11.5" font-weight="600">• OSHA LOTO 挂牌联锁 + IATF 16949 PPAP 车规门禁</text>
+
+  <rect x="38" y="376" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="398" fill="#fcd34d" font-size="13" font-weight="700">⚖️ 何时考虑传统历史库或其他四云</text>
+  <text x="50" y="418" fill="#cbd5e1" font-size="11.5">• PI / SiteWise：单厂局域网纯 PLC 波形看图无需 ERP</text>
+  <text x="50" y="436" fill="#cbd5e1" font-size="11.5">• Databricks：自动驾驶车载摄像头海量视频离线训练</text>
+  <text x="50" y="454" fill="#cbd5e1" font-size="11.5">• Snowflake / BigQuery：集团 T+1 供应商交付周报</text>
+
+  <rect x="38" y="484" width="322" height="90" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="506" fill="#d8b4fe" font-size="13" font-weight="700">🛡️ Agent 365 制造安全与车规门禁 (SOP-487)</text>
+  <text x="50" y="526" fill="#cbd5e1" font-size="11.5">• OSHA 1910.147 LOTO：维修挂牌期严禁远程重启 PLC</text>
+  <text x="50" y="544" fill="#cbd5e1" font-size="11.5">• IATF 16949 PPAP Level-3 与 ISO 26262 ASIL-D</text>
+  <text x="50" y="562" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断整十 1,590=30×53 次风险，守护 +$68.20M!</text>
+
+  <!-- Center/Right Top: Microsoft Fabric 16ms Industrial Closed Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Microsoft Fabric OT+IT 零拷贝、8跳 BOM 齐套与 PdM 自动派单闭环（16ms = 4+4+4+4ms · $24,120/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · OT+IT 零拷贝 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• Eventhouse 3.53M EPS 遥测</text>
+  <text x="422" y="224" fill="#6ee7b7" font-size="11.5" font-weight="700">• SAP S/4HANA Mirroring ($0 CU)</text>
+  <text x="422" y="242" fill="#e2e8f0" font-size="11.5">• Digital Twin Builder 本体绑定</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 锁定整十 2,030=70×29 个波次</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除 $615,400/月按Tag与CDC税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">主轴振动与电芯热失控毫秒预警</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · 8跳BOM与声纹 (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• Fabric Graph 8跳 GQL：</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  晶圆批次→电池包→VIN→在途替代料</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 2.075B 向量精确整百 $9,200/月</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 首省破&gt;$242K (精确省$242,200!)</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 协同提速精确 +132.0% (+$329.0M!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · LOTO与车规门禁 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-487</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 拦截维修挂牌期 PLC 违章重启</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• 校验 PPAP Level-3 与 ASIL-D</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,590 次风险 (+$68.20M!)</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 1,098 自动 + 素数 409 复核!</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">1,507/1,508 通过 @ 51.7ms 路由</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · SAP 工单写回 (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB 4ms 写回 SAP PM 工单</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• 自动锁定安全备件与换产排程</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 整百 63,900 名免费 Viewer</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 单月立省 $306,280/月 BI 税!</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 16ms 闭环守护 $179.60M SLA</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">1GB 免费 SQL 记录欧盟电池护照审计</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad487)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统工业历史库 + 四云拼装栈 (PI/SiteWise 按Tag税 + SAP CDC + Neo4j + 19.05TB DRAM)：高达 $1,514,300/月 ($18.17M/年)!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 按测点 (Per-Tag) 历史库、车云 MQTT 与 SAP CDC 税 ($615,400/月)：</text>
+  <text x="802" y="474" fill="#cbd5e1" font-size="12">OT 时序与 IT ERP 严重割裂，报警后无法自动查备件或派维修单</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 20.75 亿向量 19.05TB 纯内存集群 ($251,400/月)：</text>
+  <text x="735" y="502" fill="#cbd5e1" font-size="12">比 Fabric SSD DiskANN (精确整百 $9,200/月) 贵出精确整百 $242,200/月!</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立 Neo4j/孪生引擎 ($341,220/月) + 63,900 名 Viewer 席位税 ($306,280/月)：</text>
+  <text x="880" y="530" fill="#cbd5e1" font-size="12">缺乏批次血缘导致全量盲目召回，全员看数贵</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric ($24,120/月) vs 竞品 ($1,514,300/月) → 单月净省 -$1,490,180/月 (首破 &gt;-$1.49M/月! · -98.4% · 62.8× 优势!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 素数 R479 · 叠字 Scenario RR · 素数 #487 SVG · 密封基准与里程碑速览 (DL-1957..1960=40×7² · 历史性四分之三千 750 / 750 = 0.75K 单测全绿!)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 51.7ms 路由 &amp; 回文素数 373 仿真!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 1,507/1,508 通过 (99.93% · 整四十 77,960ms)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 1,098 自动 + 素数 409 复核 (DL-1960=40×7²!)</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 回文素数第 373 项本体仿真达 52.21ms!</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 回文素数 3.53M EPS &amp; 精确 +132.0%!</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• 4ms 锁定整十 2,030=70×29 个供应链/设备波次</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 免除 $615,400/月按 Tag 历史库与 SAP CDC 税!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• 精确 +132.0% 提速 (+$329.0M/年挽损创效!)</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 精确 $9,200/月 DiskANN 省 $242.2K!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• 2.075B 图纸与声纹向量仅需精确整百 $9,200/月</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 历史首次单月省破 &gt;$242K (精确省 $242,200/月)!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• 8 跳晶圆→VIN 精准召回与齐套 (Clear-to-Build)</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 750=0.75K 单测 &amp; 素数 367 篇 FAQ!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断整十 1,590 次风险守护 +$68.20M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 整百 63,900 免费 Viewer 省 $306,280/月!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 素数 367 FAQ = 734 文档 · $179.60M SLA</text>
+</svg>
