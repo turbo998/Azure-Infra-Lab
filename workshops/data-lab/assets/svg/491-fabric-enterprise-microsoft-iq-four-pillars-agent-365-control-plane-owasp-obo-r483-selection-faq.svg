@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad491" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad491" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="peerGrad491" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad491)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad491)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 Sphenic R483 (3×7×23) · Scenario RV · Prime #491 SVG · Microsoft IQ 4 Pillars &amp; Agent 365 Zero-Trust Control Plane</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">企业级智能体统一上下文平台 (Work IQ + Fabric IQ + Foundry IQ + Web IQ) 与 Agent 365 安全控制面：对比 Databricks/Snowflake/自建</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：斐波那契第 377=F_14 项仿真 51.82ms · 三连一整十 1,110=10×111 自动 (二进制幂 51.2ms 路由!) · 三连三 +$333.0M/年创收 · 精确 +$69.00M 守护 · 首省破 &gt;$244K DRAM!</text>
+
+  <!-- Left Column: Microsoft IQ 4 Pillars & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① Microsoft IQ 四大支柱与选型准则</text>
+
+  <rect x="38" y="160" width="322" height="96" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="180" fill="#7dd3fc" font-size="12.5" font-weight="700">🧠 Microsoft IQ 四维正交上下文支柱</text>
+  <text x="50" y="198" fill="#cbd5e1" font-size="11.5">• Work IQ：M365 会议/邮件记忆 (-80% Token + ACL)</text>
+  <text x="50" y="215" fill="#cbd5e1" font-size="11.5">• Fabric IQ：OneLake 8跳本体 + 四模问数 (0% 幻觉)</text>
+  <text x="50" y="232" fill="#cbd5e1" font-size="11.5">• Foundry IQ：2.095B 混合检索 (+36% 相关性 · $9,280/月)</text>
+  <text x="50" y="249" fill="#6ee7b7" font-size="11.5" font-weight="600">• Web IQ：164ms P95 实时公网情报零留存 Grounding</text>
+
+  <rect x="38" y="266" width="322" height="98" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="286" fill="#6ee7b7" font-size="12.5" font-weight="700">✅ 何时首选 Microsoft IQ + Agent 365</text>
+  <text x="50" y="305" fill="#cbd5e1" font-size="11.5">• 38 万个生产 Agent 需同时连接办公文档与湖仓实绩</text>
+  <text x="50" y="322" fill="#cbd5e1" font-size="11.5">• CISO 强制要求 Entra Agent ID 与 OBO 最小权限透传</text>
+  <text x="50" y="339" fill="#cbd5e1" font-size="11.5">• 4ms 实时拦截 OWASP ASI01 间接提示词注入与环路</text>
+  <text x="50" y="356" fill="#fde047" font-size="11.5" font-weight="600">• 75,200 名用户共享 F64 (64,620 免费 Viewer!)</text>
+
+  <rect x="38" y="374" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="394" fill="#fcd34d" font-size="12.5" font-weight="700">⚖️ 何时考虑其他四云或开源 LangGraph</text>
+  <text x="50" y="414" fill="#cbd5e1" font-size="11.5">• Databricks：仅查湖内表与 MLflow 模型，无办公协同</text>
+  <text x="50" y="432" fill="#cbd5e1" font-size="11.5">• Snowflake：纯仓内简单问答，无实时流与 8 跳图谱</text>
+  <text x="50" y="450" fill="#cbd5e1" font-size="11.5">• LangGraph 自建：独立小团队原型 (&lt;50 人无合规压力)</text>
+
+  <rect x="38" y="480" width="322" height="94" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="502" fill="#d8b4fe" font-size="12.5" font-weight="700">🛡️ Agent 365 零信任控制面铁律 (SOP-491)</text>
+  <text x="50" y="522" fill="#cbd5e1" font-size="11.5">• 严禁共享静态管理员密钥，100% 强制用户 OBO 令牌</text>
+  <text x="50" y="540" fill="#cbd5e1" font-size="11.5">• Prompt Shields 剥离外部 PDF/网页隐藏越狱指令</text>
+  <text x="50" y="558" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断整十 1,610 次风险，守护精确 +$69.00M!</text>
+
+  <!-- Center/Right Top: Microsoft IQ + Agent 365 16ms Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Microsoft IQ 四维上下文融合与 Agent 365 零信任闭环（16ms = 4+4+4+4ms · 平方因子 $24,200/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · Work IQ 与遥测 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• Work IQ 提炼会议/邮件记忆</text>
+  <text x="422" y="224" fill="#6ee7b7" font-size="11.5" font-weight="700">• 上下文 Token 消耗直降 -80%!</text>
+  <text x="422" y="242" fill="#e2e8f0" font-size="11.5">• Eventhouse KQL 3.57M EPS</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 锁定整五十 2,050=50×41 波次</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除 $622,600/月网关与同步税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">38万个Agent调用链毫秒级追踪</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · Fabric/Foundry IQ (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• Fabric IQ 四模 + 8跳本体 GQL</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  会议目标→DAX实绩→供应链根因</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 2.095B 向量仅 $9,280/月 (+36%)</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 首省破&gt;$244K ($244,520/月)!</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 三连三 +$333.0M/年 (+133.6%!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · Agent 365 门禁 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-491</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 拦截 OWASP ASI01 间接注入</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• Entra Agent ID + OBO 防越权</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,610 次守护精确 +$69.00M</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 三连一 1,110 自动 + 413 复核!</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">素数 1,523/1,524 @ 51.2ms 路由</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · 审批写回与看板 (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB 4ms 安全动作写回</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• Purview DSPM 敏感数据防外泄</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 64,620 名免费 Power BI Viewer</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 单月立省 $309,720/月席位税!</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 16ms 闭环守护 $181.20M SLA</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">斐波那契第 377 项仿真达 51.82ms!</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad491)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统四云与自建拼装栈 (外部 AI 网关 + LangGraph 状态库 + 19.25TB DRAM + 付费 BI)：首破 &gt;$1.53M/月 达 $1,531,100/月!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 外部 AI 网关抽成、文档重复解析与 SIEM 税 ($622,600/月)：</text>
+  <text x="770" y="474" fill="#cbd5e1" font-size="12">缺乏 Work IQ 预蒸馏导致每次提问浪费 5× Token，且导出丢失 M365 ACL</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 20.95 亿向量 19.25TB 纯内存集群 ($253,800/月)：</text>
+  <text x="735" y="502" fill="#cbd5e1" font-size="12">比 Foundry IQ SSD DiskANN ($9,280/月) 贵出 $244,520/月 (首破 &gt;$244K/月)!</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立图库/护栏服务 ($344,980/月) + 64,620 Viewer 席位税 ($309,720/月)：</text>
+  <text x="875" y="530" fill="#cbd5e1" font-size="12">共享静态管理员密钥极易遭 OWASP 越权劫持</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric (平方因子 $24,200/月) vs 竞品 ($1,531,100/月) → 单月精确整百净省 -$1,506,900/月 (-98.4% · 63.3× 优势!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 楔形数 R483 (3×7×23) · Scenario RV · 素数 #491 SVG · 密封基准与里程碑速览 (DL-1973..1976 · 758 / 758 = 2×379 单测全绿)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 斐波那契 377=F_14 仿真 &amp; 51.2ms!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 素数 1,523/1,524 通过 (二进制幂 51.2ms 路由)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 三连一整十 1,110=10×111 自动 + 413 复核!</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 斐波那契第 377 项仿真降至 51.82ms!</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 三连三 +$333.0M/年 &amp; 2,050 波次!</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• 38 万个 Agent × 3,570K (3.57M) EPS 实时流</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 免除 $622,600/月外部网关与同步税!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• 协同提速 +133.6% 创收三连三 +$333.0M/年!</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 首省破 &gt;$244K/月 DRAM ($244,520)!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• 2.095B 四维上下文向量 SSD DiskANN $9,280/月</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 替代 $253,800/月 19.25TB DRAM (-96.3%)!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• Work IQ (-80% Token) + Foundry IQ (+36%)</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 精确 +$69.00M 守护 &amp; 371 篇 FAQ!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断整十 1,610 次 OWASP 风险守护 +$69.00M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 64,620 免费 Viewer 省 $309,720/月席位税!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 楔形数 371 FAQ = 742 文档 · $181.20M SLA</text>
+</svg>

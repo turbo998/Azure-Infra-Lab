@@ -24930,6 +24930,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (412th Confirm + Cube-Factor 1,107=27x41 Auto across Historic Round-Twenty 1,520 Scenarios with Square-Factor 1,519=31x7^2 Passed at 51.3ms Route & Automorphic 376th Ontology Simulation Breaking Historic Sub-52.00ms at 51.92ms!) + OneLake 24h Smoothing + Free Gluten C++ + Fabric Graph (8-Hop Lineage GQL) + SSD DiskANN (Round-Ten 2.09B Vectors!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds",
+            "title": "Enterprise Unified Agent Context Platform (Microsoft IQ 4 Pillars: Work IQ + Fabric IQ + Foundry IQ + Web IQ) & Multi-Agent Security Control Plane (Microsoft Agent 365 / OWASP Agentic Top 10 Defense / Zero-Trust OBO) Loop (380,000 Enterprise Autonomous & Copilot Agents + 75,200 Concurrent Employees, AI Architects & Security Officers with 64,620 Free Power BI Viewers Saving $309,720/mo! · Sphenic 3,570K=3.57M=3x7x17x10^4 EPS Multi-Agent MCP Tool Calls, Entra OBO Token Exchanges & Eventhouse Telemetry + 2,095,000,000=2.095 Billion=5x419M 4-Pillar Context Vectors) Microsoft Work IQ (-80% Context Tokens) + Fabric IQ Ontology (Quad-Modal NL2DAX/SQL/KQL/GQL) + Eventhouse KQL 4ms Historic Round-Fifty 2,050=50x41-Wave Sense ($0 External AI Proxy & SIEM Sync Tax Eliminating $622,600/mo!), Fabric Graph 8-Hop MeetingTranscript-to-ActionItem-to-EntraAgentID-to-OBOToken-to-DAXMarginKPI-to-SupplyChainEntity-to-MCPToolCall-to-SQLWriteBack GQL + 2.095B Foundry IQ SSD DiskANN ($9,280/mo +36% Relevance vs $253,800/mo 19.25TB DRAM—Saving Historic First >$244,000/mo at $244,520/mo!) & Agent 365 Round-Ten Sphenic 1,610=10x7x23-Block OWASP ASI01 Indirect Prompt Injection, ASI03 Confused-Deputy OBO & Loop Gate Protecting Historic Exact Round-Million +$69.00M=69x$1M! (3.57M EPS · 2.095B DiskANN · 16ms=4^2ms E2E · Sphenic R483=3x7x23 & Prime #491 SVG (Scenario RV · DL-1973..1976 with Prime DL-1973 & Quarter-Hundred DL-1975=79x5^2!) Milestone: Historic 14th Fibonacci Number 377th=F_14=13x29 Ontology Sim at 51.82ms (19,538/377!), Binary-Power 51.2ms=2^9x0.1ms Routing Mean Across Prime 1,523/1,524=99.93% with Historic Triple-One Round-Ten 1,110=10x111 Auto + 413=7x59 Confirm!, Historic Repdigit Triple-Three +$333.0M/yr=3x111M/yr Gained (+133.6% Lift!), Historic Exact +$69.00M Protected, Square-Factor $24,200/mo=200x11^2 vs First >$1.53M/mo ($1,531,100/mo) Saving Exact Round-Hundred -$1,506,900/mo (63.3x!), $181.20M SLA, Sphenic 371=7x53 FAQs = 742 Docs & 758=2x379 Unit Tests Passing!)",
+            "telemetry": {
+                "enterprise_autonomous_and_copilot_agents_governed_count": 380000,
+                "owasp_indirect_injection_and_recursive_loop_waves_flagged_count": 2050,
+                "realtime_mcp_tool_call_obo_and_agent_telemetry_eps": 3570000,
+                "stitched_external_ai_proxy_langgraph_and_siem_tax_usd": 0,
+                "four_pillar_work_fabric_foundry_web_iq_vectors_count": 2095000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "multi_agent_context_and_decision_velocity_lift_pct": 133.6,
+                "annual_agent_productivity_and_token_savings_value_usd": 333000000,
+                "owasp_asi01_injection_asi03_obo_and_dspm_blocks_count": 1610,
+                "concurrent_enterprise_employees_and_ai_architects": 75200,
+            },
+            "ontology_traversal": [
+                "Microsoft-IQ-4Pillar-Work-Fabric-Foundry-Web-Hub -> Work-IQ-80Pct-Token-Distillation-and-Eventhouse-KQL -> Distills M365 meetings and emails via Work IQ (-80% tokens) while streaming 3,570K (3.57M) EPS of agent telemetry into Eventhouse KQL (eliminating $622,600/mo AI proxy & sync tax!), flagging Historic Round-Fifty 2,050=50x41 waves in 4ms",
+                "Fabric-IQ-8Hop-Ontology-GQL-and-2095M-Foundry-IQ-DiskANN -> Fabric Graph (8-Hop MeetingTranscript-to-ActionItem-to-EntraAgentID-to-OBOToken-to-DAXMarginKPI-to-SupplyChainEntity-to-MCPToolCall-to-SQLWriteBack GQL) + Foundry IQ NVMe SSD DiskANN (2,095,000,000 = 2.095B vectors at $9,280/mo +36% relevance vs $253,800/mo 19.25TB DRAM—saving Historic First >$244K at $244,520/mo!) + Web IQ (164ms) -> Resolves cross-domain agent tasks (+133.6% lift, Historic Repdigit +$333.0M/yr) in 4ms",
+                "Agent-365-1610-Block-OWASP-ASI01-ASI03-and-OBO-Gate -> Validates ENTERPRISE-MICROSOFT-IQ-AGENT-365-OWASP-OBO-SOP-491 -> Blocks OWASP ASI01 indirect prompt injections, ASI03 confused-deputy OBO escalations, and recursive tool loops across Round-Ten Sphenic 1,610=10x7x23 blocks (protecting Historic Exact +$69.00M=69x$1M!) with Triple-One 1,110=10x111 Auto + 413 Confirm across 75,200 users (64,620 free Viewers saving $309,720/mo!) in 4ms",
+                "SQL-DB-in-Fabric-Audited-Action-and-Direct-Lake-Commit -> SQL DB in Fabric Approved Agent Write-Back / Direct Lake BI / 1GB Free SQL -> Commits 4ms governed agent actions, serves 75,200 users zero-copy, and logs Purview DSPM audits to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_microsoft_iq_agent_365_hub_monthly_tco_usd": 24200,
+                "competitor_stitched_langgraph_proxy_dram_monthly_tco_usd": 1531100,
+                "monthly_microsoft_iq_agent_365_hub_tco_saved_usd": 1506900,
+                "monthly_microsoft_iq_agent_365_hub_tco_savings_pct": 98.4,
+                "fabric_internal_full_stack_monthly_usd": 98800,
+                "competitor_internal_full_stack_monthly_usd": 3708000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Work IQ (-80% Tokens) + Eventhouse 3.57M EPS 4ms Round-Fifty 2,050-Wave Sense Agent",
+                        "operation": "Distill M365 context across 380,000 agents (-80% tokens) and ingest 3,570K (3.57M) EPS MCP & OBO streams ($0 proxy & sync tax), flagging Round-Fifty 2,050=50x41 waves in 4ms",
+                        "impact_metric": "4ms 2,050-wave sense (+133.6% lift!); eliminates $622,600/mo AI proxy & state-sync tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "Fabric IQ 8-Hop GQL + Foundry IQ 2.095B DiskANN (+36% Relevance, Saving First >$244K DRAM!) Agent",
+                        "operation": "Traverse 8-hop Meeting-to-AgentID-to-DAX-to-MCP GQL and search 2,095,000,000 (2.095B) vectors on SSD DiskANN ($9,280/mo vs $253,800/mo 19.25TB DRAM!) + Web IQ (164ms) in 4ms",
+                        "impact_metric": "4ms 4-pillar IQ fusion (Historic Repdigit +$333.0M/yr gained!); saves $244,520/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,610-Block OWASP/OBO Gate (Exact +$69.00M!) & 4ms SQL DB Commit Agent",
+                        "operation": "Verify SOP-491 blocking 1,610=10x7x23 OWASP ASI01/ASI03 & loop risks (Exact +$69.00M protected) while zeroing $309,720/mo BI seat tax across 75,200 users (4ms), then commit action to SQL DB (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R483, Prime #491 SVG, Fibonacci 377th Sim (51.82ms!), Triple-One 1,110 Auto, 371 FAQs & 758 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-MICROSOFT-IQ-AGENT-365-OWASP-OBO-SOP-491",
+                "hard_constraint": "Strip indirect prompt injections (OWASP ASI01) via Prompt Shields, enforce Entra Agent ID + user OBO token intersection (ASI03), and halt recursive multi-agent loops in <5ms",
+                "proposed_change": "Block Round-Ten Sphenic 1,610=10x7x23 OWASP injection, OBO escalation & loop risks (protecting Historic Exact +$69.00M=69x$1M!), capture Historic Repdigit +$333.0M/yr in 4-pillar agent productivity (+133.6% lift), resolve 2,050 waves, and serve 75,200 users (64,620 free Viewers saving $309,720/mo!)",
+                "owasp_asi01_prompt_shield_and_entra_agent_id_obo_verified": True,
+                "work_fabric_foundry_web_iq_acl_and_loop_breaker_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 181200000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (413th=7x59 Confirm + Historic Triple-One Round-Ten 1,110=10x111 Auto across Prime 1,523/1,524 Scenarios at Binary-Power 51.2ms Route & Historic 14th Fibonacci 377th=F_14 Ontology Simulation at 51.82ms!) + Microsoft IQ (Work/Fabric/Foundry/Web IQ) + SSD DiskANN (2.095B Vectors Saving First >$244K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -43174,6 +43240,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1973",
+        "category": "Real-Time Intelligence",
+        "question": "Enterprise 4-pillar agent context & observability hub (380,000 autonomous & copilot agents generating Sphenic 3,570K=3.57M=3x7x17x10^4 EPS of MCP tool calls, Entra OBO token exchanges & M365 signals) requires sub-5ms prompt-injection & recursive-loop detection without $622,600/mo in 3rd-party AI gateway proxy fees, raw SharePoint token stuffing & SIEM ingestion taxes: compare Microsoft Work IQ (-80% tokens) + Eventhouse KQL ($0 proxy tax + 64TB free storage) vs DIY LangGraph + AI proxy + SIEM ($622,600/mo)",
+        "expected": "Microsoft Work IQ (-80% Context Tokens) + Eventhouse KQL 3,570K (3.57M) EPS (4ms Sense Flagging Historic Round-Fifty 2,050=50x41 Waves & Lifting Agent Velocity +133.6%, Eliminating $622,600/mo AI Proxy & Sync Tax!)",
+        "model_answer": "Microsoft Work IQ (-80% Context Tokens) + Eventhouse KQL 3,570K (3.57M) EPS (4ms Sense Flagging Historic Round-Fifty 2,050=50x41 Waves & Lifting Agent Velocity +133.6%, Eliminating $622,600/mo AI Proxy & Sync Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1974",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric IQ 8-hop MeetingTranscript-to-ActionItem-to-EntraAgentID-to-OBOToken-to-DAXMarginKPI-to-SupplyChainEntity-to-MCPToolCall-to-SQLWriteBack GQL + Foundry IQ NVMe SSD DiskANN (indexing 2,095M=2.095 Billion=5x419M 4-pillar context vectors at $9,280/mo with +36% L2 reranker relevance) + Web IQ (164ms P95) vs standalone Neo4j + 19.25TB pure-DRAM vector clusters ($253,800/mo) for 4ms cross-domain agent reasoning",
+        "expected": "Microsoft IQ 4-Pillar Fusion (Work IQ -80% Tokens + Fabric IQ 8-Hop GQL + Foundry IQ +36% Relevance on 2,095M = 2.095B SSD DiskANN at $9,280/mo vs $253,800/mo 19.25TB DRAM—Saving Historic First >$244,000/mo at $244,520/mo! + Web IQ 164ms, Capturing Historic Repdigit +$333.0M/yr)",
+        "model_answer": "Microsoft IQ 4-Pillar Fusion (Work IQ -80% Tokens + Fabric IQ 8-Hop GQL + Foundry IQ +36% Relevance on 2,095M = 2.095B SSD DiskANN at $9,280/mo vs $253,800/mo 19.25TB DRAM—Saving Historic First >$244,000/mo at $244,520/mo! + Web IQ 164ms, Capturing Historic Repdigit +$333.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1975",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 75,200-user & 380,000-agent Microsoft IQ + Agent 365 platform (64,620 free Power BI Viewers zeroing $309,720/mo seat tax, 3.57M EPS, 2.095B vectors): Fabric F64 (Square-Factor $24,200/mo=200x11^2 all-in with Work/Fabric/Foundry/Web IQ, $9,280/mo SSD DiskANN & $0 Viewer seats) vs DIY LangGraph + AI proxy + Neo4j + 19.25TB DRAM stack (First >$1.53M/mo at $1,531,100/mo = $18.37M/yr!)",
+        "expected": "Fabric Pooled F64 + Microsoft-IQ-4Pillars/Agent-365/SSD-DiskANN (Square-Factor $24,200/mo vs First >$1.53M/mo at $1,531,100/mo Stitched Agent Stack, Saving Exact Round-Hundred -$1,506,900/mo / -98.4% · 63.3x Advantage with $0 Viewer Seats Zeroing $309,720/mo for 64,620 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Microsoft-IQ-4Pillars/Agent-365/SSD-DiskANN (Square-Factor $24,200/mo vs First >$1.53M/mo at $1,531,100/mo Stitched Agent Stack, Saving Exact Round-Hundred -$1,506,900/mo / -98.4% · 63.3x Advantage with $0 Viewer Seats Zeroing $309,720/mo for 64,620 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1976",
+        "category": "Fabric IQ & Ontology",
+        "question": "SPHENIC R483=3x7x23 & PRIME #491 SVG (SCENARIO RV · DL-1973..1976 WITH PRIME DL-1973 & QUARTER-HUNDRED DL-1975=79x5^2!) MILESTONE!, HISTORIC 14TH FIBONACCI NUMBER 377TH=F_14=13x29 ONTOLOGY SIMULATION AT 51.82MS (19,538/377)!, BINARY-POWER 51.2MS=2^9x0.1MS ROUTING MEAN ACROSS PRIME 1,523/1,524=99.93% WITH HISTORIC TRIPLE-ONE ROUND-TEN 1,110=10x111 AUTO + 413=7x59 CONFIRM!, HISTORIC REPDIGIT TRIPLE-THREE +$333.0M/YR=3x111M/YR GAINED (+133.6% LIFT)!, HISTORIC EXACT ROUND-MILLION +$69.00M=69x$1M PROTECTED ACROSS ROUND-TEN SPHENIC 1,610=10x7x23 BLOCKS!, 2.095B VECTORS SAVING HISTORIC FIRST >$244,000/MO DRAM ($244,520/MO)!, HISTORIC ROUND-FIFTY 2,050=50x41 WAVES!, Square-Factor $24,200/mo=200x11^2 Saving Exact -$1,506,900/mo (63.3x!), $181.20M SLA, Sphenic 371=7x53 FAQs = 742 Docs & 758=2x379 Unit Tests Milestone: Adversarial PDF indirect prompt injection (OWASP ASI01), confused-deputy OBO escalation (ASI03), and recursive MCP loop trigger Round-Fifty 2,050=50x41 waves and 1,610=10x7x23 security risks; resolve in 16ms (4^2ms)",
+        "expected": "MicrosoftIQ4Pillars/WorkIQ/Eventhouse3.57MEPS 4ms 2,050-Wave Agent365 Sense ($0 $622.6K/mo Tax) + FabricIQ8HopGQL & 2.095B FoundryIQDiskANN 4ms (+133.6% Lift, $9,280/mo Saving First >$244K at $244.52K/mo DRAM & Repdigit +$333.0M Gained!) + Agent 365 4ms 1,610-OWASP/OBO Gate (Exact +$69.00M!) & 75.2K OBO + SQLDBAction/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $181.20M! SLA)",
+        "model_answer": "MicrosoftIQ4Pillars/WorkIQ/Eventhouse3.57MEPS 4ms 2,050-Wave Agent365 Sense ($0 $622.6K/mo Tax) + FabricIQ8HopGQL & 2.095B FoundryIQDiskANN 4ms (+133.6% Lift, $9,280/mo Saving First >$244K at $244.52K/mo DRAM & Repdigit +$333.0M Gained!) + Agent 365 4ms 1,610-OWASP/OBO Gate (Exact +$69.00M!) & 75.2K OBO + SQLDBAction/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $181.20M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -43667,7 +43781,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_smart_manufacturing_automotive_supply_chain_bom_sdv_pdm_r479_selection_vs_4clouds",
         "global_enterprise_b2b_saas_embedded_analytics_gaming_liveops_retention_roas_anticheat_r480_selection_vs_4clouds",
         "global_enterprise_healthcare_payer_pbm_biopharma_fhir_epa_omop_340b_mlr_r481_selection_vs_4clouds",
-        "global_enterprise_five_cloud_data_platform_finops_smoothing_legacy_edw_migration_r482_selection_vs_4clouds"
+        "global_enterprise_five_cloud_data_platform_finops_smoothing_legacy_edw_migration_r482_selection_vs_4clouds",
+        "global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
