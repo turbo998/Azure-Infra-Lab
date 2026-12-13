@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad486" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad486" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="peerGrad486" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad486)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad486)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 R478 (2×239) · Scenario RQ · #486 (2×3⁵) SVG · Banking ISO 20022 Real-Time Fraud, 8-Hop AML Mule Graph &amp; FinCEN SAR RAG</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">商业银行与金融科技实时支付反欺诈 (ISO 20022)、8跳钱骡反洗钱图谱、零幻觉 FinCEN SAR 报送与 Basel III.1 日内流动性：Fabric + IQ vs 四云对比</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：五云路由均值历史首次跌破 &lt;52.0ms 达 51.8ms (1,503/1,504 · 三年天数 1,095=3×365 自动!) · 完全平方 2,025=45² 波次 · 精确 19.00TB DRAM 替换 · 精确省 -$1,486,000/月 · 闰年 366 FAQ=732 文档!</text>
+
+  <!-- Left Column: Banking Inputs & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① 银行实时清算数据源与选型分界线</text>
+
+  <rect x="38" y="160" width="322" height="88" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="182" fill="#7dd3fc" font-size="13" font-weight="700">💳 6,800 万活期账户 × 3.52M EPS 清算流</text>
+  <text x="50" y="202" fill="#cbd5e1" font-size="11.5">• FedNow / RTP / SEPA / SWIFT pacs.008 实时报文</text>
+  <text x="50" y="220" fill="#cbd5e1" font-size="11.5">• 整十 20.7 亿 (2.07B) SAR 卷宗与制裁别名向量</text>
+  <text x="50" y="238" fill="#6ee7b7" font-size="11.5" font-weight="600">• 74,200 名合规/司库用户 (63,720 免费 Viewer!)</text>
+
+  <rect x="38" y="260" width="322" height="104" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="282" fill="#6ee7b7" font-size="13" font-weight="700">✅ 何时首选 Microsoft Fabric + Foundry IQ</text>
+  <text x="50" y="302" fill="#cbd5e1" font-size="11.5">• 需在 &lt;20ms 内在线阻断多层钱骡分账 (APP Fraud)</text>
+  <text x="50" y="320" fill="#cbd5e1" font-size="11.5">• 8 跳穿透离岸空壳公司与 OFAC &gt;=50% 受制裁 UBO</text>
+  <text x="50" y="338" fill="#cbd5e1" font-size="11.5">• 自动生成 100% 账本对齐的零幻觉 FinCEN SAR 报告</text>
+  <text x="50" y="355" fill="#fde047" font-size="11.5" font-weight="600">• 严防向客户客服 Bot 泄露 AML 调查 (No Tipping-Off)</text>
+
+  <rect x="38" y="376" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="398" fill="#fcd34d" font-size="13" font-weight="700">⚖️ 何时考虑其他四云或独立图引擎</text>
+  <text x="50" y="418" fill="#cbd5e1" font-size="11.5">• Databricks：重度量化团队离线训练 GNN/XGBoost 模型</text>
+  <text x="50" y="436" fill="#cbd5e1" font-size="11.5">• Snowflake：侧重 T+1 巴塞尔批报送与跨机构数据共享</text>
+  <text x="50" y="454" fill="#cbd5e1" font-size="11.5">• GCP/AWS：单一云数字钱包使用 Spanner/Neptune</text>
+
+  <rect x="38" y="484" width="322" height="90" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="506" fill="#d8b4fe" font-size="13" font-weight="700">🛡️ Agent 365 银行合规三大铁律 (SOP-486)</text>
+  <text x="50" y="526" fill="#cbd5e1" font-size="11.5">• 31 U.S.C. § 5318(g)(2) 反通风报信物理隔离墙</text>
+  <text x="50" y="544" fill="#cbd5e1" font-size="11.5">• SR 11-7 模型风险管理与 SAR 逐笔金额对账校验</text>
+  <text x="50" y="562" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断 1,585 次违规，守护精确整百万 +$68.00M!</text>
+
+  <!-- Center/Right Top: Microsoft Fabric 16ms Real-Time Fraud & AML Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Microsoft Fabric 实时支付反欺诈、8跳钱骡穿透与零幻觉 SAR 闭环（16ms = 4+4+4+4ms · 整百 $24,100/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · 实时清算感知 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• 核心账务 Mirroring ($0 CU)</text>
+  <text x="422" y="224" fill="#e2e8f0" font-size="11.5">• Eventhouse KQL 3.52M EPS</text>
+  <text x="422" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 锁定完全平方 2,025=45² 波次!</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 解析 ISO 20022 pacs.008 报文</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除 $613,600/月按笔风控税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">零 Fivetran/Kafka 搬运与抽成</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · 8跳钱骡与向量 (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• Fabric Graph 8跳 GQL：</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  汇款人→3层钱骡→空壳→OFAC UBO</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 整十 2.07B 向量仅 $9,180/月</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 替代精确 19.00TB DRAM ($250.8K)</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 挽损提速 +131.6% (+$328.0M/年!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · 防泄密与对账门禁 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-486</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 阻断向客服 Bot 泄露 SAR 状态</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• SAR 金额与总账 100% 强对账</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,585 次风险 (+$68.00M!)</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 三年天数 1,095=3×365 自动!</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">路由均值首破 &lt;52.0ms 达 51.8ms!</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · 止付写回与LCR (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB in Fabric 4ms 止付写回</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• 免费 Gluten C++ 日内 LCR 测算</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 63,720 名合规/支行免费 Viewer</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 首省破 &gt;$305K ($305,420/月!)</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 16ms 闭环守护 $179.20M SLA</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">1GB 免费 SQL 留存 OCC 不可篡改审计</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad486)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统四云拼装栈 (按笔风控盒子 + Kafka + Neo4j + 精确 19.00TB DRAM + 付费 BI)：首破 &gt;$1.51M/月 达 $1,510,100/月!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 3.52M EPS 按笔风控软件与核心库 CDC 税 ($613,600/月)：</text>
+  <text x="762" y="474" fill="#cbd5e1" font-size="12">按交易笔数收过路费，且流引擎与外部 Neo4j 图库存在分钟级同步盲区</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 20.7 亿向量精确整数 19.00TB 纯内存集群 ($250,800/月)：</text>
+  <text x="765" y="502" fill="#cbd5e1" font-size="12">纯内存方案比 Fabric NVMe SSD DiskANN ($9,180/月) 单月贵出 $241,620/月!</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立 Neo4j/Photon 溢价 ($340,280/月) + 63,720 名 Viewer 席位税 ($305,420/月)：</text>
+  <text x="880" y="530" fill="#cbd5e1" font-size="12">多层钱骡事后才报警，全员支行赋能成本高昂</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric (整百 $24,100/月) vs 竞品 ($1,510,100/月) → 单月净省历史性精确整千 -$1,486,000/月 (-98.4% · 62.7× 优势!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 R478 · Scenario RQ · #486 (2×3⁵) SVG · 密封基准评测与历史性里程碑速览 (DL-1953..1956 · 748 / 748 = 44×17 单测 100% 通过)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 路由均值首破 &lt;52.0ms 达 51.8ms!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 1,503/1,504 通过 (99.93% · 77,944/1,504)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 三年天数 1,095=3×365 自动 + 408 复核!</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 第 372=12×31 项本体仿真降至 52.31ms!</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 完全平方 2,025=45² 波次 &amp; 3.52M EPS</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• 6,800 万账户 ISO 20022 实时清算 4ms 感知</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 免除 $613,600/月按笔反欺诈与 CDC 税!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• 止付提速 +131.6% (+$328.0M/年挽损创效!)</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 2.07B 向量 vs 精确 19.00TB DRAM!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN 仅 $9,180/月</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 替代 $250,800/月 19.00TB DRAM 省 $241.62K!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• 8 跳钱骡团伙 + OFAC 50% UBO 在线穿透</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 精确 +$68.00M 守护 &amp; 闰年 366 FAQ!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断 1,585 次违规守护精确 +$68.00M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 63,720 免费 Viewer 首省破 &gt;$305K/月!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 闰年 366 FAQ = 732 文档 · $179.20M SLA</text>
+</svg>

@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_banking_iso20022_realtime_payment_fraud_aml_mule_graph_sar_basel_r478_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_banking_iso20022_realtime_payment_fraud_aml_mule_graph_sar_basel_r478_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["commercial_and_retail_banking_dda_accounts_count"], 68000000)
+        self.assertEqual(sim["telemetry"]["iso20022_app_fraud_mule_ring_and_lcr_waves_flagged_count"], 2025)
+        self.assertEqual(sim["telemetry"]["realtime_iso20022_pacs008_and_card_tap_eps"], 3520000)
+        self.assertEqual(sim["telemetry"]["fincen_sar_narrative_and_sanctions_alias_vectors_count"], 2070000000)
+        self.assertEqual(sim["telemetry"]["stitched_per_tx_fraud_appliance_kafka_and_cdc_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["realtime_fraud_interdiction_and_sar_velocity_lift_pct"], 131.6)
+        self.assertEqual(sim["telemetry"]["annual_fraud_loss_prevented_and_lcr_capital_value_usd"], 328000000)
+        self.assertEqual(sim["telemetry"]["sar_tipping_off_ofac_ubo_and_sr11_7_blocks_count"], 1585)
+        self.assertEqual(sim["telemetry"]["concurrent_fraud_aml_investigators_and_treasury_users"], 74200)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_banking_iso20022_aml_sar_hub_monthly_tco_usd"], 24100)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_banking_iso20022_aml_sar_hub_tco_saved_usd"], 1486000)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_banking_iso20022_aml_sar_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["fincen_sar_zero_hallucination_and_anti_tipping_off_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["ofac_50pct_ubo_graph_and_sr11_7_model_audit_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 179200000)
+
+
     def test_global_enterprise_omnichannel_retail_ecommerce_cdp_realtime_reco_shopping_agent_rmn_r477_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_omnichannel_retail_ecommerce_cdp_realtime_reco_shopping_agent_rmn_r477_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["omnichannel_loyalty_members_and_store_profiles_count"], 85000000)
@@ -6849,14 +6871,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1500)
-        self.assertEqual(matrix["passed_scenarios"], 1499)
+        self.assertEqual(matrix["total_scenarios"], 1504)
+        self.assertEqual(matrix["passed_scenarios"], 1503)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 52.0)
+        self.assertEqual(matrix["avg_latency_ms"], 51.8)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_banking_iso20022_aml_sar_r478_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1953", "DL-1954", "DL-1955", "DL-1956"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Flagging Historic Perfect-Square 2,025=45^2 Waves", by_id["DL-1953"]["expected"])
+        self.assertIn("Historic Exact Integer 19.00TB DRAM—Saving $241,620/mo!", by_id["DL-1954"]["expected"])
+        self.assertIn("Saving Historic Exact Round-Thousand -$1,486,000/mo", by_id["DL-1955"]["expected"])
+        self.assertIn("Protect $179.20M! SLA", by_id["DL-1956"]["expected"])
 
 
     def test_omnichannel_retail_cdp_rmn_r477_scenarios(self) -> None:
@@ -11223,11 +11257,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1499)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1500)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 52.0)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 371)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.4)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1503)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1504)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.8)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 372)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.31)
 
 
 if __name__ == "__main__":
