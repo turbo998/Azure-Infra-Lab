@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_financial_investment_research_wealth_ifrs17_siu_fraud_graph_mnpi_r488_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_financial_investment_research_wealth_ifrs17_siu_fraud_graph_mnpi_r488_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["covered_global_issuers_and_insurance_portfolios_count"], 85000)
+        self.assertEqual(sim["telemetry"]["credit_contagion_ifrs17_and_siu_claim_waves_flagged_count"], 2075)
+        self.assertEqual(sim["telemetry"]["realtime_level2_tick_edgar_and_fnol_claim_eps"], 3620000)
+        self.assertEqual(sim["telemetry"]["sec_10k_earnings_transcript_and_medical_claim_vectors_count"], 2120000000)
+        self.assertEqual(sim["telemetry"]["stitched_market_feed_etl_and_actuarial_compute_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["alpha_research_ifrs17_and_siu_audit_velocity_lift_pct"], 135.6)
+        self.assertEqual(sim["telemetry"]["annual_alpha_capture_and_siu_fraud_prevention_usd"], 338000000)
+        self.assertEqual(sim["telemetry"]["mnpi_chinese_wall_restricted_list_and_regbi_blocks_count"], 1635)
+        self.assertEqual(sim["telemetry"]["concurrent_pm_analysts_actuaries_and_wealth_advisors"], 76200)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_financial_research_ifrs17_siu_hub_monthly_tco_usd"], 24300)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_financial_research_ifrs17_siu_hub_tco_saved_usd"], 1527800)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_financial_research_ifrs17_siu_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["audited_tmdl_nl2dax_and_8hop_contagion_siu_gql_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["kernel_mnpi_chinese_wall_and_sec_regbi_gina_gate_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 183200000)
+
+
     def test_global_enterprise_medallion_lakehouse_mlv_gluten_xtable_delta_iceberg_5engine_obo_rls_cls_r487_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_medallion_lakehouse_mlv_gluten_xtable_delta_iceberg_5engine_obo_rls_cls_r487_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["governed_bronze_silver_gold_tables_and_catalogs_count"], 42000)
@@ -7069,14 +7091,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1540)
-        self.assertEqual(matrix["passed_scenarios"], 1539)
+        self.assertEqual(matrix["total_scenarios"], 1544)
+        self.assertEqual(matrix["passed_scenarios"], 1543)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.94, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 50.7)
+        self.assertEqual(matrix["avg_latency_ms"], 50.6)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_financial_investment_research_ifrs17_siu_r488_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1993", "DL-1994", "DL-1995", "DL-1996"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating First >$630,000/mo at $631,600/mo Feed ETL & Actuarial Tax!", by_id["DL-1993"]["expected"])
+        self.assertIn("Historic Exact Half-TB 19.50TB DRAM—Saving Historic First >$247,000/mo DRAM at $247,420/mo!", by_id["DL-1994"]["expected"])
+        self.assertIn("Historic Exact Round-Hundred $24,300/mo=100x3^5 vs First >$1,550,000/mo at $1,552,100/mo", by_id["DL-1995"]["expected"])
+        self.assertIn("Protect $183.20M! SLA", by_id["DL-1996"]["expected"])
 
 
     def test_medallion_lakehouse_xtable_5engine_obo_r487_scenarios(self) -> None:
@@ -11563,11 +11597,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1539)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1540)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.7)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 381)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.45)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1543)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1544)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.6)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 382)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.36)
 
 
 if __name__ == "__main__":

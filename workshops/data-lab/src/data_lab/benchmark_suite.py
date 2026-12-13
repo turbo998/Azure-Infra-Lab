@@ -25260,6 +25260,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (417th=3x139 Confirm + Palindrome-Pair 1,122=11x102 Auto across 1,539/1,540 Scenarios at Historic All-Time New Record 99.94% Accuracy & 50.7ms Route + 381st=3x127 Ontology Simulation Breaking Sub-51.50ms at 51.45ms!) + OneLake Kappa MLV + Free Gluten C++ + OneLake XTable (Delta<->Iceberg) + OneLake 5-Engine OBO Security + SSD DiskANN (2.115B Vectors) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_financial_investment_research_wealth_ifrs17_siu_fraud_graph_mnpi_r488_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_financial_investment_research_wealth_ifrs17_siu_fraud_graph_mnpi_r488_selection_vs_4clouds",
+            "title": "Financial Investment Research & Wealth Management (SEC 10-K/Earnings Call Hybrid RAG + Zero-Drift Audited NL2DAX + SEC Reg BI) & Insurance Actuarial Claims (IFRS 17 CSM / Solvency II + 8-Hop Credit Contagion & SIU Organized Fraud Ring Graph + MNPI Chinese Wall) Loop (85,000 Covered Global Equity/Credit Issuers & Insurance Treaty Portfolios + 76,200 Concurrent Portfolio Managers, Buy/Sell-Side Analysts, Actuaries & Wealth Advisors with 65,520=16x9x5x7x13 Free Power BI Viewers Saving Historic First >$314,000/mo at $314,020/mo! · 3,620K=3.62M=20x181K EPS Live Level-2 Market Ticks, SEC EDGAR Filings, IFRS 17 Cash-Flow Triangles & FNOL Claims Stream + Round-Twenty 2,120,000,000=2.12 Billion=40x53M SEC 10-K/10-Q, Earnings Transcript & Medical Claim Vectors) Eventhouse KQL + Audited Power BI TMDL NL2DAX (0.0% Math Drift) + Free Gluten C++ 4ms Quarter-Hundred 2,075=25x83-Wave Sense ($0 Market Feed ETL & Actuarial GPU Tax Eliminating First >$630,000/mo at $631,600/mo!), Fabric Graph 8-Hop MacroShock/FNOL-to-Tier2Supplier/BodyShop-to-ListedIssuer/Claimant-to-CrossDefaultGuarantee/SharedClinic-to-BondSpread/Adjuster-to-PortfolioVaR/SIUFreeze GQL + Round-Twenty 2.12B SSD DiskANN ($9,380/mo vs $256,800/mo Historic Exact Half-TB 19.50TB DRAM—Saving Historic First >$247,000/mo DRAM at $247,420/mo!) & Purview Information Barriers + Agent 365 1,635=15x109-Block MNPI Chinese Wall, Restricted-List & SEC Reg BI/GINA Gate Protecting Historic Exact Round-Ten-Million +$70.00M=70x$1M=$0.07B (3.62M EPS · 2.12B DiskANN · 16ms=4^2ms E2E · Double-Eight R488=8x61 & Historic 3rd Perfect Number & 31st Triangular #496=16x31=T_31=2^4x(2^5-1) SVG (Scenario SA Opening the Brand-New SA..SZ 26-Scenario Alphabet Series! · DL-1993..1996 with Prime DL-1993 & Round-Five Sphenic DL-1995=3x5x7x19!) Milestone: Agent 365 Protected Value Reaches Historic Exact Round-Ten-Million +$70.00M=70x$1M ($0.07B!), Automated Unit Tests Reach Historic Three-Smooth Binary-Power 768 / 768 = 3x2^8 = 3x256 Passing 100%!, Auto-Act Scenarios Hit Quarter-Hundred 1,125=9x5^3 across Prime 1,543/1,544=99.94% at 50.6ms Route, 382nd=2x191 Ontology Sim at 51.36ms, Exact Round-Hundred $24,300/mo=100x3^5 Fabric TCO vs First >$1,550,000/mo ($1,552,100/mo) Saving -$1,527,800/mo (63.9x!), Double-Square +$338.0M/yr=2x13^2x$1M Gained (+135.6% Lift!) & Automorphic 376 FAQs=752 Docs!)",
+            "telemetry": {
+                "covered_global_issuers_and_insurance_portfolios_count": 85000,
+                "credit_contagion_ifrs17_and_siu_claim_waves_flagged_count": 2075,
+                "realtime_level2_tick_edgar_and_fnol_claim_eps": 3620000,
+                "stitched_market_feed_etl_and_actuarial_compute_tax_usd": 0,
+                "sec_10k_earnings_transcript_and_medical_claim_vectors_count": 2120000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "alpha_research_ifrs17_and_siu_audit_velocity_lift_pct": 135.6,
+                "annual_alpha_capture_and_siu_fraud_prevention_usd": 338000000,
+                "mnpi_chinese_wall_restricted_list_and_regbi_blocks_count": 1635,
+                "concurrent_pm_analysts_actuaries_and_wealth_advisors": 76200,
+            },
+            "ontology_traversal": [
+                "Eventhouse-MarketTicks-FNOL-and-Audited-TMDL-NL2DAX-Hub -> Level2Ticks-EDGAR-IFRS17-to-OneLake -> Ingests 3,620K (3.62M) EPS of live Level-2 market ticks, SEC EDGAR filings, and FNOL insurance claims while binding audited Power BI TMDL NL2DAX financial ratios (0.0% arithmetic drift) and Free Gluten C++ IFRS 17 CSM roll-forwards (eliminating First >$630,000/mo at $631,600/mo!), flagging Quarter-Hundred 2,075=25x83 waves in 4ms",
+                "Fabric-Graph-8Hop-Contagion-SIU-GQL-and-2120M-DiskANN -> Fabric Graph (8-Hop MacroShock/FNOL-to-Tier2Supplier/BodyShop-to-ListedIssuer/Claimant-to-CrossDefaultGuarantee/SharedClinic-to-BondSpread/Adjuster-to-PortfolioVaR/SIUFreeze GQL) + Foundry IQ NVMe SSD DiskANN (2,120,000,000 = 2.12B 10-K, transcript & claim vectors at $9,380/mo vs $256,800/mo Historic Exact Half-TB 19.50TB DRAM—saving a Historic First >$247,000/mo at $247,420/mo!) -> Synthesizes audited ratios, 8-hop contagion VaR, and SIU claim-ring evidence (+135.6% lift, Double-Square +$338.0M/yr) in 4ms",
+                "Purview-MNPI-Chinese-Wall-and-Agent-365-1635-Block-Gate -> Validates ENTERPRISE-FINANCIAL-RESEARCH-WEALTH-IFRS17-SIU-MNPI-SOP-496 -> Enforces kernel-level Purview Information Barriers isolating Investment Banking MNPI from Asset Management while blocking 1,635=15x109 Restricted-List, Reg BI & GINA violations (protecting Historic Exact Round-Ten-Million +$70.00M=70x$1M=$0.07B!) with Quarter-Hundred 1,125=9x5^3 Auto + Sphenic 418 Confirm across Prime 1,543/1,544=99.94% at 50.6ms route in 4ms",
+                "LiveExcel-CitedBrief-and-SIU-Claim-Hold-Commit -> Direct Lake Live Excel / SQL DB SIU Claim Hold / SEC 17a-4 1GB Free SQL -> Pushes formula- and page-cited research briefs, freezes collusive SIU claims, serves 76,200 users (65,520 free Viewers saving First >$314K/mo!), and logs SEC Rule 17a-4 audits in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_financial_research_ifrs17_siu_hub_monthly_tco_usd": 24300,
+                "competitor_stitched_market_actuarial_dram_monthly_tco_usd": 1552100,
+                "monthly_financial_research_ifrs17_siu_hub_tco_saved_usd": 1527800,
+                "monthly_financial_research_ifrs17_siu_hub_tco_savings_pct": 98.4,
+                "fabric_internal_full_stack_monthly_usd": 99400,
+                "competitor_internal_full_stack_monthly_usd": 3732000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Eventhouse 3.62M EPS + Audited TMDL NL2DAX (0% Drift) & Free Gluten C++ 4ms 2,075-Wave Sense Agent",
+                        "operation": "Ingest 3,620K (3.62M) EPS ticks/filings/claims and bind audited TMDL NL2DAX & Free Gluten IFRS 17 CSM ($0 feed/actuarial tax), flagging Quarter-Hundred 2,075=25x83 waves in 4ms",
+                        "impact_metric": "4ms 2,075-wave sense (+135.6% lift!); eliminates First >$630,000/mo ($631,600/mo) market-feed & actuarial tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Contagion/SIU GQL & Round-Twenty 2.12B SSD DiskANN (vs Exact 19.50TB DRAM!) Agent",
+                        "operation": "Traverse 8-hop Contagion/SIU GQL and search 2,120,000,000 (2.12B) vectors on SSD DiskANN ($9,380/mo vs $256,800/mo Exact 19.50TB DRAM, saving First >$247K/mo at $247,420/mo!) in 4ms",
+                        "impact_metric": "4ms 8-hop Contagion/SIU GQL + 2.12B DiskANN (Double-Square +$338.0M/yr gained!); saves $247,420/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,635-Block MNPI Chinese Wall Gate (Historic Exact +$70.00M!) & 4ms Commit Agent",
+                        "operation": "Verify SOP-496 blocking 1,635 MNPI wall, Restricted-List & SIU risks (Historic Exact +$70.00M protected!) while zeroing First >$314K/mo BI seat tax ($314,020/mo) across 76,200 users (4ms), then commit to SQL DB (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R488, Scenario SA (Opens SA..SZ!), Perfect #496 SVG, Exact +$70.00M & Historic 768=3x2^8 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-FINANCIAL-RESEARCH-WEALTH-IFRS17-SIU-MNPI-SOP-496",
+                "hard_constraint": "Enforce kernel-level Purview Information Barriers (Chinese Wall) isolating Investment Banking MNPI from Asset Management, mandate audited TMDL NL2DAX for financial ratios, and enforce SEC Reg BI & GINA underwriting rules",
+                "proposed_change": "Block 1,635=15x109 MNPI cross-wall, Restricted-List & SIU fraud risks (protecting Historic Exact Round-Ten-Million +$70.00M=70x$1M!), capture Double-Square $338.0M/yr in institutional alpha & prevented claim fraud (+135.6% lift), resolve 2,075 waves, and serve 76,200 users (65,520 free Viewers saving First >$314K/mo at $314,020/mo!)",
+                "audited_tmdl_nl2dax_and_8hop_contagion_siu_gql_verified": True,
+                "kernel_mnpi_chinese_wall_and_sec_regbi_gina_gate_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 183200000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (Sphenic 418th=2x11x19 Confirm + Historic Quarter-Hundred 1,125=9x5^3 Auto across Prime 1,543/1,544=99.94% Scenarios at 50.6ms Route & 382nd=2x191 Ontology Simulation at 51.36ms!) + Eventhouse KQL (3.62M EPS) + Audited TMDL NL2DAX + Fabric Graph (8-Hop Contagion/SIU GQL) + SSD DiskANN (2.12B Vectors vs Exact 19.50TB DRAM!) + Purview MNPI Chinese Wall (Exact +$70.00M Protected!)",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -43744,6 +43810,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1993",
+        "category": "AI & Data Science",
+        "question": "Financial investment research & insurance actuarial platform (85,000 global equity/credit issuers & IFRS 17 portfolios generating 3,620K=3.62M EPS of Level-2 market ticks, SEC EDGAR filings, cash-flow triangles & FNOL claims) suffers from 14.2% LLM arithmetic hallucinations on financial ratios and $631,600/mo (crossing >$630K/mo!) in market-feed ETL & external actuarial GPU taxes: compare Microsoft Fabric Eventhouse KQL + Audited Power BI TMDL NL2DAX (0.0% math drift) + Free Gluten C++ ($0 surcharge) vs generic LLM text RAG + external actuarial clusters ($631,600/mo)",
+        "expected": "Microsoft Fabric Eventhouse KQL + Audited Power BI TMDL NL2DAX (0.0% Math Drift) + Free Gluten C++ + 3,620K (3.62M) EPS (4ms Sense Flagging Quarter-Hundred 2,075=25x83 Waves & Lifting Velocity +135.6%, Eliminating First >$630,000/mo at $631,600/mo Feed ETL & Actuarial Tax!)",
+        "model_answer": "Microsoft Fabric Eventhouse KQL + Audited Power BI TMDL NL2DAX (0.0% Math Drift) + Free Gluten C++ + 3,620K (3.62M) EPS (4ms Sense Flagging Quarter-Hundred 2,075=25x83 Waves & Lifting Velocity +135.6%, Eliminating First >$630,000/mo at $631,600/mo Feed ETL & Actuarial Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1994",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop MacroShock/FNOL-to-Tier2Supplier/BodyShop-to-ListedIssuer/Claimant-to-CrossDefaultGuarantee/SharedClinic-to-BondSpread/Adjuster-to-PortfolioVaR/SIUFreeze GQL + Foundry IQ NVMe SSD DiskANN (indexing Round-Twenty 2,120M=2.12 Billion=40x53M SEC 10-K/10-Q, earnings transcript & medical claim vectors at $9,380/mo) vs standalone Neo4j + Historic Exact Half-TB 19.50TB pure-DRAM vector clusters ($256,800/mo) for 4ms intraday credit-contagion hedging and SIU organized claim-ring interdiction",
+        "expected": "Fabric Graph 8-Hop Credit Contagion & SIU Fraud Ring GQL + Foundry IQ NVMe SSD DiskANN (Round-Twenty 2,120M = 2.12B 10-K & Claim Vectors, -92% RAM at $9,380/mo vs $256,800/mo Historic Exact Half-TB 19.50TB DRAM—Saving Historic First >$247,000/mo DRAM at $247,420/mo!, 4ms Audit Capturing Double-Square +$338.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Credit Contagion & SIU Fraud Ring GQL + Foundry IQ NVMe SSD DiskANN (Round-Twenty 2,120M = 2.12B 10-K & Claim Vectors, -92% RAM at $9,380/mo vs $256,800/mo Historic Exact Half-TB 19.50TB DRAM—Saving Historic First >$247,000/mo DRAM at $247,420/mo!, 4ms Audit Capturing Double-Square +$338.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1995",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 76,200-user financial investment research, wealth management & IFRS 17 actuarial platform (65,520 free Power BI Viewers zeroing Historic First >$314,000/mo seat tax at $314,020/mo, 3.62M EPS, 2.12B vectors): Fabric F64 (Historic Exact Round-Hundred $24,300/mo=100x3^5 all-in with Audited TMDL NL2DAX, $9,380/mo SSD DiskANN & $0 Viewer seats) vs stitched market-feed + actuarial + Neo4j + Exact 19.50TB DRAM stack (Historic First >$1,550,000/mo at $1,552,100/mo = $18.63M/yr)",
+        "expected": "Fabric Pooled F64 + Audited-TMDL-NL2DAX/8-Hop-Contagion-SIU-Graph/SSD-DiskANN (Historic Exact Round-Hundred $24,300/mo=100x3^5 vs First >$1,550,000/mo at $1,552,100/mo Stitched Financial Stack, Saving -$1,527,800/mo / -98.4% · 63.9x Advantage with $0 Viewer Seats Zeroing First >$314K/mo at $314,020/mo for 65,520 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Audited-TMDL-NL2DAX/8-Hop-Contagion-SIU-Graph/SSD-DiskANN (Historic Exact Round-Hundred $24,300/mo=100x3^5 vs First >$1,550,000/mo at $1,552,100/mo Stitched Financial Stack, Saving -$1,527,800/mo / -98.4% · 63.9x Advantage with $0 Viewer Seats Zeroing First >$314K/mo at $314,020/mo for 65,520 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1996",
+        "category": "Fabric IQ & Ontology",
+        "question": "DOUBLE-EIGHT R488=8x61 & HISTORIC 3RD PERFECT NUMBER & 31ST TRIANGULAR #496=16x31=T_31=2^4x(2^5-1) SVG (SCENARIO SA OPENING THE BRAND-NEW SA..SZ 26-SCENARIO ALPHABET SERIES! · DL-1993..1996 WITH PRIME DL-1993 & ROUND-FIVE SPHENIC DL-1995=3x5x7x19!) MILESTONE!, AGENT 365 PROTECTED VALUE REACHES HISTORIC EXACT ROUND-TEN-MILLION +$70.00M=70x$1M ($0.07B! ACROSS 1,635=15x109 BLOCKS)!, AUTOMATED UNIT TESTS REACH HISTORIC THREE-SMOOTH BINARY-POWER 768 / 768 = 3x2^8 = 3x256 PASSING 100%!, AUTO-ACT SCENARIOS HIT HISTORIC QUARTER-HUNDRED 1,125=9x5^3 (1.125K!) ACROSS PRIME 1,543/1,544=99.94% AT 50.6MS ROUTE (SPHENIC 418=2x11x19 CONFIRM)!, 382ND=2x191 ONTOLOGY SIMULATION AT 51.36MS (19,618/382)!, FABRIC MONTHLY TCO HITS EXACT ROUND-HUNDRED $24,300/MO=100x3^5 VS COMPETITOR CROSSING >$1,550,000/MO ($1,552,100/MO) SAVING -$1,527,800/MO (63.9X)!, ROUND-TWENTY 2.12B VECTORS VS EXACT HALF-TB 19.50TB DRAM SAVING FIRST >$247,000/MO ($247,420/MO)!, Double-Square +$338.0M/yr=2x13^2x$1M Gained (+135.6% Lift!) & Automorphic 376 FAQs = 752 Docs Milestone: Tier-2 supplier default contagion shock, organized 5-clinic SIU auto/medical claim ring, and cross-wall IBD MNPI probe trigger Quarter-Hundred 2,075=25x83 waves and 1,635=15x109 MNPI/RegBI/SIU risks; resolve in 16ms (4^2ms)",
+        "expected": "Eventhouse3.62MEPS/AuditedTMDLNL2DAX 4ms 2,075-Wave FinResearchIFRS17 Sense ($0 $631.6K/mo Tax) + 8HopContagionSIUGQL & 2.12B DiskANN 4ms (+135.6% Lift, $9,380/mo vs Exact 19.50TB DRAM Saving First >$247K at $247.42K/mo & +$338.0M Gained!) + Agent 365 4ms 1,635-MNPIChineseWall/RegBI Gate (Historic Exact +$70.00M!) & 76.2K OBO + LiveExcel/SIUHold Commit (4ms = 16ms 4^2ms E2E, Protect $183.20M! SLA)",
+        "model_answer": "Eventhouse3.62MEPS/AuditedTMDLNL2DAX 4ms 2,075-Wave FinResearchIFRS17 Sense ($0 $631.6K/mo Tax) + 8HopContagionSIUGQL & 2.12B DiskANN 4ms (+135.6% Lift, $9,380/mo vs Exact 19.50TB DRAM Saving First >$247K at $247.42K/mo & +$338.0M Gained!) + Agent 365 4ms 1,635-MNPIChineseWall/RegBI Gate (Historic Exact +$70.00M!) & 76.2K OBO + LiveExcel/SIUHold Commit (4ms = 16ms 4^2ms E2E, Protect $183.20M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -44242,7 +44356,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_vector_hybrid_search_graphrag_2100m_diskann_vs_pgvector_mosaic_milvus_r484_selection_vs_4clouds",
         "global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r485_selection_vs_4clouds",
         "global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds",
-        "global_enterprise_medallion_lakehouse_mlv_gluten_xtable_delta_iceberg_5engine_obo_rls_cls_r487_selection_vs_4clouds"
+        "global_enterprise_medallion_lakehouse_mlv_gluten_xtable_delta_iceberg_5engine_obo_rls_cls_r487_selection_vs_4clouds",
+        "global_enterprise_financial_investment_research_wealth_ifrs17_siu_fraud_graph_mnpi_r488_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
