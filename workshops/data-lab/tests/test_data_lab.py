@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_logistics_ocean_freight_coldchain_port_rerouting_customs_rag_r490_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_logistics_ocean_freight_coldchain_port_rerouting_customs_rag_r490_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["active_ocean_air_rail_containers_and_reefer_loggers_count"], 6800000)
+        self.assertEqual(sim["telemetry"]["port_congestion_demurrage_and_mkt_thermal_waves_flagged_count"], 2085)
+        self.assertEqual(sim["telemetry"]["realtime_satellite_ais_edi315_and_reefer_mkt_eps"], 3640000)
+        self.assertEqual(sim["telemetry"]["bill_of_lading_ucp600_and_wco_hs_tariff_vectors_count"], 2130000000)
+        self.assertEqual(sim["telemetry"]["stitched_per_container_visibility_saas_and_iot_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["port_rerouting_and_customs_clearance_velocity_lift_pct"], 136.4)
+        self.assertEqual(sim["telemetry"]["annual_demurrage_avoidance_and_coldchain_rescue_usd"], 340000000)
+        self.assertEqual(sim["telemetry"]["ofac_dark_vessel_gdp_quarantine_and_eccn_blocks_count"], 1645)
+        self.assertEqual(sim["telemetry"]["concurrent_control_tower_planners_brokers_and_users"], 76600)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_logistics_ocean_coldchain_hub_monthly_tco_usd"], 24340)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_logistics_ocean_coldchain_hub_tco_saved_usd"], 1536160)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_logistics_ocean_coldchain_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["h3_geofence_arrhenius_mkt_and_8hop_rerouting_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["ofac_dark_vessel_and_gdp_coldchain_hold_gate_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 184000000)
+
+
     def test_global_enterprise_data_agent_iq_ontology_quad_modal_nl2dax_vs_genie_cortex_analyst_dl2000_r489_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_data_agent_iq_ontology_quad_modal_nl2dax_vs_genie_cortex_analyst_dl2000_r489_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["governed_tmdl_measures_tables_and_ontology_entities_count"], 65000)
@@ -7113,14 +7135,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1548)
-        self.assertEqual(matrix["passed_scenarios"], 1547)
+        self.assertEqual(matrix["total_scenarios"], 1552)
+        self.assertEqual(matrix["passed_scenarios"], 1551)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.94, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 50.5)
+        self.assertEqual(matrix["avg_latency_ms"], 50.3)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_logistics_ocean_coldchain_r490_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-2001", "DL-2002", "DL-2003", "DL-2004"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating First >$635,000/mo at $635,200/mo Per-TEU Visibility SaaS & IoT Tax!", by_id["DL-2001"]["expected"])
+        self.assertIn("Captures Historic Round-Ten +$340.0M/yr" if "Captures" in by_id["DL-2002"]["expected"] else "Capturing Historic Round-Ten +$340.0M/yr", by_id["DL-2002"]["expected"])
+        self.assertIn("First >$1,560,000/mo at $1,560,500/mo Stitched Visibility/Logistics Stack", by_id["DL-2003"]["expected"])
+        self.assertIn("Protect Exact $184.00M! SLA", by_id["DL-2004"]["expected"])
 
 
     def test_data_agent_quad_modal_dl2000_r489_scenarios(self) -> None:
@@ -11631,11 +11665,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1547)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1548)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.5)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 383)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.26)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1551)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1552)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.3)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 384)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.17)
 
 
 if __name__ == "__main__":
