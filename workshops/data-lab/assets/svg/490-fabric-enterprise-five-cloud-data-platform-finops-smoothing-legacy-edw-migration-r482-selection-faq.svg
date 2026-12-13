@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad490" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad490" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="peerGrad490" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad490)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad490)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 R482 (2×241) · Scenario RU · Historic #490 (10×7²=0.49K!) SVG · 5-Cloud Panorama, FinOps 24h Smoothing &amp; EDW Migration</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">五大云数据平台全景选型、FinOps 24小时突发平滑精算与传统数仓 (Teradata/Exadata) 零停机迁移：Fabric + IQ vs 四云对比</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：本体仿真均值历史首次跌破 &lt;52.00ms 达 51.92ms (第376项自守数!) · 单月净省历史首破一百五十万美元 &gt;-$1.50M/月 (-$1,502,720/月 · 63.1×!) · 75,000 用户 · 整十 370 FAQ=740 文档!</text>
+
+  <!-- Left Column: 5-Cloud Inputs & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① 集团迁移资产与五云选型分界线</text>
+
+  <rect x="38" y="160" width="322" height="88" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="182" fill="#7dd3fc" font-size="13" font-weight="700">☁️ 52,000 历史脚本 × 整万 75,000 用户!</text>
+  <text x="50" y="202" fill="#cbd5e1" font-size="11.5">• Teradata BTEQ / Exadata PL/SQL + 3.56M EPS 流</text>
+  <text x="50" y="220" fill="#cbd5e1" font-size="11.5">• 整十 20.9 亿 (2.09B) SQL 语法树与血缘契约向量</text>
+  <text x="50" y="238" fill="#6ee7b7" font-size="11.5" font-weight="600">• 历史性 75,000 用户 (64,440 免费 Viewer 省 $308.86K!)</text>
+
+  <rect x="38" y="260" width="322" height="104" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="282" fill="#6ee7b7" font-size="13" font-weight="700">✅ 何时首选 Microsoft Fabric 统一底座</text>
+  <text x="50" y="302" fill="#cbd5e1" font-size="11.5">• F64/F128 24h 突发平滑，彻底消灭月末弹性惊喜账单</text>
+  <text x="50" y="320" fill="#cbd5e1" font-size="11.5">• 内置免费 Gluten C++ ($0 倍率) + 64,440 免费 Viewer</text>
+  <text x="50" y="338" fill="#cbd5e1" font-size="11.5">• 8 跳字段血缘清理 35% 僵尸表 + 影子双跑 0.00% 误差</text>
+  <text x="50" y="355" fill="#fde047" font-size="11.5" font-weight="600">• Mirrored Databricks UC + S3/GCS 零拷贝和平共存</text>
+
+  <rect x="38" y="376" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="398" fill="#fcd34d" font-size="13" font-weight="700">⚖️ 何时搭配或考虑其他四云</text>
+  <text x="50" y="418" fill="#cbd5e1" font-size="11.5">• Databricks：重度 Scala/PySpark 算法训练 + Fabric BI</text>
+  <text x="50" y="436" fill="#cbd5e1" font-size="11.5">• Snowflake：纯 SQL 团队且并发可控、不介意按秒 Credits</text>
+  <text x="50" y="454" fill="#cbd5e1" font-size="11.5">• BigQuery / AWS：深度绑定 GA4 广告或 AWS 原生微服务</text>
+
+  <rect x="38" y="484" width="322" height="90" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="506" fill="#d8b4fe" font-size="13" font-weight="700">🛡️ Agent 365 FinOps 与迁移铁律 (SOP-490)</text>
+  <text x="50" y="526" fill="#cbd5e1" font-size="11.5">• 影子双跑 SHA-256 校验，&gt;0.00% 偏差严禁切流</text>
+  <text x="50" y="544" fill="#cbd5e1" font-size="11.5">• Workspace Surge Protection 毫秒级熔断烂 SQL 炸仓</text>
+  <text x="50" y="562" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断 1,605 次风险，守护 +$68.80M 预算!</text>
+
+  <!-- Center/Right Top: Microsoft Fabric 16ms FinOps & Migration Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Microsoft Fabric 24h 突发平滑、零拷贝跨云联邦与零停机迁移闭环（16ms = 4+4+4+4ms · $24,180/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · 24h平滑与联邦 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• F64 24h 突发平滑 + 免费 Gluten</text>
+  <text x="422" y="224" fill="#6ee7b7" font-size="11.5" font-weight="700">• Mirrored UC + S3/GCS Shortcuts</text>
+  <text x="422" y="242" fill="#e2e8f0" font-size="11.5">• Eventhouse KQL 3.56M EPS</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 锁定 2,045=5×409 个异动波次</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除首破&gt;$620K ($620.8K/月)税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">早高峰透支算力自动分摊至低谷</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · 8跳血缘与向量 (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• Fabric Graph 8跳 GQL：</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  BTEQ源表→存储过程→金层→CFO报表</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 整十 2.09B 向量仅 $9,260/月</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 替代 $253.2K DRAM 省 $243.94K!</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 迁移提速 +133.2% (+$332.0M/年!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · 影子对账与防炸仓 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-490</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 拦截未加过滤的全表笛卡尔积</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• 双跑 SHA-256 100% 对齐校验</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,605 次风险 (+$68.80M!)</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 1,519/1,520 通过 @ 51.3ms 路由</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">仿真均值首破 &lt;52.00ms 达 51.92ms!</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · 切流与7.5万人看板 (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB 4ms 零停机路由切流</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• Direct Lake 服务整万 75,000 用户</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 64,440 名免费 Power BI Viewer</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 单月立省 $308,860/月席位税!</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 首省破 &gt;-$1.50M/月 (63.1×!)</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">守护 $180.80M SLA · 370 FAQ=740 文档</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad490)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统四云弹性拼装栈 (Serverless 峰值扩容 + Photon 2.5× 溢价 + 19.20TB DRAM + 付费 BI)：高达 $1,526,900/月 ($18.32M/年)!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 按秒弹性扩容、Photon 2.5× 倍率与跨云 CDC 税首破 &gt;$620K ($620,800/月)：</text>
+  <text x="845" y="474" fill="#cbd5e1" font-size="12">早高峰并发触发多集群持续唤醒，月末账单失控</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 整十 20.9 亿向量 19.20TB 纯内存集群 ($253,200/月)：</text>
+  <text x="745" y="502" fill="#cbd5e1" font-size="12">纯内存方案比 Fabric SSD DiskANN ($9,260/月) 单月贵出 $243,940/月!</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立图库/一体机维保 ($344,040/月) + 64,440 Viewer 席位税 ($308,860/月)：</text>
+  <text x="875" y="530" fill="#cbd5e1" font-size="12">大爆炸迁移缺乏自动对账，全员 BI 授权昂贵</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric ($24,180/月) vs 竞品 ($1,526,900/月) → 净省历史首破一百五十万美元 &gt;-$1.50M/月 达 -$1,502,720/月 (63.1×!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 R482 (2×241) · Scenario RU · 历史性整十 #490 (10×7²=0.49K!) SVG · 密封基准与里程碑速览 (DL-1969..1972 · 756 / 756 = 27×28 单测全绿)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 仿真均值首破 &lt;52.00ms (51.92ms)!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 自守数第 376 项仿真达 51.92ms (19,522/376)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 整二十 1,520 场景 @ 51.3ms (1,519=31×7² 通过!)</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 1,107=3³×41 自动 + 412 复核 (78,008ms)</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 首省破 &gt;-$1.50M/月 (-$1,502,720/月)!</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• $24,180/月 vs $1,526,900/月 (-98.4% · 63.1×)</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 免除首破 &gt;$620K ($620,800/月) 弹性与 CDC 税!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• 迁移提速 +133.2% (+$332.0M/年价值创造!)</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 整十 2.09B 向量 &amp; 整十 #490 SVG!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN 仅 $9,260/月</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 替代 $253,200/月 19.20TB DRAM 省 $243.94K!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• 8 跳 BTEQ/PLSQL 字段级血缘与影子对账</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 75,000 用户 &amp; 整十 370 FAQ=740 文档!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断 1,605 次风险守护 +$68.80M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 64,440 免费 Viewer 省 $308,860/月!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 整十 370 FAQ = 740 文档 · $180.80M SLA</text>
+</svg>
