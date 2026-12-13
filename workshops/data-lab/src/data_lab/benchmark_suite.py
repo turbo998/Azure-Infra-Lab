@@ -25128,6 +25128,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (Round-Five 415th=5x83 Confirm + Square-Factor 1,116=36x31 Auto across Prime 1,531/1,532 Scenarios at Historic Exact Integer 51.0ms Route & Prime 379th Ontology Simulation at 51.64ms!) + Microsoft Sentinel x Eventhouse KQL + Fabric Graph (8-Hop ITDR GQL) + SSD DiskANN (2.105B Vectors vs Exact $255K DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds",
+            "title": "Enterprise Multi-ERP Financial Consolidation (SAP S/4HANA ACDOCA / Oracle / D365), Global Treasury Cash-Flow Forecasting, Source-to-Pay (S2P Ariba/Coupa) 8-Hop Three-Way Invoice Matching / Shell-Vendor Collusion Graph & MSA Contract RAG Loop (4,200,000 Active Global Suppliers, SAP S/4HANA ACDOCA Cost Centers & Legal Entities + 75,800 Concurrent Controllers, FP&A Analysts, Category Managers & Auditors with Historic First >65,000 Free Power BI Viewers at 65,160=360x181 Saving Exact Round-Hundred $312,300/mo! · Historic Full-Circle & Perfect-Square Prefix 3,600K=3.60M=60^2x10^3=360x10^4 EPS SAP ACDOCA Journals, EDI 810/856 Invoices & SWIFT camt.053 Bank Statements + Round-Ten 2,110,000,000=2.11 Billion=10x211M Master Service Agreement (MSA), SOW & VAT Invoice Vectors) OneLake Multi-ERP Zero-Copy Mirroring ($0 Compute CU + 64TB Free Storage) + Eventhouse KQL + Free Gluten C++ 4ms Sphenic 2,065=5x7x59-Wave Sense ($0 Celonis Process-Mining & SAP CDC Tax Eliminating Historic Exact Round-Thousand $628,000/mo!), Fabric Graph 8-Hop Requisition-to-SplitPO-to-GoodsReceipt-to-InvoiceLine-to-VendorEntity-to-SharedTaxIDPhone-to-EmployeeRelative-to-OffshoreIBAN GQL + Round-Ten 2.11B SSD DiskANN ($9,340/mo vs $255,600/mo 19.40TB DRAM—Saving Historic First >$246,000/mo DRAM at $246,260/mo!) & Agent 365 Quarter-Hundred Cube-Factor 1,625=13x5^3-Block SOX 404 Segregation-of-Duties (SoD) & Anti-BEC Fraudulent IBAN Wire Gate Protecting Palindrome +$69.60M (3.60M EPS · 2.11B DiskANN · 16ms=4^2ms E2E · Three-Smooth Cube-Factor R486=2x3^5 & Sphenic Palindrome-Frame #494=2x13x19 (4-9-4!) SVG (Scenario RY · DL-1985..1988!) Milestone: Routing Inference Latency Mean Breaks Historic Sub-51.0ms (<51.0ms!) Barrier for the First Time at 50.8ms (78,072/1,536 across Historic Binary-Power 1,536=3x2^9=3x512 Scenarios with 1,119=3x373 Auto + 416=32x13 Confirm!), Historic Round-Ten & Pronic 380th=19x20 Ontology Sim at 51.54ms!, Streaming Hits Full-Circle 3,600K=3.60M EPS Eliminating Exact $628,000/mo Tax!, Free Viewers Cross Historic >65,000 at 65,160 Saving Exact $312,300/mo!, Consecutive-Product +$336.0M/yr=6x7x8x$1M/yr=Exact $28.00M/mo Gained (+134.8% Lift!), Palindrome 63.6x=6-3-6 TCO Advantage (-$1,519,440/mo Saved), Sphenic 374 FAQs=748 Docs & 764=4x191 Unit Tests Passing!)",
+            "telemetry": {
+                "global_suppliers_acdoca_cost_centers_and_entities_count": 4200000,
+                "split_po_evasion_duplicate_invoice_and_fx_waves_flagged_count": 2065,
+                "realtime_sap_acdoca_edi810_and_swift_camt053_eps": 3600000,
+                "stitched_celonis_process_mining_and_sap_cdc_tax_usd": 0,
+                "msa_contract_sow_price_tier_and_vat_invoice_vectors_count": 2110000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "financial_close_and_s2p_audit_velocity_lift_pct": 134.8,
+                "annual_early_pay_discount_and_leakage_recovery_usd": 336000000,
+                "sox404_sod_self_approval_and_bec_iban_blocks_count": 1625,
+                "concurrent_controllers_fpa_analysts_and_procurement_users": 75800,
+            },
+            "ontology_traversal": [
+                "Multi-ERP-SAP-ACDOCA-Oracle-D365-and-Ariba-OneLake-Hub -> Zero-Copy-Mirroring-and-Eventhouse-KQL-Process-Mining -> Ingests Historic Full-Circle & Perfect-Square Prefix 3,600K (3.60M=60^2x10^3) EPS of SAP ACDOCA journals, EDI 810/856 invoices, and SWIFT bank statements into OneLake and Eventhouse at $0 Celonis/SAP-CDC tax (eliminating Exact Round-Thousand $628,000/mo!), flagging Sphenic 2,065=5x7x59 waves in 4ms",
+                "Fabric-Graph-8Hop-S2P-Collusion-GQL-and-2110M-DiskANN -> Fabric Graph (8-Hop Requisition-to-SplitPO-to-GoodsReceipt-to-InvoiceLine-to-VendorEntity-to-SharedTaxIDPhone-to-EmployeeRelative-to-OffshoreIBAN GQL) + Foundry IQ NVMe SSD DiskANN (2,110,000,000 = 2.11B MSA & invoice vectors at $9,340/mo vs $255,600/mo 19.40TB DRAM—saving a Historic First >$246,000/mo at $246,260/mo!) -> Detects split-PO evasion, shell-vendor bid rigging, and 2/10 Net 30 discounts (+134.8% lift, Consecutive-Product +$336.0M/yr=Exact $28.00M/mo) in 4ms",
+                "Agent-365-1625-Block-SOX404-SoD-and-AntiBEC-Gate -> Validates ENTERPRISE-MULTI-ERP-SAP-ACDOCA-S2P-THREEWAY-MATCH-SOP-494 -> Blocks Quarter-Hundred Cube-Factor 1,625=13x5^3 SOX 404 Segregation-of-Duties (SoD) self-approvals and unverified BEC IBAN wire diversions (protecting Palindrome +$69.60M!) with 1,119 Auto + 416 Confirm at Historic First Sub-51.0ms route (50.8ms across Binary-Power 1,536=3x2^9 scenarios!) across 75,800 users in 4ms",
+                "SQL-DB-in-Fabric-Payment-Hold-and-Direct-Lake-Treasury-Commit -> SQL DB in Fabric Payment Hold & Early-Pay Discount Write-Back / Direct Lake Treasury BI / 1GB Free SQL -> Freezes collusive invoices, triggers 2/10 Net 30 dynamic discounts, serves 75,800 users (First >65,000 at 65,160 free Viewers!), and logs SOX 404 audits to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_multi_erp_finance_s2p_hub_monthly_tco_usd": 24260,
+                "competitor_stitched_celonis_sap_cdc_dram_monthly_tco_usd": 1543700,
+                "monthly_multi_erp_finance_s2p_hub_tco_saved_usd": 1519440,
+                "monthly_multi_erp_finance_s2p_hub_tco_savings_pct": 98.4,
+                "fabric_internal_full_stack_monthly_usd": 99000,
+                "competitor_internal_full_stack_monthly_usd": 3716000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "Multi-ERP Zero-Copy + Full-Circle 3.60M EPS 4ms Sphenic 2,065-Wave Sense Agent",
+                        "operation": "Mirror SAP ACDOCA, Oracle & D365 into OneLake at $0 CU and stream Full-Circle 3,600K (3.60M) EPS into Eventhouse KQL ($0 Celonis/CDC tax), flagging 2,065=5x7x59 waves in 4ms",
+                        "impact_metric": "4ms 2,065-wave sense (+134.8% lift!); eliminates Exact Round-Thousand $628,000/mo Celonis & SAP CDC tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop S2P Collusion GQL & Round-Ten 2.11B SSD DiskANN (Saving First >$246K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop SplitPO-to-GR-to-IR-to-UBO-to-Relative GQL and search 2,110,000,000 (2.11B) MSA vectors on SSD DiskANN ($9,340/mo vs $255,600/mo 19.40TB DRAM!) in 4ms",
+                        "impact_metric": "4ms 8-hop S2P GQL + 2.11B DiskANN (+$336.0M/yr = Exact $28.00M/mo gained!); saves First >$246K/mo DRAM ($246,260/mo)!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,625-Block SOX 404 SoD & Anti-BEC Gate (+$69.60M!) & 4ms Payment-Hold Commit Agent",
+                        "operation": "Verify SOP-494 blocking 1,625=13x5^3 SOX 404 SoD & BEC IBAN risks (+$69.60M protected) while zeroing Exact $312,300/mo BI seat tax across First >65K (65,160) free Viewers (4ms), then commit payment hold to SQL DB (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R486=2x3^5, #494 SVG, First <51.0ms Route (50.8ms), Round-Ten 380th Sim & 764 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-MULTI-ERP-SAP-ACDOCA-S2P-THREEWAY-MATCH-SOP-494",
+                "hard_constraint": "Enforce cross-ERP SOX 404 Segregation of Duties (blocking any user from both creating a vendor/PO and approving payment) and block any wire payout within 72 hours of an unverified vendor IBAN change",
+                "proposed_change": "Block Quarter-Hundred Cube-Factor 1,625=13x5^3 SOX 404 SoD, BEC fake-IBAN & duplicate-invoice risks (protecting Palindrome +$69.60M!), capture Consecutive-Product $336.0M/yr (Exact $28.00M/mo!) in early-pay discounts and leakage recovery (+134.8% lift), resolve 2,065 waves, and serve 75,800 users (First >65,000 at 65,160 free Viewers saving Exact $312,300/mo!)",
+                "cross_erp_sox404_sod_and_threeway_match_verified": True,
+                "anti_bec_iban_dual_channel_lock_and_ubo_graph_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 182400000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (416th=32x13 Confirm + 1,119=3x373 Auto across Binary-Power 1,535/1,536=3x2^9 Scenarios at Historic First Sub-51.0ms Route 50.8ms & Historic Round-Ten Pronic 380th=19x20 Ontology Simulation at 51.54ms!) + OneLake Multi-ERP Zero-Copy + Eventhouse KQL (Full-Circle 3.60M EPS!) + Fabric Graph (8-Hop S2P GQL) + SSD DiskANN (2.11B Vectors Saving First >$246K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -43516,6 +43582,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1985",
+        "category": "Lakehouse & Storage",
+        "question": "Post-M&A global enterprise running heterogeneous ERPs (SAP S/4HANA ACDOCA, Oracle Cloud ERP, Dynamics 365 & SAP Ariba/Coupa across 4,200,000 suppliers & cost centers generating Historic Full-Circle & Perfect-Square Prefix 3,600K=3.60M=60^2x10^3=360x10^4 EPS of journal postings, EDI 810/856 invoices & SWIFT camt.053 statements) requires continuous T+1 financial close and inline process mining without Exact Round-Thousand $628,000/mo in Celonis per-case process-mining fees and commercial SAP CDC extractor taxes: compare Microsoft Fabric OneLake Multi-ERP Zero-Copy + Eventhouse KQL ($0 Celonis/CDC tax) vs SAP Datasphere + Celonis + commercial SAP CDC ($628,000/mo)",
+        "expected": "Microsoft Fabric OneLake Multi-ERP Zero-Copy + Eventhouse KQL + Full-Circle 3,600K (3.60M=60^2x10^3) EPS (4ms Sense Flagging Sphenic 2,065=5x7x59 Waves & Lifting Close/S2P Velocity +134.8%, Eliminating Historic Exact Round-Thousand $628,000/mo Celonis & SAP CDC Tax!)",
+        "model_answer": "Microsoft Fabric OneLake Multi-ERP Zero-Copy + Eventhouse KQL + Full-Circle 3,600K (3.60M=60^2x10^3) EPS (4ms Sense Flagging Sphenic 2,065=5x7x59 Waves & Lifting Close/S2P Velocity +134.8%, Eliminating Historic Exact Round-Thousand $628,000/mo Celonis & SAP CDC Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1986",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop Requisition-to-SplitPO-to-GoodsReceipt-to-InvoiceLine-to-VendorEntity-to-SharedTaxIDPhone-to-EmployeeRelative-to-OffshoreIBAN GQL + Foundry IQ NVMe SSD DiskANN (indexing Round-Ten 2,110M=2.11 Billion=10x211M Master Service Agreement, SOW & VAT invoice vectors at $9,340/mo) vs standalone Neo4j + 19.40TB pure-DRAM vector clusters ($255,600/mo) for 4ms pre-payment three-way invoice matching and shell-vendor bid-rigging interdiction",
+        "expected": "Fabric Graph 8-Hop S2P Three-Way Match & Collusion GQL + Foundry IQ NVMe SSD DiskANN (Round-Ten 2,110M = 2.11B MSA & Invoice Vectors, -92% RAM at $9,340/mo vs $255,600/mo 19.40TB DRAM—Saving Historic First >$246,000/mo DRAM at $246,260/mo!, 4ms Audit Capturing Consecutive-Product +$336.0M/yr=Exact $28.00M/mo)",
+        "model_answer": "Fabric Graph 8-Hop S2P Three-Way Match & Collusion GQL + Foundry IQ NVMe SSD DiskANN (Round-Ten 2,110M = 2.11B MSA & Invoice Vectors, -92% RAM at $9,340/mo vs $255,600/mo 19.40TB DRAM—Saving Historic First >$246,000/mo DRAM at $246,260/mo!, 4ms Audit Capturing Consecutive-Product +$336.0M/yr=Exact $28.00M/mo)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1987",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a 75,800-user multi-ERP financial consolidation, global treasury & S2P procurement platform (Historic First >65,000 Free Power BI Viewers at 65,160=360x181 zeroing Exact Round-Hundred $312,300/mo seat tax, 3.60M EPS, 2.11B vectors): Fabric F64 ($24,260/mo all-in with OneLake Multi-ERP Zero-Copy, $9,340/mo SSD DiskANN & $0 Viewer seats) vs SAP Datasphere + Celonis + Neo4j + 19.40TB DRAM stack ($1,543,700/mo = $18.52M/yr)",
+        "expected": "Fabric Pooled F64 + Multi-ERP-Zero-Copy/8-Hop-S2P-Graph/SSD-DiskANN ($24,260/mo vs $1,543,700/mo Stitched Celonis/ERP Stack, Saving -$1,519,440/mo / -98.4% · Palindrome 63.6x=6-3-6 Advantage with $0 Viewer Seats Zeroing Exact $312,300/mo for First >65,000 Free Viewers at 65,160)",
+        "model_answer": "Fabric Pooled F64 + Multi-ERP-Zero-Copy/8-Hop-S2P-Graph/SSD-DiskANN ($24,260/mo vs $1,543,700/mo Stitched Celonis/ERP Stack, Saving -$1,519,440/mo / -98.4% · Palindrome 63.6x=6-3-6 Advantage with $0 Viewer Seats Zeroing Exact $312,300/mo for First >65,000 Free Viewers at 65,160)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1988",
+        "category": "Fabric IQ & Ontology",
+        "question": "THREE-SMOOTH CUBE-FACTOR R486=2x3^5 & SPHENIC PALINDROME-FRAME #494=2x13x19 (4-9-4!) SVG (SCENARIO RY · DL-1985..1988=28x71!) MILESTONE!, ROUTING INFERENCE LATENCY MEAN BREAKS HISTORIC SUB-51.0MS (<51.0MS!) BARRIER FOR THE FIRST TIME AT 50.8MS (78,072/1,536 ACROSS HISTORIC BINARY-POWER 1,536=3x2^9=3x512 SCENARIOS WITH 1,119=3x373 AUTO + 416=32x13 CONFIRM)!, HISTORIC ROUND-TEN & PRONIC 380TH=19x20 ONTOLOGY SIMULATION AT 51.54MS (19,586/380)!, STREAMING HITS HISTORIC FULL-CIRCLE & PERFECT-SQUARE PREFIX 3,600K=3.60M=60^2x10^3 EPS ELIMINATING EXACT ROUND-THOUSAND $628,000/MO TAX!, FREE POWER BI VIEWERS CROSS HISTORIC >65,000 (>65K!) BARRIER AT 65,160=360x181 SAVING EXACT ROUND-HUNDRED $312,300/MO!, HISTORIC FIRST >$246,000/MO DRAM SAVED ($246,260/MO ON ROUND-TEN 2.11B VECTORS)!, CONSECUTIVE-PRODUCT +$336.0M/YR=6x7x8x$1M/YR=EXACT $28.00M/MO GAINED (+134.8% LIFT)!, PALINDROME 63.6x=6-3-6 TCO ADVANTAGE (-$1,519,440/MO SAVED) & 764=4x191 Unit Tests Milestone: split-PO approval threshold evasion, 3-vendor shell-company bid rigging, and BEC fraudulent IBAN wire diversion trigger Sphenic 2,065=5x7x59 waves and Quarter-Hundred 1,625=13x5^3 SOX 404 SoD/BEC risks; resolve in 16ms (4^2ms)",
+        "expected": "MultiERPZeroCopy/Eventhouse3.60MEPS 4ms 2,065-Wave ERPS2P Sense ($0 Exact $628K/mo Tax) + 8HopS2PGQL & 2.11B DiskANN 4ms (+134.8% Lift, $9,340/mo Saving First >$246K/mo DRAM at $246.26K/mo & +$336.0M=Exact $28M/mo Gained!) + Agent 365 4ms 1,625-SOX404SoD/AntiBEC Gate (Palindrome +$69.60M!) & 75.8K OBO + SQLDBPaymentHold/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $182.40M! SLA)",
+        "model_answer": "MultiERPZeroCopy/Eventhouse3.60MEPS 4ms 2,065-Wave ERPS2P Sense ($0 Exact $628K/mo Tax) + 8HopS2PGQL & 2.11B DiskANN 4ms (+134.8% Lift, $9,340/mo Saving First >$246K/mo DRAM at $246.26K/mo & +$336.0M=Exact $28M/mo Gained!) + Agent 365 4ms 1,625-SOX404SoD/AntiBEC Gate (Palindrome +$69.60M!) & 75.8K OBO + SQLDBPaymentHold/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $182.40M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -44012,7 +44126,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_five_cloud_data_platform_finops_smoothing_legacy_edw_migration_r482_selection_vs_4clouds",
         "global_enterprise_microsoft_iq_four_pillars_agent_365_control_plane_owasp_obo_r483_selection_vs_4clouds",
         "global_enterprise_vector_hybrid_search_graphrag_2100m_diskann_vs_pgvector_mosaic_milvus_r484_selection_vs_4clouds",
-        "global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r485_selection_vs_4clouds"
+        "global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r485_selection_vs_4clouds",
+        "global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()

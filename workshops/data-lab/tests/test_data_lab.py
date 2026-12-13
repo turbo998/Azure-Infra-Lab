@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_multi_erp_sap_acdoca_financial_close_s2p_procurement_threeway_match_r486_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["global_suppliers_acdoca_cost_centers_and_entities_count"], 4200000)
+        self.assertEqual(sim["telemetry"]["split_po_evasion_duplicate_invoice_and_fx_waves_flagged_count"], 2065)
+        self.assertEqual(sim["telemetry"]["realtime_sap_acdoca_edi810_and_swift_camt053_eps"], 3600000)
+        self.assertEqual(sim["telemetry"]["msa_contract_sow_price_tier_and_vat_invoice_vectors_count"], 2110000000)
+        self.assertEqual(sim["telemetry"]["stitched_celonis_process_mining_and_sap_cdc_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["financial_close_and_s2p_audit_velocity_lift_pct"], 134.8)
+        self.assertEqual(sim["telemetry"]["annual_early_pay_discount_and_leakage_recovery_usd"], 336000000)
+        self.assertEqual(sim["telemetry"]["sox404_sod_self_approval_and_bec_iban_blocks_count"], 1625)
+        self.assertEqual(sim["telemetry"]["concurrent_controllers_fpa_analysts_and_procurement_users"], 75800)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_multi_erp_finance_s2p_hub_monthly_tco_usd"], 24260)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_multi_erp_finance_s2p_hub_tco_saved_usd"], 1519440)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_multi_erp_finance_s2p_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["cross_erp_sox404_sod_and_threeway_match_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["anti_bec_iban_dual_channel_lock_and_ubo_graph_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 182400000)
+
+
     def test_global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r485_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_cybersecurity_secops_siem_xdr_sentinel_eventhouse_itdr_soar_r485_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["endpoint_xdr_agents_service_principals_and_pods_count"], 8500000)
@@ -7025,14 +7047,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1532)
-        self.assertEqual(matrix["passed_scenarios"], 1531)
+        self.assertEqual(matrix["total_scenarios"], 1536)
+        self.assertEqual(matrix["passed_scenarios"], 1535)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 51.0)
+        self.assertEqual(matrix["avg_latency_ms"], 50.8)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_multi_erp_sap_acdoca_s2p_r486_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1985", "DL-1986", "DL-1987", "DL-1988"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating Historic Exact Round-Thousand $628,000/mo Celonis & SAP CDC Tax!", by_id["DL-1985"]["expected"])
+        self.assertIn("Saving Historic First >$246,000/mo DRAM at $246,260/mo!", by_id["DL-1986"]["expected"])
+        self.assertIn("Palindrome 63.6x=6-3-6 Advantage with $0 Viewer Seats Zeroing Exact $312,300/mo for First >65,000 Free Viewers at 65,160", by_id["DL-1987"]["expected"])
+        self.assertIn("Protect $182.40M! SLA", by_id["DL-1988"]["expected"])
 
 
     def test_cybersecurity_secops_siem_itdr_r485_scenarios(self) -> None:
@@ -11495,11 +11529,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1531)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1532)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.0)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 379)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.64)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1535)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1536)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.8)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 380)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 51.54)
 
 
 if __name__ == "__main__":
