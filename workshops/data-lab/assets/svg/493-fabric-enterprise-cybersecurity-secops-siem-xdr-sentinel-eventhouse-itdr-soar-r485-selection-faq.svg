@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad493" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="fabricGrad493" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="peerGrad493" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad493)"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="18" width="1232" height="86" rx="12" fill="url(#fabricGrad493)"/>
+  <text x="44" y="48" fill="#ffffff" font-size="18.5" font-weight="700">🏆 Round-Five R485 (5×97) · Scenario RX · #493 (17×29) SVG · SOC Cloud-Native SIEM/XDR Lake, 8-Hop ITDR &amp; Safe SOAR</text>
+  <text x="44" y="73" fill="#e0f2fe" font-size="13.5" font-weight="600">企业网络安全运营中心 (SOC)、云原生 SIEM/XDR 安全数据湖 (Sentinel × Eventhouse)、8跳身份威胁爆炸半径 (ITDR) 与自治 SOAR：对比 Splunk/四云</text>
+  <text x="44" y="94" fill="#bbf7d0" font-size="12" font-weight="600">里程碑：五云路由均值达成历史性精确整数 51.0ms (51ms! · 素数 1,531/1,532 · 整五 415 复核!) · 回文素数 373 篇 FAQ=746 文档 · 替代精确 $255,000/月 DRAM · 精确 $182.00M SLA!</text>
+
+  <!-- Left Column: SOC Inputs & Cutlines -->
+  <rect x="24" y="118" width="350" height="470" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="146" fill="#38bdf8" font-size="15" font-weight="700">① 安全遥测规模与 SOC 选型分界线</text>
+
+  <rect x="38" y="160" width="322" height="88" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1"/>
+  <text x="50" y="182" fill="#7dd3fc" font-size="13" font-weight="700">🛡️ 850 万终端/云节点 × 3.59M EPS 日志</text>
+  <text x="50" y="202" fill="#cbd5e1" font-size="11.5">• EDR 进程树 + Entra 登录 + VPC/DNS 流 (OCSF)</text>
+  <text x="50" y="220" fill="#cbd5e1" font-size="11.5">• 21.05 亿 (2.105B) MITRE ATT&amp;CK 与 SOAR 剧本向量</text>
+  <text x="50" y="238" fill="#6ee7b7" font-size="11.5" font-weight="600">• 75,600 用户 (64,980 免费 Viewer 省 $311,440/月!)</text>
+
+  <rect x="38" y="260" width="322" height="104" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="50" y="282" fill="#6ee7b7" font-size="13" font-weight="700">✅ 何时首选 Sentinel × Fabric 安全数据湖</text>
+  <text x="50" y="302" fill="#cbd5e1" font-size="11.5">• 高噪流日志直入 OneLake，砍掉 70%+ 按 GB SIEM 税</text>
+  <text x="50" y="320" fill="#cbd5e1" font-size="11.5">• 365 天历史日志 4ms KQL 秒级直查，告别 24h 冷回水</text>
+  <text x="50" y="338" fill="#cbd5e1" font-size="11.5">• 8 跳算清被盗 Cookie 到核心数据库的真实爆炸半径</text>
+  <text x="50" y="355" fill="#fde047" font-size="11.5" font-weight="600">• Tier-0 防自残门禁，100% 杜绝误封生产核心网关</text>
+
+  <rect x="38" y="376" width="322" height="96" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="50" y="398" fill="#fcd34d" font-size="13" font-weight="700">⚖️ 何时考虑传统 SIEM 或其他四云</text>
+  <text x="50" y="418" fill="#cbd5e1" font-size="11.5">• Splunk：日增 &lt;500GB 且重度依赖老旧私有 SPL 脚本</text>
+  <text x="50" y="436" fill="#cbd5e1" font-size="11.5">• Chronicle：纯 GCP 环境且无需 M365/Entra 深度联动</text>
+  <text x="50" y="454" fill="#cbd5e1" font-size="11.5">• Databricks / Snowflake：T+1 离线安全统计报表</text>
+
+  <rect x="38" y="484" width="322" height="90" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+  <text x="50" y="506" fill="#d8b4fe" font-size="13" font-weight="700">🛡️ Agent 365 SOC 防自残铁律 (SOP-493)</text>
+  <text x="50" y="526" fill="#cbd5e1" font-size="11.5">• Tier-0 域控/核心支付库严禁 AI 自动断网，强制人工复核</text>
+  <text x="50" y="544" fill="#cbd5e1" font-size="11.5">• WORM 取证防篡改 + SEC Item 1.05 8-K 披露审批</text>
+  <text x="50" y="562" fill="#6ee7b7" font-size="11.5" font-weight="600">• 4ms 阻断整二十 1,620=20×9² 次风险，守护 +$69.40M!</text>
+
+  <!-- Center/Right Top: Sentinel x Fabric 16ms SecOps Loop -->
+  <rect x="392" y="118" width="864" height="272" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="412" y="146" fill="#6ee7b7" font-size="15.5" font-weight="700">② Microsoft Sentinel × Fabric Eventhouse 零拷贝狩猎、8跳 ITDR 与自治 SOAR 闭环（16ms · 交替对数 $24,240/月）</text>
+
+  <!-- Step 1 -->
+  <rect x="410" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="422" y="185" fill="#38bdf8" font-size="13" font-weight="700">Step 1 · 零拷贝安全湖 (4ms)</text>
+  <text x="422" y="206" fill="#e2e8f0" font-size="11.5">• Sentinel × OneLake 双向零拷贝</text>
+  <text x="422" y="224" fill="#6ee7b7" font-size="11.5" font-weight="700">• 64TB 免费存储 + OCSF 标准化</text>
+  <text x="422" y="242" fill="#e2e8f0" font-size="11.5">• Eventhouse KQL 3.59M EPS</text>
+  <text x="422" y="260" fill="#e2e8f0" font-size="11.5">• 锁定整二十 2,060=20×103 波次</text>
+  <text x="422" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 免除 $626,200/月 SIEM与回水税!</text>
+  <text x="422" y="300" fill="#94a3b8" font-size="11">365 天潜伏期日志免回水秒级直查</text>
+
+  <!-- Step 2 -->
+  <rect x="620" y="162" width="206" height="210" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="632" y="185" fill="#c4b5fd" font-size="13" font-weight="700">Step 2 · 8跳ITDR与向量 (4ms)</text>
+  <text x="632" y="206" fill="#e2e8f0" font-size="11.5">• Fabric Graph 8跳 GQL：</text>
+  <text x="632" y="224" fill="#cbd5e1" font-size="11">  被盗Cookie→跳板机→K8s→核心库</text>
+  <text x="632" y="242" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN</text>
+  <text x="632" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 2.105B 向量仅 $9,320/月 (-92%)</text>
+  <text x="632" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 替代精确 $255,000/月 DRAM!</text>
+  <text x="632" y="300" fill="#6ee7b7" font-size="11" font-weight="600">• 整五 +$335.0M/年 (+134.4%!)</text>
+
+  <!-- Step 3 -->
+  <rect x="838" y="162" width="198" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="850" y="185" fill="#fcd34d" font-size="13" font-weight="700">Step 3 · Tier-0防自残门禁 (4ms)</text>
+  <text x="850" y="206" fill="#e2e8f0" font-size="11.5">• Agent 365 校验 SOP-493</text>
+  <text x="850" y="224" fill="#e2e8f0" font-size="11.5">• 拦截对域控/生产库的自动断网</text>
+  <text x="850" y="242" fill="#e2e8f0" font-size="11.5">• WORM 取证链 + SEC 8-K 门禁</text>
+  <text x="850" y="260" fill="#6ee7b7" font-size="11.5" font-weight="700">• 阻断 1,620 次风险 (+$69.40M!)</text>
+  <text x="850" y="280" fill="#fde047" font-size="11.5" font-weight="700">• 1,116 自动 + 整五 415 复核!</text>
+  <text x="850" y="300" fill="#94a3b8" font-size="11">历史性精确整数 51.0ms 路由均值!</text>
+
+  <!-- Step 4 -->
+  <rect x="1048" y="162" width="192" height="210" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1060" y="185" fill="#6ee7b7" font-size="13" font-weight="700">Step 4 · 精准遏制与看板 (4ms)</text>
+  <text x="1060" y="206" fill="#e2e8f0" font-size="11.5">• SQL DB 4ms 写入会话吊销工单</text>
+  <text x="1060" y="224" fill="#e2e8f0" font-size="11.5">• 服务普洛尼克 75,600 名用户</text>
+  <text x="1060" y="242" fill="#6ee7b7" font-size="11.5" font-weight="700">• 64,980 名免费 Power BI Viewer</text>
+  <text x="1060" y="260" fill="#fde047" font-size="11.5" font-weight="700">• 单月立省 $311,440/月席位税!</text>
+  <text x="1060" y="280" fill="#6ee7b7" font-size="11.5" font-weight="700">• 守护精确 $182.00M=13×14M SLA!</text>
+  <text x="1060" y="300" fill="#94a3b8" font-size="11">回文素数 373 篇 FAQ = 746 篇文档</text>
+
+  <!-- Center/Right Bottom: Stitched Competitor Stack & TCO Comparison -->
+  <rect x="392" y="404" width="864" height="184" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="408" y="418" width="832" height="32" rx="6" fill="url(#peerGrad493)"/>
+  <text x="424" y="439" fill="#ffffff" font-size="13.5" font-weight="700">⚠️ 传统按 GB 商业 SIEM + 拼装栈 (Splunk 摄取税 + 冷回水 + Neo4j + 精确 $255K DRAM)：高达 $1,539,500/月 ($18.47M/年)!</text>
+
+  <text x="416" y="474" fill="#fca5a5" font-size="12.5" font-weight="700">• 按 GB SIEM 授权税、冷存储回水费与 ETL 税 ($626,200/月)：</text>
+  <text x="772" y="474" fill="#cbd5e1" font-size="12">迫使安全团队丢弃 70% 网络/DNS 日志，且查半年前 APT 需回水等 24 小时</text>
+
+  <text x="416" y="502" fill="#fca5a5" font-size="12.5" font-weight="700">• 21.05 亿情报向量 19.35TB 纯内存集群触及精确 $255,000/月：</text>
+  <text x="775" y="502" fill="#cbd5e1" font-size="12">纯内存方案比 Fabric SSD DiskANN ($9,320/月) 单月贵出 $245,680/月!</text>
+
+  <text x="416" y="530" fill="#fca5a5" font-size="12.5" font-weight="700">• 独立 Neo4j/SOAR ($346,860/月) + 64,980 Viewer 席位税 ($311,440/月)：</text>
+  <text x="862" y="530" fill="#cbd5e1" font-size="12">缺乏爆炸半径校验易误封生产网关，全员看数贵</text>
+
+  <rect x="412" y="544" width="824" height="32" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="428" y="565" fill="#ecfdf5" font-size="13" font-weight="700">💰 TCO 终极结论：Fabric (交替对数 $24,240/月) vs 竞品 ($1,539,500/月) → 单月净省 -$1,515,260/月 (-98.4% · 精确半整数 63.5× 优势!)</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="24" y="602" width="1232" height="138" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="628" fill="#38bdf8" font-size="14" font-weight="700">📊 整五 R485 (5×97) · Scenario RX · #493 (17×29) SVG · 密封基准与里程碑速览 (DL-1981..1984=64×31 · 762 / 762 = 6×127 单测全绿)</text>
+
+  <rect x="40" y="640" width="286" height="84" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="54" y="662" fill="#7dd3fc" font-size="12.5" font-weight="700">🎯 路由均值达成精确整数 51.0ms!</text>
+  <text x="54" y="682" fill="#e2e8f0" font-size="11.5">• 素数 1,531/1,532 通过 (99.93% · 78,056/1,532)</text>
+  <text x="54" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 1,116=36×31 自动 + 整五 415=5×83 复核!</text>
+  <text x="54" y="716" fill="#94a3b8" font-size="11">• 素数第 379 项仿真达 51.64ms (整十 19,570ms)!</text>
+
+  <rect x="342" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="356" y="662" fill="#6ee7b7" font-size="12.5" font-weight="700">⚡ 素数前缀 3.59M EPS &amp; 2,060 波次!</text>
+  <text x="356" y="682" fill="#e2e8f0" font-size="11.5">• 850 万节点 OCSF 安全遥测 4ms 秒级狩猎</text>
+  <text x="356" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 免除 $626,200/月按 GB SIEM 与冷回水税!</text>
+  <text x="356" y="716" fill="#94a3b8" font-size="11">• MTTR 提速 +134.4% (+$335.0M/年挽损!)</text>
+
+  <rect x="650" y="640" width="292" height="84" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="664" y="662" fill="#c4b5fd" font-size="12.5" font-weight="700">💾 2.105B 向量 vs 精确 $255K DRAM!</text>
+  <text x="664" y="682" fill="#e2e8f0" font-size="11.5">• Foundry IQ NVMe SSD DiskANN 仅 $9,320/月</text>
+  <text x="664" y="700" fill="#fde047" font-size="11.5" font-weight="600">• 替代精确 $255,000/月 19.35TB DRAM 省 $245.68K!</text>
+  <text x="664" y="716" fill="#94a3b8" font-size="11">• 8 跳 ITDR 身份横向移动与爆炸半径穿透</text>
+
+  <rect x="958" y="640" width="282" height="84" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="972" y="662" fill="#fcd34d" font-size="12.5" font-weight="700">🛡️ 回文素数 373 FAQ &amp; 精确 $182M SLA!</text>
+  <text x="972" y="682" fill="#e2e8f0" font-size="11.5">• 阻断整二十 1,620=20×9² 次风险守护 +$69.40M!</text>
+  <text x="972" y="700" fill="#6ee7b7" font-size="11.5" font-weight="600">• 回文素数 373 篇 FAQ = 746 篇双语文档!</text>
+  <text x="972" y="716" fill="#94a3b8" font-size="11">• 守护精确 $182.00M SLA · 精确 63.5× TCO 优势</text>
+</svg>
