@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_telecom_5g_core_b2b_churn_predict_slice_graph_otel_r494_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_telecom_5g_core_b2b_churn_predict_slice_graph_otel_r494_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["five_g_advanced_cells_and_b2b_network_slices_count"], 850000)
+        self.assertEqual(sim["telemetry"]["slice_jitter_upf_congestion_and_b2b_churn_waves_flagged_count"], 2105)
+        self.assertEqual(sim["telemetry"]["realtime_otel_ipfix_and_5gc_signaling_eps"], 3680000)
+        self.assertEqual(sim["telemetry"]["three_gpp_spec_mop_and_trouble_ticket_vectors_count"], 2150000000)
+        self.assertEqual(sim["telemetry"]["stitched_per_gb_apm_and_idle_ml_endpoint_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["noc_mttr_and_b2b_churn_rescue_velocity_lift_pct"], 138.0)
+        self.assertEqual(sim["telemetry"]["annual_b2b_arr_retention_and_apm_retirement_usd"], 344000000)
+        self.assertEqual(sim["telemetry"]["core_upf_self_dos_cpni_and_ltv_credit_blocks_count"], 1665)
+        self.assertEqual(sim["telemetry"]["concurrent_noc_engineers_rf_optimizers_and_b2b_users"], 77400)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_telecom_5g_core_otel_hub_monthly_tco_usd"], 24420)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_telecom_5g_core_otel_hub_tco_saved_usd"], 1552880)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_telecom_5g_core_otel_hub_tco_savings_pct"], 98.5)
+        self.assertTrue(sim["foundry_iq_guardrail"]["in_lake_vectorized_predict_and_8hop_slice_gql_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["core_upf_anti_self_dos_and_fcc_cpni_gate_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 185600000)
+
+
     def test_global_enterprise_energy_smart_grid_aidc_microgrid_bess_n1_nerc_cip_r493_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_energy_smart_grid_aidc_microgrid_bess_n1_nerc_cip_r493_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["ami_smart_meters_pmu_and_aidc_cooling_tags_count"], 45000000)
@@ -7201,14 +7223,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1564)
-        self.assertEqual(matrix["passed_scenarios"], 1563)
+        self.assertEqual(matrix["total_scenarios"], 1568)
+        self.assertEqual(matrix["passed_scenarios"], 1567)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.94, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 50.0)
+        self.assertEqual(matrix["avg_latency_ms"], 49.9)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_telecom_5g_core_churn_predict_r494_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-2017", "DL-2018", "DL-2019", "DL-2020"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Lifting Velocity Historic Exact Integer +138.0%, Eliminating $642,400/mo Per-GB APM & Idle Endpoint Tax!", by_id["DL-2017"]["expected"])
+        self.assertIn("Historic Exact Round-Hundred $9,500/mo vs $260,400/mo 19.80TB DRAM—Saving Historic Exact Round-Hundred $250,900/mo", by_id["DL-2018"]["expected"])
+        self.assertIn("Saving Historic First >-$1,550,000/mo (>-$1.55M/mo!) at -$1,552,880/mo", by_id["DL-2019"]["expected"])
+        self.assertIn("Protect $185.60M! SLA", by_id["DL-2020"]["expected"])
 
 
     def test_energy_smart_grid_aidc_bess_r493_scenarios(self) -> None:
@@ -11767,11 +11801,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1563)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1564)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 50.0)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 387)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 50.90)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1567)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1568)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 49.9)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 388)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 50.81)
 
 
 if __name__ == "__main__":
