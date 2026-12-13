@@ -3509,6 +3509,28 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 114400000)
 
 
+    def test_global_enterprise_b2b_saas_embedded_analytics_gaming_liveops_retention_roas_anticheat_r480_selection_vs_4clouds_ontology_simulation(self) -> None:
+        sim = simulate_ontology_incident("global_enterprise_b2b_saas_embedded_analytics_gaming_liveops_retention_roas_anticheat_r480_selection_vs_4clouds")
+        self.assertEqual(sim["telemetry"]["b2b_saas_tenants_and_gaming_dau_profiles_count"], 65098000)
+        self.assertEqual(sim["telemetry"]["rmt_bot_ring_hyperinflation_and_tenant_spike_waves_flagged_count"], 2035)
+        self.assertEqual(sim["telemetry"]["realtime_saas_metering_ua_and_game_telemetry_eps"], 3540000)
+        self.assertEqual(sim["telemetry"]["player_trajectory_crash_dump_and_ticket_vectors_count"], 2080000000)
+        self.assertEqual(sim["telemetry"]["stitched_amplitude_event_saas_kafka_and_shard_cdc_tax_usd"], 0)
+        self.assertEqual(sim["telemetry"]["retention_attribution_and_anticheat_velocity_lift_pct"], 132.4)
+        self.assertEqual(sim["telemetry"]["annual_liveops_roas_and_saas_retention_value_usd"], 330000000)
+        self.assertEqual(sim["telemetry"]["cross_tenant_rls_coppa_and_whale_false_ban_blocks_count"], 1595)
+        self.assertEqual(sim["telemetry"]["concurrent_saas_tenant_admins_and_liveops_users"], 74600)
+        self.assertEqual(sim["multi_agent_plan"]["fabric_saas_embedded_gaming_liveops_hub_monthly_tco_usd"], 24140)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_saas_embedded_gaming_liveops_hub_tco_saved_usd"], 1494360)
+        self.assertEqual(sim["multi_agent_plan"]["monthly_saas_embedded_gaming_liveops_hub_tco_savings_pct"], 98.4)
+        self.assertTrue(sim["foundry_iq_guardrail"]["multi_tenant_customdata_rls_and_coppa_privacy_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["rmt_economy_circuit_breaker_and_whale_review_verified"])
+        self.assertTrue(sim["foundry_iq_guardrail"]["compliant"])
+        self.assertEqual(sim["decision_routing"]["action"], "Confirm")
+        self.assertEqual(sim["decision_routing"]["end_to_end_latency_ms"], 16)
+        self.assertEqual(sim["decision_routing"]["projected_savings_usd"], 180000000)
+
+
     def test_global_enterprise_smart_manufacturing_automotive_supply_chain_bom_sdv_pdm_r479_selection_vs_4clouds_ontology_simulation(self) -> None:
         sim = simulate_ontology_incident("global_enterprise_smart_manufacturing_automotive_supply_chain_bom_sdv_pdm_r479_selection_vs_4clouds")
         self.assertEqual(sim["telemetry"]["connected_vehicles_and_factory_spindle_sensors_count"], 14500000)
@@ -6893,14 +6915,26 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
 
     def test_scenario_matrix_498_cases_and_explicit_miss(self) -> None:
         matrix = evaluate_scenario_matrix()
-        self.assertEqual(matrix["total_scenarios"], 1508)
-        self.assertEqual(matrix["passed_scenarios"], 1507)
+        self.assertEqual(matrix["total_scenarios"], 1512)
+        self.assertEqual(matrix["passed_scenarios"], 1511)
         self.assertEqual(matrix["failed_scenarios"], 1)
         self.assertAlmostEqual(matrix["accuracy_pct"], 99.93, places=2)
-        self.assertEqual(matrix["avg_latency_ms"], 51.7)
+        self.assertEqual(matrix["avg_latency_ms"], 51.6)
         misses = [s for s in matrix["scenarios"] if not s["correct"]]
         self.assertEqual(len(misses), 1)
         self.assertEqual(misses[0]["id"], "DL-23")
+
+
+    def test_b2b_saas_embedded_gaming_liveops_r480_scenarios(self) -> None:
+        matrix = evaluate_scenario_matrix()
+        by_id = {s["id"]: s for s in matrix["scenarios"]}
+        for sid in ("DL-1961", "DL-1962", "DL-1963", "DL-1964"):
+            self.assertIn(sid, by_id)
+            self.assertTrue(by_id[sid]["correct"])
+        self.assertIn("Eliminating $617,200/mo Per-Event SaaS & Shard CDC Tax!", by_id["DL-1961"]["expected"])
+        self.assertIn("Historic Exact Round-Thousand $252,000/mo 19.10TB DRAM", by_id["DL-1962"]["expected"])
+        self.assertIn("Saving -$1,494,360/mo / -98.4% · 62.9x Advantage", by_id["DL-1963"]["expected"])
+        self.assertIn("Protect Exact $180.00M! SLA", by_id["DL-1964"]["expected"])
 
 
     def test_smart_manufacturing_automotive_bom_sdv_pdm_r479_scenarios(self) -> None:
@@ -11291,11 +11325,11 @@ class TestDataLabBenchmarkSuite(unittest.TestCase):
         self.assertTrue(out_path.exists())
         loaded = json.loads(out_path.read_text(encoding="utf-8"))
         self.assertEqual(loaded["report_id"], report["report_id"])
-        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1507)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1508)
-        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.7)
-        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 373)
-        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.21)
+        self.assertEqual(loaded["scenario_evaluation"]["passed_scenarios"], 1511)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_denominator_n"], 1512)
+        self.assertEqual(loaded["scenario_evaluation"]["routing_matrix_mean_modeled_latency_ms"], 51.6)
+        self.assertEqual(loaded["ontology_simulations_summary"]["total_ontology_simulations"], 374)
+        self.assertEqual(loaded["ontology_simulations_summary"]["ontology_simulation_mean_modeled_latency_ms"], 52.11)
 
 
 if __name__ == "__main__":
