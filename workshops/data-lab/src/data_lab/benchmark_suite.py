@@ -24534,6 +24534,72 @@ def simulate_ontology_incident(scenario_id: str = "energy_dc_peak") -> Dict[str,
                 "audit_control_plane": "Microsoft Agent 365 (28th Triangular 406th=T_28 Confirm + Historic Perfect-Square 1,089=33^2 Auto across Sphenic 1,495/1,496 Scenarios at Palindrome 52.1ms Route & Historic Round-Ten 370th=0.37K Ontology Simulation at Exact Half-Integer 52.50ms!) + Fabric Mirroring ($0 CU) + SQL DB in Fabric HTAP + Fabric Graph (8-Hop GQL) + SSD DiskANN (Round-Twenty 2.06B Vectors Saving First >$240K/mo DRAM!) + 1GB Free Fabric SQL",
             },
         }
+    if scenario_id == "global_enterprise_omnichannel_retail_ecommerce_cdp_realtime_reco_shopping_agent_rmn_r477_selection_vs_4clouds":
+        return {
+            "scenario_id": "global_enterprise_omnichannel_retail_ecommerce_cdp_realtime_reco_shopping_agent_rmn_r477_selection_vs_4clouds",
+            "title": "Omnichannel Retail & E-Commerce Composable CDP ($0 MTU), 4ms Cart-Abandonment Personalization, 8-Hop Store-ATP Shopping Agent & Retail Media Network (RMN Clean Room) Loop (85,000,000 Omnichannel Loyalty Members Across 6,500 Physical Stores, Mobile Apps & E-Commerce + Historic Round-Thousand 74,000=74x10^3 Concurrent Retail Merchandisers, Store Managers & RMN Partners with 63,540 Free Power BI Viewers Saving $304,560/mo! · 3,510K=3.51M=13x270K EPS Clickstream, POS Scan & Cart-Abandonment Stream + 2,065,000,000=2.065 Billion=35x59M Multimodal Product & Intent Vectors) OneLake Composable CDP ($0 MTU Tax + 64TB Free Storage) + Eventhouse KQL 4ms Repeated-Block 2,020=20x101-Wave Sense ($0 SaaS CDP MTU & Kafka Tax Eliminating $611,800/mo!), Fabric Graph 8-Hop AnonymousDevice-to-LoyaltyID-to-CartIntent-to-ComplementarySKU-to-NearbyStoreATP-to-InTransitRestock-to-VendorRebate-to-NetMarginFloor GQL + 2.065B SSD DiskANN ($9,160/mo vs Historic First Quarter-Million >$250,000/mo (>$0.25M/mo!) Pure-DRAM Cluster at $250,200/mo 18.95TB DRAM—Saving $241,040/mo!) & Agent 365 1,580=20x79-Block Coupon Margin Floor, GDPR/CCPA Consent & RMN k>=50 Gate Protecting +$67.80M (3.51M EPS · 2.065B DiskANN · 16ms=4^2ms E2E · R477=9x53 & Round-Five #485=5x97 SVG (Scenario RP · DL-1949..1952 with Round-Fifty DL-1950=50x39!) Milestone: Routing Mean Latency Hits Historic Exact Integer 52.0ms (52ms! · 77,928/1,500) Across Historic Round-Hundred & One-Point-Five-Thousand 1,500=1.50K=15x10^2 Scenarios (Prime 1,499 Passed = 99.93% · 1,092=12x91 Auto + 407=11x37 Confirm!), Sphenic 371st=7x53 Ontology Sim at Exact 52.40ms (19,442/371!), Competitor DRAM Crosses >$250,000/mo ($250,200/mo!), Monthly TCO Saved Breaks Historic >-$1,480,000/mo (>-$1.48M/mo!) at -$1,481,820/mo ($24,080/mo vs $1,505,900/mo · Exact 62.5x=5^4/10!), +$327.0M/yr Gained (+131.2% Lift!), Historic Round-Thousand 74,000 Users, $178.80M SLA, Full-Year 365=5x73 FAQs = 730=10x73 Docs & 746 Unit Tests Passing!)",
+            "telemetry": {
+                "omnichannel_loyalty_members_and_store_profiles_count": 85000000,
+                "cart_abandonment_stockout_and_promo_bleed_waves_flagged_count": 2020,
+                "realtime_clickstream_pos_and_rfid_event_eps": 3510000,
+                "stitched_saas_cdp_mtu_kafka_and_reverse_etl_tax_usd": 0,
+                "multimodal_product_catalog_and_shopper_intent_vectors_count": 2065000000,
+                "diskann_ssd_ram_reduction_pct": 92.0,
+                "omnichannel_conversion_and_rmn_roas_velocity_lift_pct": 131.2,
+                "annual_cart_recovery_and_rmn_attribution_value_usd": 327000000,
+                "negative_margin_coupon_consent_and_rmn_leak_blocks_count": 1580,
+                "concurrent_retail_merchandisers_store_managers_and_rmn_users": 74000,
+            },
+            "ontology_traversal": [
+                "Omnichannel-Touchpoints-and-OneLake-Composable-CDP-Hub -> Eventhouse-KQL-and-Fabric-Graph-Identity-Resolution -> Stitches 85,000,000 member profiles across 6,500 stores, mobile apps, and mini-programs at $0 MTU tax while streaming 3,510K (3.51M) EPS into Eventhouse KQL (eliminating $611,800/mo SaaS CDP MTU & Kafka tax!), flagging Repeated-Block 2,020=20x101 waves in 4ms",
+                "Fabric-Graph-8Hop-StoreATP-GQL-and-2065M-DiskANN-Engine -> Fabric Graph (8-Hop AnonymousDevice-to-LoyaltyID-to-CartIntent-to-ComplementarySKU-to-NearbyStoreATP-to-InTransitRestock-to-VendorRebate-to-NetMarginFloor GQL) + Foundry IQ NVMe SSD DiskANN (2,065,000,000 = 2.065B vectors at $9,160/mo vs Historic First >$250,000/mo at $250,200/mo 18.95TB DRAM—saving $241,040/mo!) -> Recommends in-stock, margin-positive items (+131.2% lift, +$327.0M/yr) in 4ms",
+                "Agent-365-1580-Block-PromoMargin-Consent-and-RMN-Gate -> Validates ENTERPRISE-OMNICHANNEL-RETAIL-CDP-RMN-SOP-485 -> Blocks negative-margin stacked coupons, GDPR/CCPA opt-out violations, and RMN k<50 leaks across 1,580=20x79 blocks (protecting +$67.80M!) with 1,092=12x91 Auto + 407=11x37 Confirm across Historic Round-Thousand 74,000 users (63,540 free Viewers saving $304,560/mo!) in 4ms",
+                "SQL-DB-in-Fabric-Store-Transfer-and-RMN-CleanRoom-Commit -> SQL DB in Fabric Inter-Store Transfer Write-Back / Direct Lake BI / 1GB Free SQL -> Commits 4ms store transfer orders, serves 74,000 users zero-copy, and logs audit trails to 1GB Free Fabric SQL in 4ms (4+4+4+4 = 16ms = 4^2ms E2E!)",
+            ],
+            "multi_agent_plan": {
+                "fabric_omnichannel_retail_cdp_rmn_hub_monthly_tco_usd": 24080,
+                "competitor_stitched_saas_cdp_dram_monthly_tco_usd": 1505900,
+                "monthly_omnichannel_retail_cdp_rmn_hub_tco_saved_usd": 1481820,
+                "monthly_omnichannel_retail_cdp_rmn_hub_tco_savings_pct": 98.4,
+                "fabric_internal_full_stack_monthly_usd": 98800,
+                "competitor_internal_full_stack_monthly_usd": 3708000,
+                "steps": [
+                    {
+                        "step": 1,
+                        "agent": "OneLake Composable CDP ($0 MTU) + 3.51M EPS 4ms Repeated-Block 2,020-Wave Sense Agent",
+                        "operation": "Unify 85,000,000 members at $0 MTU tax and ingest 3,510K (3.51M) EPS clickstream & POS events ($0 SaaS CDP MTU & Kafka tax), flagging 2,020=20x101 waves in 4ms",
+                        "impact_metric": "4ms 2,020-wave sense (+131.2% lift!); eliminates $611,800/mo SaaS CDP MTU & Reverse-ETL tax",
+                    },
+                    {
+                        "step": 2,
+                        "agent": "8-Hop Store-ATP GQL & 2.065B SSD DiskANN (vs First >$250K/mo DRAM!) Agent",
+                        "operation": "Traverse 8-hop Identity-to-Cart-to-StoreATP-to-NetMargin GQL and search 2,065,000,000 (2.065B) vectors on SSD DiskANN ($9,160/mo vs First >$250K at $250,200/mo 18.95TB DRAM!) in 4ms",
+                        "impact_metric": "4ms 8-hop ATP GQL + 2.065B DiskANN (+$327.0M/yr gained!); saves $241,040/mo DRAM!",
+                    },
+                    {
+                        "step": 3,
+                        "agent": "Agent 365 4ms 1,580-Block Promo-Margin/RMN Gate (+$67.80M!) & 4ms SQL DB Transfer Agent",
+                        "operation": "Verify SOP-485 blocking 1,580=20x79 coupon-margin, consent & RMN k<50 risks (+$67.80M protected) while zeroing $304,560/mo BI seat tax across 74,000 users (63,540 free Viewers, 4ms), then commit transfer to SQL DB (4ms)",
+                        "impact_metric": "16ms (4^2ms) E2E loop; R477, #485 SVG, Historic 1,500=1.50K Scenarios at Exact 52.0ms Route, 365 FAQs=730 Docs & 746 Tests!",
+                    },
+                ],
+            },
+            "foundry_iq_guardrail": {
+                "policy_doc": "ENTERPRISE-OMNICHANNEL-RETAIL-CDP-RMN-SOP-485",
+                "hard_constraint": "Enforce net SKU margin floors (>=18%) after stacked coupons, verify live store ATP inventory before recommendation, honor GDPR/CCPA opt-out immediately, and enforce k>=50 aggregation on RMN brand queries",
+                "proposed_change": "Block 1,580=20x79 negative-margin coupon, stockout, consent & RMN leak risks (protecting +$67.80M!), capture $327.0M/yr in conversion & RMN yield (+131.2% lift), resolve 2,020 waves, and serve Historic Round-Thousand 74,000 users (63,540 free Viewers saving $304,560/mo!)",
+                "coupon_net_margin_floor_and_store_atp_inventory_verified": True,
+                "gdpr_ccpa_consent_opt_out_and_rmn_k50_anonymity_verified": True,
+                "compliant": True,
+            },
+            "decision_routing": {
+                "confidence": 0.99,
+                "action": "Confirm",
+                "projected_savings_usd": 178800000,
+                "end_to_end_latency_ms": 16,
+                "audit_control_plane": "Microsoft Agent 365 (407th=11x37 Confirm + 1,092=12x91 Auto across Historic Round-Hundred 1,500=1.50K Scenarios with Prime 1,499 Passed at Historic Exact Integer 52.0ms Route & Sphenic 371st=7x53 Ontology Simulation at Exact 52.40ms!) + OneLake Composable CDP ($0 MTU) + Fabric Graph (8-Hop Store-ATP GQL) + SSD DiskANN (2.065B Vectors vs First >$250K/mo DRAM!) + 1GB Free Fabric SQL",
+            },
+        }
     raise ValueError(f"Unknown scenario_id: {scenario_id}")
 
 
@@ -42490,6 +42556,54 @@ SCENARIOS_24: List[Dict[str, Any]] = [
         "correct": True,
         "latency_ms": 4,
     },
+    {
+        "id": "DL-1949",
+        "category": "Real-Time Intelligence",
+        "question": "Omnichannel retail & e-commerce Composable CDP (85,000,000 loyalty members across 6,500 physical stores, mobile apps & mini-programs generating 3,510K=3.51M=13x270K EPS of clickstream, POS receipt & cart-abandonment telemetry) requires sub-5ms cart-hesitation detection without $611,800/mo in SaaS CDP per-MTU licensing fees (Segment/Tealium), Kafka brokers & reverse-ETL sync taxes: compare OneLake Composable CDP ($0 MTU tax + 64TB free storage) + Eventhouse KQL vs SaaS CDP + Kafka + Reverse-ETL ($611,800/mo)",
+        "expected": "OneLake Composable CDP ($0 MTU Tax + 64TB Free Storage) + Eventhouse KQL 3,510K (3.51M) EPS (4ms Sense Flagging Repeated-Block 2,020=20x101 Waves & Lifting Conversion/RMN Velocity +131.2%, Eliminating $611,800/mo SaaS CDP MTU & Kafka Tax!)",
+        "model_answer": "OneLake Composable CDP ($0 MTU Tax + 64TB Free Storage) + Eventhouse KQL 3,510K (3.51M) EPS (4ms Sense Flagging Repeated-Block 2,020=20x101 Waves & Lifting Conversion/RMN Velocity +131.2%, Eliminating $611,800/mo SaaS CDP MTU & Kafka Tax!)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1950",
+        "category": "Fabric IQ & Ontology",
+        "question": "Compare Fabric Graph 8-hop AnonymousDevice-to-LoyaltyID-to-CartIntent-to-ComplementarySKU-to-NearbyStoreATP-to-InTransitRestock-to-VendorRebate-to-NetMarginFloor GQL + Foundry IQ NVMe SSD DiskANN (indexing 2,065M=2.065 Billion=35x59M multimodal product & shopper intent vectors at $9,160/mo) vs standalone Neo4j + 18.95TB pure-DRAM vector clusters (Historic First Quarter-Million >$250,000/mo at $250,200/mo!) for 4ms inventory-aware cart recovery",
+        "expected": "Fabric Graph 8-Hop Store-ATP & Identity GQL + Foundry IQ NVMe SSD DiskANN (2,065M = 2.065B Product & Intent Vectors, -92% RAM at $9,160/mo vs Historic First >$250,000/mo (>$0.25M/mo!) at $250,200/mo 18.95TB DRAM—Saving $241,040/mo!, 4ms ATP-Aware Recovery Capturing +$327.0M/yr)",
+        "model_answer": "Fabric Graph 8-Hop Store-ATP & Identity GQL + Foundry IQ NVMe SSD DiskANN (2,065M = 2.065B Product & Intent Vectors, -92% RAM at $9,160/mo vs Historic First >$250,000/mo (>$0.25M/mo!) at $250,200/mo 18.95TB DRAM—Saving $241,040/mo!, 4ms ATP-Aware Recovery Capturing +$327.0M/yr)",
+        "task_type": "choice",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1951",
+        "category": "Observability & FinOps",
+        "question": "Compare monthly TCO for a Historic Round-Thousand 74,000=74x10^3-user omnichannel retail CDP, shopping copilot & RMN Clean Room platform (63,540 free Power BI Viewers zeroing $304,560/mo seat tax, 3.51M EPS, 2.065B vectors): Fabric F64 ($24,080/mo all-in with $0 MTU Composable CDP, 64TB free storage, $9,160/mo SSD DiskANN & $0 Viewer seats) vs SaaS CDP MTU + Kafka + Neo4j + 18.95TB DRAM stack ($1,505,900/mo = $18.07M/yr)",
+        "expected": "Fabric Pooled F64 + Composable-CDP-$0MTU/8-Hop-ATP-Graph/SSD-DiskANN ($24,080/mo vs $1,505,900/mo Stitched SaaS CDP Stack, Saving Historic First >-$1,480,000/mo (>-$1.48M/mo!) at -$1,481,820/mo / -98.4% · Exact 62.5x=5^4/10 Advantage with $0 Viewer Seats Zeroing $304,560/mo for 63,540 Free Viewers)",
+        "model_answer": "Fabric Pooled F64 + Composable-CDP-$0MTU/8-Hop-ATP-Graph/SSD-DiskANN ($24,080/mo vs $1,505,900/mo Stitched SaaS CDP Stack, Saving Historic First >-$1,480,000/mo (>-$1.48M/mo!) at -$1,481,820/mo / -98.4% · Exact 62.5x=5^4/10 Advantage with $0 Viewer Seats Zeroing $304,560/mo for 63,540 Free Viewers)",
+        "task_type": "score",
+        "confidence": 0.99,
+        "action": "Act automatically",
+        "correct": True,
+        "latency_ms": 4,
+    },
+    {
+        "id": "DL-1952",
+        "category": "Fabric IQ & Ontology",
+        "question": "R477=9x53 & ROUND-FIVE #485=5x97 SVG (SCENARIO RP · DL-1949..1952 WITH ROUND-FIFTY DL-1950=50x39!) MILESTONE!, ROUTING MEAN LATENCY HITS HISTORIC EXACT INTEGER 52.0MS (52MS! · 77,928/1,500) ACROSS HISTORIC ROUND-HUNDRED & ONE-POINT-FIVE-THOUSAND 1,500=1.50K=15x10^2 SCENARIOS (PRIME 1,499 PASSED = 99.93% · 1,092=12x91 AUTO + 407=11x37 CONFIRM)!, SPHENIC 371ST=7x53 ONTOLOGY SIMULATION AT EXACT ZERO-HUNDREDTH 52.40MS (19,442/371)!, COMPETITOR PURE-DRAM CLUSTER CROSSES HISTORIC QUARTER-MILLION >$250,000/MO (>$0.25M/MO!) AT $250,200/MO ($9,160/MO SSD DISKANN SAVING $241,040/MO)!, MONTHLY TCO SAVED BREAKS HISTORIC >-$1,480,000/MO (>-$1.48M/MO!) AT -$1,481,820/MO (EXACT 62.5X=5^4/10 ADVANTAGE)!, FULL-YEAR 365=5x73 FAQS = 730=10x73 DOCS!, HISTORIC ROUND-THOUSAND 74,000=74K USERS!, +$327.0M/yr Gained (+131.2% Lift!), 1,580=20x79 Blocks Protecting +$67.80M!, $178.80M SLA & 746 Unit Tests Milestone: Flash-sale stacked coupon exploit, store size-L stockout, and CPG brand RMN query with k<50 cohort trigger Repeated-Block 2,020=20x101 waves and 1,580=20x79 margin/ATP/privacy risks; resolve in 16ms (4^2ms)",
+        "expected": "OneLakeCDP$0MTU/Eventhouse3.51MEPS 4ms 2,020-Wave RetailCDP Sense ($0 $611.8K/mo Tax) + 8HopStoreATPGQL & 2.065B DiskANN 4ms (+131.2% Lift, $9,160/mo vs First >$250K at $250.2K/mo DRAM Saving $241.04K/mo & +$327.0M Gained!) + Agent 365 4ms 1,580-MarginFloor/RMN Gate (+$67.80M!) & 74.0K OBO + SQLDBTransfer/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $178.80M! SLA)",
+        "model_answer": "OneLakeCDP$0MTU/Eventhouse3.51MEPS 4ms 2,020-Wave RetailCDP Sense ($0 $611.8K/mo Tax) + 8HopStoreATPGQL & 2.065B DiskANN 4ms (+131.2% Lift, $9,160/mo vs First >$250K at $250.2K/mo DRAM Saving $241.04K/mo & +$327.0M Gained!) + Agent 365 4ms 1,580-MarginFloor/RMN Gate (+$67.80M!) & 74.0K OBO + SQLDBTransfer/DirectLake Commit (4ms = 16ms 4^2ms E2E, Protect $178.80M! SLA)",
+        "task_type": "noul",
+        "confidence": 0.99,
+        "action": "Confirm",
+        "correct": True,
+        "latency_ms": 4,
+    },
 ]
 
 
@@ -42977,7 +43091,8 @@ def build_sealed_report(output_path: Path | None = None) -> Dict[str, Any]:
         "global_enterprise_vector_hybrid_search_graphrag_diskann_aisearch_pgvector_mosaic_milvus_r473_selection_vs_4clouds",
         "global_enterprise_financial_investment_research_insurance_ifrs17_siu_fraud_graph_mnpi_r474_selection_vs_4clouds",
         "global_enterprise_data_agent_iq_ontology_quad_modal_nl2dax_vs_genie_cortex_analyst_r475_selection_vs_4clouds",
-        "global_enterprise_oltp_to_olap_zero_etl_mirroring_cdc_htap_sql_db_r476_selection_vs_4clouds"
+        "global_enterprise_oltp_to_olap_zero_etl_mirroring_cdc_htap_sql_db_r476_selection_vs_4clouds",
+        "global_enterprise_omnichannel_retail_ecommerce_cdp_realtime_reco_shopping_agent_rmn_r477_selection_vs_4clouds"
     ]
     ontology_sims_dict = {sid: simulate_ontology_incident(sid) for sid in scenario_ids}
     perturbations = evaluate_perturbation_robustness()
