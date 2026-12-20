@@ -4,6 +4,11 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护工作坊编排；workshops/data-lab 保留兼容快照，数据实验主入口为 data-lab。
 <!-- /repository-portfolio-navigation -->
 
+## 企业 Data+AI 新工作坊（2026-12-20）
+
+[应用与架构选型工作坊](workshops/enterprise-data-ai-20261220/README.md) · [English](workshops/enterprise-data-ai-20261220/README.en.md)。
+以 Data Lab 为专题主包，覆盖零售问数、库存 CDC、财报混合 RAG 与 SaaS 租户隔离；公开来源与合成成本严格分开，不复制历史模拟性能。
+
 > 🌐 **语言切换 / Language**: **🇨🇳 中文主页 (`README.md`)** | **[🇬🇧 English (`README.en.md`)](README.en.md)**  
 > ⚡ **核心快捷入口 / Quick Access**: **[💎 Diamond 企业级实战演示中心](workshops/data-lab/demos/diamond-hub.html)** · **[📺 TCL × Fabric 6幕渠道指挥舱](workshops/data-lab/demos/tcl-fabric/index.html)** · **[🛒 Zava × Databricks & Fabric 共生沙盘](workshops/data-lab/demos/databricks-fabric/index.html)** · **[⚔️ Databricks vs Fabric 10维战卡](workshops/data-lab/demos/databricks-fabric/battlecard.html)** · **[🔬 Data Lab 五云选型工作台](workshops/data-lab/index.html)** · **[🤖 Azure Agent Infra (`AKSClaw × E2B`)](workshops/azure-agent-infra/index.html)** · **[🎬 FabCon 2026 视频简报](workshops/fabcon-sqlcon-2026/index.html)**
 

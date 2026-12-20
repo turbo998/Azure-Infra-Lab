@@ -4,6 +4,11 @@
 > [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · This repository owns workshop orchestration; workshops/data-lab is a compatibility snapshot, with data-lab as the experiment entry.
 <!-- /repository-portfolio-navigation -->
 
+## New enterprise Data+AI workshop (2026-12-20)
+
+[Application and architecture selection workshop](workshops/enterprise-data-ai-20261220/README.en.md) · [中文](workshops/enterprise-data-ai-20261220/README.md).
+Canonical studies live in Data Lab: retail Q&A, inventory CDC, financial hybrid RAG and SaaS isolation. Public facts and synthetic budgets remain separate; historical simulation claims are not copied.
+
 > 🌐 **Language / 语言切换**: **[🇨🇳 中文主页 (`README.md`)](README.md)** | **🇬🇧 English (`README.en.md`)**  
 > ⚡ **Quick Access**: **[💎 Diamond Enterprise Demo Hub](workshops/data-lab/demos/diamond-hub.en.html)** · **[📺 TCL × Fabric 6-Act Cockpit](workshops/data-lab/demos/tcl-fabric/index.en.html)** · **[🛒 Zava × Databricks & Fabric Demo](workshops/data-lab/demos/databricks-fabric/index.en.html)** · **[⚔️ Databricks vs Fabric 10-Dim Battlecard](workshops/data-lab/demos/databricks-fabric/battlecard.en.html)** · **[🔬 Data Lab 5-Cloud Workbench](workshops/data-lab/index.en.html)** · **[🤖 Azure Agent Infra (`AKSClaw × E2B`)](workshops/azure-agent-infra/index.html)** · **[🎬 FabCon 2026 Video Hub](workshops/fabcon-sqlcon-2026/index.html?lang=en)**
 
