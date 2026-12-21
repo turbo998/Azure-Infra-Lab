@@ -31,7 +31,7 @@ Each study includes paired six-section FAQs, Mermaid, official-icon SVGs, H5 wor
 4. Separate product GA, feature Preview/Beta, documentation changes and actual tenant enablement.
 5. Review full TCO assumptions, then define an owner-approved PoC.
 
-## Three offline exercises
+## Four offline exercises
 
 Run in a Data Lab checkout:
 
@@ -39,6 +39,7 @@ Run in a Data Lab checkout:
 node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
+node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
 ```
 
 The first separates effective/knowledge times, currencies, unknown amounts and controls.
@@ -46,6 +47,8 @@ The second validates missing pages, selected scopes and original coordinates; co
 The third follows the [retail Data+AI release contract](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.en.md):
 green compilation cannot replace data, rights and environment evidence; complete synthetic evidence only reaches owner review, not deployment approval.
 No exercise calls cloud services or uses actual customer records/documents.
+The fourth follows [feature availability and online/offline contracts](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.en.md):
+separate event/actual-availability times, tenant/entity/versions and zero/unknown/missing values. It trains no model and does not certify production serving.
 
 ## Delivery gates
 

@@ -31,7 +31,7 @@
 4. 区分产品 GA、具体功能 Preview/Beta、文档更新和真实租户启用。
 5. 讨论完整 TCO 与透明假设，再定义由业务 owner 批准的 PoC。
 
-## 三个离线练习
+## 四个离线练习
 
 在 Data Lab checkout 中执行：
 
@@ -39,13 +39,16 @@
 node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
+node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
 ```
 
 第一个练习区分业务生效与信息已知时间、币种、未知金额和控制差。
 第二个练习验证缺页、选页范围与原始坐标；页覆盖通过也不证明 OCR 或合同含义正确。
 第三个练习对应[零售 Data+AI 发布合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.md)，
 验证编译绿灯不代替数据、权限与环境证据；完整的合成证据也只进入 owner review，不会批准部署。
-三个练习均不调用云服务、不使用真实客户数据或文档。
+第四个练习对应[特征可用时间与在线/离线合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.md)，
+区分事件时间、当时真正可用时间、tenant/实体/版本，以及零值、未知与缺失；不训练模型或认证线上一致性。
+四个练习均不调用云服务、不使用真实客户数据或文档。
 
 ## 交付门禁
 
