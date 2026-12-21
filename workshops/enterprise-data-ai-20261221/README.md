@@ -31,7 +31,7 @@
 4. 区分产品 GA、具体功能 Preview/Beta、文档更新和真实租户启用。
 5. 讨论完整 TCO 与透明假设，再定义由业务 owner 批准的 PoC。
 
-## 四个离线练习
+## 五个离线练习
 
 在 Data Lab checkout 中执行：
 
@@ -40,6 +40,7 @@ node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
+node --test docs\enterprise-data-ai-20261221\genie-response-events.test.cjs
 ```
 
 第一个练习区分业务生效与信息已知时间、币种、未知金额和控制差。
@@ -48,7 +49,9 @@ node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
 验证编译绿灯不代替数据、权限与环境证据；完整的合成证据也只进入 owner review，不会批准部署。
 第四个练习对应[特征可用时间与在线/离线合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.md)，
 区分事件时间、当时真正可用时间、tenant/实体/版本，以及零值、未知与缺失；不训练模型或认证线上一致性。
-四个练习均不调用云服务、不使用真实客户数据或文档。
+第五个练习对应[客户流式问数与恢复合同](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-stream-recovery-selection-faq.md)，
+验证 snapshot 替换、失败终态与接受未知；只处理合成 Genie JSON 子集，不是实际 SSE、认证或全云 SDK 互通测试。
+五个练习均不调用云服务、不使用真实客户数据或文档。
 
 ## 交付门禁
 

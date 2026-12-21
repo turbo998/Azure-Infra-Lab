@@ -31,7 +31,7 @@ Each study includes paired six-section FAQs, Mermaid, official-icon SVGs, H5 wor
 4. Separate product GA, feature Preview/Beta, documentation changes and actual tenant enablement.
 5. Review full TCO assumptions, then define an owner-approved PoC.
 
-## Four offline exercises
+## Five offline exercises
 
 Run in a Data Lab checkout:
 
@@ -40,15 +40,18 @@ node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
+node --test docs\enterprise-data-ai-20261221\genie-response-events.test.cjs
 ```
 
 The first separates effective/knowledge times, currencies, unknown amounts and controls.
 The second validates missing pages, selected scopes and original coordinates; coverage does not verify OCR meaning or legal validity.
 The third follows the [retail Data+AI release contract](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.en.md):
 green compilation cannot replace data, rights and environment evidence; complete synthetic evidence only reaches owner review, not deployment approval.
-No exercise calls cloud services or uses actual customer records/documents.
 The fourth follows [feature availability and online/offline contracts](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.en.md):
 separate event/actual-availability times, tenant/entity/versions and zero/unknown/missing values. It trains no model and does not certify production serving.
+The fifth follows [customer streaming and recovery contracts](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-stream-recovery-selection-faq.en.md):
+snapshot replacement, terminal failures and unknown acceptance in a synthetic Genie JSON subset—not actual SSE, authentication or all-cloud SDK tests.
+No exercise calls cloud services or uses actual customer records/documents.
 
 ## Delivery gates
 
