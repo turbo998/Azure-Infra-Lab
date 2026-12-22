@@ -14,6 +14,8 @@ This repository owns workshop orchestration, not copied implementations or histo
 | Why can one inventory column trigger reseeding? | [Manufacturing CDC schema/recovery](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-schema-reseed-selection-faq.en.md) | Source/connector contracts differ; reset, re-sync and restart are not interchangeable |
 | May a transferred analyst reopen old summaries and citations? | [Financial retrieval/revocation](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-retrieval-revocation-selection-faq.en.md) | SQL rights, retrieval ACLs and saved-artifact audiences need separate acceptance |
 | Why do serverless services have different billable units? | [SaaS scan/capacity pricing](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.en.md) | Name engine/mode/region; public rates do not establish matched-workload TCO |
+| Should a store's past sales move after a territory change? | [Effective and previously known history](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.en.md) | Restatement, SCD2, bitemporal history and storage time travel differ |
+| Do HTTP 200 and successful SQL prove a full total? | [Native result/pagination completeness](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.en.md) | Execution, complete retrieval and business scope require separate checks |
 
 The package index includes later independent studies; this is a selected teaching order, not a final round count.
 
@@ -25,17 +27,19 @@ The package index includes later independent studies; this is a selected teachin
 4. **Failure and recovery**: discuss fanout, schema reseeding, revocation failure, saved output, queuing and billing minima.
 5. **PoC contract**: specify values, rights, recall, P95, concurrency and recovery evidence; missing measurements are not zero.
 
-## Two offline arithmetic exercises
+## Offline synthetic exercises
 
 Run in a Data Lab checkout:
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
 ```
 
 The order exercise preserves tenant/order and currency boundaries while exposing naive-join and distinct-value errors.
 Recovery uses **net processing headroom**; apply rates no faster than arrivals do not yield an invented finite catchup time.
-Both are explicit synthetic arithmetic, not cloud queries, production authorization, CDC or inference.
+History selection distinguishes effective/system-known time, half-open boundaries, conflicts and unknowns.
+Result coverage distinguishes success, partial pages, truncation, unknown totals and exact large counts using normalized declared metadata, not real provider-response parsing.
+None executes cloud queries, production authorization, CDC or inference.
 
 ## Current capabilities worth validating
 

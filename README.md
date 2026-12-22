@@ -7,7 +7,7 @@
 ## 企业 Data+AI 本班工作坊（2026-12-22）
 
 [业务粒度、CDC 变更、检索权限与计费路径](workshops/enterprise-data-ai-20261222/README.md) · [English](workshops/enterprise-data-ai-20261222/README.en.md)。
-以 Data Lab 为主包比较五平台，附两个离线算术练习；公开计费与合成预算分开，不宣称云端性能。
+以 Data Lab 为主包比较五平台，附离线合成练习；公开计费与合成预算分开，不宣称云端性能。
 
 ## 企业 Data+AI 工作坊归档（2026-12-21）
 

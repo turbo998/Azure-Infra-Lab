@@ -7,7 +7,7 @@
 ## Current enterprise Data+AI workshop (2026-12-22)
 
 [Business grain, CDC changes, retrieval rights and billing paths](workshops/enterprise-data-ai-20261222/README.en.md) · [中文](workshops/enterprise-data-ai-20261222/README.md).
-Compare five platforms through canonical Data Lab studies and two offline arithmetic exercises; public rates and synthetic budgets stay separate from cloud measurements.
+Compare five platforms through canonical Data Lab studies and offline synthetic exercises; public rates and budgets stay separate from cloud measurements.
 
 ## Enterprise Data+AI workshop archive (2026-12-21)
 

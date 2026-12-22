@@ -14,6 +14,8 @@
 | 库存表加一列，为什么可能全量重灌？ | [制造 CDC schema 与恢复](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-schema-reseed-selection-faq.md) | 来源/连接器合同不同；Reset、re-sync 和 restart 不等价 |
 | 分析师调岗后，旧摘要和引用还能看吗？ | [投研混合检索与撤权](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-retrieval-revocation-selection-faq.md) | SQL 权限、检索 ACL 与保存产物受众分别验收 |
 | 同叫 serverless，为何账单单位不同？ | [SaaS 扫描与容量计费](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.md) | 引擎/模式/区域明确；公开率不代表等价负载 TCO |
+| 门店改属大区，过去销售额要跟着搬吗？ | [业务有效与当时已知历史](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.md) | 当前重述、SCD2、双时态与存储时间旅行不同 |
+| HTTP 200、SQL 成功，就能显示全量总额吗？ | [原生结果与分页完整性](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.md) | 执行、取全结果与业务范围分别验收 |
 
 后续独立主题通过主包目录进入；上表是精选教学顺序，不代表最终轮数。
 
@@ -25,17 +27,19 @@
 4. **失效与恢复**：讨论重复金额、schema 重灌、撤权失败、旧产物、排队和账单最低量。
 5. **PoC 合同**：列出要实测的值/权限/召回/P95/并发/恢复证据，明确未测不等于零。
 
-## 两个离线算术练习
+## 离线合成练习
 
 在 Data Lab checkout 中执行：
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
 ```
 
 订单练习保留 tenant/order 与币种边界，展示朴素关联和金额 DISTINCT 的不同错误。
 恢复练习用**净处理余量**计算积压追平；处理率不高于到达率时不伪造有限追平时间。
-两者只验证显式合成算术，不执行云查询、生产授权、CDC 或模型调用。
+历史练习区分业务生效与系统获知、半开边界、冲突和未知。
+结果练习区分成功、首部分结果、截断、未知总行数与精确大整数计数；只检查归一化声明元数据，不解析真实 provider 响应。
+全部练习不执行云查询、生产授权、CDC 或模型调用。
 
 ## 本班值得核验的新能力
 
