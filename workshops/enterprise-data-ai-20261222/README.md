@@ -18,6 +18,11 @@
 | HTTP 200、SQL 成功，就能显示全量总额吗？ | [原生结果与分页完整性](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.md) | 执行、取全结果与业务范围分别验收 |
 | ERP 零复制联邦为什么还要源预算？ | [联邦、只读拓扑与分析副本](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.md) | 零复制不是零源负载；CPU 秒不是响应时延 |
 | 把欧元显示成美元，就是换汇吗？ | [金融 FX 粒度与政策版本](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.md) | 数值、汇率合同、舍入与格式分层；财务签字独立 |
+| 开放表能让五平台应用零成本搬家吗？ | [五平台画像与迁移期限](https://github.com/turbo998/data-lab/blob/main/docs/retail-five-platform-open-table-migration-selection-faq.md) | 数据、catalog/身份、指标和 Agent 分开；月费下降不是期限回本 |
+| 财务问数该选原生 Agent 还是自建？ | [语义与执行合同](https://github.com/turbo998/data-lab/blob/main/docs/finance-data-agent-semantic-execution-selection-selection-faq.md) | 模板、VQR、ontology 与生成/执行/取全不是一个机制 |
+| Mirror 能替代运营事件总线吗？ | [分析副本与 CDC 事件交付](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-replica-event-bus-selection-selection-faq.md) | 当前表、变更、领域意图、consumer 副作用分别验 |
+| 向量检索少于 top-k 就是没有答案吗？ | [混合检索与候选预算](https://github.com/turbo998/data-lab/blob/main/docs/retail-hybrid-retrieval-filter-budget-selection-faq.md) | 词法/语义/过滤/版本与权限不因召回不足被放宽 |
+| RLS 隔离后，为何仍被其他客户查询拖慢？ | [SaaS 数据与计算隔离](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-analytics-workload-isolation-selection-faq.md) | 数据、计算、成本三轴；本合成模型没有非负省钱交点 |
 
 后续独立主题通过主包目录进入；上表是精选教学顺序，不代表最终轮数。
 
@@ -47,7 +52,8 @@ FX 练习按给定 rate key 做受限整数换算，缺率/歧义阻断总额；
 
 ## 本班值得核验的新能力
 
-Fabric Ontology context、F0/分类按需计费仍需分别核对 Preview；
+基础 Fabric Data Agent GA 与 Ontology Agent、语义 source 模板/配置等 Preview 子能力分开核验；
+F0/分类按需计费按实际状态与工作负载另核。
 Azure Search 部分原生 ACL 在指定 API 已 GA，不能推广到所有源与功能；
 Databricks 一对多指标聚合、Openflow 有效复制键变更、Athena DuckDB Preview
 均应按当前官方原文与具体运行环境验收。对应来源、日期和限制在各 FAQ 中，不冒称全部同日发布。

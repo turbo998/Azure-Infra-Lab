@@ -18,6 +18,11 @@ This repository owns workshop orchestration, not copied implementations or histo
 | Do HTTP 200 and successful SQL prove a full total? | [Native result/pagination completeness](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.en.md) | Execution, complete retrieval and business scope require separate checks |
 | Why does zero-copy ERP federation still need a source budget? | [Federation, read topology and analytical replicas](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.en.md) | Zero-copy is not zero source work; CPU seconds are not response time |
 | Does displaying euros as dollars perform conversion? | [Financial FX grain and policy revisions](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.en.md) | Separate values, rate contracts, rounding and formatting from Finance signoff |
+| Do open tables make five-platform application moves free? | [Platform profiles and migration horizons](https://github.com/turbo998/data-lab/blob/main/docs/retail-five-platform-open-table-migration-selection-faq.en.md) | Data, catalogs/identity, metrics and agents differ; lower monthly is not payback |
+| Native or custom financial Data Agents? | [Semantic and execution contracts](https://github.com/turbo998/data-lab/blob/main/docs/finance-data-agent-semantic-execution-selection-selection-faq.en.md) | Templates, VQR, ontology, generation/execution/coverage are not one mechanism |
+| Can Mirror replace an operational event bus? | [Analytical replicas and CDC events](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-replica-event-bus-selection-selection-faq.en.md) | Separate current tables, changes, domain intent and consumer effects |
+| Do fewer than top-k hits prove no answer? | [Hybrid retrieval and candidate budgets](https://github.com/turbo998/data-lab/blob/main/docs/retail-hybrid-retrieval-filter-budget-selection-faq.en.md) | Lexical/semantic/filter/revision/access contracts never relax for recall |
+| Why do RLS-isolated customers still compete for compute? | [SaaS data versus workload isolation](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-analytics-workload-isolation-selection-faq.en.md) | Data, compute and chargeback differ; this model has no nonnegative savings intersection |
 
 The package index includes later independent studies; this is a selected teaching order, not a final round count.
 
@@ -47,7 +52,8 @@ None executes cloud queries, production authorization, CDC or inference.
 
 ## Current capabilities worth validating
 
-Check Preview scope separately for Fabric Ontology context and F0/category billing.
+Separate base Fabric Data Agent GA from Preview Ontology Agent and semantic-source templates/configuration.
+Qualify F0/category billing by current workload and feature scope.
 Some Azure Search native ACL capabilities are GA for a specified API, not every source or feature.
 Databricks one-to-many metrics, Openflow valid replication-key changes and Athena DuckDB Preview
 need current official text and runtime-specific acceptance.
