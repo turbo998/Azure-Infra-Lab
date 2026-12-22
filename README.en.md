@@ -4,7 +4,12 @@
 > [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · This repository owns workshop orchestration; workshops/data-lab is a compatibility snapshot, with data-lab as the experiment entry.
 <!-- /repository-portfolio-navigation -->
 
-## Current enterprise Data+AI workshop (2026-12-21)
+## Current enterprise Data+AI workshop (2026-12-22)
+
+[Business grain, CDC changes, retrieval rights and billing paths](workshops/enterprise-data-ai-20261222/README.en.md) · [中文](workshops/enterprise-data-ai-20261222/README.md).
+Compare five platforms through canonical Data Lab studies and two offline arithmetic exercises; public rates and synthetic budgets stay separate from cloud measurements.
+
+## Enterprise Data+AI workshop archive (2026-12-21)
 
 [Business facts, data paths and approved outcomes](workshops/enterprise-data-ai-20261221/README.en.md) · [中文](workshops/enterprise-data-ai-20261221/README.md).
 Compare five platforms for claims, procurement, products, service and SaaS using canonical Data Lab studies and two offline reference exercises, without copied implementations or historical performance claims.

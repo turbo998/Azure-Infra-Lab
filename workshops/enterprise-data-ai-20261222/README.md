@@ -1,0 +1,54 @@
+# 企业 Data+AI 工作坊：先固定业务合同，再比较平台
+
+> [English](README.en.md) · 夜班：2026-12-22 · 公开资料核验：2026-12-22/23
+
+[Data Lab 双语主包与完整专题目录](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261222)
+维护六段 FAQ、Mermaid、官方图标 SVG、交互 H5 与七卡架构报告。
+本仓只维护工作坊编排，不复制实现，不继承历史模拟性能或节省宣称。
+
+## 按客户问题选择入口
+
+| 客户问题 | 学习入口 | 必须说清的边界 |
+| --- | --- | --- |
+| 促销关联后，200 美元销售额为什么变成 300？ | [零售订单与触点粒度](https://github.com/turbo998/data-lab/blob/main/docs/retail-order-grain-fanout-selection-faq.md) | 金额 DISTINCT 不是交易去重；重叠成员不可直接相加 |
+| 库存表加一列，为什么可能全量重灌？ | [制造 CDC schema 与恢复](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-schema-reseed-selection-faq.md) | 来源/连接器合同不同；Reset、re-sync 和 restart 不等价 |
+| 分析师调岗后，旧摘要和引用还能看吗？ | [投研混合检索与撤权](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-retrieval-revocation-selection-faq.md) | SQL 权限、检索 ACL 与保存产物受众分别验收 |
+| 同叫 serverless，为何账单单位不同？ | [SaaS 扫描与容量计费](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.md) | 引擎/模式/区域明确；公开率不代表等价负载 TCO |
+
+后续独立主题通过主包目录进入；上表是精选教学顺序，不代表最终轮数。
+
+## 90 分钟方案评审练习
+
+1. **业务合同**：固定业务对象、粒度、币种、时间、水位、受众和允许动作。
+2. **端到端架构**：区分 OLTP、Bronze/Silver/Gold、原生语义、文档检索、身份控制面与业务执行。
+3. **五平台选择**：以相同业务合同比较 Fabric、Databricks、Snowflake、GCP 与 AWS；必要时评估 pgvector、Milvus 或 Qdrant。
+4. **失效与恢复**：讨论重复金额、schema 重灌、撤权失败、旧产物、排队和账单最低量。
+5. **PoC 合同**：列出要实测的值/权限/召回/P95/并发/恢复证据，明确未测不等于零。
+
+## 两个离线算术练习
+
+在 Data Lab checkout 中执行：
+
+```powershell
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs
+```
+
+订单练习保留 tenant/order 与币种边界，展示朴素关联和金额 DISTINCT 的不同错误。
+恢复练习用**净处理余量**计算积压追平；处理率不高于到达率时不伪造有限追平时间。
+两者只验证显式合成算术，不执行云查询、生产授权、CDC 或模型调用。
+
+## 本班值得核验的新能力
+
+Fabric Ontology context、F0/分类按需计费仍需分别核对 Preview；
+Azure Search 部分原生 ACL 在指定 API 已 GA，不能推广到所有源与功能；
+Databricks 一对多指标聚合、Openflow 有效复制键变更、Athena DuckDB Preview
+均应按当前官方原文与具体运行环境验收。对应来源、日期和限制在各 FAQ 中，不冒称全部同日发布。
+
+## 交付门禁
+
+- [ ] 来源、粒度、语义、水位、权限和版本均有 owner
+- [ ] 查询、复制、索引成功不被当作业务或生产批准
+- [ ] 冷暖、排队、删除、未知、部分结果与回退有明确行为
+- [ ] 同数据/受众/负载比较，不换算所谓等价 CU/DBU/credit/slot/DPU
+- [ ] 合成预算、公开价格观察和真实云端测量分开
+- [ ] 不公开内部课件、客户数据、机器路径或凭据

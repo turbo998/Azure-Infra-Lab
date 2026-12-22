@@ -1,0 +1,55 @@
+# Enterprise Data+AI workshop: business contracts before platform comparisons
+
+> [中文](README.md) · Shift: 2026-12-22 · Public sources checked: 2026-12-22/23
+
+The [canonical bilingual Data Lab package](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261222)
+owns six-section FAQs, Mermaid, official-icon SVGs, interactive H5 workbenches and seven-card architecture briefs.
+This repository owns workshop orchestration, not copied implementations or historical simulation claims.
+
+## Start from a customer question
+
+| Customer question | Learning entry | Boundary to explain |
+| --- | --- | --- |
+| Why does $200 become $300 after joining campaign touches? | [Retail order/touch grain](https://github.com/turbo998/data-lab/blob/main/docs/retail-order-grain-fanout-selection-faq.en.md) | Distinct money is not transaction deduplication; overlapping membership is not additive |
+| Why can one inventory column trigger reseeding? | [Manufacturing CDC schema/recovery](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-schema-reseed-selection-faq.en.md) | Source/connector contracts differ; reset, re-sync and restart are not interchangeable |
+| May a transferred analyst reopen old summaries and citations? | [Financial retrieval/revocation](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-retrieval-revocation-selection-faq.en.md) | SQL rights, retrieval ACLs and saved-artifact audiences need separate acceptance |
+| Why do serverless services have different billable units? | [SaaS scan/capacity pricing](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.en.md) | Name engine/mode/region; public rates do not establish matched-workload TCO |
+
+The package index includes later independent studies; this is a selected teaching order, not a final round count.
+
+## A 90-minute architecture review exercise
+
+1. **Business contract**: fix objects, grain, currency, time, watermark, audience and allowed actions.
+2. **End-to-end architecture**: separate OLTP, Bronze/Silver/Gold, native semantics, document retrieval, identity control and business execution.
+3. **Five-platform selection**: compare Fabric, Databricks, Snowflake, GCP and AWS under the same contract; assess pgvector, Milvus or Qdrant where justified.
+4. **Failure and recovery**: discuss fanout, schema reseeding, revocation failure, saved output, queuing and billing minima.
+5. **PoC contract**: specify values, rights, recall, P95, concurrency and recovery evidence; missing measurements are not zero.
+
+## Two offline arithmetic exercises
+
+Run in a Data Lab checkout:
+
+```powershell
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs
+```
+
+The order exercise preserves tenant/order and currency boundaries while exposing naive-join and distinct-value errors.
+Recovery uses **net processing headroom**; apply rates no faster than arrivals do not yield an invented finite catchup time.
+Both are explicit synthetic arithmetic, not cloud queries, production authorization, CDC or inference.
+
+## Current capabilities worth validating
+
+Check Preview scope separately for Fabric Ontology context and F0/category billing.
+Some Azure Search native ACL capabilities are GA for a specified API, not every source or feature.
+Databricks one-to-many metrics, Openflow valid replication-key changes and Athena DuckDB Preview
+need current official text and runtime-specific acceptance.
+The FAQs record sources, dates and limitations without claiming every feature launched today.
+
+## Delivery gates
+
+- [ ] Owners exist for sources, grain, semantics, watermarks, rights and revisions
+- [ ] Query, replication or indexing success is not business/production approval
+- [ ] Cold/warm, queues, deletes, unknowns, partial results and rollback have explicit behavior
+- [ ] Compare matched data/audiences/load, not supposedly equivalent CU/DBU/credit/slot/DPU
+- [ ] Separate synthetic budgets, public price observations and cloud measurements
+- [ ] Exclude internal slides, customer data, machine paths and credentials
