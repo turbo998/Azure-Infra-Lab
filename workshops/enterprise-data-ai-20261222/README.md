@@ -16,6 +16,8 @@
 | 同叫 serverless，为何账单单位不同？ | [SaaS 扫描与容量计费](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.md) | 引擎/模式/区域明确；公开率不代表等价负载 TCO |
 | 门店改属大区，过去销售额要跟着搬吗？ | [业务有效与当时已知历史](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.md) | 当前重述、SCD2、双时态与存储时间旅行不同 |
 | HTTP 200、SQL 成功，就能显示全量总额吗？ | [原生结果与分页完整性](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.md) | 执行、取全结果与业务范围分别验收 |
+| ERP 零复制联邦为什么还要源预算？ | [联邦、只读拓扑与分析副本](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.md) | 零复制不是零源负载；CPU 秒不是响应时延 |
+| 把欧元显示成美元，就是换汇吗？ | [金融 FX 粒度与政策版本](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.md) | 数值、汇率合同、舍入与格式分层；财务签字独立 |
 
 后续独立主题通过主包目录进入；上表是精选教学顺序，不代表最终轮数。
 
@@ -32,13 +34,15 @@
 在 Data Lab checkout 中执行：
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs docs\enterprise-data-ai-20261222\source-budget.test.cjs docs\enterprise-data-ai-20261222\fx-translation.test.cjs
 ```
 
 订单练习保留 tenant/order 与币种边界，展示朴素关联和金额 DISTINCT 的不同错误。
 恢复练习用**净处理余量**计算积压追平；处理率不高于到达率时不伪造有限追平时间。
 历史练习区分业务生效与系统获知、半开边界、冲突和未知。
 结果练习区分成功、首部分结果、截断、未知总行数与精确大整数计数；只检查归一化声明元数据，不解析真实 provider 响应。
+源预算练习只算显式假设下的逻辑请求与 CPU 秒，缓存失效可使假设余量为负，不推断交易 SLO。
+FX 练习按给定 rate key 做受限整数换算，缺率/歧义阻断总额；不选择会计政策或批准行情。
 全部练习不执行云查询、生产授权、CDC 或模型调用。
 
 ## 本班值得核验的新能力

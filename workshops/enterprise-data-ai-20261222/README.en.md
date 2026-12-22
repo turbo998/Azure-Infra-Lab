@@ -16,6 +16,8 @@ This repository owns workshop orchestration, not copied implementations or histo
 | Why do serverless services have different billable units? | [SaaS scan/capacity pricing](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-scan-capacity-pricing-selection-faq.en.md) | Name engine/mode/region; public rates do not establish matched-workload TCO |
 | Should a store's past sales move after a territory change? | [Effective and previously known history](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.en.md) | Restatement, SCD2, bitemporal history and storage time travel differ |
 | Do HTTP 200 and successful SQL prove a full total? | [Native result/pagination completeness](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.en.md) | Execution, complete retrieval and business scope require separate checks |
+| Why does zero-copy ERP federation still need a source budget? | [Federation, read topology and analytical replicas](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.en.md) | Zero-copy is not zero source work; CPU seconds are not response time |
+| Does displaying euros as dollars perform conversion? | [Financial FX grain and policy revisions](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.en.md) | Separate values, rate contracts, rounding and formatting from Finance signoff |
 
 The package index includes later independent studies; this is a selected teaching order, not a final round count.
 
@@ -32,13 +34,15 @@ The package index includes later independent studies; this is a selected teachin
 Run in a Data Lab checkout:
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs docs\enterprise-data-ai-20261222\source-budget.test.cjs docs\enterprise-data-ai-20261222\fx-translation.test.cjs
 ```
 
 The order exercise preserves tenant/order and currency boundaries while exposing naive-join and distinct-value errors.
 Recovery uses **net processing headroom**; apply rates no faster than arrivals do not yield an invented finite catchup time.
 History selection distinguishes effective/system-known time, half-open boundaries, conflicts and unknowns.
 Result coverage distinguishes success, partial pages, truncation, unknown totals and exact large counts using normalized declared metadata, not real provider-response parsing.
+Source budgeting models explicit logical-demand/CPU assumptions; cache loss can make assumed headroom negative, without predicting transaction SLOs.
+FX uses assigned rate keys and restricted integer arithmetic, blocking totals on missing/ambiguous rates without selecting accounting policies or approving market quotes.
 None executes cloud queries, production authorization, CDC or inference.
 
 ## Current capabilities worth validating
