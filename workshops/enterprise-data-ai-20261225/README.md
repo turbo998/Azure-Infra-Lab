@@ -231,6 +231,16 @@ Cosmosmirror的explicitdelete与TTL不同，Search初次policy/key/one-to-many�
 
 **评审练习**：获准scope、receipt、派生残留与恢复再出现，保留HOLD；privacy/legal review独立，不绕过hold/锁定或自动执行删除，不认证匿名化/法律期限。
 
+## 全球SaaS：计划区域迁移不是wholetenantmove或DR
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-planned-region-migration-selection-faq.md) · [SVG/H5/七卡与合成迁移预算](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-planned-region-migration)。
+
+冻结获准region/data/metadata/AI/日志/副本与身份范围；Fabrichome/nonPBI/largeformat/Agent同区、regionalUC/account/dataset/bucket按native路径核，不改一个参数认证全租户驻留。
+
+**合成练习**：旧18000/月、新14000、一次24000、旧重叠2月，过渡60000、简单回本15月；12月迁移228000对不迁216000，多12000，不是厂商收益。
+
+**评审练习**：copy/backfill/currenttenant/canonical/AI/consumer与singlewriter/route/rollback分开；oldcopy/retention/hold保留receipt/HOLD，不绕保护、自动迁移/切主或承诺法律/零停机。
+
 ## 方案评审 Checklist
 
 - [ ] 客户确认一套指标/订单/会员/日历合同

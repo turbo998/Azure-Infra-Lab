@@ -231,6 +231,16 @@ Cosmos explicit/TTL andSearch initial-policy/key/one-to-many differ.Logical drop
 
 **Review:** approved scope, receipts, residuals/restoration andHOLD.Keep holds/locks andqualified privacy/legal review, no automaticdeletes/anonymity/deadline certification.
 
+## Global SaaS: planned regions are not whole-tenant moves or DR
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-planned-region-migration-selection-faq.en.md) · [SVG/H5/cards and synthetic migration](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-planned-region-migration).
+
+Freeze approved region/data/metadata/AI/log/copy/identity scope.Fabric home/nonPBI/largeformat/Agent regions andregionalUC/accounts/datasets/buckets neednative qualification, not one-parameter residency.
+
+**Synthetic exercise:** old18000, new14000, migration24000, two oldoverlapmonths:transition60000, payback15 months;12-month228000 versus216000,12000 higher.Not vendor benefits.
+
+**Review:** separate copy/current tenant/canonical/AI/consumer tests andwriter/routes/rollback.Oldcopies/holds needreceipts/HOLD;no bypass, automaticmoves, promotion/legal/zero-downtime claims.
+
 ## Solution review checklist
 
 - [ ] Agree one metric/order/member/calendar contract
