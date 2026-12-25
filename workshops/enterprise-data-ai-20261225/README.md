@@ -14,6 +14,7 @@
 | 企业客服混合检索 | 比较 AI Search、pgvector、Databricks、Qdrant、Milvus；保留产品编码和源文档权限 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.md) |
 | 五平台 TCO 与迁移期限 | 同服务合同对比完整报价，纳入迁移与旧平台重叠，不只看月费 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.md) |
 | 医疗与医药商业分析治理 | 最小必要商业数据、具体服务/feature 合同与派生输出范围分别评审 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) |
+| 游戏/SaaS cohort 留存与归因 | 固定玩家/active/日历/观察截止，区分精确 D7、滚动留存和广告因果 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -85,6 +86,14 @@ BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台
 美国 HIPAA 场景按角色、BAA、具体服务/feature/地区和客户配置评审；BAA 不是整套应用合规证书。Databricks AWS 文档不能外推其他云，Snowflake edition、Google covered products、AWS eligible/GA 排除与 Microsoft in-scope services分别核；其他司法辖区另由法务确认。
 
 **评审练习**：只用 synthetic 商业数据验证区域/采购/集团身份、受限列、细分输出、日志、导出和撤权。真实数据由客户隐私/法务批准后进入受控 PoC；本研究无患者/PHI、无临床决策或法律认证。
+
+## 游戏/SaaS：同一 cohort 的两个留存定义
+
+合成 cohort 为 p1–p4；p1 在 D7 活跃，p2 在 D8，p3 在 D9，p4 未活跃。精确 D7 为 1/4=25%，D7 到观察截止 D10 为 3/4=75%。重复 event 与 cohort 外玩家不增加分子；这不是产品改善、厂商成绩或广告效果。
+
+铜银层处理 event ID、获准玩家映射与迟到更正；金层固定 cohort/active/日历/方法/截止版本。未到目标日、空分母、完整性未知保持 HOLD。Exact/approx distinct 和可合并 state 不同，不把每日标量相加；归因/同意/因果实验另审核。
+
+**离线练习**：在主 H5 切换 exact-day、rolling、immature、empty 和 incomplete，观察分子/分母与 null；它只核输入声明，不验证真实身份、时区或来源完整性，也不授权触达。
 
 ## 方案评审 Checklist
 

@@ -14,6 +14,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Enterprise support hybrid retrieval | Compare AI Search, pgvector, Databricks, Qdrant and Milvus; preserve codes and document rights | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) |
 | Five-platform TCO and migration horizon | Compare identical services and complete quotes, adding migration/old overlap rather than monthly cost alone | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.en.md) |
 | Healthcare commercial governance | Review minimum commercial data, exact service/feature contracts and derived output scope separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) |
+| Gaming/SaaS cohort retention and attribution | Fix players/activity/calendar/cutoff; distinguish exactD7, rolling and causal advertising | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -85,6 +86,14 @@ Focus on procurement/inventory, operating aggregates and pharma-channel contract
 US HIPAA requires role/BAA/service-feature-region/customer-control review, not blanket app certification. Databricks AWS guidance does not imply other-cloud parity; Snowflake editions, Google covered products, AWS eligibility/GA exclusions and Microsoft in-scope services differ. Other jurisdictions require separate legal advice.
 
 **Review exercise:** use synthetic commercial data for regional/procurement/group identities, denied columns, granular outputs, logs/exports/revocation. Customers approve real-data scope before controlled PoCs. This study contains no patients/PHI, clinical decisions or legal certification.
+
+## Gaming/SaaS: two retention definitions on one cohort
+
+Synthetic playersp1–p4 havep1 activeD7,p2 D8,p3 D9,p4 never. ExactD7 is1/4=25%;D7 through observedD10 is3/4=75%. Duplicate events/outside players do not enlarge the numerator. This is definition, not improvement, vendor performance or ad lift.
+
+Bronze/silver handles IDs, approved identities and late corrections; gold fixes cohort/activity/calendar/method/cutoff versions. Immature/empty/incomplete cohorts HOLD. Exact/approx scalars and mergeable states differ; daily counts are not additive cohorts. Attribution/consent/causal experiments are separate.
+
+**Offline exercise:** switch exact-day, rolling, immature, empty and incomplete declarations. Counts/rates/null reflect supplied scope only, not real identity/timezone/source completeness or marketing authority.
 
 ## Solution review checklist
 
