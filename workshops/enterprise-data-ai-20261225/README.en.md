@@ -23,6 +23,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | SaaS cross-region Data+AI recovery | Lag,PIT,tenant policies,AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
 | Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs,deletes/checkpoints,gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
 | Insurance Data Agents | Semantics/ontology,current reads,tool coverage and reviewed answers differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) |
+| Manufacturing order OTIF | Timing/fullness/joint metrics,due cohorts,batch/stream/corrections differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -166,6 +167,14 @@ Fabric GA does not include every companion/language/file capability. Read/config
 Genie benchmarks are not context;Chat/Agent/files/Inspect differ. Cortex accept/discovery/late failures do not prove every source queried. BigQuery selected scope and AWS dataset RLS need regressions.
 
 **Exercise:** periods/denominators/current regions,missing sources,templates/default versions. No partial/general-knowledge amounts;filing/individual decisions require review. No native model evaluation conducted.
+
+## OTIF: joint outcomes in the same cohort,not on-time alone
+
+Five synthetic orders have four on-time,four full,three both:60% OTIF versus80% timing. Unknown rows do not shrink denominators;empty/immature/incomplete HOLD. No real shipments/quantities/contracts verified.
+
+Separate closed batch gold and provisional streams. Historical/static joins,target lag/boundaries and watermarks do not establish completeness;changed rules need corrections/recompute.
+
+**Exercise:** due/grain/dates,splits/quantities/cancellations,late data/versions. Read-only BI/Agents;separate penalties/claims review.
 
 ## Solution review checklist
 

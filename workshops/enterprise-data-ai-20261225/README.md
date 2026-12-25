@@ -23,6 +23,7 @@
 | 多租户SaaS跨区Data+AI恢复 | 副本lag、PIT、tenant策略、AI应用与writer切换独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.md) |
 | 制造ERP/CRM订单采集 | Mirroring/ODP/CDC/API、删除/checkpoint、gold对账与MAR不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.md) |
 | 保险经营Data Agent | 语义/ontology、当前read、toolcoverage与受审答案不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.md) |
+| 制造订单OTIF | 准时/足量/joint指标、duecohort、批流与更正不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -166,6 +167,14 @@ FabricDataAgentGA不等于Ontology/config/templatesGA或中文/PDF支持；Read/
 Geniebenchmark不当knowledgecontext，Chat/Agent/file/Inspect不同；Cortexdefaultaccept、discovery省略与latefailures不能当全source已查。BigQueryselectedscope与AWSdatasetRLS也需actual回归。
 
 **练习**：期间/分母/当前区域权限、缺source、template参数与默认Agentversion；不从partial/generalLLM猜经营金额，报送/个体决定独立人审。本研究没有native模型评测。
+
+## 交付OTIF：同一cohort的joint指标，而非准时比例
+
+合成5订单有4准时、4足量、仅3同时满足，OTIF60%而非准时80%。未知flags不能丢行缩分母，empty/immature/incompleteHOLD；不验证真实运单/数量/合同。
+
+闭期batchgold与实时provisionalstream分开。Databricksoldrows/staticjoins、Snowflakelag/boundary与eventtime/watermark不证明source已齐；规则/维表变化需更正/重算。
+
+**练习**：dueperiod/grain/日期、分批/数量/取消、late与版本；BI/Agent只读获准结果，处罚/索赔独立人审。
 
 ## 方案评审 Checklist
 
