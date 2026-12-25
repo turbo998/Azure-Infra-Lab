@@ -17,6 +17,7 @@
 | 游戏/SaaS cohort 留存与归因 | 固定玩家/active/日历/观察截止，区分精确 D7、滚动留存和广告因果 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.md) |
 | 制造维护业务闭环 | 资产/时间/工单证据、PIT/online 模型版本和当前组件资格独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.md) |
 | 零售伙伴 sharing 与 clean rooms | 区分原始读取、受控计算、问数、结果披露和 activation | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.md) |
+| 零售大促分析成本控制 | 预算告警、请求阻断、账单与交易降级权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -112,6 +113,14 @@ BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台
 Fabric provider/consumer 政策不同，OneLake user/delegated identity 模式也不同；Snowflake同区 direct share 与跨区 replica 不同；Databricks native/open/standard/Genie 模型不同；AWS aggregation/list/custom 允许不同输出。Genie prompt limit 限频率，禁下载不防阅读/复制。
 
 **评审练习**：更换伙伴/角色、未批准 template、输出细粒度、源更新/Agent sync、撤销与已导出结果，检查真实范围。匹配/匿名 ID/最低群组不认证匿名化，CRM/广告 activation 独立批准。
+
+## 大促成本：先保交易，再按真实原生范围管理分析
+
+Azure预算不停止消费；Databricks All预算与Unity Gateway阻断不同；Snowflake monitor不覆盖serverless/AI。BigQuery query bytes与AWS RPU-hour也不是整张云账单cap。
+
+**离线练习**：30次确实独立且各触发最低费的20秒唤醒，Standard XS得0.5、Interactive XS得18 Platform credits。不是30次查询、等价性能或客户美元账单。恢复cache、fallback费用与已消费容量余量另核。
+
+结账/库存预留与分析预算路径隔离；冻结优先级、时效、warm/cold、拒绝与恢复条件，容量暂停和降级单独批准。
 
 ## 方案评审 Checklist
 

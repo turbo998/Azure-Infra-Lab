@@ -17,6 +17,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Gaming/SaaS cohort retention and attribution | Fix players/activity/calendar/cutoff; distinguish exactD7, rolling and causal advertising | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) |
 | Manufacturing maintenance loop | Separate asset/time/work evidence, PIT/online model versions and current component eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) |
 | Retail partner sharing and clean rooms | Separate reads,controlled computation,questions,disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
+| Retail peak analytical cost controls | Separate budget alerts,request blocks,invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -112,6 +113,14 @@ Decide whether partners may directly read approved products. Restricted joint an
 Fabric provider/consumer policies and delegated/user identities differ. Snowflake same-region direct shares differ from replicas. Databricks native/open/standard/Genie models and AWS aggregation/list/custom outputs differ. Prompt limits constrain frequency;disabled downloads do not prevent reading/copying.
 
 **Review exercise:** partner roles,unapproved templates,granular outputs,updates/Agent sync,revocation and exports need scoped checks. Matching/pseudonyms/cohort thresholds do not certify anonymity;CRM/ad activation requires separate approval.
+
+## Peak costs: protect transactions,then qualify analytical controls
+
+Azure budgets do not stop consumption;Databricks All/Gateway scopes differ;Snowflake monitors exclude serverless/AI. BigQuery bytes and AWS RPU hours are not whole-invoice caps.
+
+**Offline exercise:** thirty independently minimum-billed twenty-second resumes yield0.5 Standard XS or18 Interactive XS Platform credits. Not thirty queries,equivalent performance or customer dollars. Review cache/fallback and consumed smoothing separately.
+
+Isolate checkout/reservations;freeze priority,freshness,warm/cold,rejection/recovery,and approve degradation separately.
 
 ## Solution review checklist
 
