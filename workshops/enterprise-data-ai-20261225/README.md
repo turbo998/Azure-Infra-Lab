@@ -21,6 +21,7 @@
 | 金融报表 release 与保留 | 历史查询、恢复备份、获准归档和当前受众不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.md) |
 | 零售实时推荐 online features | 训练PIT、latest/historical lookup、模型与商品/用途资格分开 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.md) |
 | 多租户SaaS跨区Data+AI恢复 | 副本lag、PIT、tenant策略、AI应用与writer切换独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.md) |
+| 制造ERP/CRM订单采集 | Mirroring/ODP/CDC/API、删除/checkpoint、gold对账与MAR不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -148,6 +149,14 @@ FabricOneLake异步filecopy不保证PIT，home/item/BI恢复不同；Databricksm
 SnowflakeReplication与Failovergroup权限/对象不同；BigQueryEnterprisePluspairedbackfill/slots与AWSsnapshotcopy+restore不同。Secondaryquota不保证capacity，routing/旧writer/failback独立批准。
 
 **离线声明练习**：15min教学目标，lag3但metadata/policy/routing/fencing缺失仍HOLD；unknown不补0，RTO=null，所有情形不授权failover。
+
+## 制造订单：选连接器之前，先确定业务粒度
+
+订单/明细/交付/发票/回款和source截至时间不同。采集green不证明gold对账齐全，sourceRLS也不自动到目标；禁止为mirror直接关既有CDC。
+
+SAPDatasphere镜像与ODP不同，ADFcheckpoint/rename/debug与SaaSdelete另核。FivetranMAR按scope内月distinctkey，不等总rows/updates。AWS现行zeroETL有selectedapps与DB，不能再写“仅DB”。
+
+**练习**：initial/replay/delete/schema/权限缩小、sourcehistory耗尽和gold完整性；订单/付款写回独立批准，不补零、不假定全部费用免费。
 
 ## 方案评审 Checklist
 

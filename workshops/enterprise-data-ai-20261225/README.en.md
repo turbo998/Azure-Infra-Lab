@@ -21,6 +21,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Financial release retention | History,backup,approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
 | Retail online recommendation features | Separate training PIT,latest/historical lookup,models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
 | SaaS cross-region Data+AI recovery | Lag,PIT,tenant policies,AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
+| Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs,deletes/checkpoints,gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -148,6 +149,14 @@ OneLakeasync files aren't guaranteedPIT;home/items/BI differ.DatabricksmanagedDR
 Snowflake groups/privileges,BigQueryEnterprisePluspairedslots/data and AWSbackupcopy+restore differ.Quota isn'tcapacity;writer/routing/failback need approval.
 
 **Declaration exercise:** target15minutes is synthetic;lag3 with missing metadata/policy/routing/fencing HOLDs.Unknown isn'tzero,RTO=null,no failover authority.
+
+## Manufacturing orders: define business grain before connectors
+
+Orders/lines/delivery/invoices/payments and cutoffs differ. Green ingestion does not establish reconciliation or inherited RLS; do not disable existing CDC for mirrors.
+
+Datasphere differs from ODP; checkpoints/renames/debug/SaaS deletes need review. Scoped monthly MAR differs from rows/updates. Current AWS zero-ETL includes selected apps and databases.
+
+**Exercise:** initial/replay/delete/schema/reduced access/history exhaustion/gold completeness. Separate order/payment authority; no unknown-zero or free-total assumptions.
 
 ## Solution review checklist
 
