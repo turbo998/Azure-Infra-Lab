@@ -9,6 +9,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Retail member analytics and questions | Reuse Power BI/OneLake, Unity Catalog or Snowflake metrics; keep online recommendation separate | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.en.md) |
 | Manufacturing inventory CDC and batch/stream paths | Compare Mirroring, Debezium/Kafka, Fivetran/ADF; review inventory and reservation watermarks separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) |
 | Financial metrics plus document RAG | Query and retrieve independently; align company/period/units/disclosure before synthesis | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) |
+| SaaS multitenant embedded analytics | Design trusted tenant routing, data identity and capacity pools independently | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -40,6 +41,14 @@ Gold metrics/semantic models provide amounts; filings are parsed into chunks car
 Fabric uses Data Agent plus independent Search/Foundry IQ; Genie volume analysis requires Agent mode and READ VOLUME; Cortex Agents' Analyst and Search tools have different contexts. Search uses owner's rights, not automatic caller source-RLS filtering. Google/AWS structured/document interfaces and regions also differ. Official contracts are in the canonical FAQ.
 
 **Review exercise:** do not present a restated Q3 metric and original-filing explanation as one certain answer. Citation existence and SQL success do not resolve disclosure differences. Research does not authorize investments, trades, postings or public disclosure.
+
+## SaaS embedding: separate routing, data identity and capacity
+
+The trusted application backend maps authenticated membership to customers/resources and obtains scoped native identities/tokens. Shared RLS/OLS models, dedicated customer workspaces/models and pooled/dedicated compute are different decisions. Client tenant values and dedicated capacity are not data authorization.
+
+Power BI new designs can evaluate dedicated customer principals; profiles remain optional but are not independent Entra/Fabric REST identities. Databricks publisher/shared and individual data permissions differ, and external embedding lacks Ask Genie. Snowflake owner's rights, Looker signed permissions and AWS backend session tags need separate native acceptance.
+
+**Review exercise:** change customer identities, client filters, caches, exports/subscriptions and offboarding; inspect effective resource scope. Measure per-tenant peaks/P95 and interference. User totals or average tenant P95 are insufficient.
 
 ## Solution review checklist
 

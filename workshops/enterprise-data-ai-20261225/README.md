@@ -9,6 +9,7 @@
 | 零售会员分析与问数 | 复用 Power BI/OneLake、Unity Catalog 或 Snowflake 指标；推荐服务独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.md) |
 | 制造库存 CDC 与批流选型 | 比较 Mirroring、Debezium/Kafka、Fivetran/ADF；库存与预留双水位独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.md) |
 | 金融财报指标与文档混合 RAG | 指标查询和文档检索分别取证，组合前对齐公司/期间/单位/披露版本 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.md) |
+| SaaS 多租户嵌入式分析 | 可信客户路由、数据读取身份和容量池隔离分别设计 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -40,6 +41,14 @@
 Fabric 需要 Data Agent + 独立 Search/Foundry IQ；Genie volume 文件分析需 Agent mode 和 READ VOLUME；Cortex Agents 的 Analyst 与 Search 是不同工具，Search 使用 owner's rights，不能推定读者源表 RLS 自动约束检索。Google/AWS 的结构化与文档接口/地区也分别评审。详细官方合同见主 FAQ。
 
 **评审练习**：Q3 指标为重述版、文档引用为原始版时，不发布混合“确定答案”；即使引用存在或 SQL 成功，仍需显式披露版本差异。研究答案不授权投资交易、财务过账或公开披露。
+
+## SaaS 嵌入：客户路由、数据身份与容量分层
+
+应用后端根据已认证成员关系确定客户和资源，再取得受限原生身份/token。共享模型 RLS/OLS、客户专有 workspace/model 与共享/专用资源池是不同决定；不能信任浏览器 tenant 参数或把专用容量当数据授权。
+
+Power BI 新设计可评估 dedicated customer principals，profiles 仍可选但不是独立 Entra/Fabric REST 身份。Databricks publisher/shared 与 individual data permissions 不同，外部嵌入无 Ask Genie。Snowflake owner's rights、Looker signed permissions 和 AWS backend session tags 都须按各自合同验收；成功显示报表不证明租户隔离。
+
+**评审练习**：更换客户身份、修改前端过滤、命中旧缓存、导出/订阅和租户退出，逐项检查当前有效资源范围。按每租户峰值与 P95 测资源干扰；用户总数和平均 P95 不能替代逐租户验收。
 
 ## 方案评审 Checklist
 
