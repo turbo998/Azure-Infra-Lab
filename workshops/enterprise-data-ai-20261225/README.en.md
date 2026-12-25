@@ -19,6 +19,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Retail partner sharing and clean rooms | Separate reads,controlled computation,questions,disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
 | Retail peak analytical cost controls | Separate budget alerts,request blocks,invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
 | Financial release retention | History,backup,approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
+| Retail online recommendation features | Separate training PIT,latest/historical lookup,models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -130,6 +131,14 @@ Period/cutoff,source versions/completeness,SQL/schema/metrics/models and approva
 BigQuery snapshot metadata/expiry can change;Redshift24-hour recovery is not long reporting retention/exact close.WORM protects writes/deletes,not current reads or application certification.
 
 **Exercise:** separate old explanations,latest questions,corrections and restore drills.HOLD unknown versions/approvals.Twelve months is a sample customer requirement,not law.
+
+## Recommendations: features are not saleability/order authority
+
+Hourly/daily candidates may suffice.Real-time paths separate offline/PIT,online sync/lookup,models,current stock/purpose,and RAG explanations.
+
+Databricks latest/exact history differ;SnowflakeGA Postgres differs from hybrid defaults/region/continuous cost;AzureMLRedis migration needs qualification.AWS delayedTTL is not immediate revocation;FeastFeatureService objects do not deploy endpoints.
+
+**Review:** missing/stale features,stock/purpose,HA/CMK/regions/store changes.Do not zero-fill/order automatically or treat productP50 as full P95.
 
 ## Solution review checklist
 

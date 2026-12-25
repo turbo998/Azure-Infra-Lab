@@ -19,6 +19,7 @@
 | 零售伙伴 sharing 与 clean rooms | 区分原始读取、受控计算、问数、结果披露和 activation | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.md) |
 | 零售大促分析成本控制 | 预算告警、请求阻断、账单与交易降级权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.md) |
 | 金融报表 release 与保留 | 历史查询、恢复备份、获准归档和当前受众不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.md) |
+| 零售实时推荐 online features | 训练PIT、latest/historical lookup、模型与商品/用途资格分开 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -130,6 +131,14 @@ Azure预算不停止消费；Databricks All预算与Unity Gateway阻断不同；
 BigQuerysnapshot内容只读但metadata/expiry可变；Redshiftrecovery24小时不等于长期报表或精确关账。WORM防write/delete，不替代当前read范围或完整应用合规。
 
 **练习**：将旧版解释、最新版问数、提议更正与恢复演练分开，显式HOLD未知版本/审批。12个月只是本篇示例客户需求，不是法规。
+
+## 零售推荐：features不是可售或下单授权
+
+日/小时批量候选够用时不必先买online store。实时路线分offline/PIT、online sync/lookup、model、当前SKU/库存/用途检查；RAG解释不证明资格。
+
+Databrickslatest与historical exact-string lookup不同；SnowflakeGA Postgresonline与默认hybridtable、region/continuouscost不同；AzureMLRedis迁移需兼容验收。AWS TTL后台数日删除不等于立即撤权；FeastFeatureService对象不部署endpoint。
+
+**评审练习**：缺特征、stale、无库存、未知用途、HA/CMK/region与更换store，不补零、不自动下单，不用产品P50代整条推荐P95。
 
 ## 方案评审 Checklist
 
