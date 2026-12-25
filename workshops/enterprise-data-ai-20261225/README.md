@@ -20,6 +20,7 @@
 | 零售大促分析成本控制 | 预算告警、请求阻断、账单与交易降级权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.md) |
 | 金融报表 release 与保留 | 历史查询、恢复备份、获准归档和当前受众不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.md) |
 | 零售实时推荐 online features | 训练PIT、latest/historical lookup、模型与商品/用途资格分开 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.md) |
+| 多租户SaaS跨区Data+AI恢复 | 副本lag、PIT、tenant策略、AI应用与writer切换独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -139,6 +140,14 @@ BigQuerysnapshot内容只读但metadata/expiry可变；Redshiftrecovery24小时�
 Databrickslatest与historical exact-string lookup不同；SnowflakeGA Postgresonline与默认hybridtable、region/continuouscost不同；AzureMLRedis迁移需兼容验收。AWS TTL后台数日删除不等于立即撤权；FeastFeatureService对象不部署endpoint。
 
 **评审练习**：缺特征、stale、无库存、未知用途、HA/CMK/region与更换store，不补零、不自动下单，不用产品P50代整条推荐P95。
+
+## SaaS灾备：有副本，不等于tenant与AI应用已恢复
+
+FabricOneLake异步filecopy不保证PIT，home/item/BI恢复不同；DatabricksmanagedDR有gated/Tier与RLS/mask/ABACPrivatePreview及model/index/secrets缺项。不能撤掉tenant保护求green。
+
+SnowflakeReplication与Failovergroup权限/对象不同；BigQueryEnterprisePluspairedbackfill/slots与AWSsnapshotcopy+restore不同。Secondaryquota不保证capacity，routing/旧writer/failback独立批准。
+
+**离线声明练习**：15min教学目标，lag3但metadata/policy/routing/fencing缺失仍HOLD；unknown不补0，RTO=null，所有情形不授权failover。
 
 ## 方案评审 Checklist
 

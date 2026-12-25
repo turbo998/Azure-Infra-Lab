@@ -20,6 +20,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Retail peak analytical cost controls | Separate budget alerts,request blocks,invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
 | Financial release retention | History,backup,approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
 | Retail online recommendation features | Separate training PIT,latest/historical lookup,models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
+| SaaS cross-region Data+AI recovery | Lag,PIT,tenant policies,AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -139,6 +140,14 @@ Hourly/daily candidates may suffice.Real-time paths separate offline/PIT,online 
 Databricks latest/exact history differ;SnowflakeGA Postgres differs from hybrid defaults/region/continuous cost;AzureMLRedis migration needs qualification.AWS delayedTTL is not immediate revocation;FeastFeatureService objects do not deploy endpoints.
 
 **Review:** missing/stale features,stock/purpose,HA/CMK/regions/store changes.Do not zero-fill/order automatically or treat productP50 as full P95.
+
+## SaaS DR: replicas do not restore tenants/AI applications
+
+OneLakeasync files aren't guaranteedPIT;home/items/BI differ.DatabricksmanagedDR is gated with RLS/masks/ABACPrivatePreview and AI/secrets exclusions.Keeptenant protections.
+
+Snowflake groups/privileges,BigQueryEnterprisePluspairedslots/data and AWSbackupcopy+restore differ.Quota isn'tcapacity;writer/routing/failback need approval.
+
+**Declaration exercise:** target15minutes is synthetic;lag3 with missing metadata/policy/routing/fencing HOLDs.Unknown isn'tzero,RTO=null,no failover authority.
 
 ## Solution review checklist
 
