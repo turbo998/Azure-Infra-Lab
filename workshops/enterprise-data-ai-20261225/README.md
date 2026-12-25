@@ -10,6 +10,7 @@
 | 制造库存 CDC 与批流选型 | 比较 Mirroring、Debezium/Kafka、Fivetran/ADF；库存与预留双水位独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.md) |
 | 金融财报指标与文档混合 RAG | 指标查询和文档检索分别取证，组合前对齐公司/期间/单位/披露版本 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.md) |
 | SaaS 多租户嵌入式分析 | 可信客户路由、数据读取身份和容量池隔离分别设计 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.md) |
+| 保险理赔流式调查 | 异常线索、案件证据、人工复核与权威赔付流程分别保存 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -49,6 +50,14 @@ Fabric 需要 Data Agent + 独立 Search/Foundry IQ；Genie volume 文件分析�
 Power BI 新设计可评估 dedicated customer principals，profiles 仍可选但不是独立 Entra/Fabric REST 身份。Databricks publisher/shared 与 individual data permissions 不同，外部嵌入无 Ask Genie。Snowflake owner's rights、Looker signed permissions 和 AWS backend session tags 都须按各自合同验收；成功显示报表不证明租户隔离。
 
 **评审练习**：更换客户身份、修改前端过滤、命中旧缓存、导出/订阅和租户退出，逐项检查当前有效资源范围。按每租户峰值与 P95 测资源干扰；用户总数和平均 P95 不能替代逐租户验收。
+
+## 保险调查：异常不等于欺诈，触发不等于赔付
+
+理赔/付款事件经原始档案和键/时间/金额规范化产生版本化线索；案件应用关联材料交人工复核，最终受控命令在权威理赔系统执行。数据质量 warn/drop/fail、流式异常和欺诈事实不是同一件事。
+
+Fabric Activator 异步触发，不等待动作完成；Operations Agent 文档规则查询为每 5 分钟，动作使用 creator 委托权限，不能当赔付同步路径。Dataflow/Flink 的处理与状态保障也不自动保证外部通知或付款 exactly-once。
+
+**评审练习**：重复事件、更正、迟到材料、规则升级与模型不可用时，检查案件/事件键、隔离证据、通知幂等、人工批准版本和业务回执。分别测事件→线索、线索→审阅、批准→执行；不编造检测率或客户收益。
 
 ## 方案评审 Checklist
 

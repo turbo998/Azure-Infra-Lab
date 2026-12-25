@@ -10,6 +10,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Manufacturing inventory CDC and batch/stream paths | Compare Mirroring, Debezium/Kafka, Fivetran/ADF; review inventory and reservation watermarks separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) |
 | Financial metrics plus document RAG | Query and retrieve independently; align company/period/units/disclosure before synthesis | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) |
 | SaaS multitenant embedded analytics | Design trusted tenant routing, data identity and capacity pools independently | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.en.md) |
+| Insurance streaming investigation | Preserve leads, case evidence, qualified review and authoritative claims separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -49,6 +50,14 @@ The trusted application backend maps authenticated membership to customers/resou
 Power BI new designs can evaluate dedicated customer principals; profiles remain optional but are not independent Entra/Fabric REST identities. Databricks publisher/shared and individual data permissions differ, and external embedding lacks Ask Genie. Snowflake owner's rights, Looker signed permissions and AWS backend session tags need separate native acceptance.
 
 **Review exercise:** change customer identities, client filters, caches, exports/subscriptions and offboarding; inspect effective resource scope. Measure per-tenant peaks/P95 and interference. User totals or average tenant P95 are insufficient.
+
+## Insurance investigation: anomalies are not fraud, triggers are not payments
+
+Claims/payment events produce versioned leads after raw retention and key/time/currency normalization. The case application links documents for qualified review; authorized commands execute in the claims system. Quality warn/drop/fail, anomalies and proven fraud differ.
+
+Fabric Activator triggers asynchronously without waiting for completion. Operations Agent documents5-minute rule queries and creator-delegated actions, not synchronous payments. Dataflow/Flink processing/state safeguards do not automatically give external notifications/payments exactly-once effects.
+
+**Review exercise:** duplicates, corrections, late documents, rule upgrades and model outages must preserve event/case IDs, quarantine, notification idempotency, approval versions and receipts. Measure event→lead, lead→review and approval→execution separately; do not invent detection rates or savings.
 
 ## Solution review checklist
 
