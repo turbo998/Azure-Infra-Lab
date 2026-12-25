@@ -251,6 +251,16 @@ DirectRTisn'tDelta/foreachBatch;DT60s isbest-efforttarget, notclock;CQhas somest
 
 **Review:** duplicate/late/reversal/replay/current tenant/case authority.No measuredP95/FPR/recall, real financial data/actions orvendorfraud scores.
 
+## Retail masters: catalogs, business meaning and SKU authority differ
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-master-catalog-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-product-master-catalog).
+
+Identify ERP/MDM andattribute owners;retain keys/provenance/packs/units/channels/validity.Reviewed crosswalks feedgold/current reads.Catalogs/semantics/scores do not authorize merges/prices/orders.
+
+Qualify domains/access, UC/Pages, Horizon context, Knowledge Catalog, Glue andER normalization/rules/ML/providers.These are not fiveequivalentMDM products.
+
+**Review:** same names/different packs, reused keys/conflicts/late/HOLD, current roles/canonicals/caches/authority.No realproducts/PII/masterwrites ormeasuredprecision/P95.
+
 ## Solution review checklist
 
 - [ ] Agree one metric/order/member/calendar contract

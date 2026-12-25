@@ -251,6 +251,16 @@ DatabricksdirectRT不是原Delta/foreachBatch，SnowflakeDT60秒是best-effortta
 
 **评审练习**：duplicate/late/reversal/replay/currenttenant与case/authorityreceipt；未测P95/FPR/recall保持未知，无真实金融数据/动作或厂商反诈成绩。
 
+## 零售主数据：目录、业务meaning与SKU主档不同
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-master-catalog-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-product-master-catalog)。
+
+先找ERP/MDM与属性owner；保留sourcekeys/provenance、pack/unit/channel/有效期，受审crosswalk供gold/currentread。Catalog/语义或score不自动批准merge、定价、下单。
+
+Fabricdomains不改access，UC/Pages与Horizoncontext、KnowledgeCatalog更名、Gluebusinesscontext及AWSER的normalization/rule/ML/provider各核，不写成五种同质MDM。
+
+**评审练习**：同名不同pack、reusedkey、冲突/late/HOLD、currentrole/canonical/cache与sourceauthority；未测precision/P95未知，无真实商品/PII或主档操作。
+
 ## 方案评审 Checklist
 
 - [ ] 客户确认一套指标/订单/会员/日历合同
