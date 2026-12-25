@@ -16,6 +16,7 @@
 | 医疗与医药商业分析治理 | 最小必要商业数据、具体服务/feature 合同与派生输出范围分别评审 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) |
 | 游戏/SaaS cohort 留存与归因 | 固定玩家/active/日历/观察截止，区分精确 D7、滚动留存和广告因果 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.md) |
 | 制造维护业务闭环 | 资产/时间/工单证据、PIT/online 模型版本和当前组件资格独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.md) |
+| 零售伙伴 sharing 与 clean rooms | 区分原始读取、受控计算、问数、结果披露和 activation | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -103,6 +104,14 @@ BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台
 **生命周期复核**：Fabric Anomaly Detector item 已停止新建，官方说明 2027-01-01 后停止事件并删除 items，Eventhouse 数据/KQL 函数不因此消失。Lookout for Equipment 已结束支持，Model Monitor 新客户不开放。旧概览中的集成描述不能覆盖这些通知。
 
 **评审练习**：PIT 训练、Delta Time Travel、online latest 与历史 lookup 分别核；未来维修结果不能进入标签时点的训练特征。缺标签、模型未测或工单回执未知，不填写故障概率、RUL 或停机收益。
+
+## 零售伙伴协同：少复制不等于少披露责任
+
+先决定伙伴可否直接读获准数据产品；仅允许指定联合计算时，评估 template/join/output 控制，而不是只把 share 改名 clean room。自然语言问数是体验层，不改变允许披露范围。
+
+Fabric provider/consumer 政策不同，OneLake user/delegated identity 模式也不同；Snowflake同区 direct share 与跨区 replica 不同；Databricks native/open/standard/Genie 模型不同；AWS aggregation/list/custom 允许不同输出。Genie prompt limit 限频率，禁下载不防阅读/复制。
+
+**评审练习**：更换伙伴/角色、未批准 template、输出细粒度、源更新/Agent sync、撤销与已导出结果，检查真实范围。匹配/匿名 ID/最低群组不认证匿名化，CRM/广告 activation 独立批准。
 
 ## 方案评审 Checklist
 

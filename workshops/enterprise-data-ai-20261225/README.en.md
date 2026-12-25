@@ -16,6 +16,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Healthcare commercial governance | Review minimum commercial data, exact service/feature contracts and derived output scope separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) |
 | Gaming/SaaS cohort retention and attribution | Fix players/activity/calendar/cutoff; distinguish exactD7, rolling and causal advertising | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) |
 | Manufacturing maintenance loop | Separate asset/time/work evidence, PIT/online model versions and current component eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) |
+| Retail partner sharing and clean rooms | Separate reads,controlled computation,questions,disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -103,6 +104,14 @@ Normalize assets/time/status from events and work orders, version labels/feature
 **Lifecycle check:** Fabric Detector creation stopped;after2027-01-01 events stop and items are removed, without deleting Eventhouse data/KQL functions. Lookout for Equipment support ended and Model Monitor excludes new customers. Old integration descriptions cannot override these notices.
 
 **Review exercise:** qualify PIT training, Delta Time Travel, online latest and historical lookup separately. Future repairs must not enter label-time features. Missing labels, untested models or unknown receipts cannot become failure probabilities/RUL/downtime benefits.
+
+## Retail partners: less copying does not remove disclosure ownership
+
+Decide whether partners may directly read approved products. Restricted joint analysis needs template/join/output controls,not a share renamed clean room. Language UX does not enlarge permitted disclosure.
+
+Fabric provider/consumer policies and delegated/user identities differ. Snowflake same-region direct shares differ from replicas. Databricks native/open/standard/Genie models and AWS aggregation/list/custom outputs differ. Prompt limits constrain frequency;disabled downloads do not prevent reading/copying.
+
+**Review exercise:** partner roles,unapproved templates,granular outputs,updates/Agent sync,revocation and exports need scoped checks. Matching/pseudonyms/cohort thresholds do not certify anonymity;CRM/ad activation requires separate approval.
 
 ## Solution review checklist
 
