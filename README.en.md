@@ -4,7 +4,12 @@
 > [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · This repository owns workshop orchestration; workshops/data-lab is a compatibility snapshot, with data-lab as the experiment entry.
 <!-- /repository-portfolio-navigation -->
 
-## Current enterprise Data+AI workshop (2026-12-23)
+## Current enterprise Data+AI workshop (2026-12-25)
+
+[Enterprise scenarios, five-platform architectures and complete quotation worksheets](workshops/enterprise-data-ai-20261225/README.en.md) · [中文](workshops/enterprise-data-ai-20261225/README.md).
+Data Lab owns the canonical studies; this repository curates learning and solution reviews. Public contracts, synthetic engineering budgets and unmeasured cloud performance remain separate.
+
+## Enterprise Data+AI workshop archive (2026-12-23)
 
 [Residency, order replay, master keys, BOMs, business days and multitenant AI batches](workshops/enterprise-data-ai-20261223/README.en.md) · [中文](workshops/enterprise-data-ai-20261223/README.md).
 Data Lab owns the source package; this repository curates learning, without presenting offline synthetic checks as cloud measurements or business approval.

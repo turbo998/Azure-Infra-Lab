@@ -1,6 +1,11 @@
 # Azure Infra Lab — 企业级 AI 与数据基础设施架构师实战仓库 (`turbo998/Azure-Infra-Lab`)
 
-## 企业 Data+AI 本班工作坊（2026-12-22）
+## 企业 Data+AI 本班工作坊（2026-12-25）
+
+[企业场景、五平台架构与完整报价工作表](workshops/enterprise-data-ai-20261225/README.md) · [English](workshops/enterprise-data-ai-20261225/README.en.md)。
+专题主包在 Data Lab；本仓维护学习与方案评审路径，不复制历史模拟指标或内部课件。
+
+## 企业 Data+AI 工作坊归档（2026-12-22）
 
 [业务粒度、CDC 变更、检索权限与计费路径](workshops/enterprise-data-ai-20261222/README.md) · [English](workshops/enterprise-data-ai-20261222/README.en.md)。
 专题主实现在 Data Lab；本仓维护工作坊编排，不复制旧版模拟性能与节省宣称。

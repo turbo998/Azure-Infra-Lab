@@ -4,7 +4,12 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护工作坊编排；workshops/data-lab 保留兼容快照，数据实验主入口为 data-lab。
 <!-- /repository-portfolio-navigation -->
 
-## 企业 Data+AI 本班工作坊（2026-12-23）
+## 企业 Data+AI 本班工作坊（2026-12-25）
+
+[企业场景、五平台架构与完整报价工作表](workshops/enterprise-data-ai-20261225/README.md) · [English](workshops/enterprise-data-ai-20261225/README.en.md)。
+专题主包在 Data Lab；本仓维护学习与方案评审路径。公开能力合同、合成工程预算和未实测云性能分别标注。
+
+## 企业 Data+AI 工作坊归档（2026-12-23）
 
 [从驻留、订单补数到主数据、BOM、营业日与多租户 AI 批处理](workshops/enterprise-data-ai-20261223/README.md) · [English](workshops/enterprise-data-ai-20261223/README.en.md)。
 主包在 Data Lab；本仓只编排学习路径，离线 synthetic 核对不冒充云端实测或业务批准。

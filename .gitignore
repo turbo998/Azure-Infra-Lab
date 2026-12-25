@@ -13,3 +13,5 @@
 **/*.tfstate.*
 **/__pycache__/
 **/*.py[cod]
+# Isolated repositories used for nightly research and publishing.
+.nightly-workspaces/
