@@ -26,6 +26,7 @@
 | 制造订单OTIF | 准时/足量/joint指标、duecohort、批流与更正不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.md) |
 | SaaS Data+AI成本归属 | Usage/unit、可信tenant、signed退款、unknown与invoice残差不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.md) |
 | 零售多云query/catalog/副本 | 就地、cache/tempcopy、delegatedowner、client与真实compute不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.md) |
+| 医药商业单据复核 | ERP/OCR/合同、pagecoverage/score/citation与付款/法务权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -193,6 +194,14 @@ Adhoc可先queryfederation，高频分析另评估catalog/objectread或gold副�
 Snowflakemanaged/externalIcebergstorage保护不同，HorizonIRC与其他vendorcatalog路径支持矩阵不扁平合并。Athena新Glue与旧/customLambda路径不同，不沿用全Lambda假设。
 
 **评审练习**：实际querypath、sourceOLTP压力、currentuser/owner、cache/revoke、schema/fallback与region；catalog创建或SELECT成功不认证生产互通。
+
+## 医药商业单据：提取字段不是付款或合规结论
+
+限定NoPHI商业purpose与最小当前audience，ERP账、OCRfields、合同RAG及人工结论分开。商业单据仍可能有PII/银行/税/合同信息。
+
+AzureInvoiceGA/27语言与F0两页、Databricksruntime/pageRange、SnowflakeaggregateScore/crossregioncitation/perdocerror、Googleprocessor与AWSExpenseType均需具体核。保持文档保护，不复制未保护替代品。
+
+**评审练习**：missingpage/错版本/currency/ERP冲突、currentread/error/partial；HIPAA是U.S.范围，BAA/redaction/citation不认证整个应用，付款/费用/法务独立人审。
 
 ## 方案评审 Checklist
 

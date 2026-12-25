@@ -26,6 +26,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Manufacturing order OTIF | Timing/fullness/joint metrics, due cohorts, batch/stream/corrections differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) |
 | SaaS Data+AI cost attribution | Units, trusted tenants, signed refunds, unknowns and invoice residuals differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) |
 | Retail cross-cloud query/catalog/copies | In-place, caches/temp copies, delegation, clients and compute differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.en.md) |
+| Pharma commercial documents | ERP/OCR/contracts, page coverage/scores/citations and payment/legal authority differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -193,6 +194,14 @@ Use query federation for ad-hoc, then qualify catalog/object reads or gold copie
 Managed/external Iceberg protection and exact Horizon/client routes differ. Athena new Glue versus custom/other Lambda paths must be scoped.
 
 **Review:** actual routes, OLTP pressure, current user/owner, caches/revocation, schema/fallback/regions. Catalog creation/SELECT success is not production interoperability.
+
+## Pharma documents: extraction is not payment/compliance
+
+Keep commercial no-PHI purpose/minimum current audiences. ERP, OCR, contracts and human conclusions differ;commercial data still can contain sensitive information.
+
+Qualify versions/pages/regions/scores/errors across parsers. Preserve protection, no unprotected substitute copies.
+
+**Review:** missing pages/versions/currency/ERP conflicts/access/partial errors. U.S.HIPAA/BAA/redaction/citations do not certify applications;separate payment/legal review.
 
 ## Solution review checklist
 
