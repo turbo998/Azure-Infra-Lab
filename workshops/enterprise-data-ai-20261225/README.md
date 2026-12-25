@@ -28,6 +28,7 @@
 | 零售多云query/catalog/副本 | 就地、cache/tempcopy、delegatedowner、client与真实compute不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.md) |
 | 医药商业单据复核 | ERP/OCR/合同、pagecoverage/score/citation与付款/法务权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.md) |
 | SaaS订阅指标版本上线 | Schema/含义/历史、currentidentity与Agent默认版本不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.md) |
+| SaaS会话/cache隐私 | Currentquery、nativeuser/thread、派生store/share/export/retention不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-agent-memory-cache-privacy-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -211,6 +212,14 @@ AzureInvoiceGA/27语言与F0两页、Databricksruntime/pageRange、Snowflakeaggr
 Fabric复制metadata非data/全部roles，binding按stageindex；Databricks变schema可停streams/旧row不重算；Snowflake仅VERSION$1时无版本请求可用LIVE，config不冻结data/RLS。
 
 **评审练习**：实际default/alias、gateway/roles/history/cache/export与backfill，singlewriter/promote/rollback独立批准，不承诺零停机。
+
+## SaaS会话：queryRLS不认证全部旧答案、cache或export
+
+Server可信tenant/user/thread映射与每次currentaccess重核独立。Nativeuser拥有thread不自动隔离共用principal的SaaStenants；旧特权结果不能直接回给新role。
+
+Fabric/PBIcache、Geniemanager/share/PDF、Cortexcompaction/180idle/365created、BQprotectedsource no-log仍answer、Quickincognito/device/ownlogs都有不同scope。
+
+**评审练习**：role切换、cachehit/revoke、fork/summary、日志reader/exports/offboard。NIST目标是工程planningaid，不是法律/匿名化认证，不省安全policy求logginggreen。
 
 ## 方案评审 Checklist
 

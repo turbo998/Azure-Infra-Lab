@@ -28,6 +28,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Retail cross-cloud query/catalog/copies | In-place, caches/temp copies, delegation, clients and compute differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.en.md) |
 | Pharma commercial documents | ERP/OCR/contracts, page coverage/scores/citations and payment/legal authority differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.en.md) |
 | SaaS subscription metric releases | Schemas, meaning/history, current identities and Agent defaults differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.en.md) |
+| SaaS memory/cache privacy | Current queries, native users/threads, derived stores/shares/exports/retention differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-agent-memory-cache-privacy-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -211,6 +212,14 @@ Separate nullable additions and subscription/period/refund definitions. Retain o
 Fabric metadata/data/roles/binding differ;Databricks schema changes stop streams/history isn't rerun;Snowflake onlyVERSION$1 unversioned traffic can use LIVE. Config snapshots don't freeze data/RLS.
 
 **Review:** defaults/aliases, gateway/roles/history/cache/exports/backfill, single writer and separate rollback approval. No zero-downtime claim.
+
+## SaaS memory: source RLS does not certify every old answer/cache/export
+
+Use trusted server tenant/user/thread mappings, current-access rechecks and invalidation. Native user ownership doesn't isolate tenants sharing a principal.
+
+Fabric/PBI caches, Genie managers/shares/PDF, Cortex summaries/retention, BQ no-log answers andQuick incognito/device/own logs differ.
+
+**Review:** roles, caches/revocation, branches/summaries, log readers, exports/offboarding. NIST is engineering guidance, not law/anonymity;keep source protections.
 
 ## Solution review checklist
 
