@@ -27,6 +27,7 @@
 | SaaS Data+AI成本归属 | Usage/unit、可信tenant、signed退款、unknown与invoice残差不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.md) |
 | 零售多云query/catalog/副本 | 就地、cache/tempcopy、delegatedowner、client与真实compute不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.md) |
 | 医药商业单据复核 | ERP/OCR/合同、pagecoverage/score/citation与付款/法务权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.md) |
+| SaaS订阅指标版本上线 | Schema/含义/历史、currentidentity与Agent默认版本不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -202,6 +203,14 @@ Snowflakemanaged/externalIcebergstorage保护不同，HorizonIRC与其他vendorc
 AzureInvoiceGA/27语言与F0两页、Databricksruntime/pageRange、SnowflakeaggregateScore/crossregioncitation/perdocerror、Googleprocessor与AWSExpenseType均需具体核。保持文档保护，不复制未保护替代品。
 
 **评审练习**：missingpage/错版本/currency/ERP冲突、currentread/error/partial；HIPAA是U.S.范围，BAA/redaction/citation不认证整个应用，付款/费用/法务独立人审。
+
+## SaaS指标上线：compatible字段不等于compatible业务含义
+
+区分仅新增可空schema与订阅/期间/退款语义变化；保留old/newgold与消费者合同，NULL不补0，canonicalquery/tenant负测后canary。
+
+Fabric复制metadata非data/全部roles，binding按stageindex；Databricks变schema可停streams/旧row不重算；Snowflake仅VERSION$1时无版本请求可用LIVE，config不冻结data/RLS。
+
+**评审练习**：实际default/alias、gateway/roles/history/cache/export与backfill，singlewriter/promote/rollback独立批准，不承诺零停机。
 
 ## 方案评审 Checklist
 

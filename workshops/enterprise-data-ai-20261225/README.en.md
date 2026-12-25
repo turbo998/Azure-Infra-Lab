@@ -27,6 +27,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | SaaS Data+AI cost attribution | Units, trusted tenants, signed refunds, unknowns and invoice residuals differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) |
 | Retail cross-cloud query/catalog/copies | In-place, caches/temp copies, delegation, clients and compute differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.en.md) |
 | Pharma commercial documents | ERP/OCR/contracts, page coverage/scores/citations and payment/legal authority differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.en.md) |
+| SaaS subscription metric releases | Schemas, meaning/history, current identities and Agent defaults differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -202,6 +203,14 @@ Keep commercial no-PHI purpose/minimum current audiences. ERP, OCR, contracts an
 Qualify versions/pages/regions/scores/errors across parsers. Preserve protection, no unprotected substitute copies.
 
 **Review:** missing pages/versions/currency/ERP conflicts/access/partial errors. U.S.HIPAA/BAA/redaction/citations do not certify applications;separate payment/legal review.
+
+## SaaS releases: compatible fields are not compatible meaning
+
+Separate nullable additions and subscription/period/refund definitions. Retain old/new gold/contracts;NULL isn't zero. Canary canonical queries/current tenants.
+
+Fabric metadata/data/roles/binding differ;Databricks schema changes stop streams/history isn't rerun;Snowflake onlyVERSION$1 unversioned traffic can use LIVE. Config snapshots don't freeze data/RLS.
+
+**Review:** defaults/aliases, gateway/roles/history/cache/exports/backfill, single writer and separate rollback approval. No zero-downtime claim.
 
 ## Solution review checklist
 
