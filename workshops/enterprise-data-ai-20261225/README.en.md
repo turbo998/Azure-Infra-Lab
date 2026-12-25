@@ -221,6 +221,16 @@ Fabric/PBI caches, Genie managers/shares/PDF, Cortex summaries/retention, BQ no-
 
 **Review:** roles, caches/revocation, branches/summaries, log readers, exports/offboarding. NIST is engineering guidance, not law/anonymity;keep source protections.
 
+## Retail membership: purpose, access, logical deletion and copies differ
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-revocation-lifecycle-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-revocation-lifecycle).
+
+Verify request identity/purpose/current activation and reads;inventory raw/gold/features/index/chat/cache/export/backups.One opt-out doesn't define all-order deletion.
+
+Cosmos explicit/TTL andSearch initial-policy/key/one-to-many differ.Logical drops/absent results aren't complete erasure ofhistory/Fail-safe/protected versions.
+
+**Review:** approved scope, receipts, residuals/restoration andHOLD.Keep holds/locks andqualified privacy/legal review, no automaticdeletes/anonymity/deadline certification.
+
 ## Solution review checklist
 
 - [ ] Agree one metric/order/member/calendar contract

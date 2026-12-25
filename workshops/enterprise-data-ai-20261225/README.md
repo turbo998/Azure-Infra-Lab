@@ -221,6 +221,16 @@ Fabric/PBIcache、Geniemanager/share/PDF、Cortexcompaction/180idle/365created�
 
 **评审练习**：role切换、cachehit/revoke、fork/summary、日志reader/exports/offboard。NIST目标是工程planningaid，不是法律/匿名化认证，不省安全policy求logginggreen。
 
+## 零售会员：用途、撤权、逻辑删除与副本不同
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-revocation-lifecycle-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-revocation-lifecycle)。
+
+先核请求身份、purpose与当前触达/read资格，逐一登记raw/gold/features/index/chat/cache/export/backup；不把退出营销自动等同所有订单删除。
+
+Cosmosmirror的explicitdelete与TTL不同，Search初次policy/key/one-to-many另核。逻辑drop/结果不见与history/Fail-safe/锁定versions不是全清除证据。
+
+**评审练习**：获准scope、receipt、派生残留与恢复再出现，保留HOLD；privacy/legal review独立，不绕过hold/锁定或自动执行删除，不认证匿名化/法律期限。
+
 ## 方案评审 Checklist
 
 - [ ] 客户确认一套指标/订单/会员/日历合同
