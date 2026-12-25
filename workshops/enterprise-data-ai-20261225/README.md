@@ -13,6 +13,7 @@
 | 保险理赔流式调查 | 异常线索、案件证据、人工复核与权威赔付流程分别保存 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.md) |
 | 企业客服混合检索 | 比较 AI Search、pgvector、Databricks、Qdrant、Milvus；保留产品编码和源文档权限 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.md) |
 | 五平台 TCO 与迁移期限 | 同服务合同对比完整报价，纳入迁移与旧平台重叠，不只看月费 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.md) |
+| 医疗与医药商业分析治理 | 最小必要商业数据、具体服务/feature 合同与派生输出范围分别评审 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -76,6 +77,14 @@ Azure AI Search 可评估受支持 native 权限或可信应用过滤；pgvector
 **合成练习**：旧平台每月 20000、新平台 16000、迁移 42000、旧平台重叠 3 月。过渡 102000、月差 4000、简单回本 25.5 月；18 月旧路径 360000、迁移路径 390000，多 30000。只为教学算术，不代表厂商节省。
 
 BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台合同价保持未知。不能用文档示例价、starting headline 或 null effective_cost 填齐“最低成本榜”。
+
+## 医疗商业分析：先定用途与范围，不做临床判断
+
+聚焦医院采购/库存、服务运营汇总和医药渠道合同。按真实字段与个人关联分类；“运营数据”、匿名 ID 或汇总不能单独证明无个人风险或已匿名化。受限铜银层与获准金层/语义模型分离，prompt、tool results、日志、导出和缓存也要登记。
+
+美国 HIPAA 场景按角色、BAA、具体服务/feature/地区和客户配置评审；BAA 不是整套应用合规证书。Databricks AWS 文档不能外推其他云，Snowflake edition、Google covered products、AWS eligible/GA 排除与 Microsoft in-scope services分别核；其他司法辖区另由法务确认。
+
+**评审练习**：只用 synthetic 商业数据验证区域/采购/集团身份、受限列、细分输出、日志、导出和撤权。真实数据由客户隐私/法务批准后进入受控 PoC；本研究无患者/PHI、无临床决策或法律认证。
 
 ## 方案评审 Checklist
 

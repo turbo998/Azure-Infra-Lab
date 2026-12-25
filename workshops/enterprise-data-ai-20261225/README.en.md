@@ -13,6 +13,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Insurance streaming investigation | Preserve leads, case evidence, qualified review and authoritative claims separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) |
 | Enterprise support hybrid retrieval | Compare AI Search, pgvector, Databricks, Qdrant and Milvus; preserve codes and document rights | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) |
 | Five-platform TCO and migration horizon | Compare identical services and complete quotes, adding migration/old overlap rather than monthly cost alone | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.en.md) |
+| Healthcare commercial governance | Review minimum commercial data, exact service/feature contracts and derived output scope separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -76,6 +77,14 @@ Align data/access/quality/freshness/concurrency/recovery contracts before native
 **Synthetic exercise:** old20000/month, new16000,42000 migration and3months old overlap. Transition102000, monthly difference4000, simple payback25.5months;18-month old360000 versus migrated390000,30000 higher. Teaching arithmetic, not vendor savings.
 
 The current public BigQuery Iowa query rate has separate synthetic-usage scope; other contract quotes remain unknown. Documentation examples, starting headlines and null effective_cost cannot fill a cheapest-platform ranking.
+
+## Healthcare commerce: scope purpose, not clinical decisions
+
+Focus on procurement/inventory, operating aggregates and pharma-channel contracts. Classify actual fields/personal linkages; operations labels, pseudonymous IDs and aggregates do not alone prove anonymity. Separate restricted source layers from approved gold/semantics and inventory prompts, results, logs, exports and caches.
+
+US HIPAA requires role/BAA/service-feature-region/customer-control review, not blanket app certification. Databricks AWS guidance does not imply other-cloud parity; Snowflake editions, Google covered products, AWS eligibility/GA exclusions and Microsoft in-scope services differ. Other jurisdictions require separate legal advice.
+
+**Review exercise:** use synthetic commercial data for regional/procurement/group identities, denied columns, granular outputs, logs/exports/revocation. Customers approve real-data scope before controlled PoCs. This study contains no patients/PHI, clinical decisions or legal certification.
 
 ## Solution review checklist
 
