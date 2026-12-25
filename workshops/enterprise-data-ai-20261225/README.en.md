@@ -8,6 +8,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | --- | --- | --- |
 | Retail member analytics and questions | Reuse Power BI/OneLake, Unity Catalog or Snowflake metrics; keep online recommendation separate | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.en.md) |
 | Manufacturing inventory CDC and batch/stream paths | Compare Mirroring, Debezium/Kafka, Fivetran/ADF; review inventory and reservation watermarks separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) |
+| Financial metrics plus document RAG | Query and retrieve independently; align company/period/units/disclosure before synthesis | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -31,6 +32,14 @@ Separate daily planning, minute-scale collaboration and current reservations. ER
 Preflight sources: Azure SQL with CDC enabled cannot currently use Fabric Mirroring; SQL/PostgreSQL source policies do not propagate to OneLake; Cosmos TTL differs from explicit deletes; Snowflake managed-table replication differs from Iceberg metadata paths. Debezium needs log/offset/consumer operations, Fivetran logical replication and Query-Based delete behavior differ, and ordinary ADF pipelines differ from continuous CDC resources. The canonical FAQ cites the official contracts.
 
 **Offline exercise:** stock120, reservations35, outbound10 and safety15 give an analytical60. Reservations45 seconds old under a synthetic30-second policy must HOLD. Unknown is not zero; negative availability is retained. This neither validates source completeness nor implements full ATP or reservations.
+
+## Financial research: metric values and explanations are independent evidence
+
+Gold metrics/semantic models provide amounts; filings are parsed into chunks carrying company, period, disclosure version, page and permission metadata. Review each branch's effective identity, then align company/period, GAAP, currency/unit, original/restated releases and freshness before synthesis. Clarify missing evidence rather than inventing numbers from similar text.
+
+Fabric uses Data Agent plus independent Search/Foundry IQ; Genie volume analysis requires Agent mode and READ VOLUME; Cortex Agents' Analyst and Search tools have different contexts. Search uses owner's rights, not automatic caller source-RLS filtering. Google/AWS structured/document interfaces and regions also differ. Official contracts are in the canonical FAQ.
+
+**Review exercise:** do not present a restated Q3 metric and original-filing explanation as one certain answer. Citation existence and SQL success do not resolve disclosure differences. Research does not authorize investments, trades, postings or public disclosure.
 
 ## Solution review checklist
 

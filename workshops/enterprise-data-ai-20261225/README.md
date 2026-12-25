@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 零售会员分析与问数 | 复用 Power BI/OneLake、Unity Catalog 或 Snowflake 指标；推荐服务独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.md) |
 | 制造库存 CDC 与批流选型 | 比较 Mirroring、Debezium/Kafka、Fivetran/ADF；库存与预留双水位独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.md) |
+| 金融财报指标与文档混合 RAG | 指标查询和文档检索分别取证，组合前对齐公司/期间/单位/披露版本 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -31,6 +32,14 @@
 选型先核源合同：Azure SQL 已启用 CDC 时当前不能再用 Fabric Mirroring；Azure SQL/PostgreSQL 源权限不自动传播 OneLake；Cosmos TTL 与显式删除不同；Snowflake managed-table 复制和 Iceberg metadata 路径不同。Debezium 需要日志/offset/消费者运维，Fivetran 的 logical replication 与 Query-Based 删除行为不同，ADF pipeline 与连续 CDC 资源不同。详见主 FAQ 的官方来源。
 
 **离线练习**：库存 120、预留 35、待出 10、安全库存 15 得到分析指示量 60；预留 45 秒旧，在合成 30 秒政策下必须 HOLD。预留未知不补零；负可用量不截断。这个核对不证明真实源到齐，也不实现完整 ATP 或预留命令。
+
+## 金融投研：指标查询与文档解释独立取证
+
+结构化指标金层/语义模型提供精确金额；财报文档解析成带公司、报告期、披露版本、页码和权限的块。两分支各自核有效身份，在答案合成前对齐公司/期间、GAAP、币种/单位、原始/重述版本与水位；缺证据就澄清，不从相似段落填数字。
+
+Fabric 需要 Data Agent + 独立 Search/Foundry IQ；Genie volume 文件分析需 Agent mode 和 READ VOLUME；Cortex Agents 的 Analyst 与 Search 是不同工具，Search 使用 owner's rights，不能推定读者源表 RLS 自动约束检索。Google/AWS 的结构化与文档接口/地区也分别评审。详细官方合同见主 FAQ。
+
+**评审练习**：Q3 指标为重述版、文档引用为原始版时，不发布混合“确定答案”；即使引用存在或 SQL 成功，仍需显式披露版本差异。研究答案不授权投资交易、财务过账或公开披露。
 
 ## 方案评审 Checklist
 
