@@ -7,6 +7,7 @@
 | 专题 | 客户决策 | 主包 |
 | --- | --- | --- |
 | 零售会员分析与问数 | 复用 Power BI/OneLake、Unity Catalog 或 Snowflake 指标；推荐服务独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.md) |
+| 制造库存 CDC 与批流选型 | 比较 Mirroring、Debezium/Kafka、Fivetran/ADF；库存与预留双水位独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -22,6 +23,14 @@
 - Databricks 当前文档使用 Genie Agents 名称；结构化 Chat 与可接文档/工具的 Agent mode 不同。产品名称变化不表示本客户已部署。
 
 来源与详细限制见 [主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.md)；架构 SVG、交互 H5 与七卡均在 [专题资产](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-analytics-governed-questions)。
+
+## 制造库存：不要把复制新鲜度当可承诺库存
+
+业务先区分日计划、分钟级协同看板和当前订单预留。ERP/WMS 经快照+CDC 进入铜层，银层处理业务键、单位、乱序、删除和更正；金层结合库存与预留版本，发布分析指示量。订单承诺仍走权威 OLTP 事务服务。
+
+选型先核源合同：Azure SQL 已启用 CDC 时当前不能再用 Fabric Mirroring；Azure SQL/PostgreSQL 源权限不自动传播 OneLake；Cosmos TTL 与显式删除不同；Snowflake managed-table 复制和 Iceberg metadata 路径不同。Debezium 需要日志/offset/消费者运维，Fivetran 的 logical replication 与 Query-Based 删除行为不同，ADF pipeline 与连续 CDC 资源不同。详见主 FAQ 的官方来源。
+
+**离线练习**：库存 120、预留 35、待出 10、安全库存 15 得到分析指示量 60；预留 45 秒旧，在合成 30 秒政策下必须 HOLD。预留未知不补零；负可用量不截断。这个核对不证明真实源到齐，也不实现完整 ATP 或预留命令。
 
 ## 方案评审 Checklist
 

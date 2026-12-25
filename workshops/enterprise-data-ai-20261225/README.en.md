@@ -7,6 +7,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Study | Customer decision | Canonical guide |
 | --- | --- | --- |
 | Retail member analytics and questions | Reuse Power BI/OneLake, Unity Catalog or Snowflake metrics; keep online recommendation separate | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.en.md) |
+| Manufacturing inventory CDC and batch/stream paths | Compare Mirroring, Debezium/Kafka, Fivetran/ADF; review inventory and reservation watermarks separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -22,6 +23,14 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 - Current Databricks docs use Genie Agents; structured Chat and configured Agent-mode document/tool paths differ. A renamed product does not prove customer deployment.
 
 Sources and limitations are in the [canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.en.md); SVG, interactive H5 and seven cards are in the [study assets](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-analytics-governed-questions).
+
+## Manufacturing inventory: replication freshness is not available-to-promise
+
+Separate daily planning, minute-scale collaboration and current reservations. ERP/WMS snapshots and CDC enter bronze; silver handles keys, units, ordering, deletes and corrections. Gold publishes an analytical indicator with both inventory/reservation versions. Authoritative OLTP handles order promises.
+
+Preflight sources: Azure SQL with CDC enabled cannot currently use Fabric Mirroring; SQL/PostgreSQL source policies do not propagate to OneLake; Cosmos TTL differs from explicit deletes; Snowflake managed-table replication differs from Iceberg metadata paths. Debezium needs log/offset/consumer operations, Fivetran logical replication and Query-Based delete behavior differ, and ordinary ADF pipelines differ from continuous CDC resources. The canonical FAQ cites the official contracts.
+
+**Offline exercise:** stock120, reservations35, outbound10 and safety15 give an analytical60. Reservations45 seconds old under a synthetic30-second policy must HOLD. Unknown is not zero; negative availability is retained. This neither validates source completeness nor implements full ATP or reservations.
 
 ## Solution review checklist
 
