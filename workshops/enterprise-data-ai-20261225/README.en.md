@@ -15,6 +15,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Five-platform TCO and migration horizon | Compare identical services and complete quotes, adding migration/old overlap rather than monthly cost alone | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.en.md) |
 | Healthcare commercial governance | Review minimum commercial data, exact service/feature contracts and derived output scope separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) |
 | Gaming/SaaS cohort retention and attribution | Fix players/activity/calendar/cutoff; distinguish exactD7, rolling and causal advertising | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) |
+| Manufacturing maintenance loop | Separate asset/time/work evidence, PIT/online model versions and current component eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -94,6 +95,14 @@ Synthetic playersp1–p4 havep1 activeD7,p2 D8,p3 D9,p4 never. ExactD7 is1/4=25%
 Bronze/silver handles IDs, approved identities and late corrections; gold fixes cohort/activity/calendar/method/cutoff versions. Immature/empty/incomplete cohorts HOLD. Exact/approx scalars and mergeable states differ; daily counts are not additive cohorts. Attribution/consent/causal experiments are separate.
 
 **Offline exercise:** switch exact-day, rolling, immature, empty and incomplete declarations. Counts/rates/null reflect supplied scope only, not real identity/timezone/source completeness or marketing authority.
+
+## Manufacturing maintenance: candidates, work orders and field control differ
+
+Normalize assets/time/status from events and work orders, version labels/features, and review rule/model leads. Authorized CMMS/EAM records work/outcomes and feeds labels back. Field-safety/control systems remain separate; analytics has no equipment authority.
+
+**Lifecycle check:** Fabric Detector creation stopped;after2027-01-01 events stop and items are removed, without deleting Eventhouse data/KQL functions. Lookout for Equipment support ended and Model Monitor excludes new customers. Old integration descriptions cannot override these notices.
+
+**Review exercise:** qualify PIT training, Delta Time Travel, online latest and historical lookup separately. Future repairs must not enter label-time features. Missing labels, untested models or unknown receipts cannot become failure probabilities/RUL/downtime benefits.
 
 ## Solution review checklist
 

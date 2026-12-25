@@ -15,6 +15,7 @@
 | 五平台 TCO 与迁移期限 | 同服务合同对比完整报价，纳入迁移与旧平台重叠，不只看月费 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.md) |
 | 医疗与医药商业分析治理 | 最小必要商业数据、具体服务/feature 合同与派生输出范围分别评审 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) |
 | 游戏/SaaS cohort 留存与归因 | 固定玩家/active/日历/观察截止，区分精确 D7、滚动留存和广告因果 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.md) |
+| 制造维护业务闭环 | 资产/时间/工单证据、PIT/online 模型版本和当前组件资格独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -94,6 +95,14 @@ BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台
 铜银层处理 event ID、获准玩家映射与迟到更正；金层固定 cohort/active/日历/方法/截止版本。未到目标日、空分母、完整性未知保持 HOLD。Exact/approx distinct 和可合并 state 不同，不把每日标量相加；归因/同意/因果实验另审核。
 
 **离线练习**：在主 H5 切换 exact-day、rolling、immature、empty 和 incomplete，观察分子/分母与 null；它只核输入声明，不验证真实身份、时区或来源完整性，也不授权触达。
+
+## 制造维护：候选、工单与现场控制分开
+
+业务事件与工单档案规范资产/时间/状态，获准标签与特征记录版本；模型/规则产生维护候选，由负责人审核，权威 CMMS/EAM 记录工单/结果并反馈标签。现场安全/控制系统独立，分析不持有设备控制权。
+
+**生命周期复核**：Fabric Anomaly Detector item 已停止新建，官方说明 2027-01-01 后停止事件并删除 items，Eventhouse 数据/KQL 函数不因此消失。Lookout for Equipment 已结束支持，Model Monitor 新客户不开放。旧概览中的集成描述不能覆盖这些通知。
+
+**评审练习**：PIT 训练、Delta Time Travel、online latest 与历史 lookup 分别核；未来维修结果不能进入标签时点的训练特征。缺标签、模型未测或工单回执未知，不填写故障概率、RUL 或停机收益。
 
 ## 方案评审 Checklist
 
