@@ -241,6 +241,16 @@ Cosmosmirror的explicitdelete与TTL不同，Search初次policy/key/one-to-many�
 
 **评审练习**：copy/backfill/currenttenant/canonical/AI/consumer与singlewriter/route/rollback分开；oldcopy/retention/hold保留receipt/HOLD，不绕保护、自动迁移/切主或承诺法律/零停机。
 
+## 金融反诈：stream候选、状态恢复与付款authority不同
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-stream-fraud-review-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-stream-fraud-review)。
+
+先分付款前online与事件后复核；currentrights、ID/time/update、case幂等receipt、实际结果/labels/PIT与只读解释分开，不以dashboard/LLM代付款SLA。
+
+DatabricksdirectRT不是原Delta/foreachBatch，SnowflakeDT60秒是best-efforttarget非clock，BQ当前CQ部分stateful，AWScheckpoint非所有外部业务一次。
+
+**评审练习**：duplicate/late/reversal/replay/currenttenant与case/authorityreceipt；未测P95/FPR/recall保持未知，无真实金融数据/动作或厂商反诈成绩。
+
 ## 方案评审 Checklist
 
 - [ ] 客户确认一套指标/订单/会员/日历合同

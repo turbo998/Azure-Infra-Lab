@@ -241,6 +241,16 @@ Freeze approved region/data/metadata/AI/log/copy/identity scope.Fabric home/nonP
 
 **Review:** separate copy/current tenant/canonical/AI/consumer tests andwriter/routes/rollback.Oldcopies/holds needreceipts/HOLD;no bypass, automaticmoves, promotion/legal/zero-downtime claims.
 
+## Financial streams: candidates, recovery and payment authority differ
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-stream-fraud-review-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-stream-fraud-review).
+
+Separate online payments andpost-event review, currentrights/IDs/time/updates, case receipts/outcomes/labels/PIT andreadonlyAI.Dashboards/LLMs aren'tpayment SLAs.
+
+DirectRTisn'tDelta/foreachBatch;DT60s isbest-efforttarget, notclock;CQhas somestateful;Flink statecheckpoints aren'tallbusinessonce.
+
+**Review:** duplicate/late/reversal/replay/current tenant/case authority.No measuredP95/FPR/recall, real financial data/actions orvendorfraud scores.
+
 ## Solution review checklist
 
 - [ ] Agree one metric/order/member/calendar contract
