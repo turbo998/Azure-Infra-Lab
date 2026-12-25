@@ -16,20 +16,21 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Healthcare commercial governance | Review minimum commercial data, exact service/feature contracts and derived output scope separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) |
 | Gaming/SaaS cohort retention and attribution | Fix players/activity/calendar/cutoff; distinguish exactD7, rolling and causal advertising | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) |
 | Manufacturing maintenance loop | Separate asset/time/work evidence, PIT/online model versions and current component eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) |
-| Retail partner sharing and clean rooms | Separate reads,controlled computation,questions,disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
-| Retail peak analytical cost controls | Separate budget alerts,request blocks,invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
-| Financial release retention | History,backup,approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
-| Retail online recommendation features | Separate training PIT,latest/historical lookup,models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
-| SaaS cross-region Data+AI recovery | Lag,PIT,tenant policies,AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
-| Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs,deletes/checkpoints,gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
-| Insurance Data Agents | Semantics/ontology,current reads,tool coverage and reviewed answers differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) |
-| Manufacturing order OTIF | Timing/fullness/joint metrics,due cohorts,batch/stream/corrections differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) |
-| SaaS Data+AI cost attribution | Units,trusted tenants,signed refunds,unknowns and invoice residuals differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) |
+| Retail partner sharing and clean rooms | Separate reads, controlled computation, questions, disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
+| Retail peak analytical cost controls | Separate budget alerts, request blocks, invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
+| Financial release retention | History, backup, approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
+| Retail online recommendation features | Separate training PIT, latest/historical lookup, models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
+| SaaS cross-region Data+AI recovery | Lag, PIT, tenant policies, AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
+| Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs, deletes/checkpoints, gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
+| Insurance Data Agents | Semantics/ontology, current reads, tool coverage and reviewed answers differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) |
+| Manufacturing order OTIF | Timing/fullness/joint metrics, due cohorts, batch/stream/corrections differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) |
+| SaaS Data+AI cost attribution | Units, trusted tenants, signed refunds, unknowns and invoice residuals differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) |
+| Retail cross-cloud query/catalog/copies | In-place, caches/temp copies, delegation, clients and compute differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
 1. **Business contract:** define member keys, order grain, net sales/returns/calendar and visible stores. Separate identity management, analytical questions and online recommendations.
-2. **End-to-end architecture:** sources→bronze raw data→silver orders/member mapping→gold metrics→semantic layer→read-only questions. Recommendations consume approved features through independent application serving.
+2. **End-to-end architecture:** sources → bronze raw data → silver orders/member mapping → gold metrics → semantic layer → read-only questions. Recommendations consume approved features through independent application serving.
 3. **Candidates:** evaluate Fabric first for mature Power BI/OneLake, Genie for Unity Catalog, Cortex Analyst for Snowflake, and native paths for Google/AWS. Ontology, Chat/Agent mode and BI dataset permissions are not one capability.
 4. **Acceptance and cost:** test effective users, metrics/periods, freshness, language and peak load separately. Include compute, storage, ingestion, networking, BI, AI, support, migration and overlap. Blank is not zero; incompatible billing units do not establish a performance ratio.
 
@@ -71,7 +72,7 @@ Claims/payment events produce versioned leads after raw retention and key/time/c
 
 Fabric Activator triggers asynchronously without waiting for completion. Operations Agent documents5-minute rule queries and creator-delegated actions, not synchronous payments. Dataflow/Flink processing/state safeguards do not automatically give external notifications/payments exactly-once effects.
 
-**Review exercise:** duplicates, corrections, late documents, rule upgrades and model outages must preserve event/case IDs, quarantine, notification idempotency, approval versions and receipts. Measure event→lead, lead→review and approval→execution separately; do not invent detection rates or savings.
+**Review exercise:** duplicates, corrections, late documents, rule upgrades and model outages must preserve event/case IDs, quarantine, notification idempotency, approval versions and receipts. Measure event → lead, lead → review and approval → execution separately; do not invent detection rates or savings.
 
 ## Support retrieval: product codes, versions and rights precede engines
 
@@ -85,7 +86,7 @@ AI Search supports qualified native permissions or trusted app filters; pgvector
 
 Align data/access/quality/freshness/concurrency/recovery contracts before native designs and complete meter quotes. CUs/DBUs/credits/slots/RPUs are not equivalent compute. Fabric F0/on-demand preview retains separate usage/storage bills and rolling spend checks that are not hard caps.
 
-**Synthetic exercise:** old20000/month, new16000,42000 migration and3months old overlap. Transition102000, monthly difference4000, simple payback25.5months;18-month old360000 versus migrated390000,30000 higher. Teaching arithmetic, not vendor savings.
+**Synthetic exercise:** old20000/month, new16000,42000 migration and3 months old overlap. Transition102000, monthly difference4000, simple payback25.5 months;18-month old360000 versus migrated390000,30000 higher. Teaching arithmetic, not vendor savings.
 
 The current public BigQuery Iowa query rate has separate synthetic-usage scope; other contract quotes remain unknown. Documentation examples, starting headlines and null effective_cost cannot fill a cheapest-platform ranking.
 
@@ -99,7 +100,7 @@ US HIPAA requires role/BAA/service-feature-region/customer-control review, not b
 
 ## Gaming/SaaS: two retention definitions on one cohort
 
-Synthetic playersp1–p4 havep1 activeD7,p2 D8,p3 D9,p4 never. ExactD7 is1/4=25%;D7 through observedD10 is3/4=75%. Duplicate events/outside players do not enlarge the numerator. This is definition, not improvement, vendor performance or ad lift.
+Synthetic playersp1–p4 havep1 activeD7, p2 D8, p3 D9, p4 never. ExactD7 is1/4=25%;D7 through observedD10 is3/4=75%. Duplicate events/outside players do not enlarge the numerator. This is definition, not improvement, vendor performance or ad lift.
 
 Bronze/silver handles IDs, approved identities and late corrections; gold fixes cohort/activity/calendar/method/cutoff versions. Immature/empty/incomplete cohorts HOLD. Exact/approx scalars and mergeable states differ; daily counts are not additive cohorts. Attribution/consent/causal experiments are separate.
 
@@ -115,43 +116,43 @@ Normalize assets/time/status from events and work orders, version labels/feature
 
 ## Retail partners: less copying does not remove disclosure ownership
 
-Decide whether partners may directly read approved products. Restricted joint analysis needs template/join/output controls,not a share renamed clean room. Language UX does not enlarge permitted disclosure.
+Decide whether partners may directly read approved products. Restricted joint analysis needs template/join/output controls, not a share renamed clean room. Language UX does not enlarge permitted disclosure.
 
 Fabric provider/consumer policies and delegated/user identities differ. Snowflake same-region direct shares differ from replicas. Databricks native/open/standard/Genie models and AWS aggregation/list/custom outputs differ. Prompt limits constrain frequency;disabled downloads do not prevent reading/copying.
 
-**Review exercise:** partner roles,unapproved templates,granular outputs,updates/Agent sync,revocation and exports need scoped checks. Matching/pseudonyms/cohort thresholds do not certify anonymity;CRM/ad activation requires separate approval.
+**Review exercise:** partner roles, unapproved templates, granular outputs, updates/Agent sync, revocation and exports need scoped checks. Matching/pseudonyms/cohort thresholds do not certify anonymity;CRM/ad activation requires separate approval.
 
-## Peak costs: protect transactions,then qualify analytical controls
+## Peak costs: protect transactions, then qualify analytical controls
 
 Azure budgets do not stop consumption;Databricks All/Gateway scopes differ;Snowflake monitors exclude serverless/AI. BigQuery bytes and AWS RPU hours are not whole-invoice caps.
 
-**Offline exercise:** thirty independently minimum-billed twenty-second resumes yield0.5 Standard XS or18 Interactive XS Platform credits. Not thirty queries,equivalent performance or customer dollars. Review cache/fallback and consumed smoothing separately.
+**Offline exercise:** thirty independently minimum-billed twenty-second resumes yield0.5 Standard XS or18 Interactive XS Platform credits. Not thirty queries, equivalent performance or customer dollars. Review cache/fallback and consumed smoothing separately.
 
-Isolate checkout/reservations;freeze priority,freshness,warm/cold,rejection/recovery,and approve degradation separately.
+Isolate checkout/reservations;freeze priority, freshness, warm/cold, rejection/recovery, and approve degradation separately.
 
-## Financial review: preserve approved releases,not just timestamps
+## Financial review: preserve approved releases, not just timestamps
 
-Period/cutoff,source versions/completeness,SQL/schema/metrics/models and approvals/corrections differ. Fabric UTC history does not prove close;Databricks log30/data7 differ;Snowflake editions/object types differ.
+Period/cutoff, source versions/completeness, SQL/schema/metrics/models and approvals/corrections differ. Fabric UTC history does not prove close;Databricks log30/data7 differ;Snowflake editions/object types differ.
 
-BigQuery snapshot metadata/expiry can change;Redshift24-hour recovery is not long reporting retention/exact close.WORM protects writes/deletes,not current reads or application certification.
+BigQuery snapshot metadata/expiry can change;Redshift24-hour recovery is not long reporting retention/exact close.WORM protects writes/deletes, not current reads or application certification.
 
-**Exercise:** separate old explanations,latest questions,corrections and restore drills.HOLD unknown versions/approvals.Twelve months is a sample customer requirement,not law.
+**Exercise:** separate old explanations, latest questions, corrections and restore drills.HOLD unknown versions/approvals.Twelve months is a sample customer requirement, not law.
 
 ## Recommendations: features are not saleability/order authority
 
-Hourly/daily candidates may suffice.Real-time paths separate offline/PIT,online sync/lookup,models,current stock/purpose,and RAG explanations.
+Hourly/daily candidates may suffice.Real-time paths separate offline/PIT, online sync/lookup, models, current stock/purpose, and RAG explanations.
 
-Databricks latest/exact history differ;SnowflakeGA Postgres differs from hybrid defaults/region/continuous cost;AzureMLRedis migration needs qualification.AWS delayedTTL is not immediate revocation;FeastFeatureService objects do not deploy endpoints.
+Databricks latest/exact history differ;Snowflake GA Postgres differs from hybrid defaults/region/continuous cost;AzureMLRedis migration needs qualification.AWS delayedTTL is not immediate revocation;FeastFeatureService objects do not deploy endpoints.
 
-**Review:** missing/stale features,stock/purpose,HA/CMK/regions/store changes.Do not zero-fill/order automatically or treat productP50 as full P95.
+**Review:** missing/stale features, stock/purpose, HA/CMK/regions/store changes.Do not zero-fill/order automatically or treat productP50 as full P95.
 
 ## SaaS DR: replicas do not restore tenants/AI applications
 
-OneLakeasync files aren't guaranteedPIT;home/items/BI differ.DatabricksmanagedDR is gated with RLS/masks/ABACPrivatePreview and AI/secrets exclusions.Keeptenant protections.
+OneLakeasync files aren't guaranteedPIT;home/items/BI differ.Databricks managed DR is gated with RLS/masks/ABACPrivate Preview and AI/secrets exclusions.Keep tenant protections.
 
-Snowflake groups/privileges,BigQueryEnterprisePluspairedslots/data and AWSbackupcopy+restore differ.Quota isn'tcapacity;writer/routing/failback need approval.
+Snowflake groups/privileges, BigQueryEnterprise Pluspairedslots/data and AWSbackup copy+restore differ.Quota isn'tcapacity;writer/routing/failback need approval.
 
-**Declaration exercise:** target15minutes is synthetic;lag3 with missing metadata/policy/routing/fencing HOLDs.Unknown isn'tzero,RTO=null,no failover authority.
+**Declaration exercise:** target15 minutes is synthetic;lag3 with missing metadata/policy/routing/fencing HOLDs.Unknown isn't zero, RTO=null, no failover authority.
 
 ## Manufacturing orders: define business grain before connectors
 
@@ -161,29 +162,37 @@ Datasphere differs from ODP; checkpoints/renames/debug/SaaS deletes need review.
 
 **Exercise:** initial/replay/delete/schema/reduced access/history exhaustion/gold completeness. Separate order/payment authority; no unknown-zero or free-total assumptions.
 
-## Insurance questions: separate semantics,access and full answers
+## Insurance questions: separate semantics, access and full answers
 
-Fabric GA does not include every companion/language/file capability. Read/config Write,regions,chat limits and optional ontology graph differ.
+Fabric GA does not include every companion/language/file capability. Read/config Write, regions, chat limits and optional ontology graph differ.
 
 Genie benchmarks are not context;Chat/Agent/files/Inspect differ. Cortex accept/discovery/late failures do not prove every source queried. BigQuery selected scope and AWS dataset RLS need regressions.
 
-**Exercise:** periods/denominators/current regions,missing sources,templates/default versions. No partial/general-knowledge amounts;filing/individual decisions require review. No native model evaluation conducted.
+**Exercise:** periods/denominators/current regions, missing sources, templates/default versions. No partial/general-knowledge amounts;filing/individual decisions require review. No native model evaluation conducted.
 
-## OTIF: joint outcomes in the same cohort,not on-time alone
+## OTIF: joint outcomes in the same cohort, not on-time alone
 
-Five synthetic orders have four on-time,four full,three both:60% OTIF versus80% timing. Unknown rows do not shrink denominators;empty/immature/incomplete HOLD. No real shipments/quantities/contracts verified.
+Five synthetic orders have four on-time, four full, three both:60% OTIF versus80% timing. Unknown rows do not shrink denominators;empty/immature/incomplete HOLD. No real shipments/quantities/contracts verified.
 
-Separate closed batch gold and provisional streams. Historical/static joins,target lag/boundaries and watermarks do not establish completeness;changed rules need corrections/recompute.
+Separate closed batch gold and provisional streams. Historical/static joins, target lag/boundaries and watermarks do not establish completeness;changed rules need corrections/recompute.
 
-**Exercise:** due/grain/dates,splits/quantities/cancellations,late data/versions. Read-only BI/Agents;separate penalties/claims review.
+**Exercise:** due/grain/dates, splits/quantities/cancellations, late data/versions. Read-only BI/Agents;separate penalties/claims review.
 
 ## SaaS allocation: tags aren't identity and residual isn't idle
 
-SyntheticUSD100 has45assigned/55unclassified,15known-unmapped/oneunpriced;keeprefund-5 andtenant-a25. Unknown prices aren't free or customer invoices.
+Synthetic USD 100 has45assigned/55unclassified,15known-unmapped/oneunpriced;keeprefund-5 andtenant-a25. Unknown prices aren't free or customer invoices.
 
-CU,Usage/CostBeta,querycredits,bytes/slots andRPUs differ. Reconcile add-ons/corrections/parents/transactions/visibility.
+CU, Usage/Cost Beta, querycredits, bytes/slots andRPUs differ. Reconcile add-ons/corrections/parents/transactions/visibility.
 
-**Exercise:** trusted server mapping,exclusive/shared/unknown pools,price periods/disputes. Review showback before separately authorized billing.
+**Exercise:** trusted server mapping, exclusive/shared/unknown pools, price periods/disputes. Review showback before separately authorized billing.
+
+## Cross-cloud retail: fewer copies are not zero egress or automatic access
+
+Use query federation for ad-hoc, then qualify catalog/object reads or gold copies. Databricks remote/local/fallback, OneLake caches/owner delegation and Google temporary/cached data differ.
+
+Managed/external Iceberg protection and exact Horizon/client routes differ. Athena new Glue versus custom/other Lambda paths must be scoped.
+
+**Review:** actual routes, OLTP pressure, current user/owner, caches/revocation, schema/fallback/regions. Catalog creation/SELECT success is not production interoperability.
 
 ## Solution review checklist
 

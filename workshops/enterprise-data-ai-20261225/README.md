@@ -25,6 +25,7 @@
 | 保险经营Data Agent | 语义/ontology、当前read、toolcoverage与受审答案不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.md) |
 | 制造订单OTIF | 准时/足量/joint指标、duecohort、批流与更正不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.md) |
 | SaaS Data+AI成本归属 | Usage/unit、可信tenant、signed退款、unknown与invoice残差不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.md) |
+| 零售多云query/catalog/副本 | 就地、cache/tempcopy、delegatedowner、client与真实compute不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -184,6 +185,14 @@ Geniebenchmark不当knowledgecontext，Chat/Agent/file/Inspect不同；Cortexdef
 FabricCU、DatabricksUsage/CostBeta、Snowflakequerycredits、BigQuerybytes/slots与AWSRPUscope不同；add-on/correction/parent/txn/partialvisibility须对账。
 
 **练习**：server可信tenant/request映射、exclusive/shared/unknown池、priceperiod与异议规则；先review/showback，再独立合同收费。
+
+## 多云零售：少复制不是零egress或权限自动透传
+
+Adhoc可先queryfederation，高频分析另评估catalog/objectread或gold副本。Databricksremote+localquery与catalogcompute/fallback不同；OneLakefilecache/ownerdelegation、Googletemp/cache都有region与保留责任。
+
+Snowflakemanaged/externalIcebergstorage保护不同，HorizonIRC与其他vendorcatalog路径支持矩阵不扁平合并。Athena新Glue与旧/customLambda路径不同，不沿用全Lambda假设。
+
+**评审练习**：实际querypath、sourceOLTP压力、currentuser/owner、cache/revoke、schema/fallback与region；catalog创建或SELECT成功不认证生产互通。
 
 ## 方案评审 Checklist
 
