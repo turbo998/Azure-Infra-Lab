@@ -18,6 +18,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Manufacturing maintenance loop | Separate asset/time/work evidence, PIT/online model versions and current component eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) |
 | Retail partner sharing and clean rooms | Separate reads,controlled computation,questions,disclosure and activation | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) |
 | Retail peak analytical cost controls | Separate budget alerts,request blocks,invoices and transaction degradation authority | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) |
+| Financial release retention | History,backup,approved archives and current audiences differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -121,6 +122,14 @@ Azure budgets do not stop consumption;Databricks All/Gateway scopes differ;Snowf
 **Offline exercise:** thirty independently minimum-billed twenty-second resumes yield0.5 Standard XS or18 Interactive XS Platform credits. Not thirty queries,equivalent performance or customer dollars. Review cache/fallback and consumed smoothing separately.
 
 Isolate checkout/reservations;freeze priority,freshness,warm/cold,rejection/recovery,and approve degradation separately.
+
+## Financial review: preserve approved releases,not just timestamps
+
+Period/cutoff,source versions/completeness,SQL/schema/metrics/models and approvals/corrections differ. Fabric UTC history does not prove close;Databricks log30/data7 differ;Snowflake editions/object types differ.
+
+BigQuery snapshot metadata/expiry can change;Redshift24-hour recovery is not long reporting retention/exact close.WORM protects writes/deletes,not current reads or application certification.
+
+**Exercise:** separate old explanations,latest questions,corrections and restore drills.HOLD unknown versions/approvals.Twelve months is a sample customer requirement,not law.
 
 ## Solution review checklist
 

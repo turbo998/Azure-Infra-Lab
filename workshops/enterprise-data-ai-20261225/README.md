@@ -18,6 +18,7 @@
 | 制造维护业务闭环 | 资产/时间/工单证据、PIT/online 模型版本和当前组件资格独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.md) |
 | 零售伙伴 sharing 与 clean rooms | 区分原始读取、受控计算、问数、结果披露和 activation | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.md) |
 | 零售大促分析成本控制 | 预算告警、请求阻断、账单与交易降级权不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.md) |
+| 金融报表 release 与保留 | 历史查询、恢复备份、获准归档和当前受众不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -121,6 +122,14 @@ Azure预算不停止消费；Databricks All预算与Unity Gateway阻断不同；
 **离线练习**：30次确实独立且各触发最低费的20秒唤醒，Standard XS得0.5、Interactive XS得18 Platform credits。不是30次查询、等价性能或客户美元账单。恢复cache、fallback费用与已消费容量余量另核。
 
 结账/库存预留与分析预算路径隔离；冻结优先级、时效、warm/cold、拒绝与恢复条件，容量暂停和降级单独批准。
+
+## 金融复核：保存获准release，而非只保存一个timestamp
+
+业务期间/截止、逐源版本/完整性、SQL/schema/指标/模型与审批/更正链独立。Fabricstatement-wide UTC历史查询不证明源已关账；Databricks默认log30/data7不是同一窗口；Snowflakeedition/object类型不同。
+
+BigQuerysnapshot内容只读但metadata/expiry可变；Redshiftrecovery24小时不等于长期报表或精确关账。WORM防write/delete，不替代当前read范围或完整应用合规。
+
+**练习**：将旧版解释、最新版问数、提议更正与恢复演练分开，显式HOLD未知版本/审批。12个月只是本篇示例客户需求，不是法规。
 
 ## 方案评审 Checklist
 
