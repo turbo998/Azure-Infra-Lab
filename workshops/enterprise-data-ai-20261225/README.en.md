@@ -12,6 +12,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | SaaS multitenant embedded analytics | Design trusted tenant routing, data identity and capacity pools independently | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.en.md) |
 | Insurance streaming investigation | Preserve leads, case evidence, qualified review and authoritative claims separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) |
 | Enterprise support hybrid retrieval | Compare AI Search, pgvector, Databricks, Qdrant and Milvus; preserve codes and document rights | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) |
+| Five-platform TCO and migration horizon | Compare identical services and complete quotes, adding migration/old overlap rather than monthly cost alone | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -67,6 +68,14 @@ Authoritative manuals provide product/version/ACL metadata; parse stable parent/
 AI Search supports qualified native permissions or trusted app filters; pgvector needs actual Postgres-role/RLS/owner review. Databricks native sync does not prove source row-policy propagation. Qdrant/Milvus keys and collection RBAC are not document ACLs. The official Azure AI Search SVG was extracted from Microsoft's public archive with hashes preserved; other products use named blocks, not invented icons.
 
 **Review exercise:** wrong-version manuals, forbidden customer files, stale chunks and caches cannot be rescued by high similarity. Compare exact references/ANN/hybrid, applicable citations and full P95 on the same allowed subset. Missing measurements are not scores.
+
+## Migration TCO: lower monthly cost can raise horizon cost
+
+Align data/access/quality/freshness/concurrency/recovery contracts before native designs and complete meter quotes. CUs/DBUs/credits/slots/RPUs are not equivalent compute. Fabric F0/on-demand preview retains separate usage/storage bills and rolling spend checks that are not hard caps.
+
+**Synthetic exercise:** old20000/month, new16000,42000 migration and3months old overlap. Transition102000, monthly difference4000, simple payback25.5months;18-month old360000 versus migrated390000,30000 higher. Teaching arithmetic, not vendor savings.
+
+The current public BigQuery Iowa query rate has separate synthetic-usage scope; other contract quotes remain unknown. Documentation examples, starting headlines and null effective_cost cannot fill a cheapest-platform ranking.
 
 ## Solution review checklist
 

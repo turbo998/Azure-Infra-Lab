@@ -12,6 +12,7 @@
 | SaaS 多租户嵌入式分析 | 可信客户路由、数据读取身份和容量池隔离分别设计 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.md) |
 | 保险理赔流式调查 | 异常线索、案件证据、人工复核与权威赔付流程分别保存 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.md) |
 | 企业客服混合检索 | 比较 AI Search、pgvector、Databricks、Qdrant、Milvus；保留产品编码和源文档权限 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.md) |
+| 五平台 TCO 与迁移期限 | 同服务合同对比完整报价，纳入迁移与旧平台重叠，不只看月费 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -67,6 +68,14 @@ Fabric Activator 异步触发，不等待动作完成；Operations Agent 文档�
 Azure AI Search 可评估受支持 native 权限或可信应用过滤；pgvector 要核实际 Postgres role/RLS/owner；Databricks 原生索引同步不证明源行级政策已透传；Qdrant/Milvus 的 key/collection RBAC 也不等于文档 ACL。官方 Azure AI Search SVG 已从 Microsoft 公开图标包提取并保留哈希，其他组件用名称方框，不伪造图标。
 
 **评审练习**：同错误码不同版本手册、无权客户文档、撤权后旧 chunks 和缓存，均不可因相似度高而扩大范围。用同一获准子集评估 exact 参考、ANN/hybrid、引用适用性和完整 P95；未实测不填写成绩。
+
+## 迁移 TCO：月费下降不表示周期成本下降
+
+统一业务数据、权限、质量、新鲜度、并发与恢复合同，再看五平台原生设计和完整 meter 报价。CU/DBU/credit/slot/RPU 不是等价算力；Fabric F0/on-demand preview 仍有独立 usage/storage 账单和非硬 cap 的滚动 spend checks。
+
+**合成练习**：旧平台每月 20000、新平台 16000、迁移 42000、旧平台重叠 3 月。过渡 102000、月差 4000、简单回本 25.5 月；18 月旧路径 360000、迁移路径 390000，多 30000。只为教学算术，不代表厂商节省。
+
+BigQuery Iowa 当前公开查询单价与合成用量另标范围；其他平台合同价保持未知。不能用文档示例价、starting headline 或 null effective_cost 填齐“最低成本榜”。
 
 ## 方案评审 Checklist
 
