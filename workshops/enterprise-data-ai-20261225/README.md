@@ -22,6 +22,7 @@
 | 零售实时推荐 online features | 训练PIT、latest/historical lookup、模型与商品/用途资格分开 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.md) |
 | 多租户SaaS跨区Data+AI恢复 | 副本lag、PIT、tenant策略、AI应用与writer切换独立 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.md) |
 | 制造ERP/CRM订单采集 | Mirroring/ODP/CDC/API、删除/checkpoint、gold对账与MAR不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.md) |
+| 保险经营Data Agent | 语义/ontology、当前read、toolcoverage与受审答案不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -157,6 +158,14 @@ SnowflakeReplication与Failovergroup权限/对象不同；BigQueryEnterprisePlus
 SAPDatasphere镜像与ODP不同，ADFcheckpoint/rename/debug与SaaSdelete另核。FivetranMAR按scope内月distinctkey，不等总rows/updates。AWS现行zeroETL有selectedapps与DB，不能再写“仅DB”。
 
 **练习**：initial/replay/delete/schema/权限缩小、sourcehistory耗尽和gold完整性；订单/付款写回独立批准，不补零、不假定全部费用免费。
+
+## 保险问数：语义、权限与完整答案分开
+
+FabricDataAgentGA不等于Ontology/config/templatesGA或中文/PDF支持；Read/configWrite、same-region与25行列返回范围分别核。Ontologyinstancegraph可选，旧experience退役需迁移。
+
+Geniebenchmark不当knowledgecontext，Chat/Agent/file/Inspect不同；Cortexdefaultaccept、discovery省略与latefailures不能当全source已查。BigQueryselectedscope与AWSdatasetRLS也需actual回归。
+
+**练习**：期间/分母/当前区域权限、缺source、template参数与默认Agentversion；不从partial/generalLLM猜经营金额，报送/个体决定独立人审。本研究没有native模型评测。
 
 ## 方案评审 Checklist
 

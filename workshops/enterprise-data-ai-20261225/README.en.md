@@ -22,6 +22,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Retail online recommendation features | Separate training PIT,latest/historical lookup,models and product/purpose eligibility | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) |
 | SaaS cross-region Data+AI recovery | Lag,PIT,tenant policies,AI apps and writer switching differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) |
 | Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs,deletes/checkpoints,gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
+| Insurance Data Agents | Semantics/ontology,current reads,tool coverage and reviewed answers differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -157,6 +158,14 @@ Orders/lines/delivery/invoices/payments and cutoffs differ. Green ingestion does
 Datasphere differs from ODP; checkpoints/renames/debug/SaaS deletes need review. Scoped monthly MAR differs from rows/updates. Current AWS zero-ETL includes selected apps and databases.
 
 **Exercise:** initial/replay/delete/schema/reduced access/history exhaustion/gold completeness. Separate order/payment authority; no unknown-zero or free-total assumptions.
+
+## Insurance questions: separate semantics,access and full answers
+
+Fabric GA does not include every companion/language/file capability. Read/config Write,regions,chat limits and optional ontology graph differ.
+
+Genie benchmarks are not context;Chat/Agent/files/Inspect differ. Cortex accept/discovery/late failures do not prove every source queried. BigQuery selected scope and AWS dataset RLS need regressions.
+
+**Exercise:** periods/denominators/current regions,missing sources,templates/default versions. No partial/general-knowledge amounts;filing/individual decisions require review. No native model evaluation conducted.
 
 ## Solution review checklist
 
