@@ -11,6 +11,7 @@
 | 金融财报指标与文档混合 RAG | 指标查询和文档检索分别取证，组合前对齐公司/期间/单位/披露版本 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.md) |
 | SaaS 多租户嵌入式分析 | 可信客户路由、数据读取身份和容量池隔离分别设计 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.md) |
 | 保险理赔流式调查 | 异常线索、案件证据、人工复核与权威赔付流程分别保存 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.md) |
+| 企业客服混合检索 | 比较 AI Search、pgvector、Databricks、Qdrant、Milvus；保留产品编码和源文档权限 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -58,6 +59,14 @@ Power BI 新设计可评估 dedicated customer principals，profiles 仍可选�
 Fabric Activator 异步触发，不等待动作完成；Operations Agent 文档规则查询为每 5 分钟，动作使用 creator 委托权限，不能当赔付同步路径。Dataflow/Flink 的处理与状态保障也不自动保证外部通知或付款 exactly-once。
 
 **评审练习**：重复事件、更正、迟到材料、规则升级与模型不可用时，检查案件/事件键、隔离证据、通知幂等、人工批准版本和业务回执。分别测事件→线索、线索→审阅、批准→执行；不编造检测率或客户收益。
+
+## 客服检索：型号、版本与文档权利先于向量库
+
+权威手册提供产品/版本/ACL，解析成稳定 parent/chunk 和可读引用；关键词保留 SKU/错误码精确词，向量补语义，在获准范围内融合/重排。索引是派生副本，更新、移动、撤权、删除和缓存分别验收。
+
+Azure AI Search 可评估受支持 native 权限或可信应用过滤；pgvector 要核实际 Postgres role/RLS/owner；Databricks 原生索引同步不证明源行级政策已透传；Qdrant/Milvus 的 key/collection RBAC 也不等于文档 ACL。官方 Azure AI Search SVG 已从 Microsoft 公开图标包提取并保留哈希，其他组件用名称方框，不伪造图标。
+
+**评审练习**：同错误码不同版本手册、无权客户文档、撤权后旧 chunks 和缓存，均不可因相似度高而扩大范围。用同一获准子集评估 exact 参考、ANN/hybrid、引用适用性和完整 P95；未实测不填写成绩。
 
 ## 方案评审 Checklist
 

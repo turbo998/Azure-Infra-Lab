@@ -11,6 +11,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Financial metrics plus document RAG | Query and retrieve independently; align company/period/units/disclosure before synthesis | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) |
 | SaaS multitenant embedded analytics | Design trusted tenant routing, data identity and capacity pools independently | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.en.md) |
 | Insurance streaming investigation | Preserve leads, case evidence, qualified review and authoritative claims separately | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) |
+| Enterprise support hybrid retrieval | Compare AI Search, pgvector, Databricks, Qdrant and Milvus; preserve codes and document rights | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -58,6 +59,14 @@ Claims/payment events produce versioned leads after raw retention and key/time/c
 Fabric Activator triggers asynchronously without waiting for completion. Operations Agent documents5-minute rule queries and creator-delegated actions, not synchronous payments. Dataflow/Flink processing/state safeguards do not automatically give external notifications/payments exactly-once effects.
 
 **Review exercise:** duplicates, corrections, late documents, rule upgrades and model outages must preserve event/case IDs, quarantine, notification idempotency, approval versions and receipts. Measure event→lead, lead→review and approval→execution separately; do not invent detection rates or savings.
+
+## Support retrieval: product codes, versions and rights precede engines
+
+Authoritative manuals provide product/version/ACL metadata; parse stable parent/chunk citations. Keywords retain exact SKU/error codes and vectors add semantics, with fusion/reranking inside allowed scope. Indexes are derived copies; update/move/revocation/deletion/cache paths need separate acceptance.
+
+AI Search supports qualified native permissions or trusted app filters; pgvector needs actual Postgres-role/RLS/owner review. Databricks native sync does not prove source row-policy propagation. Qdrant/Milvus keys and collection RBAC are not document ACLs. The official Azure AI Search SVG was extracted from Microsoft's public archive with hashes preserved; other products use named blocks, not invented icons.
+
+**Review exercise:** wrong-version manuals, forbidden customer files, stale chunks and caches cannot be rescued by high similarity. Compare exact references/ANN/hybrid, applicable citations and full P95 on the same allowed subset. Missing measurements are not scores.
 
 ## Solution review checklist
 
