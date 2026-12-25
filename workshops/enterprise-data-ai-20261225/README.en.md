@@ -24,6 +24,7 @@ For Cloud & AI Solution Architects. Define the business outcome, separate data/c
 | Manufacturing ERP/CRM ingestion | Mirroring/ODP/CDC/APIs,deletes/checkpoints,gold reconciliation and MAR differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) |
 | Insurance Data Agents | Semantics/ontology,current reads,tool coverage and reviewed answers differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) |
 | Manufacturing order OTIF | Timing/fullness/joint metrics,due cohorts,batch/stream/corrections differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) |
+| SaaS Data+AI cost attribution | Units,trusted tenants,signed refunds,unknowns and invoice residuals differ | [Six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) |
 
 ## Review retail analytics in four steps
 
@@ -175,6 +176,14 @@ Five synthetic orders have four on-time,four full,three both:60% OTIF versus80% 
 Separate closed batch gold and provisional streams. Historical/static joins,target lag/boundaries and watermarks do not establish completeness;changed rules need corrections/recompute.
 
 **Exercise:** due/grain/dates,splits/quantities/cancellations,late data/versions. Read-only BI/Agents;separate penalties/claims review.
+
+## SaaS allocation: tags aren't identity and residual isn't idle
+
+SyntheticUSD100 has45assigned/55unclassified,15known-unmapped/oneunpriced;keeprefund-5 andtenant-a25. Unknown prices aren't free or customer invoices.
+
+CU,Usage/CostBeta,querycredits,bytes/slots andRPUs differ. Reconcile add-ons/corrections/parents/transactions/visibility.
+
+**Exercise:** trusted server mapping,exclusive/shared/unknown pools,price periods/disputes. Review showback before separately authorized billing.
 
 ## Solution review checklist
 

@@ -24,6 +24,7 @@
 | 制造ERP/CRM订单采集 | Mirroring/ODP/CDC/API、删除/checkpoint、gold对账与MAR不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.md) |
 | 保险经营Data Agent | 语义/ontology、当前read、toolcoverage与受审答案不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.md) |
 | 制造订单OTIF | 准时/足量/joint指标、duecohort、批流与更正不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.md) |
+| SaaS Data+AI成本归属 | Usage/unit、可信tenant、signed退款、unknown与invoice残差不同 | [六段式 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.md) |
 
 ## 零售会员分析：按这四步评审方案
 
@@ -175,6 +176,14 @@ Geniebenchmark不当knowledgecontext，Chat/Agent/file/Inspect不同；Cortexdef
 闭期batchgold与实时provisionalstream分开。Databricksoldrows/staticjoins、Snowflakelag/boundary与eventtime/watermark不证明source已齐；规则/维表变化需更正/重算。
 
 **练习**：dueperiod/grain/日期、分批/数量/取消、late与版本；BI/Agent只读获准结果，处罚/索赔独立人审。
+
+## SaaS分账：tag不是身份，残差不是自动idle
+
+合成USD100中45已归属、55未分类；15已知未映射、1条未定价，refund -5保留，tenant-a净25。未知price不补0，不据此开客户发票。
+
+FabricCU、DatabricksUsage/CostBeta、Snowflakequerycredits、BigQuerybytes/slots与AWSRPUscope不同；add-on/correction/parent/txn/partialvisibility须对账。
+
+**练习**：server可信tenant/request映射、exclusive/shared/unknown池、priceperiod与异议规则；先review/showback，再独立合同收费。
 
 ## 方案评审 Checklist
 
